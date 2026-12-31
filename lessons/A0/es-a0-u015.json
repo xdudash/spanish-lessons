@@ -1,0 +1,1330 @@
+{
+ "id": "es-a0-u015",
+ "lessons": [
+  {
+   "title": "Робота й начальник",
+   "goal": "Сказати, що ти тут працюєш, і назвати начальника.",
+   "repeat": [
+    "Buenos días",
+    "Hasta el lunes",
+    "Perdone",
+    "Me gusta"
+   ],
+   "words": [
+    {
+     "cs": "El trabajo",
+     "uk": "робота",
+     "say": "ель трабахо",
+     "exCs": "Me gusta mi trabajo.",
+     "exUk": "Мені подобається моя робота."
+    },
+    {
+     "cs": "El jefe",
+     "uk": "начальник",
+     "say": "ель хефе",
+     "exCs": "El jefe está aquí.",
+     "exUk": "Начальник тут."
+    },
+    {
+     "cs": "La jefa",
+     "uk": "начальниця",
+     "say": "ла хефа",
+     "exCs": "La jefa está allí.",
+     "exUk": "Начальниця там."
+    },
+    {
+     "cs": "Trabajo aquí",
+     "uk": "я тут працюю",
+     "say": "трабахо акі",
+     "exCs": "Trabajo aquí, ¿y tú?",
+     "exUk": "Я тут працюю, а ти?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш новому сусіду, що працюєш тут.",
+     "right": "Trabajo aquí.",
+     "wrong": [
+      "Trabajo la hora.",
+      "Trabajo la llave."
+     ],
+     "why": "Я тут працюю: Trabajo aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El trabajo",
+       "робота"
+      ],
+      [
+       "El jefe",
+       "начальник"
+      ],
+      [
+       "La jefa",
+       "начальниця"
+      ],
+      [
+       "Trabajo aquí",
+       "я тут працюю"
+      ]
+     ],
+     "why": "Чотири слова про роботу."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, де начальниця. Ви на «ви».",
+     "right": "Perdone, ¿dónde está la jefa?",
+     "wrong": [
+      "Perdone, ¿dónde está la nevera?",
+      "Perdone, ¿dónde está la hora?"
+     ],
+     "why": "Де начальниця: ¿Dónde está la jefa?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El jefe» означає «начальник».",
+     "answer": true,
+     "why": "El jefe: начальник."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай начальникові.",
+     "dialogue": [
+      [
+       "Jefe",
+       "Buenos días. ¿Trabajas aquí?"
+      ]
+     ],
+     "right": "Buenos días. Sí, trabajo aquí.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Начальник питає, чи ти тут працюєш. Відповідаємо: Sí, trabajo aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «робота». Слово починається на t.",
+     "sentence": "Me gusta mi ___.",
+     "answers": [
+      "trabajo"
+     ],
+     "hint": "Сім літер.",
+     "why": "Trabajo: робота."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Buenos días, [jefa|gracias|hola].",
+     "why": "La jefa: начальниця."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про роботу.",
+     "right": [
+      "El trabajo",
+      "El jefe",
+      "La jefa"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Trabajo, jefe, jefa: про роботу."
+    }
+   ]
+  },
+  {
+   "title": "Де я працюю",
+   "goal": "Сказати, де ти працюєш: у домі, ресторані, полі чи на будові.",
+   "repeat": [
+    "Perdone",
+    "Hasta el lunes",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Trabajo en una casa",
+     "uk": "я працюю в домі",
+     "say": "трабахо ен уна каса",
+     "exCs": "Trabajo en una casa grande.",
+     "exUk": "Я працюю у великому домі."
+    },
+    {
+     "cs": "Trabajo en un restaurante",
+     "uk": "я працюю в ресторані",
+     "say": "трабахо ен ун рестауранте",
+     "exCs": "Trabajo en un restaurante.",
+     "exUk": "Я працюю в ресторані."
+    },
+    {
+     "cs": "Trabajo en el campo",
+     "uk": "я працюю в полі",
+     "say": "трабахо ен ель кампо",
+     "exCs": "Trabajo en el campo.",
+     "exUk": "Я працюю в полі."
+    },
+    {
+     "cs": "Trabajo en la obra",
+     "uk": "я працюю на будові",
+     "say": "трабахо ен ла обра",
+     "exCs": "Trabajo en la obra.",
+     "exUk": "Я працюю на будові."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Trabajo en una casa",
+       "я працюю в домі"
+      ],
+      [
+       "Trabajo en un restaurante",
+       "я працюю в ресторані"
+      ],
+      [
+       "Trabajo en el campo",
+       "я працюю в полі"
+      ],
+      [
+       "Trabajo en la obra",
+       "я працюю на будові"
+      ]
+     ],
+     "why": "Чотири місця роботи."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти збираєш яблука в полі. Що скажеш?",
+     "right": "Trabajo en el campo.",
+     "wrong": [
+      "Trabajo en el metro.",
+      "Trabajo en la farmacia."
+     ],
+     "why": "Збираємо яблука в полі: Trabajo en el campo."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Trabajo en una casa» означає «я працюю в домі».",
+     "answer": true,
+     "why": "Trabajo en una casa: я працюю в домі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти працюєш на будові.",
+     "right": "Trabajo en la obra.",
+     "wrong": [
+      "Trabajo en la ducha.",
+      "Trabajo en la cama."
+     ],
+     "why": "На будові: Trabajo en la obra."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "Perdone, ¿dónde trabaja usted?"
+      ]
+     ],
+     "right": "Trabajo en un restaurante, gracias.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Сусідка питає, де ти працюєш. Відповідаємо: Trabajo en un restaurante."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «поле». Слово починається на c.",
+     "sentence": "Trabajo en el ___.",
+     "answers": [
+      "campo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Campo: поле."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери місця роботи.",
+     "right": [
+      "En el campo",
+      "En la obra",
+      "En un restaurante"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Campo, obra, restaurante: місця роботи."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Trabajo en [una casa|gracias|hola].",
+     "why": "Trabajo en una casa: я працюю в домі."
+    }
+   ]
+  },
+  {
+   "title": "Робота: практика",
+   "goal": "Розповісти, де й з ким ти працюєш.",
+   "repeat": [
+    "El trabajo",
+    "El jefe",
+    "La jefa",
+    "Trabajo aquí",
+    "Trabajo en una casa",
+    "Trabajo en un restaurante",
+    "Trabajo en el campo",
+    "Trabajo en la obra"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Trabajo aquí» означає «я тут працюю».",
+     "answer": true,
+     "why": "Trabajo aquí: я тут працюю."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Dónde trabajas?",
+      "Pablo: Trabajo en un restaurante.",
+      "Marta: ¿Y el jefe es bueno?",
+      "Pablo: Sí, es muy simpático."
+     ],
+     "why": "Спершу питання про роботу, потім відповідь, далі питання про начальника й відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El jefe",
+       "начальник"
+      ],
+      [
+       "La jefa",
+       "начальниця"
+      ],
+      [
+       "El trabajo",
+       "робота"
+      ],
+      [
+       "Trabajo en la obra",
+       "я працюю на будові"
+      ],
+      [
+       "Trabajo en el campo",
+       "я працюю в полі"
+      ]
+     ],
+     "why": "Слова про роботу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що працюєш у домі.",
+     "right": "Trabajo en una casa.",
+     "wrong": [
+      "Trabajo en una llave.",
+      "Trabajo en una hora."
+     ],
+     "why": "У домі: Trabajo en una casa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «начальник». Слово починається на j.",
+     "sentence": "El ___ está aquí.",
+     "answers": [
+      "jefe"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Jefe: начальник."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Trabajo en [el campo|gracias|hola].",
+     "why": "Trabajo en el campo: я працюю в полі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш подругу, де вона працює.",
+     "right": "¿Dónde trabajas?",
+     "wrong": [
+      "¿Dónde duermes?",
+      "¿Cuánto cuesta?"
+     ],
+     "why": "Де працюєш: ¿Dónde trabajas?"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про роботу.",
+     "right": [
+      "El jefe",
+      "La jefa",
+      "El trabajo"
+     ],
+     "wrong": [
+      "La puerta",
+      "El portal"
+     ],
+     "why": "Jefe, jefa, trabajo: про роботу."
+    }
+   ]
+  },
+  {
+   "title": "Зміна: початок і кінець",
+   "goal": "Сказати, о котрій починаєш і закінчуєш.",
+   "repeat": [
+    "A qué hora",
+    "Son las tres",
+    "Hasta el lunes",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Empiezo a las ocho",
+     "uk": "починаю о восьмій",
+     "say": "емп’єсо а лас очо",
+     "exCs": "Empiezo a las ocho, ¿y tú?",
+     "exUk": "Я починаю о восьмій, а ти?"
+    },
+    {
+     "cs": "Termino a las cinco",
+     "uk": "закінчую о п’ятій",
+     "say": "термино а лас сінко",
+     "exCs": "Termino a las cinco.",
+     "exUk": "Я закінчую о п’ятій."
+    },
+    {
+     "cs": "El turno",
+     "uk": "зміна",
+     "say": "ель турно",
+     "exCs": "El turno es largo.",
+     "exUk": "Зміна довга."
+    },
+    {
+     "cs": "El descanso",
+     "uk": "перерва",
+     "say": "ель дескансо",
+     "exCs": "El descanso es a las doce.",
+     "exUk": "Перерва о дванадцятій."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El descanso» означає «перерва».",
+     "answer": true,
+     "why": "El descanso: перерва."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що починаєш о восьмій.",
+     "right": "Empiezo a las ocho.",
+     "wrong": [
+      "Empiezo a la llave.",
+      "Empiezo a la parada."
+     ],
+     "why": "Починаю о восьмій: Empiezo a las ocho."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Empiezo a las ocho",
+       "починаю о восьмій"
+      ],
+      [
+       "Termino a las cinco",
+       "закінчую о п’ятій"
+      ],
+      [
+       "El turno",
+       "зміна"
+      ],
+      [
+       "El descanso",
+       "перерва"
+      ]
+     ],
+     "why": "Чотири слова про графік."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Колега питає, коли ти закінчуєш. Ти закінчуєш о п’ятій.",
+     "right": "Termino a las cinco.",
+     "wrong": [
+      "Termino a la nevera.",
+      "Termino a la ducha."
+     ],
+     "why": "Закінчую о п’ятій: Termino a las cinco."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай начальникові.",
+     "dialogue": [
+      [
+       "Jefe",
+       "¿A qué hora empiezas?"
+      ]
+     ],
+     "right": "Empiezo a las ocho.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Начальник питає, коли починаєш. Відповідаємо: Empiezo a las ocho."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «зміна». Слово починається на t.",
+     "sentence": "Mi ___ es de ocho a cinco.",
+     "answers": [
+      "turno"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Turno: зміна."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про графік.",
+     "right": [
+      "El turno",
+      "El descanso",
+      "Termino a las cinco"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Turno, descanso, termino a las cinco: про графік."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Ahora es el [descanso|gracias|hola].",
+     "why": "El descanso: перерва."
+    }
+   ]
+  },
+  {
+   "title": "Зарплата, контракт, колега",
+   "goal": "Назвати компанію, колегу, зарплату й контракт.",
+   "repeat": [
+    "Aquí tiene",
+    "Gracias",
+    "Cuánto es",
+    "Perdone"
+   ],
+   "words": [
+    {
+     "cs": "El sueldo",
+     "uk": "зарплата",
+     "say": "ель суельдо",
+     "exCs": "El sueldo es bueno.",
+     "exUk": "Зарплата хороша."
+    },
+    {
+     "cs": "El contrato",
+     "uk": "контракт",
+     "say": "ель контрато",
+     "exCs": "Aquí tiene el contrato.",
+     "exUk": "Ось контракт."
+    },
+    {
+     "cs": "El compañero",
+     "uk": "колега",
+     "say": "ель компаньєро",
+     "exCs": "El compañero está aquí.",
+     "exUk": "Колега тут."
+    },
+    {
+     "cs": "La empresa",
+     "uk": "компанія",
+     "say": "ла емпреса",
+     "exCs": "La empresa es grande.",
+     "exUk": "Компанія велика."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La empresa» означає «компанія».",
+     "answer": true,
+     "why": "La empresa: компанія."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El sueldo",
+       "зарплата"
+      ],
+      [
+       "El contrato",
+       "контракт"
+      ],
+      [
+       "El compañero",
+       "колега"
+      ],
+      [
+       "La empresa",
+       "компанія"
+      ]
+     ],
+     "why": "Чотири слова про роботу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш начальника про зарплату. Ви на «ви».",
+     "right": "Perdone, ¿cuánto es el sueldo?",
+     "wrong": [
+      "Perdone, ¿cuánto es la silla?",
+      "Perdone, ¿cuánto es la luz?"
+     ],
+     "why": "Про зарплату: ¿Cuánto es el sueldo?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш колегу. Що скажеш?",
+     "right": "¿Dónde está el compañero?",
+     "wrong": [
+      "¿Dónde está la nevera?",
+      "¿Dónde está el balcón?"
+     ],
+     "why": "Шукаємо колегу: ¿Dónde está el compañero?"
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай начальникові.",
+     "dialogue": [
+      [
+       "Jefe",
+       "Aquí tiene el contrato."
+      ]
+     ],
+     "right": "Gracias. ¿Dónde firmo?",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Начальник дає контракт. Відповідаємо: Gracias. ¿Dónde firmo?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «контракт». Слово починається на c.",
+     "sentence": "Aquí tiene el ___.",
+     "answers": [
+      "contrato"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Contrato: контракт."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Trabajo en una [empresa|gracias|hola].",
+     "why": "La empresa: компанія."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про роботу.",
+     "right": [
+      "El sueldo",
+      "El contrato",
+      "La empresa"
+     ],
+     "wrong": [
+      "La cama",
+      "La parada"
+     ],
+     "why": "Sueldo, contrato, empresa: про роботу."
+    }
+   ]
+  },
+  {
+   "title": "Графік і гроші: практика",
+   "goal": "Розповісти про зміну, зарплату й компанію.",
+   "repeat": [
+    "Empiezo a las ocho",
+    "Termino a las cinco",
+    "El turno",
+    "El descanso",
+    "El sueldo",
+    "El contrato",
+    "El compañero",
+    "La empresa"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El turno",
+       "зміна"
+      ],
+      [
+       "El descanso",
+       "перерва"
+      ],
+      [
+       "El sueldo",
+       "зарплата"
+      ],
+      [
+       "El contrato",
+       "контракт"
+      ]
+     ],
+     "why": "Слова про роботу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El compañero» означає «колега».",
+     "answer": true,
+     "why": "El compañero: колега."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Jefe: ¿A qué hora empiezas?",
+      "Pablo: Empiezo a las ocho.",
+      "Jefe: ¿Y a qué hora terminas?",
+      "Pablo: Termino a las cinco."
+     ],
+     "why": "Спершу питання про початок, потім відповідь, далі питання про кінець і відповідь."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що працюєш у компанії.",
+     "right": "Trabajo en la empresa.",
+     "wrong": [
+      "Trabajo en la ducha.",
+      "Trabajo en la luz."
+     ],
+     "why": "У компанії: Trabajo en la empresa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «перерва». Слово починається на d.",
+     "sentence": "El ___ es a las doce.",
+     "answers": [
+      "descanso"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Descanso: перерва."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про роботу.",
+     "right": [
+      "El turno",
+      "El sueldo",
+      "La empresa"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Turno, sueldo, empresa: про роботу."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, о котрій зміна.",
+     "right": "¿A qué hora es el turno?",
+     "wrong": [
+      "¿A qué hora es el balcón?",
+      "¿A qué hora es la llave?"
+     ],
+     "why": "Коли зміна: ¿A qué hora es el turno?"
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hoy es el [descanso|gracias|hola].",
+     "why": "El descanso: перерва."
+    }
+   ]
+  },
+  {
+   "title": "Сьогодні працюю, завтра ні",
+   "goal": "Сказати, коли працюєш, а коли відпочиваєш.",
+   "repeat": [
+    "Hasta mañana",
+    "Gracias",
+    "Por favor"
+   ],
+   "words": [
+    {
+     "cs": "Hoy trabajo",
+     "uk": "сьогодні працюю",
+     "say": "ой трабахо",
+     "exCs": "Hoy trabajo hasta las cinco.",
+     "exUk": "Сьогодні працюю до п’ятої."
+    },
+    {
+     "cs": "Mañana no trabajo",
+     "uk": "завтра не працюю",
+     "say": "маньяна но трабахо",
+     "exCs": "Mañana no trabajo, ¿quedamos?",
+     "exUk": "Завтра не працюю, зустрінемось?"
+    },
+    {
+     "cs": "Tengo que trabajar",
+     "uk": "я мушу працювати",
+     "say": "тенго ке трабахар",
+     "exCs": "Tengo que trabajar el lunes.",
+     "exUk": "Я мушу працювати в понеділок."
+    },
+    {
+     "cs": "Hoy descanso",
+     "uk": "сьогодні відпочиваю",
+     "say": "ой дескансо",
+     "exCs": "Hoy descanso, gracias.",
+     "exUk": "Сьогодні відпочиваю, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш подрузі, що сьогодні працюєш.",
+     "right": "Hoy trabajo.",
+     "wrong": [
+      "Hoy llave.",
+      "Hoy cama."
+     ],
+     "why": "Сьогодні працюю: Hoy trabajo."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Завтра в тебе вихідний. Що скажеш?",
+     "right": "Mañana no trabajo.",
+     "wrong": [
+      "Mañana no hay llave.",
+      "Mañana tengo sed."
+     ],
+     "why": "Завтра вихідний: Mañana no trabajo."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Tengo que trabajar» означає «я мушу працювати».",
+     "answer": true,
+     "why": "Tengo que trabajar: я мушу працювати."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Hoy trabajo",
+       "сьогодні працюю"
+      ],
+      [
+       "Mañana no trabajo",
+       "завтра не працюю"
+      ],
+      [
+       "Tengo que trabajar",
+       "я мушу працювати"
+      ],
+      [
+       "Hoy descanso",
+       "сьогодні відпочиваю"
+      ]
+     ],
+     "why": "Чотири фрази про графік."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «працювати». Слово починається на t.",
+     "sentence": "Tengo que ___.",
+     "answers": [
+      "trabajar"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Trabajar: працювати."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Trabajas hoy?"
+      ]
+     ],
+     "right": "Sí, hoy trabajo. Hasta mañana.",
+     "wrong": [
+      "Son las diez.",
+      "Dos billetes, por favor."
+     ],
+     "why": "Марта питає, чи ти сьогодні працюєш. Відповідаємо: Sí, hoy trabajo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про графік.",
+     "right": [
+      "Hoy trabajo",
+      "Mañana no trabajo",
+      "Hoy descanso"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Hoy trabajo, mañana no trabajo, hoy descanso: про графік."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hoy [descanso|gracias|hola].",
+     "why": "Hoy descanso: сьогодні відпочиваю."
+    }
+   ]
+  },
+  {
+   "title": "Що я роблю в домі",
+   "goal": "Сказати, що ти робиш: прибираєш, готуєш, доглядаєш дитину.",
+   "repeat": [
+    "Perdone",
+    "La casa",
+    "Hasta el lunes"
+   ],
+   "words": [
+    {
+     "cs": "Qué hago",
+     "uk": "що мені робити",
+     "say": "ке аго",
+     "exCs": "Perdone, ¿qué hago?",
+     "exUk": "Вибачте, що мені робити?"
+    },
+    {
+     "cs": "Limpio la casa",
+     "uk": "я прибираю дім",
+     "say": "лімпіо ла каса",
+     "exCs": "Limpio la casa todos los días.",
+     "exUk": "Я прибираю дім щодня."
+    },
+    {
+     "cs": "Cocino",
+     "uk": "я готую",
+     "say": "косіно",
+     "exCs": "Cocino en un restaurante.",
+     "exUk": "Я готую в ресторані."
+    },
+    {
+     "cs": "Cuido a un niño",
+     "uk": "я доглядаю дитину",
+     "say": "куїдо а ун ніньо",
+     "exCs": "Cuido a un niño pequeño.",
+     "exUk": "Я доглядаю маленьку дитину."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш начальника, що тобі робити. Ви на «ви».",
+     "right": "Perdone, ¿qué hago?",
+     "wrong": [
+      "Perdone, ¿cuánto cuesta?",
+      "Perdone, ¿dónde está la luz?"
+     ],
+     "why": "Що робити: ¿Qué hago?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Qué hago",
+       "що мені робити"
+      ],
+      [
+       "Limpio la casa",
+       "я прибираю дім"
+      ],
+      [
+       "Cocino",
+       "я готую"
+      ],
+      [
+       "Cuido a un niño",
+       "я доглядаю дитину"
+      ]
+     ],
+     "why": "Чотири фрази про роботу."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти готуєш їжу в ресторані. Що скажеш?",
+     "right": "Cocino en un restaurante.",
+     "wrong": [
+      "Cocino la parada.",
+      "Cocino el billete."
+     ],
+     "why": "Готую в ресторані: Cocino en un restaurante."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Limpio la casa» означає «я прибираю дім».",
+     "answer": true,
+     "why": "Limpio la casa: я прибираю дім."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сеньйорі.",
+     "dialogue": [
+      [
+       "Señora",
+       "¿Qué hace usted en casa?"
+      ]
+     ],
+     "right": "Cuido a un niño.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Сеньйора питає, що ти робиш у домі. Відповідаємо: Cuido a un niño."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «прибираю». Слово починається на l.",
+     "sentence": "___ la casa.",
+     "answers": [
+      "limpio"
+     ],
+     "hint": "Шість літер.",
+     "why": "Limpio: я прибираю."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери дії по дому.",
+     "right": [
+      "Limpio la casa",
+      "Cocino",
+      "Cuido a un niño"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Limpio, cocino, cuido: дії по дому."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Cocino|Gracias|Hola] en un restaurante.",
+     "why": "Cocino: я готую."
+    }
+   ]
+  },
+  {
+   "title": "Графік і повідомлення",
+   "goal": "Прочитати графік зміни й повідомлення від начальниці.",
+   "repeat": [
+    "Hoy trabajo",
+    "Mañana no trabajo",
+    "Hoy descanso",
+    "El turno",
+    "Empiezo a las ocho",
+    "El sueldo",
+    "La jefa",
+    "Trabajo en la obra"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_schedule",
+     "instruction": "Подивись на графік і дай відповідь.",
+     "title": "Графік Паули",
+     "rows": [
+      [
+       "Lunes",
+       "8:00-17:00"
+      ],
+      [
+       "Martes",
+       "8:00-17:00"
+      ],
+      [
+       "Miércoles",
+       "Descanso"
+      ],
+      [
+       "Jueves",
+       "14:00-22:00"
+      ],
+      [
+       "Viernes",
+       "14:00-22:00"
+      ]
+     ],
+     "question": "Який день у Паули вихідний?",
+     "right": "Середа",
+     "wrong": [
+      "Понеділок",
+      "Четвер"
+     ],
+     "why": "Descanso стоїть у середу: miércoles."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Jefa",
+     "body": "Hola, Pablo. Mañana empiezas a las nueve. Hoy es tu descanso. Hasta mañana.",
+     "question": "О котрій Пабло починає завтра?",
+     "right": "О дев’ятій",
+     "wrong": [
+      "Рівно о восьмій ранку",
+      "Вже о п’ятій вечора"
+     ],
+     "why": "Empiezas a las nueve: починаєш о дев’ятій."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що завтра не працюєш.",
+     "right": "Mañana no trabajo.",
+     "wrong": [
+      "Mañana no llave.",
+      "Mañana no cama."
+     ],
+     "why": "Завтра вихідний: Mañana no trabajo."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Hoy trabajo» означає «сьогодні я працюю».",
+     "answer": true,
+     "why": "Hoy trabajo: сьогодні я працюю."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El turno",
+       "зміна"
+      ],
+      [
+       "El sueldo",
+       "зарплата"
+      ],
+      [
+       "La jefa",
+       "начальниця"
+      ],
+      [
+       "Trabajo en la obra",
+       "я працюю на будові"
+      ]
+     ],
+     "why": "Слова про роботу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай начальниці.",
+     "dialogue": [
+      [
+       "Jefa",
+       "¿Trabajas hoy?"
+      ]
+     ],
+     "right": "Hoy descanso, mañana empiezo a las ocho.",
+     "wrong": [
+      "Son las tres y media, gracias.",
+      "Hasta el lunes, buen fin de semana."
+     ],
+     "why": "Начальниця питає, чи ти сьогодні працюєш. Відповідаємо: Hoy descanso, mañana empiezo a las ocho."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Я тут працюю». Почни зі слова «Trabajo».",
+     "sentence": "Trabajo aquí en la empresa",
+     "why": "Спершу trabajo aquí, потім en la empresa."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, ¿dónde está [la jefa|gracias|hola]?",
+     "why": "La jefa: начальниця."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про графік.",
+     "right": [
+      "Hoy descanso",
+      "Mañana no trabajo",
+      "Tengo que trabajar"
+     ],
+     "wrong": [
+      "La parada",
+      "Un billete"
+     ],
+     "why": "Hoy descanso, mañana no trabajo, tengo que trabajar: про графік."
+    }
+   ]
+  },
+  {
+   "title": "Робота й дім: практика",
+   "goal": "Закріпити слова про роботу, графік і домашню роботу.",
+   "repeat": [
+    "Qué hago",
+    "Limpio la casa",
+    "Cocino",
+    "Cuido a un niño",
+    "El contrato",
+    "Tengo que trabajar",
+    "El descanso",
+    "Trabajo en el campo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Cuido a un niño» і «limpio la casa» — робота по дому.",
+     "answer": true,
+     "why": "Cuido й limpio: робота по дому."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Дім чи контора?",
+     "groups": {
+      "Дім": [
+       "Limpio la casa",
+       "Cuido a un niño",
+       "Cocino"
+      ],
+      "Контора": [
+       "El contrato",
+       "El turno",
+       "El sueldo"
+      ]
+     },
+     "why": "Limpio, cuido, cocino: дім. Contrato, turno, sueldo: контора."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "{Tengo} que trabajar.",
+      "Trabajo en el {campo}.",
+      "El {descanso} es a las doce."
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Tengo, campo, descanso. Gracias тут не підходить."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти не знаєш, що робити далі. Що скажеш?",
+     "right": "¿Qué hago ahora, por favor?",
+     "wrong": [
+      "¿Qué cama ahora, por favor?",
+      "¿Qué luz ahora, por favor?"
+     ],
+     "why": "Що робити далі: ¿Qué hago ahora?"
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що в тебе контракт на роботу.",
+     "right": "Tengo el contrato.",
+     "wrong": [
+      "Tengo la luz.",
+      "Tengo la ducha."
+     ],
+     "why": "Контракт: Tengo el contrato."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай начальникові.",
+     "dialogue": [
+      [
+       "Jefe",
+       "¿Trabajas en el campo?"
+      ]
+     ],
+     "right": "Sí, trabajo en el campo.",
+     "wrong": [
+      "Son las dos.",
+      "Hoy es lunes."
+     ],
+     "why": "Начальник питає, чи працюєш у полі. Відповідаємо: Sí, trabajo en el campo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «готую». Слово починається на c.",
+     "sentence": "___ en un restaurante.",
+     "answers": [
+      "cocino"
+     ],
+     "hint": "Шість літер.",
+     "why": "Cocino: я готую."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El trabajo",
+       "робота"
+      ],
+      [
+       "Qué hago",
+       "що мені робити"
+      ],
+      [
+       "El descanso",
+       "перерва"
+      ],
+      [
+       "Tengo que trabajar",
+       "я мушу працювати"
+      ]
+     ],
+     "why": "Слова й фрази про роботу."
+    }
+   ]
+  }
+ ]
+}
