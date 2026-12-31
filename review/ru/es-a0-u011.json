@@ -1,0 +1,33 @@
+{
+ "06": {
+  "digest": "5dda3108fc26",
+  "answers": {
+   "ex01": "¿Tiene cargador? Quiero escribir.",
+   "ex02": [
+    "l1",
+    "l2",
+    "l3",
+    "l4"
+   ],
+   "ex03": {
+    "La batería": "батарея",
+    "El cargador": "зарядка",
+    "Un mensaje": "сообщение",
+    "Escribir": "писать",
+    "Llamar": "звонить"
+   },
+   "ex04": true,
+   "ex05": "Se me ha acabado la batería.",
+   "ex06": [
+    "un"
+   ],
+   "ex07": [
+    "Un mensaje",
+    "Le escribo",
+    "Ya lo envío"
+   ],
+   "ex08": "escribo"
+  },
+  "doubts": {}
+ }
+}

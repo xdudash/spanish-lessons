@@ -1,0 +1,1316 @@
+{
+ "id": "es-a0-u011",
+ "lessons": [
+  {
+   "title": "Мобільний і номер",
+   "goal": "Спитати номер телефону й назвати свій.",
+   "repeat": [
+    "Hola",
+    "Perdone",
+    "Gracias",
+    "Hasta mañana"
+   ],
+   "words": [
+    {
+     "cs": "El móvil",
+     "uk": "мобільний",
+     "say": "ель мовіль",
+     "exCs": "El móvil está aquí.",
+     "exUk": "Мобільний тут."
+    },
+    {
+     "cs": "El número",
+     "uk": "номер",
+     "say": "ель нумеро",
+     "exCs": "El número está aquí.",
+     "exUk": "Номер тут."
+    },
+    {
+     "cs": "Mi número es",
+     "uk": "мій номер",
+     "say": "мі нумеро ес",
+     "exCs": "Mi número es el cinco, tres.",
+     "exUk": "Мій номер п’ять, три."
+    },
+    {
+     "cs": "Cuál es su número",
+     "uk": "який ваш номер",
+     "say": "куаль ес су нумеро",
+     "exCs": "Perdone, ¿cuál es su número?",
+     "exUk": "Перепрошую, який ваш номер?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш номер у сусідки. Ви на «ви».",
+     "right": "Perdone, ¿cuál es su número?",
+     "wrong": [
+      "Perdone, ¿cuál es su hora?",
+      "Perdone, ¿cuánto es su número?"
+     ],
+     "why": "Просимо номер: ¿Cuál es su número?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El móvil",
+       "мобільний"
+      ],
+      [
+       "El número",
+       "номер"
+      ],
+      [
+       "Mi número es",
+       "мій номер"
+      ],
+      [
+       "Cuál es su número",
+       "який ваш номер"
+      ]
+     ],
+     "why": "Чотири фрази про телефон."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти диктуєш свій номер. Що скажеш?",
+     "right": "Mi número es el cinco, tres, siete.",
+     "wrong": [
+      "Mi hora es el cinco, tres, siete.",
+      "Mi billete es el cinco, tres, siete."
+     ],
+     "why": "Свій номер: Mi número es."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El móvil» означає «мобільний телефон».",
+     "answer": true,
+     "why": "El móvil: мобільний."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Señora",
+       "¿Cuál es su número?"
+      ]
+     ],
+     "right": "Mi número es el cuatro, dos, nueve.",
+     "wrong": [
+      "Son las cuatro.",
+      "Hasta mañana."
+     ],
+     "why": "Сусідка питає номер. Відповідаємо: Mi número es."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi [número|gracias|hola] es el cinco.",
+     "why": "Mi número es: мій номер."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про телефон.",
+     "right": [
+      "El móvil",
+      "El número",
+      "Mi número es"
+     ],
+     "wrong": [
+      "Hasta el lunes",
+      "Son las dos"
+     ],
+     "why": "Móvil, número, mi número es: про телефон."
+    }
+   ]
+  },
+  {
+   "title": "Подзвонити",
+   "goal": "Попросити подзвонити й попросити передзвонити.",
+   "repeat": [
+    "Por favor",
+    "Aquí tiene",
+    "Un billete",
+    "La parada"
+   ],
+   "words": [
+    {
+     "cs": "Llamar",
+     "uk": "дзвонити",
+     "say": "ямар",
+     "exCs": "Quiero llamar.",
+     "exUk": "Я хочу подзвонити."
+    },
+    {
+     "cs": "Una llamada",
+     "uk": "дзвінок",
+     "say": "уна ямада",
+     "exCs": "Una llamada, por favor.",
+     "exUk": "Один дзвінок, будь ласка."
+    },
+    {
+     "cs": "Puedo llamar",
+     "uk": "можна подзвонити",
+     "say": "пуедо ямар",
+     "exCs": "Perdone, ¿puedo llamar?",
+     "exUk": "Перепрошую, можна подзвонити?"
+    },
+    {
+     "cs": "Llámeme",
+     "uk": "передзвоніть мені",
+     "say": "ямеме",
+     "exCs": "Llámeme, por favor.",
+     "exUk": "Передзвоніть мені, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Llamar",
+       "дзвонити"
+      ],
+      [
+       "Una llamada",
+       "дзвінок"
+      ],
+      [
+       "Puedo llamar",
+       "можна подзвонити"
+      ],
+      [
+       "Llámeme",
+       "передзвоніть мені"
+      ]
+     ],
+     "why": "Чотири фрази про дзвінок."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш у колеги мобільний, щоб подзвонити.",
+     "right": "Perdone, ¿puedo llamar?",
+     "wrong": [
+      "Perdone, ¿puedo llamada?",
+      "Perdone, ¿puedo número?"
+     ],
+     "why": "Просимо подзвонити: ¿Puedo llamar?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Una llamada» означає «повідомлення».",
+     "answer": false,
+     "why": "Una llamada: дзвінок. Повідомлення: un mensaje."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш передзвонити. Що скажеш?",
+     "right": "Llámeme, por favor.",
+     "wrong": [
+      "Un billete, por favor.",
+      "Hasta el lunes, por favor."
+     ],
+     "why": "Просимо передзвонити: Llámeme."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Perdone, ¿puedo llamar?"
+      ]
+     ],
+     "right": "Sí, aquí tiene el móvil.",
+     "wrong": [
+      "Son las dos.",
+      "Hasta mañana."
+     ],
+     "why": "Пабло просить подзвонити. Відповідаємо: Sí, aquí tiene el móvil."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дзвонити». Слово починається на l.",
+     "sentence": "¿Puedo ___?",
+     "answers": [
+      "llamar"
+     ],
+     "hint": "Шість літер.",
+     "why": "Llamar: дзвонити."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Una [llamada|gracias|hola], por favor.",
+     "why": "Una llamada: дзвінок."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про дзвінок.",
+     "right": [
+      "Llamar",
+      "Una llamada",
+      "Puedo llamar"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Llamar, una llamada, puedo llamar: про дзвінок."
+    }
+   ]
+  },
+  {
+   "title": "Телефон: практика",
+   "goal": "Спитати номер і попросити подзвонити.",
+   "repeat": [
+    "El móvil",
+    "El número",
+    "Mi número es",
+    "Cuál es su número",
+    "Llamar",
+    "Una llamada",
+    "Puedo llamar",
+    "Perdone"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Perdone, ¿puedo llamar?",
+      "Marta: Sí, aquí tiene.",
+      "Pablo: Gracias. Mi número es el cinco, tres, siete.",
+      "Marta: Vale."
+     ],
+     "why": "Спершу прохання, потім згода, а далі подяка й номер."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El móvil",
+       "мобільний"
+      ],
+      [
+       "El número",
+       "номер"
+      ],
+      [
+       "Llamar",
+       "дзвонити"
+      ],
+      [
+       "Una llamada",
+       "дзвінок"
+      ],
+      [
+       "Puedo llamar",
+       "можна подзвонити"
+      ]
+     ],
+     "why": "Слова про телефон."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш номер у сусідки. Ви на «ви».",
+     "right": "Perdone, ¿cuál es su número?",
+     "wrong": [
+      "Perdone, ¿cuál es su llamada?",
+      "Perdone, ¿puedo su número?"
+     ],
+     "why": "Просимо номер: ¿Cuál es su número?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Mi número es» кажуть, коли диктують свій номер.",
+     "answer": true,
+     "why": "Mi número es: мій номер."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дзвінок». Слово починається на l.",
+     "sentence": "Una ___, por favor.",
+     "answers": [
+      "llamada"
+     ],
+     "hint": "Сім літер.",
+     "why": "Llamada: дзвінок."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про телефон.",
+     "right": [
+      "El móvil",
+      "El número",
+      "Llamar"
+     ],
+     "wrong": [
+      "La parada",
+      "Un billete"
+     ],
+     "why": "Móvil, número, llamar: про телефон."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿Puedo [llamar|gracias|hola]?",
+     "why": "Puedo llamar: можна подзвонити."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Сусідка питає «¿Cuál es su número?». Що скажеш?",
+     "right": "Mi número es el seis, dos.",
+     "wrong": [
+      "Mi móvil es el seis, dos horas.",
+      "Mi llamada es el seis, dos."
+     ],
+     "why": "Свій номер: Mi número es."
+    }
+   ]
+  },
+  {
+   "title": "Повідомлення",
+   "goal": "Написати повідомлення й сказати, що вже надсилаєш.",
+   "repeat": [
+    "Café",
+    "Hoy es lunes",
+    "Hasta mañana",
+    "La parada"
+   ],
+   "words": [
+    {
+     "cs": "Un mensaje",
+     "uk": "повідомлення",
+     "say": "ун менсахе",
+     "exCs": "Un mensaje, por favor.",
+     "exUk": "Повідомлення, будь ласка."
+    },
+    {
+     "cs": "Escribir",
+     "uk": "писати",
+     "say": "ескрібір",
+     "exCs": "Quiero escribir.",
+     "exUk": "Я хочу написати."
+    },
+    {
+     "cs": "Le escribo",
+     "uk": "я вам напишу",
+     "say": "ле ескрібо",
+     "exCs": "Le escribo un mensaje.",
+     "exUk": "Я напишу вам повідомлення."
+    },
+    {
+     "cs": "Ya lo envío",
+     "uk": "уже надсилаю",
+     "say": "я ло енвіо",
+     "exCs": "Ya lo envío.",
+     "exUk": "Уже надсилаю."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш написати сусідці. Що скажеш?",
+     "right": "Le escribo un mensaje.",
+     "wrong": [
+      "Le llamo un billete.",
+      "Le escribo una parada."
+     ],
+     "why": "Пишемо повідомлення: Le escribo un mensaje."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Un mensaje",
+       "повідомлення"
+      ],
+      [
+       "Escribir",
+       "писати"
+      ],
+      [
+       "Le escribo",
+       "я вам напишу"
+      ],
+      [
+       "Ya lo envío",
+       "уже надсилаю"
+      ]
+     ],
+     "why": "Чотири фрази про повідомлення."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Escribir» означає «дзвонити».",
+     "answer": false,
+     "why": "Escribir: писати. Дзвонити: llamar."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Шеф питає про повідомлення. Ти вже надсилаєш.",
+     "right": "Ya lo envío.",
+     "wrong": [
+      "Ya es lunes.",
+      "Ya son las dos."
+     ],
+     "why": "Уже надсилаю: Ya lo envío."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай шефові.",
+     "dialogue": [
+      [
+       "Jefe",
+       "¿Me escribe un mensaje?"
+      ]
+     ],
+     "right": "Sí, ya lo envío.",
+     "wrong": [
+      "Un café, por favor.",
+      "Hoy es lunes."
+     ],
+     "why": "Шеф просить написати. Відповідаємо: Sí, ya lo envío."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Я напишу вам повідомлення». Почни зі слова «Le».",
+     "sentence": "Le escribo un mensaje",
+     "why": "Спершу le escribo, потім un mensaje."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Le [escribo|gracias|hola] un mensaje.",
+     "why": "Le escribo: я вам напишу."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про повідомлення.",
+     "right": [
+      "Un mensaje",
+      "Escribir",
+      "Le escribo"
+     ],
+     "wrong": [
+      "Hasta mañana",
+      "La parada"
+     ],
+     "why": "Mensaje, escribir, le escribo: про повідомлення."
+    }
+   ]
+  },
+  {
+   "title": "Батарея й зарядка",
+   "goal": "Сказати, що телефон сів, і попросити зарядку.",
+   "repeat": [
+    "Tiene",
+    "Allí",
+    "Al lado",
+    "Por favor"
+   ],
+   "words": [
+    {
+     "cs": "La batería",
+     "uk": "батарея",
+     "say": "ла батерія",
+     "exCs": "La batería está baja.",
+     "exUk": "Батарея сіла."
+    },
+    {
+     "cs": "El cargador",
+     "uk": "зарядка",
+     "say": "ель каргадор",
+     "exCs": "El cargador está allí.",
+     "exUk": "Зарядка там."
+    },
+    {
+     "cs": "Sin batería",
+     "uk": "без заряду",
+     "say": "сін батерія",
+     "exCs": "Estoy sin batería.",
+     "exUk": "У мене немає заряду."
+    },
+    {
+     "cs": "Se me ha acabado la batería",
+     "uk": "телефон сів",
+     "say": "се ме а акабадо ла батерія",
+     "exCs": "Perdone, se me ha acabado la batería.",
+     "exUk": "Перепрошую, мій телефон сів."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Телефон сів. Ти пояснюєш колезі.",
+     "right": "Se me ha acabado la batería.",
+     "wrong": [
+      "Se me ha acabado la parada.",
+      "Se me ha acabado el billete."
+     ],
+     "why": "Телефон сів: Se me ha acabado la batería."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La batería",
+       "батарея"
+      ],
+      [
+       "El cargador",
+       "зарядка"
+      ],
+      [
+       "Sin batería",
+       "без заряду"
+      ],
+      [
+       "Se me ha acabado la batería",
+       "телефон сів"
+      ]
+     ],
+     "why": "Чотири фрази про заряд."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Тобі потрібна зарядка. Що спитаєш?",
+     "right": "¿Tiene cargador?",
+     "wrong": [
+      "¿Tiene billete?",
+      "¿Tiene hora?"
+     ],
+     "why": "Просимо зарядку: ¿Tiene cargador?"
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿Tiene cargador?"
+      ]
+     ],
+     "right": "Sí, está allí, al lado.",
+     "wrong": [
+      "Son las dos.",
+      "Dos billetes, por favor."
+     ],
+     "why": "Пабло питає про зарядку. Відповідаємо: Sí, está allí, al lado."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Sin batería» означає «з зарядом».",
+     "answer": false,
+     "why": "Sin batería: без заряду."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «зарядка». Слово починається на c.",
+     "sentence": "El ___ está allí.",
+     "answers": [
+      "cargador"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Cargador: зарядка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Estoy sin [batería|gracias|hola].",
+     "why": "Sin batería: без заряду."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про заряд.",
+     "right": [
+      "La batería",
+      "El cargador",
+      "Sin batería"
+     ],
+     "wrong": [
+      "Un billete",
+      "Hasta el lunes"
+     ],
+     "why": "Batería, cargador, sin batería: про заряд."
+    }
+   ]
+  },
+  {
+   "title": "Повідомлення й заряд: практика",
+   "goal": "Попросити зарядку й надіслати повідомлення.",
+   "repeat": [
+    "La batería",
+    "El cargador",
+    "Sin batería",
+    "Un mensaje",
+    "Escribir",
+    "Le escribo",
+    "Ya lo envío",
+    "Llamar"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Телефон сів, а треба написати. Що скажеш?",
+     "right": "¿Tiene cargador? Quiero escribir.",
+     "wrong": [
+      "¿Tiene billete? Quiero escribir.",
+      "¿Tiene hora? Quiero llamar."
+     ],
+     "why": "Спершу зарядка: ¿Tiene cargador?"
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Me escribes un mensaje?",
+      "Pablo: Sí, ya lo envío.",
+      "Marta: Gracias.",
+      "Pablo: De nada."
+     ],
+     "why": "Спершу прохання, потім згода, а далі подяка й відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La batería",
+       "батарея"
+      ],
+      [
+       "El cargador",
+       "зарядка"
+      ],
+      [
+       "Un mensaje",
+       "повідомлення"
+      ],
+      [
+       "Escribir",
+       "писати"
+      ],
+      [
+       "Llamar",
+       "дзвонити"
+      ]
+     ],
+     "why": "Слова про телефон."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Ya lo envío» кажуть, коли вже надсилають повідомлення.",
+     "answer": true,
+     "why": "Ya lo envío: уже надсилаю."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Телефон сів. Ти пояснюєш подрузі.",
+     "right": "Se me ha acabado la batería.",
+     "wrong": [
+      "Se me ha acabado el mensaje.",
+      "Se me ha acabado la llamada."
+     ],
+     "why": "Телефон сів: Se me ha acabado la batería."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Le escribo [un|gracias|hola] mensaje.",
+     "why": "Le escribo un mensaje: я напишу вам повідомлення."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про повідомлення.",
+     "right": [
+      "Un mensaje",
+      "Le escribo",
+      "Ya lo envío"
+     ],
+     "wrong": [
+      "Sin batería",
+      "El cargador"
+     ],
+     "why": "Mensaje, le escribo, ya lo envío: про повідомлення."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «я напишу». Слово починається на e.",
+     "sentence": "Le ___ un mensaje.",
+     "answers": [
+      "escribo"
+     ],
+     "hint": "Сім літер.",
+     "why": "Escribo: я напишу."
+    }
+   ]
+  },
+  {
+   "title": "Wifi і пароль",
+   "goal": "Спитати, чи є wifi, і попросити пароль.",
+   "repeat": [
+    "Perdone",
+    "La carta",
+    "Hasta el lunes",
+    "Son las dos"
+   ],
+   "words": [
+    {
+     "cs": "El wifi",
+     "uk": "wifi",
+     "say": "ель уїфі",
+     "exCs": "El wifi es gratis.",
+     "exUk": "Wifi безкоштовний."
+    },
+    {
+     "cs": "La contraseña",
+     "uk": "пароль",
+     "say": "ла контрасенья",
+     "exCs": "La contraseña está aquí.",
+     "exUk": "Пароль тут."
+    },
+    {
+     "cs": "Tiene wifi",
+     "uk": "у вас є wifi",
+     "say": "тьєне уїфі",
+     "exCs": "Perdone, ¿tiene wifi?",
+     "exUk": "Перепрошую, у вас є wifi?"
+    },
+    {
+     "cs": "Cuál es la contraseña",
+     "uk": "який пароль",
+     "say": "куаль ес ла контрасенья",
+     "exCs": "¿Cuál es la contraseña?",
+     "exUk": "Який пароль?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти в кафе й просиш пароль від wifi. Ви на «ви».",
+     "right": "¿Cuál es la contraseña del wifi?",
+     "wrong": [
+      "¿Cuál es la hora del wifi?",
+      "¿Cuánto es el wifi?"
+     ],
+     "why": "Просимо пароль: ¿Cuál es la contraseña?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El wifi",
+       "wifi"
+      ],
+      [
+       "La contraseña",
+       "пароль"
+      ],
+      [
+       "Tiene wifi",
+       "у вас є wifi"
+      ],
+      [
+       "Cuál es la contraseña",
+       "який пароль"
+      ]
+     ],
+     "why": "Чотири фрази про wifi."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціантові.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Perdone, ¿tiene wifi?"
+      ]
+     ],
+     "right": "Sí, la contraseña está en la carta.",
+     "wrong": [
+      "Son las dos.",
+      "Hasta el lunes."
+     ],
+     "why": "Пабло питає про wifi. Відповідаємо: Sí, la contraseña está en la carta."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш вийти в інтернет у кафе. Що спитаєш?",
+     "right": "¿Tiene wifi?",
+     "wrong": [
+      "¿Tiene billete?",
+      "¿Tiene hora?"
+     ],
+     "why": "Питаємо про wifi: ¿Tiene wifi?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La contraseña» означає «пароль».",
+     "answer": true,
+     "why": "La contraseña: пароль."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «wifi». Слово починається на w.",
+     "sentence": "¿Tiene ___?",
+     "answers": [
+      "wifi"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Wifi пишемо так само: wifi."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La [contraseña|gracias|hola] del wifi, por favor.",
+     "why": "La contraseña: пароль."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про wifi.",
+     "right": [
+      "El wifi",
+      "La contraseña",
+      "Tiene wifi"
+     ],
+     "wrong": [
+      "Un billete",
+      "Hasta mañana"
+     ],
+     "why": "Wifi, contraseña, tiene wifi: про wifi."
+    }
+   ]
+  },
+  {
+   "title": "Не чути",
+   "goal": "Сказати, що не чути, і попросити повторити.",
+   "repeat": [
+    "Perdone",
+    "Hola",
+    "Por favor",
+    "Un billete"
+   ],
+   "words": [
+    {
+     "cs": "No hay cobertura",
+     "uk": "немає зв’язку",
+     "say": "но ай кобертура",
+     "exCs": "Aquí no hay cobertura.",
+     "exUk": "Тут немає зв’язку."
+    },
+    {
+     "cs": "No le oigo",
+     "uk": "я вас не чую",
+     "say": "но ле ойго",
+     "exCs": "Perdone, no le oigo.",
+     "exUk": "Перепрошую, я вас не чую."
+    },
+    {
+     "cs": "Hable más alto",
+     "uk": "говоріть голосніше",
+     "say": "абле мас альто",
+     "exCs": "Hable más alto, por favor.",
+     "exUk": "Говоріть голосніше, будь ласка."
+    },
+    {
+     "cs": "Repita por favor",
+     "uk": "повторіть будь ласка",
+     "say": "репіта пор фавор",
+     "exCs": "Repita, por favor.",
+     "exUk": "Повторіть, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Зв’язок поганий, ти не чуєш співрозмовника. Ви на «ви».",
+     "right": "Perdone, no le oigo.",
+     "wrong": [
+      "Perdone, no le llamo.",
+      "Perdone, no le escribo."
+     ],
+     "why": "Не чути: No le oigo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "No hay cobertura",
+       "немає зв’язку"
+      ],
+      [
+       "No le oigo",
+       "я вас не чую"
+      ],
+      [
+       "Hable más alto",
+       "говоріть голосніше"
+      ],
+      [
+       "Repita por favor",
+       "повторіть будь ласка"
+      ]
+     ],
+     "why": "Чотири фрази для розмови по телефону."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш, щоб повторили. Що скажеш?",
+     "right": "Repita, por favor.",
+     "wrong": [
+      "Repito, por favor.",
+      "Un café, por favor."
+     ],
+     "why": "Просимо повторити: Repita, por favor."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Hable más alto» означає «говоріть тихіше».",
+     "answer": false,
+     "why": "Hable más alto: говоріть голосніше."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Hola, ¿me oye?"
+      ]
+     ],
+     "right": "No le oigo. No hay cobertura.",
+     "wrong": [
+      "Son las diez.",
+      "Es un euro."
+     ],
+     "why": "Пабло питає, чи чути. Відповідаємо: No le oigo. No hay cobertura."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ласка». Слово починається на f.",
+     "sentence": "Repita, por ___.",
+     "answers": [
+      "favor"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Por favor: будь ласка."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази для поганого зв’язку.",
+     "right": [
+      "No hay cobertura",
+      "No le oigo",
+      "Hable más alto"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "No hay cobertura, no le oigo, hable más alto: поганий зв’язок."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hable más [alto|gracias|hola], por favor.",
+     "why": "Hable más alto: говоріть голосніше."
+    }
+   ]
+  },
+  {
+   "title": "Повідомлення й пароль",
+   "goal": "Прочитати повідомлення й картку з паролем wifi.",
+   "repeat": [
+    "La batería",
+    "El cargador",
+    "La contraseña",
+    "El wifi",
+    "Un mensaje",
+    "Le escribo",
+    "Llamar",
+    "Hasta mañana"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Se me ha acabado la batería. Te escribo en la estación a las ocho y media. Hasta mañana.",
+     "question": "Де вона напише?",
+     "right": "На станції",
+     "wrong": [
+      "У кафе",
+      "На зупинці"
+     ],
+     "why": "Te escribo en la estación: напишу на станції."
+    },
+    {
+     "type": "real_document",
+     "instruction": "Подивись на картку в кафе.",
+     "title": "Café Sol",
+     "fields": [
+      [
+       "Wifi",
+       "CafeSol"
+      ],
+      [
+       "Contraseña",
+       "sol2025"
+      ],
+      [
+       "Horario",
+       "8:00-14:00"
+      ]
+     ],
+     "question": "Який пароль від wifi?",
+     "right": "sol2025",
+     "wrong": [
+      "CafeSol",
+      "8:00-14:00"
+     ],
+     "why": "Contraseña: sol2025. CafeSol: назва мережі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш пароль від wifi. Ви на «ви».",
+     "right": "¿Cuál es la contraseña del wifi?",
+     "wrong": [
+      "¿Cuál es la hora del wifi?",
+      "¿Cuánto es el wifi?"
+     ],
+     "why": "Просимо пароль: ¿Cuál es la contraseña?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El cargador» допомагає, коли сіла батарея.",
+     "answer": true,
+     "why": "El cargador: зарядка. Вона потрібна, коли сіла батарея."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай шефові.",
+     "dialogue": [
+      [
+       "Jefe",
+       "¿Me escribe un mensaje?"
+      ]
+     ],
+     "right": "Sí, ya lo envío.",
+     "wrong": [
+      "Hasta el lunes.",
+      "Son las dos."
+     ],
+     "why": "Шеф просить написати. Відповідаємо: Sí, ya lo envío."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El wifi",
+       "wifi"
+      ],
+      [
+       "La batería",
+       "батарея"
+      ],
+      [
+       "Escribir",
+       "писати"
+      ],
+      [
+       "Llamar",
+       "дзвонити"
+      ]
+     ],
+     "why": "Слова про телефон."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Se me ha acabado la [batería|gracias|hola].",
+     "why": "La batería: батарея."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про телефон.",
+     "right": [
+      "Un mensaje",
+      "Llamar",
+      "El cargador"
+     ],
+     "wrong": [
+      "La parada",
+      "Un billete"
+     ],
+     "why": "Mensaje, llamar, cargador: про телефон."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Уже надсилаю». Почни зі слова «Ya».",
+     "sentence": "Ya lo envío",
+     "why": "Спершу ya, потім lo envío."
+    }
+   ]
+  },
+  {
+   "title": "Телефон і повідомлення",
+   "goal": "Закріпити слова про дзвінок, повідомлення й wifi.",
+   "repeat": [
+    "El móvil",
+    "Mi número es",
+    "Una llamada",
+    "Un mensaje",
+    "La contraseña",
+    "No hay cobertura",
+    "Repita por favor",
+    "Ya lo envío"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Mi número es» і «una llamada» — слова про телефон.",
+     "answer": true,
+     "why": "Номер і дзвінок: слова про телефон."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Дзвінок чи повідомлення?",
+     "groups": {
+      "Дзвінок": [
+       "Llamar",
+       "Una llamada",
+       "Puedo llamar"
+      ],
+      "Повідомлення": [
+       "Un mensaje",
+       "Escribir",
+       "Ya lo envío"
+      ]
+     },
+     "why": "Llamar, llamada: дзвінок. Mensaje, escribir, envío: повідомлення."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "¿Cuál es la {contraseña}?",
+      "Le {escribo} un mensaje.",
+      "{Repita}, por favor."
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Contraseña, escribo, repita. Gracias тут не підходить."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш, щоб повторили. Ви на «ви».",
+     "right": "Repita, por favor.",
+     "wrong": [
+      "Repito, por favor.",
+      "Repite, por favor, tú."
+     ],
+     "why": "Ввічливо: Repita, por favor."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Тут немає зв’язку. Що скажеш?",
+     "right": "Aquí no hay cobertura.",
+     "wrong": [
+      "Aquí no hay billete.",
+      "Aquí no es la hora."
+     ],
+     "why": "Немає зв’язку: no hay cobertura."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Señora",
+       "¿Me llama mañana?"
+      ]
+     ],
+     "right": "Sí, mañana le llamo.",
+     "wrong": [
+      "Dos billetes, por favor.",
+      "Hoy es lunes."
+     ],
+     "why": "Сусідка просить подзвонити. Відповідаємо: Sí, mañana le llamo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «повідомлення». Слово починається на m.",
+     "sentence": "Le escribo un ___.",
+     "answers": [
+      "mensaje"
+     ],
+     "hint": "Сім літер.",
+     "why": "Mensaje: повідомлення."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El móvil",
+       "мобільний"
+      ],
+      [
+       "Una llamada",
+       "дзвінок"
+      ],
+      [
+       "No hay cobertura",
+       "немає зв’язку"
+      ],
+      [
+       "Ya lo envío",
+       "уже надсилаю"
+      ]
+     ],
+     "why": "Слова про телефон."
+    }
+   ]
+  }
+ ]
+}

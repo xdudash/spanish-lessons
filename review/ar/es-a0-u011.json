@@ -1,0 +1,33 @@
+{
+ "06": {
+  "digest": "c34d7de2e4fd",
+  "answers": {
+   "ex01": "¿Tiene cargador? Quiero escribir.",
+   "ex02": [
+    "l1",
+    "l2",
+    "l3",
+    "l4"
+   ],
+   "ex03": {
+    "La batería": "البطارية",
+    "El cargador": "الشاحن",
+    "Un mensaje": "رسالة",
+    "Escribir": "الكتابة",
+    "Llamar": "الاتصال"
+   },
+   "ex04": true,
+   "ex05": "Se me ha acabado la batería.",
+   "ex06": [
+    "un"
+   ],
+   "ex07": [
+    "Un mensaje",
+    "Le escribo",
+    "Ya lo envío"
+   ],
+   "ex08": "escribo"
+  },
+  "doubts": {}
+ }
+}
