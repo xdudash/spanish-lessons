@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u041",
+ "lessons": [
+  {
+   "title": "Трамвай і квиток",
+   "goal": "Назвати трамвай, автомат із квитками й проїзну картку та сказати «закомпостувати квиток».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El tranvía",
+     "uk": "трамвай",
+     "say": "ель трамвія",
+     "exCs": "El tranvía está aquí.",
+     "exUk": "Трамвай тут."
+    },
+    {
+     "cs": "La máquina de billetes",
+     "uk": "автомат із квитками",
+     "say": "ла макіна де бійєтес",
+     "exCs": "La máquina de billetes está aquí.",
+     "exUk": "Автомат із квитками тут."
+    },
+    {
+     "cs": "Validar el billete",
+     "uk": "закомпостувати квиток",
+     "say": "валідар ель бійєте",
+     "exCs": "Voy a validar el billete.",
+     "exUk": "Піду компостувати квиток."
+    },
+    {
+     "cs": "La tarjeta de transporte",
+     "uk": "проїзна картка",
+     "say": "ла тархета де транспорте",
+     "exCs": "La tarjeta de transporte está aquí.",
+     "exUk": "Проїзна картка тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що трамвай тут.",
+     "right": "El tranvía está aquí.",
+     "wrong": [
+      "El tranvía está aquí la silla y la luz.",
+      "El tranvía está aquí el pan y la cama."
+     ],
+     "why": "Трамвай тут: el tranvía está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El tranvía",
+       "трамвай"
+      ],
+      [
+       "La máquina de billetes",
+       "автомат із квитками"
+      ],
+      [
+       "Validar el billete",
+       "закомпостувати квиток"
+      ],
+      [
+       "La tarjeta de transporte",
+       "проїзна картка"
+      ]
+     ],
+     "why": "Трамвай, автомат із квитками, закомпостувати квиток і проїзна картка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що автомат із квитками на зупинці.",
+     "right": "La máquina de billetes está en la parada.",
+     "wrong": [
+      "La máquina de billetes está en la parada la silla, la luz.",
+      "La máquina de billetes está en la parada el pan, gracias."
+     ],
+     "why": "Автомат із квитками на зупинці: la máquina de billetes está en la parada."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Validar el billete» означає «закомпостувати квиток».",
+     "answer": true,
+     "why": "Validar el billete: закомпостувати квиток у транспорті."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай контролерці.",
+     "dialogue": [
+      [
+       "Контролерка",
+       "¿Qué hace usted?"
+      ]
+     ],
+     "right": "Valido el billete.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Контролерка питає, що ви робите. Компостуєте квиток: valido el billete."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «картка». Слово починається на t.",
+     "sentence": "Cargo la ___ de transporte.",
+     "answers": [
+      "tarjeta"
+     ],
+     "hint": "Сім літер.",
+     "why": "Картка: tarjeta."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Al subir voy a [validar el billete|gracias|hola].",
+     "why": "Al subir voy a validar el billete: заходжу й компостую квиток."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери речі для проїзду.",
+     "right": [
+      "El tranvía",
+      "La máquina de billetes",
+      "La tarjeta de transporte"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El tranvía, la máquina de billetes, la tarjeta de transporte: трамвай, автомат, картка."
+    }
+   ]
+  },
+  {
+   "title": "Картка й пересадка",
+   "goal": "Сказати «поповнити картку», «пересадка», «пересісти» й «шлях».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Recargar la tarjeta",
+     "uk": "поповнити картку",
+     "say": "рекаргар ла тархета",
+     "exCs": "Voy a recargar la tarjeta.",
+     "exUk": "Піду поповнювати картку."
+    },
+    {
+     "cs": "El transbordo",
+     "uk": "пересадка",
+     "say": "ель трансбордо",
+     "exCs": "El transbordo está aquí.",
+     "exUk": "Пересадка тут."
+    },
+    {
+     "cs": "Hacer transbordo",
+     "uk": "пересісти",
+     "say": "асер трансбордо",
+     "exCs": "Voy a hacer transbordo.",
+     "exUk": "Піду пересідати."
+    },
+    {
+     "cs": "El trayecto",
+     "uk": "шлях",
+     "say": "ель трайекто",
+     "exCs": "El trayecto es corto.",
+     "exUk": "Шлях короткий."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Recargar la tarjeta",
+       "поповнити картку"
+      ],
+      [
+       "El transbordo",
+       "пересадка"
+      ],
+      [
+       "Hacer transbordo",
+       "пересісти"
+      ],
+      [
+       "El trayecto",
+       "шлях"
+      ]
+     ],
+     "why": "Поповнити картку, пересадка, пересісти й шлях."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що поповнюєш картку.",
+     "right": "Voy a recargar la tarjeta.",
+     "wrong": [
+      "Voy a recargar la tarjeta la silla y la luz.",
+      "Voy a recargar la tarjeta el pan y la cama."
+     ],
+     "why": "Поповнюю картку: voy a recargar la tarjeta."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що пересядеш на площі.",
+     "right": "Voy a hacer transbordo en la plaza.",
+     "wrong": [
+      "Voy a hacer transbordo en la plaza la silla, la luz.",
+      "Voy a hacer transbordo en la plaza el pan, gracias."
+     ],
+     "why": "Пересідаю на площі: voy a hacer transbordo en la plaza."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué haces en la plaza?"
+      ]
+     ],
+     "right": "Hago transbordo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що ти робиш на площі. Пересідаєш: hago transbordo."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El trayecto» означає «шлях».",
+     "answer": true,
+     "why": "El trayecto: шлях від одного місця до іншого."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «пересадка». Слово починається на t.",
+     "sentence": "Cambio de línea en el ___.",
+     "answers": [
+      "transbordo"
+     ],
+     "hint": "Десять літер.",
+     "why": "Пересадка: transbordo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про проїзд.",
+     "right": [
+      "Recargar la tarjeta",
+      "El transbordo",
+      "El trayecto"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Recargar la tarjeta, el transbordo, el trayecto: поповнити картку, пересадка, шлях."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Antes de subir voy a [recargar la tarjeta|gracias|hola].",
+     "why": "Antes de subir voy a recargar la tarjeta: перед посадкою поповню картку."
+    }
+   ]
+  },
+  {
+   "title": "Проїзд: практика",
+   "goal": "Закріпити слова про трамвай, квиток і картку.",
+   "repeat": [
+    "El tranvía",
+    "La máquina de billetes",
+    "Validar el billete",
+    "La tarjeta de transporte",
+    "Recargar la tarjeta",
+    "El transbordo",
+    "Hacer transbordo",
+    "El trayecto"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Recargar la tarjeta» означає «поповнити картку».",
+     "answer": true,
+     "why": "Recargar la tarjeta: поповнити картку грошима."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, ¿dónde está la máquina de billetes?",
+      "Marta: En la parada del tranvía.",
+      "Pablo: Gracias. Voy a recargar la tarjeta.",
+      "Marta: Vale. Luego valida el billete."
+     ],
+     "why": "Пабло питає про автомат, Марта відповідає, він дякує й каже про картку, фінал."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El tranvía",
+       "трамвай"
+      ],
+      [
+       "La máquina de billetes",
+       "автомат із квитками"
+      ],
+      [
+       "Validar el billete",
+       "закомпостувати квиток"
+      ],
+      [
+       "La tarjeta de transporte",
+       "проїзна картка"
+      ],
+      [
+       "El trayecto",
+       "шлях"
+      ]
+     ],
+     "why": "Трамвай, автомат із квитками, закомпостувати квиток, проїзна картка й шлях."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що автомат на площі.",
+     "right": "La máquina de billetes está en la plaza.",
+     "wrong": [
+      "La máquina de billetes está en la plaza la silla y la luz.",
+      "La máquina de billetes está en la plaza el pan y la cama."
+     ],
+     "why": "Автомат на площі: la máquina de billetes está en la plaza."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «трамвай». Слово починається на t.",
+     "sentence": "Espero el ___ en la parada.",
+     "answers": [
+      "tranvia"
+     ],
+     "hint": "Сім літер.",
+     "why": "Трамвай: tranvía."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para cambiar de línea voy a hacer [transbordo|gracias|hola].",
+     "why": "Para cambiar de línea voy a hacer transbordo: щоб змінити лінію, пересідаю."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що поповнюєш картку.",
+     "right": "Voy a recargar la tarjeta.",
+     "wrong": [
+      "Voy a recargar la tarjeta la silla, la luz.",
+      "Voy a recargar la tarjeta el pan, gracias."
+     ],
+     "why": "Поповнюю картку: voy a recargar la tarjeta."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про проїзд.",
+     "right": [
+      "El tranvía",
+      "El transbordo",
+      "Hacer transbordo"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El tranvía, el transbordo, hacer transbordo: трамвай, пересадка, пересісти."
+    }
+   ]
+  },
+  {
+   "title": "Заходимо й виходимо",
+   "goal": "Сказати «заходити», «виходити», «вийти на наступній» й «сісти».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Subir",
+     "uk": "заходити",
+     "say": "субір",
+     "exCs": "Voy a subir al autobús.",
+     "exUk": "Заходжу в автобус."
+    },
+    {
+     "cs": "Bajar",
+     "uk": "виходити",
+     "say": "бахар",
+     "exCs": "Voy a bajar aquí.",
+     "exUk": "Виходжу тут."
+    },
+    {
+     "cs": "Bajar en la próxima",
+     "uk": "вийти на наступній",
+     "say": "бахар ен ла проксіма",
+     "exCs": "Voy a bajar en la próxima.",
+     "exUk": "Вийду на наступній."
+    },
+    {
+     "cs": "Sentarse",
+     "uk": "сісти",
+     "say": "сентарсе",
+     "exCs": "Quiero sentarme aquí.",
+     "exUk": "Хочу сісти тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Sentarse» означає «сісти».",
+     "answer": true,
+     "why": "Sentarse: сісти на вільне місце."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що заходиш до автобуса.",
+     "right": "Voy a subir al autobús.",
+     "wrong": [
+      "Voy a subir al autobús la silla y la luz.",
+      "Voy a subir al autobús el pan y la cama."
+     ],
+     "why": "Заходжу в автобус: voy a subir al autobús."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Subir",
+       "заходити"
+      ],
+      [
+       "Bajar",
+       "виходити"
+      ],
+      [
+       "Bajar en la próxima",
+       "вийти на наступній"
+      ],
+      [
+       "Sentarse",
+       "сісти"
+      ]
+     ],
+     "why": "Заходити, виходити, вийти на наступній і сісти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що вийдеш на наступній.",
+     "right": "Voy a bajar en la próxima.",
+     "wrong": [
+      "Voy a bajar en la próxima la silla, la luz.",
+      "Voy a bajar en la próxima el pan, gracias."
+     ],
+     "why": "Виходжу на наступній: voy a bajar en la próxima."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай водієві.",
+     "dialogue": [
+      [
+       "Водій",
+       "¿Dónde baja?"
+      ]
+     ],
+     "right": "Bajo en la próxima.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Водій питає, де ви виходите. На наступній: bajo en la próxima."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «виходити». Слово починається на b.",
+     "sentence": "Quiero ___ en la parada.",
+     "answers": [
+      "bajar"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Виходити: bajar."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери дії в автобусі.",
+     "right": [
+      "Subir",
+      "Bajar",
+      "Sentarse"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Subir, bajar, sentarse: заходити, виходити, сісти."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para salir tengo que [bajar|gracias|hola].",
+     "why": "Para salir tengo que bajar: щоб вийти, треба вийти з автобуса."
+    }
+   ]
+  },
+  {
+   "title": "Місце в транспорті",
+   "goal": "Сказати «сидіння», «поступитися місцем», «стоячи» й «триматися».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El asiento",
+     "uk": "сидіння",
+     "say": "ель асієнто",
+     "exCs": "El asiento está aquí.",
+     "exUk": "Сидіння тут."
+    },
+    {
+     "cs": "Ceder el asiento",
+     "uk": "поступитися місцем",
+     "say": "седер ель асієнто",
+     "exCs": "Voy a ceder el asiento.",
+     "exUk": "Поступлюся місцем."
+    },
+    {
+     "cs": "De pie",
+     "uk": "стоячи",
+     "say": "де пье",
+     "exCs": "Voy de pie.",
+     "exUk": "Їду стоячи."
+    },
+    {
+     "cs": "Agarrarse",
+     "uk": "триматися",
+     "say": "агаррарсе",
+     "exCs": "Voy a agarrarme.",
+     "exUk": "Буду триматися."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що поступишся місцем.",
+     "right": "Voy a ceder el asiento.",
+     "wrong": [
+      "Voy a ceder el asiento la silla, la luz.",
+      "Voy a ceder el asiento el pan, gracias."
+     ],
+     "why": "Поступаюся місцем: voy a ceder el asiento."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що місце тут.",
+     "right": "El asiento está aquí.",
+     "wrong": [
+      "El asiento está aquí la silla y la luz.",
+      "El asiento está aquí el pan y la cama."
+     ],
+     "why": "Місце тут: el asiento está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El asiento",
+       "сидіння"
+      ],
+      [
+       "Ceder el asiento",
+       "поступитися місцем"
+      ],
+      [
+       "De pie",
+       "стоячи"
+      ],
+      [
+       "Agarrarse",
+       "триматися"
+      ]
+     ],
+     "why": "Сидіння, поступитися місцем, стоячи й триматися."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«De pie» означає «стоячи».",
+     "answer": true,
+     "why": "De pie: стоячи, без місця."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo viajas?"
+      ]
+     ],
+     "right": "De pie.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, як ти їдеш. Стоячи: de pie."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сидіння». Слово починається на a.",
+     "sentence": "Hay un ___ libre.",
+     "answers": [
+      "asiento"
+     ],
+     "hint": "Шість літер.",
+     "why": "Сидіння: asiento."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En el autobús lleno voy [de pie|gracias|hola].",
+     "why": "En el autobús lleno voy de pie: у повному автобусі їду стоячи."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про місця в транспорті.",
+     "right": [
+      "El asiento",
+      "Ceder el asiento",
+      "Agarrarse"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El asiento, ceder el asiento, agarrarse: сидіння, поступитися місцем, триматися."
+    }
+   ]
+  },
+  {
+   "title": "Автобус: практика",
+   "goal": "Закріпити дії в автобусі й слова про місця.",
+   "repeat": [
+    "Subir",
+    "Bajar",
+    "Bajar en la próxima",
+    "Sentarse",
+    "El asiento",
+    "Ceder el asiento",
+    "De pie",
+    "Agarrarse"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Subir",
+       "заходити"
+      ],
+      [
+       "Bajar en la próxima",
+       "вийти на наступній"
+      ],
+      [
+       "El asiento",
+       "сидіння"
+      ],
+      [
+       "De pie",
+       "стоячи"
+      ],
+      [
+       "Agarrarse",
+       "триматися"
+      ]
+     ],
+     "why": "Заходити, вийти на наступній, сидіння, стоячи й триматися."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, ¿vas sentada?",
+      "Marta: No, voy de pie.",
+      "Pablo: Voy a ceder el asiento.",
+      "Marta: Gracias. Bajo en la próxima."
+     ],
+     "why": "Пабло питає, чи Марта сидить, вона відповідає, він пропонує місце, фінал."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Ceder el asiento» означає «поступитися місцем».",
+     "answer": true,
+     "why": "Ceder el asiento: віддати своє місце іншому."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що сядеш тут.",
+     "right": "Quiero sentarme aquí.",
+     "wrong": [
+      "Quiero sentarme aquí la silla y la luz.",
+      "Quiero sentarme aquí el pan y la cama."
+     ],
+     "why": "Хочу сісти тут: quiero sentarme aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «заходити». Слово починається на s.",
+     "sentence": "Voy a ___ al tranvía.",
+     "answers": [
+      "subir"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Заходити: subir."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En el tranvía lleno tengo que [agarrarme|gracias|hola].",
+     "why": "En el tranvía lleno tengo que agarrarme: у повному трамваї треба триматися."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери дії в транспорті.",
+     "right": [
+      "Subir",
+      "Sentarse",
+      "Ceder el asiento"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Subir, sentarse, ceder el asiento: заходити, сісти, поступитися місцем."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що вийдеш тут.",
+     "right": "Voy a bajar aquí.",
+     "wrong": [
+      "Voy a bajar aquí la silla, la luz.",
+      "Voy a bajar aquí el pan, gracias."
+     ],
+     "why": "Виходжу тут: voy a bajar aquí."
+    }
+   ]
+  },
+  {
+   "title": "Година пік",
+   "goal": "Сказати «година пік», «повний», «порожній» й «натиснути дзвінок».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La hora punta",
+     "uk": "година пік",
+     "say": "ла ора пунта",
+     "exCs": "Es la hora punta.",
+     "exUk": "Зараз година пік."
+    },
+    {
+     "cs": "Lleno",
+     "uk": "повний",
+     "say": "йєно",
+     "exCs": "El autobús está lleno.",
+     "exUk": "Автобус повний."
+    },
+    {
+     "cs": "Vacío",
+     "uk": "порожній",
+     "say": "басіо",
+     "exCs": "El tranvía está vacío.",
+     "exUk": "Трамвай порожній."
+    },
+    {
+     "cs": "Pulsar el timbre",
+     "uk": "натиснути дзвінок",
+     "say": "пульсар ель тімбре",
+     "exCs": "Voy a pulsar el timbre.",
+     "exUk": "Натисну дзвінок."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo está el tranvía?"
+      ]
+     ],
+     "right": "Está vacío.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про трамвай. Він порожній: está vacío."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La hora punta",
+       "година пік"
+      ],
+      [
+       "Lleno",
+       "повний"
+      ],
+      [
+       "Vacío",
+       "порожній"
+      ],
+      [
+       "Pulsar el timbre",
+       "натиснути дзвінок"
+      ]
+     ],
+     "why": "Година пік, повний, порожній і натиснути дзвінок."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що зараз година пік.",
+     "right": "Es la hora punta.",
+     "wrong": [
+      "Es la hora punta la silla y la luz.",
+      "Es la hora punta el pan y la cama."
+     ],
+     "why": "Зараз година пік: es la hora punta."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Vacío» означає «порожній».",
+     "answer": true,
+     "why": "Vacío: порожній, без людей."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що натиснеш дзвінок.",
+     "right": "Voy a pulsar el timbre.",
+     "wrong": [
+      "Voy a pulsar el timbre la silla, la luz.",
+      "Voy a pulsar el timbre el pan, gracias."
+     ],
+     "why": "Натискаю дзвінок: voy a pulsar el timbre."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «повний». Слово починається на l.",
+     "sentence": "A esta hora el tranvía va ___.",
+     "answers": [
+      "lleno"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Повний: lleno."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про автобус.",
+     "right": [
+      "La hora punta",
+      "Lleno",
+      "Vacío"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "La hora punta, lleno, vacío: година пік, повний, порожній."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para bajar voy a [pulsar el timbre|gracias|hola].",
+     "why": "Para bajar voy a pulsar el timbre: щоб вийти, натисну дзвінок."
+    }
+   ]
+  },
+  {
+   "title": "Запізнення",
+   "goal": "Сказати «запізнення», «запізнитися», «запізнитися на автобус» й «їхати автобусом».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El retraso",
+     "uk": "запізнення",
+     "say": "ель ретрасо",
+     "exCs": "El tranvía lleva retraso.",
+     "exUk": "Трамвай запізнюється."
+    },
+    {
+     "cs": "Llegar tarde",
+     "uk": "запізнитися",
+     "say": "йєгар тарде",
+     "exCs": "Voy a llegar tarde.",
+     "exUk": "Запізнюся."
+    },
+    {
+     "cs": "Perder el autobús",
+     "uk": "запізнитися на автобус",
+     "say": "пердер ель аутобус",
+     "exCs": "No quiero perder el autobús.",
+     "exUk": "Не хочу запізнитися на автобус."
+    },
+    {
+     "cs": "Coger el autobús",
+     "uk": "їхати автобусом",
+     "say": "кохер ель аутобус",
+     "exCs": "Voy a coger el autobús.",
+     "exUk": "Поїду автобусом."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що трамвай запізнюється.",
+     "right": "El tranvía lleva retraso.",
+     "wrong": [
+      "El tranvía lleva retraso la silla y la luz.",
+      "El tranvía lleva retraso el pan y la cama."
+     ],
+     "why": "Трамвай запізнюється: el tranvía lleva retraso."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що запізнишся.",
+     "right": "Voy a llegar tarde.",
+     "wrong": [
+      "Voy a llegar tarde la silla, la luz.",
+      "Voy a llegar tarde el pan, gracias."
+     ],
+     "why": "Запізнюся: voy a llegar tarde."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El retraso",
+       "запізнення"
+      ],
+      [
+       "Llegar tarde",
+       "запізнитися"
+      ],
+      [
+       "Perder el autobús",
+       "запізнитися на автобус"
+      ],
+      [
+       "Coger el autobús",
+       "їхати автобусом"
+      ]
+     ],
+     "why": "Запізнення, запізнитися, запізнитися на автобус і їхати автобусом."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Coger el autobús» означає «їхати автобусом».",
+     "answer": true,
+     "why": "Coger el autobús: сісти в автобус і їхати."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué pasa?"
+      ]
+     ],
+     "right": "Llego tarde.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що сталося. Запізнюєшся: llego tarde."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «запізнення». Слово починається на r.",
+     "sentence": "Hoy hay mucho ___.",
+     "answers": [
+      "retraso"
+     ],
+     "hint": "Сім літер.",
+     "why": "Запізнення: retraso."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Todos los días voy a [coger el autobús|gracias|hola] de las ocho.",
+     "why": "Todos los días voy a coger el autobús de las ocho: щодня їжджу восьмим автобусом."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про запізнення.",
+     "right": [
+      "El retraso",
+      "Llegar tarde",
+      "Perder el autobús"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El retraso, llegar tarde, perder el autobús: запізнення, запізнитися, запізнитися на автобус."
+    }
+   ]
+  },
+  {
+   "title": "Автобус: повідомлення",
+   "goal": "Прочитати повідомлення про запізнення й пересадку.",
+   "repeat": [
+    "La hora punta",
+    "Lleno",
+    "Vacío",
+    "Pulsar el timbre",
+    "El retraso",
+    "Llegar tarde",
+    "Perder el autobús",
+    "Coger el autobús"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Hoy es la hora punta y el tranvía va lleno. Hay mucho retraso. Voy a llegar tarde al trabajo.",
+     "question": "Чому Марта запізниться?",
+     "right": "Трамвай запізнюється",
+     "wrong": [
+      "Автобус порожній",
+      "Вона втратила картку"
+     ],
+     "why": "Hay mucho retraso: велике запізнення."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La hora punta",
+       "година пік"
+      ],
+      [
+       "Lleno",
+       "повний"
+      ],
+      [
+       "Vacío",
+       "порожній"
+      ],
+      [
+       "El retraso",
+       "запізнення"
+      ],
+      [
+       "Llegar tarde",
+       "запізнитися"
+      ]
+     ],
+     "why": "Година пік, повний, порожній, запізнення й запізнитися."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Yo voy de pie en el autobús. Voy a pulsar el timbre y bajar en la próxima. Luego hago transbordo.",
+     "question": "Що Пабло зробить на наступній зупинці?",
+     "right": "Вийде й пересяде",
+     "wrong": [
+      "Сяде на місце",
+      "Поповнить картку"
+     ],
+     "why": "Bajar en la próxima y hacer transbordo: вийти й пересісти."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Pulsar el timbre» означає «натиснути дзвінок».",
+     "answer": true,
+     "why": "Pulsar el timbre: натиснути дзвінок, щоб вийти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo vas?"
+      ]
+     ],
+     "right": "De pie.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, як ти їдеш. Стоячи: de pie."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що трамвай вже порожній.",
+     "right": "El tranvía está vacío.",
+     "wrong": [
+      "El tranvía está vacío la silla y la luz.",
+      "El tranvía está vacío el pan y la cama."
+     ],
+     "why": "Трамвай порожній: el tranvía está vacío."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Я запізнюся». Почни зі слова «Voy».",
+     "sentence": "Voy a llegar tarde",
+     "why": "Фраза: voy a llegar tarde."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para no perder el autobús voy a [coger el autobús|gracias|hola] pronto.",
+     "why": "Para no perder el autobús voy a coger el autobús pronto: щоб не запізнитись, їду рано."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про автобус.",
+     "right": [
+      "Lleno",
+      "Vacío",
+      "La hora punta"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Lleno, vacío, la hora punta: повний, порожній, година пік."
+    }
+   ]
+  },
+  {
+   "title": "Проїзд: повторення",
+   "goal": "Закріпити слова про трамвай, квиток, місця й запізнення.",
+   "repeat": [
+    "El tranvía",
+    "La hora punta",
+    "Ceder el asiento",
+    "Pulsar el timbre",
+    "Perder el autobús",
+    "Bajar en la próxima",
+    "El transbordo",
+    "La tarjeta de transporte"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El transbordo» означає «пересадка».",
+     "answer": true,
+     "why": "El transbordo: пересадка з однієї лінії на іншу."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Квиток чи місце?",
+     "groups": {
+      "Квиток": [
+       "La tarjeta de transporte",
+       "La máquina de billetes",
+       "Recargar la tarjeta"
+      ],
+      "Місце в салоні": [
+       "El asiento",
+       "Ceder el asiento",
+       "De pie"
+      ]
+     },
+     "why": "Картка, автомат, поповнити картку: квиток. Сидіння, поступитися місцем, стоячи: місце в салоні."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Voy a {llegar} tarde.",
+      "Hay mucho {retraso} hoy.",
+      "Voy de {pie} en el tranvía."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Llegar, retraso, pie. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El tranvía",
+       "трамвай"
+      ],
+      [
+       "La hora punta",
+       "година пік"
+      ],
+      [
+       "Ceder el asiento",
+       "поступитися місцем"
+      ],
+      [
+       "Pulsar el timbre",
+       "натиснути дзвінок"
+      ],
+      [
+       "Perder el autobús",
+       "запізнитися на автобус"
+      ]
+     ],
+     "why": "Трамвай, година пік, поступитися місцем, натиснути дзвінок і запізнитися на автобус."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що вийдеш на наступній.",
+     "right": "Voy a bajar en la próxima.",
+     "wrong": [
+      "Voy a bajar en la próxima la silla y la luz.",
+      "Voy a bajar en la próxima el pan y la cama."
+     ],
+     "why": "Виходжу на наступній: voy a bajar en la próxima."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «картка». Слово починається на t.",
+     "sentence": "Recargo la ___ de transporte.",
+     "answers": [
+      "tarjeta"
+     ],
+     "hint": "Сім літер.",
+     "why": "Картка: tarjeta."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué haces?"
+      ]
+     ],
+     "right": "Hago transbordo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що ти робиш. Пересідаєш: hago transbordo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про проїзд.",
+     "right": [
+      "El tranvía",
+      "La tarjeta de transporte",
+      "El transbordo"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El tranvía, la tarjeta de transporte, el transbordo: трамвай, картка, пересадка."
+    }
+   ]
+  }
+ ]
+}
