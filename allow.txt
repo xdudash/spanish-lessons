@@ -89,3 +89,6 @@ pajita
 орчата
 орчату
 kétchup
+banera
+champu
+jabon

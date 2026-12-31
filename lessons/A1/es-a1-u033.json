@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u033",
+ "lessons": [
+  {
+   "title": "Мило й шампунь",
+   "goal": "Назвати мило, шампунь, гель для душу й рушник.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El jabón",
+     "uk": "мило",
+     "say": "ель хабон",
+     "exCs": "El jabón está aquí.",
+     "exUk": "Мило тут."
+    },
+    {
+     "cs": "El champú",
+     "uk": "шампунь",
+     "say": "ель чампу",
+     "exCs": "El champú está aquí.",
+     "exUk": "Шампунь тут."
+    },
+    {
+     "cs": "El gel de ducha",
+     "uk": "гель для душу",
+     "say": "ель хель де дуча",
+     "exCs": "El gel de ducha está aquí.",
+     "exUk": "Гель для душу тут."
+    },
+    {
+     "cs": "La toalla",
+     "uk": "рушник",
+     "say": "ла тоая",
+     "exCs": "La toalla está aquí.",
+     "exUk": "Рушник тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що мило тут.",
+     "right": "El jabón está aquí.",
+     "wrong": [
+      "El jabón está aquí la silla y la luz.",
+      "El jabón está aquí el pan y la cama."
+     ],
+     "why": "Мило тут: el jabón está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El jabón",
+       "мило"
+      ],
+      [
+       "El champú",
+       "шампунь"
+      ],
+      [
+       "El gel de ducha",
+       "гель для душу"
+      ],
+      [
+       "La toalla",
+       "рушник"
+      ]
+     ],
+     "why": "Мило, шампунь, гель для душу і рушник."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що рушник у ванній.",
+     "right": "La toalla está en el baño.",
+     "wrong": [
+      "La toalla está en el baño la silla, la luz.",
+      "La toalla está en el baño el pan, gracias."
+     ],
+     "why": "Рушник у ванній: la toalla está en el baño."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El champú» означає «шампунь».",
+     "answer": true,
+     "why": "El champú: шампунь для волосся."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué te falta?"
+      ]
+     ],
+     "right": "Una toalla, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чого бракує. Потрібен рушник: una toalla, gracias."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «мило». Слово починається на j.",
+     "sentence": "Me lavo las manos con ___.",
+     "answers": [
+      "jabon"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Мило: jabón, ним миють руки."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Me lavo el pelo con [champú|gracias|hola].",
+     "why": "Me lavo el pelo con champú: мию волосся шампунем."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про душ.",
+     "right": [
+      "El jabón",
+      "El champú",
+      "El gel de ducha"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El jabón, el champú, el gel de ducha: мило, шампунь, гель для душу."
+    }
+   ]
+  },
+  {
+   "title": "Зуби",
+   "goal": "Назвати зубну щітку, пасту, нитку й сказати «чистити зуби».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El cepillo de dientes",
+     "uk": "зубна щітка",
+     "say": "ель сепійо де дьєнтес",
+     "exCs": "El cepillo de dientes está aquí.",
+     "exUk": "Зубна щітка тут."
+    },
+    {
+     "cs": "La pasta de dientes",
+     "uk": "зубна паста",
+     "say": "ла паста де дьєнтес",
+     "exCs": "La pasta de dientes está aquí.",
+     "exUk": "Зубна паста тут."
+    },
+    {
+     "cs": "El hilo dental",
+     "uk": "зубна нитка",
+     "say": "ель ило дентал",
+     "exCs": "El hilo dental está aquí.",
+     "exUk": "Зубна нитка тут."
+    },
+    {
+     "cs": "Lavarse los dientes",
+     "uk": "чистити зуби",
+     "say": "лаварсе лос дьєнтес",
+     "exCs": "Voy a lavarme los dientes.",
+     "exUk": "Піду чистити зуби."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El cepillo de dientes",
+       "зубна щітка"
+      ],
+      [
+       "La pasta de dientes",
+       "зубна паста"
+      ],
+      [
+       "El hilo dental",
+       "зубна нитка"
+      ],
+      [
+       "Lavarse los dientes",
+       "чистити зуби"
+      ]
+     ],
+     "why": "Зубна щітка, зубна паста, зубна нитка і чистити зуби."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що зубна паста тут.",
+     "right": "La pasta de dientes está aquí.",
+     "wrong": [
+      "La pasta de dientes está aquí la silla y la luz.",
+      "La pasta de dientes está aquí el pan y la cama."
+     ],
+     "why": "Зубна паста тут: la pasta de dientes está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що зубна щітка у ванній.",
+     "right": "El cepillo de dientes está en el baño.",
+     "wrong": [
+      "El cepillo de dientes está en el baño la silla, la luz.",
+      "El cepillo de dientes está en el baño el pan, gracias."
+     ],
+     "why": "Зубна щітка у ванній: el cepillo de dientes está en el baño."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué haces antes de dormir?"
+      ]
+     ],
+     "right": "Me lavo los dientes.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що робимо перед сном. Чистимо зуби: me lavo los dientes."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El hilo dental» означає «зубна нитка».",
+     "answer": true,
+     "why": "El hilo dental: зубна нитка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «зубна паста». Слово починається на p.",
+     "sentence": "La ___ de dientes es de menta.",
+     "answers": [
+      "pasta"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Зубна паста: pasta de dientes."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про зуби.",
+     "right": [
+      "El cepillo de dientes",
+      "La pasta de dientes",
+      "El hilo dental"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El cepillo, la pasta, el hilo dental: щітка, паста, нитка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Cada noche uso el [hilo dental|gracias|hola].",
+     "why": "Cada noche uso el hilo dental: щовечора користуюся зубною ниткою."
+    }
+   ]
+  },
+  {
+   "title": "Ванна: практика",
+   "goal": "Закріпити мило, шампунь, рушник і догляд за зубами.",
+   "repeat": [
+    "El jabón",
+    "El champú",
+    "El gel de ducha",
+    "La toalla",
+    "El cepillo de dientes",
+    "La pasta de dientes",
+    "El hilo dental",
+    "Lavarse los dientes"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Lavarse los dientes» означає «чистити зуби».",
+     "answer": true,
+     "why": "Lavarse los dientes: чистити зуби."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, ¿dónde está la toalla?",
+      "Marta: En el baño, al lado de la ducha.",
+      "Pablo: ¿Y el jabón?",
+      "Marta: También está en la ducha."
+     ],
+     "why": "Спершу питання про рушник, далі відповідь, питання про мило й фінал."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El jabón",
+       "мило"
+      ],
+      [
+       "El champú",
+       "шампунь"
+      ],
+      [
+       "El gel de ducha",
+       "гель для душу"
+      ],
+      [
+       "El cepillo de dientes",
+       "зубна щітка"
+      ],
+      [
+       "La pasta de dientes",
+       "зубна паста"
+      ]
+     ],
+     "why": "Мило, шампунь, гель для душу, зубна щітка і зубна паста."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що зубна нитка тут.",
+     "right": "El hilo dental está aquí.",
+     "wrong": [
+      "El hilo dental está aquí la silla y la luz.",
+      "El hilo dental está aquí el pan y la cama."
+     ],
+     "why": "Зубна нитка тут: el hilo dental está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «шампунь». Слово починається на c.",
+     "sentence": "Para el pelo uso ___.",
+     "answers": [
+      "champu"
+     ],
+     "hint": "Шість літер.",
+     "why": "Шампунь: champú, ним миють волосся."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Después de la ducha uso [la toalla|gracias|hola].",
+     "why": "Después de la ducha uso la toalla: після душу беру рушник."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що гель для душу у ванній.",
+     "right": "El gel de ducha está en el baño.",
+     "wrong": [
+      "El gel de ducha está en el baño la silla, la luz.",
+      "El gel de ducha está en el baño el pan, gracias."
+     ],
+     "why": "Гель для душу у ванній: el gel de ducha está en el baño."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про ванну.",
+     "right": [
+      "La toalla",
+      "El jabón",
+      "El champú"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La toalla, el jabón, el champú: рушник, мило, шампунь."
+    }
+   ]
+  },
+  {
+   "title": "Вмивання",
+   "goal": "Назвати умивальник, гарячу й холодну воду та сказати «мити руки».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El lavabo",
+     "uk": "умивальник",
+     "say": "ель лабабо",
+     "exCs": "El lavabo está en el baño.",
+     "exUk": "Умивальник у ванній."
+    },
+    {
+     "cs": "Lavarse las manos",
+     "uk": "мити руки",
+     "say": "лаварсе лас манос",
+     "exCs": "Voy a lavarme las manos.",
+     "exUk": "Піду мити руки."
+    },
+    {
+     "cs": "El agua caliente",
+     "uk": "гаряча вода",
+     "say": "ель агуа кальєнте",
+     "exCs": "El agua caliente está aquí.",
+     "exUk": "Гаряча вода тут."
+    },
+    {
+     "cs": "El agua fría",
+     "uk": "холодна вода",
+     "say": "ель агуа фріа",
+     "exCs": "El agua fría está aquí.",
+     "exUk": "Холодна вода тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El agua fría» означає «холодна вода».",
+     "answer": true,
+     "why": "El agua fría: холодна вода."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що умивальник тут.",
+     "right": "El lavabo está aquí.",
+     "wrong": [
+      "El lavabo está aquí la silla y la luz.",
+      "El lavabo está aquí el pan y la cama."
+     ],
+     "why": "Умивальник тут: el lavabo está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El lavabo",
+       "умивальник"
+      ],
+      [
+       "Lavarse las manos",
+       "мити руки"
+      ],
+      [
+       "El agua caliente",
+       "гаряча вода"
+      ],
+      [
+       "El agua fría",
+       "холодна вода"
+      ]
+     ],
+     "why": "Умивальник, мити руки, гаряча вода і холодна вода."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в душі є гаряча вода.",
+     "right": "Hay agua caliente en la ducha.",
+     "wrong": [
+      "Hay agua caliente en la ducha la silla, la luz.",
+      "Hay agua caliente en la ducha el pan, gracias."
+     ],
+     "why": "У душі є гаряча вода: hay agua caliente en la ducha."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Quieres lavarte las manos?"
+      ]
+     ],
+     "right": "Sí, con jabón.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про руки. Так, з милом: sí, con jabón."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «умивальник». Слово починається на l.",
+     "sentence": "Me lavo las manos en el ___.",
+     "answers": [
+      "lavabo"
+     ],
+     "hint": "Шість літер.",
+     "why": "Умивальник: lavabo, там миємо руки."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про умивальник і воду.",
+     "right": [
+      "El lavabo",
+      "El agua caliente",
+      "El agua fría"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El lavabo, el agua caliente, el agua fría: умивальник, гаряча й холодна вода."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Antes de comer, voy a [lavarme las manos|gracias|hola].",
+     "why": "Antes de comer, voy a lavarme las manos: перед їжею піду мити руки."
+    }
+   ]
+  },
+  {
+   "title": "Душ і ванна",
+   "goal": "Сказати «приймати душ» і назвати ванну, фен та халат.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Ducharse",
+     "uk": "приймати душ",
+     "say": "дучарсе",
+     "exCs": "Voy a ducharme ahora.",
+     "exUk": "Піду прийму душ зараз."
+    },
+    {
+     "cs": "La bañera",
+     "uk": "ванна",
+     "say": "ла баньера",
+     "exCs": "La bañera está aquí.",
+     "exUk": "Ванна тут."
+    },
+    {
+     "cs": "El secador",
+     "uk": "фен",
+     "say": "ель секадор",
+     "exCs": "El secador está en el baño.",
+     "exUk": "Фен у ванній."
+    },
+    {
+     "cs": "El albornoz",
+     "uk": "халат",
+     "say": "ель алборнос",
+     "exCs": "El albornoz está aquí.",
+     "exUk": "Халат тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що халат на стільці.",
+     "right": "El albornoz está en la silla.",
+     "wrong": [
+      "El albornoz está en la silla la silla, la luz.",
+      "El albornoz está en la silla el pan, gracias."
+     ],
+     "why": "Халат на стільці: el albornoz está en la silla."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що фен у ванній.",
+     "right": "El secador está en el baño.",
+     "wrong": [
+      "El secador está en el baño la silla y la luz.",
+      "El secador está en el baño el pan y la cama."
+     ],
+     "why": "Фен у ванній: el secador está en el baño."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Ducharse",
+       "приймати душ"
+      ],
+      [
+       "La bañera",
+       "ванна"
+      ],
+      [
+       "El secador",
+       "фен"
+      ],
+      [
+       "El albornoz",
+       "халат"
+      ]
+     ],
+     "why": "Приймати душ, ванна, фен і халат."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La bañera» означає «ванна».",
+     "answer": true,
+     "why": "La bañera: ванна, де лежимо у воді."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Te duchas o te bañas?"
+      ]
+     ],
+     "right": "Me ducho, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про душ чи ванну. Обираємо душ: me ducho, gracias."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «фен». Слово починається на s.",
+     "sentence": "Después de ducharme uso el ___.",
+     "answers": [
+      "secador"
+     ],
+     "hint": "Сім літер.",
+     "why": "Фен: secador, ним сушать волосся."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Por la noche prefiero [ducharme|gracias|hola].",
+     "why": "Por la noche prefiero ducharme: ввечері волію приймати душ."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про ванну кімнату.",
+     "right": [
+      "La bañera",
+      "El secador",
+      "El albornoz"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La bañera, el secador, el albornoz: ванна, фен, халат."
+    }
+   ]
+  },
+  {
+   "title": "Умивальник і душ: практика",
+   "goal": "Закріпити умивальник, воду, душ, ванну й фен.",
+   "repeat": [
+    "El lavabo",
+    "Lavarse las manos",
+    "El agua caliente",
+    "El agua fría",
+    "Ducharse",
+    "La bañera",
+    "El secador",
+    "El albornoz"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El lavabo",
+       "умивальник"
+      ],
+      [
+       "Lavarse las manos",
+       "мити руки"
+      ],
+      [
+       "El agua caliente",
+       "гаряча вода"
+      ],
+      [
+       "El agua fría",
+       "холодна вода"
+      ],
+      [
+       "Ducharse",
+       "приймати душ"
+      ]
+     ],
+     "why": "Умивальник, мити руки, гаряча вода, холодна вода і приймати душ."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, voy a ducharme.",
+      "Marta: Vale. ¿Hay agua caliente?",
+      "Pablo: Sí, mucha.",
+      "Marta: Perfecto. Luego uso el secador."
+     ],
+     "why": "Спершу Пабло йде в душ, далі питання про воду, відповідь і фінал."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El secador» означає «фен».",
+     "answer": true,
+     "why": "El secador: фен."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ванна в ванній кімнаті.",
+     "right": "La bañera está en el baño.",
+     "wrong": [
+      "La bañera está en el baño la silla y la luz.",
+      "La bañera está en el baño el pan y la cama."
+     ],
+     "why": "Ванна в ванній кімнаті: la bañera está en el baño."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ванна». Слово починається на b.",
+     "sentence": "Hoy prefiero la ___ a la ducha.",
+     "answers": [
+      "banera"
+     ],
+     "hint": "Шість літер.",
+     "why": "Ванна: bañera, у ній лежимо у воді."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para lavarme las manos uso [el lavabo|gracias|hola].",
+     "why": "Para lavarme las manos uso el lavabo: щоб помити руки, йду до умивальника."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери речі у ванній кімнаті.",
+     "right": [
+      "El lavabo",
+      "El albornoz",
+      "El secador"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El lavabo, el albornoz, el secador: умивальник, халат, фен."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що фен на столі.",
+     "right": "El secador está en la mesa.",
+     "wrong": [
+      "El secador está en la mesa la silla, la luz.",
+      "El secador está en la mesa el pan, gracias."
+     ],
+     "why": "Фен на столі: el secador está en la mesa."
+    }
+   ]
+  },
+  {
+   "title": "Волосся й гоління",
+   "goal": "Назвати гребінець і бритву та сказати «розчісуватися» й «голитися».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El peine",
+     "uk": "гребінець",
+     "say": "ель пейне",
+     "exCs": "El peine está aquí.",
+     "exUk": "Гребінець тут."
+    },
+    {
+     "cs": "Peinarse",
+     "uk": "розчісуватися",
+     "say": "пейнарсе",
+     "exCs": "Voy a peinarme.",
+     "exUk": "Піду розчешуся."
+    },
+    {
+     "cs": "La maquinilla de afeitar",
+     "uk": "бритва",
+     "say": "ла макінія де афейтар",
+     "exCs": "La maquinilla de afeitar está aquí.",
+     "exUk": "Бритва тут."
+    },
+    {
+     "cs": "Afeitarse",
+     "uk": "голитися",
+     "say": "афейтарсе",
+     "exCs": "Voy a afeitarme ahora.",
+     "exUk": "Піду поголюся зараз."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué haces ahora?"
+      ]
+     ],
+     "right": "Voy a peinarme.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що робимо. Розчісуємося: voy a peinarme."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El peine",
+       "гребінець"
+      ],
+      [
+       "Peinarse",
+       "розчісуватися"
+      ],
+      [
+       "La maquinilla de afeitar",
+       "бритва"
+      ],
+      [
+       "Afeitarse",
+       "голитися"
+      ]
+     ],
+     "why": "Гребінець, розчісуватися, бритва і голитися."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що гребінець тут.",
+     "right": "El peine está aquí.",
+     "wrong": [
+      "El peine está aquí la silla y la luz.",
+      "El peine está aquí el pan y la cama."
+     ],
+     "why": "Гребінець тут: el peine está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Peinarse» означає «розчісуватися».",
+     "answer": true,
+     "why": "Peinarse: розчісуватися."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що бритва у ванній.",
+     "right": "La maquinilla de afeitar está en el baño.",
+     "wrong": [
+      "La maquinilla de afeitar está en el baño la silla, la luz.",
+      "La maquinilla de afeitar está en el baño el pan, gracias."
+     ],
+     "why": "Бритва у ванній: la maquinilla de afeitar está en el baño."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «гребінець». Слово починається на p.",
+     "sentence": "Me peino con el ___.",
+     "answers": [
+      "peine"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Гребінець: peine, ним розчісують волосся."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про догляд.",
+     "right": [
+      "El peine",
+      "La maquinilla de afeitar",
+      "Afeitarse"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El peine, la maquinilla de afeitar, afeitarse: гребінець, бритва, голитися."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Todas las mañanas voy a [afeitarme|gracias|hola].",
+     "why": "Todas las mañanas voy a afeitarme: щоранку голюся."
+    }
+   ]
+  },
+  {
+   "title": "Туалет і догляд",
+   "goal": "Назвати туалетний папір, унітаз, дезодорант і крем.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El papel higiénico",
+     "uk": "туалетний папір",
+     "say": "ель папель іхієніко",
+     "exCs": "El papel higiénico está aquí.",
+     "exUk": "Туалетний папір тут."
+    },
+    {
+     "cs": "El inodoro",
+     "uk": "унітаз",
+     "say": "ель інодоро",
+     "exCs": "El inodoro está en el baño.",
+     "exUk": "Унітаз у ванній кімнаті."
+    },
+    {
+     "cs": "El desodorante",
+     "uk": "дезодорант",
+     "say": "ель десодоранте",
+     "exCs": "El desodorante está aquí.",
+     "exUk": "Дезодорант тут."
+    },
+    {
+     "cs": "La crema",
+     "uk": "крем",
+     "say": "ла крема",
+     "exCs": "La crema está aquí.",
+     "exUk": "Крем тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що туалетний папір тут.",
+     "right": "El papel higiénico está aquí.",
+     "wrong": [
+      "El papel higiénico está aquí la silla y la luz.",
+      "El papel higiénico está aquí el pan y la cama."
+     ],
+     "why": "Туалетний папір тут: el papel higiénico está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що дезодорант у шафі.",
+     "right": "El desodorante está en el armario.",
+     "wrong": [
+      "El desodorante está en el armario la silla, la luz.",
+      "El desodorante está en el armario el pan, gracias."
+     ],
+     "why": "Дезодорант у шафі: el desodorante está en el armario."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El papel higiénico",
+       "туалетний папір"
+      ],
+      [
+       "El inodoro",
+       "унітаз"
+      ],
+      [
+       "El desodorante",
+       "дезодорант"
+      ],
+      [
+       "La crema",
+       "крем"
+      ]
+     ],
+     "why": "Туалетний папір, унітаз, дезодорант і крем."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El inodoro» означає «унітаз».",
+     "answer": true,
+     "why": "El inodoro: унітаз."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué falta en el baño?"
+      ]
+     ],
+     "right": "El papel higiénico.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чого бракує у ванній. Туалетного паперу: el papel higiénico."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «крем». Слово починається на c.",
+     "sentence": "Me pongo ___ en las manos.",
+     "answers": [
+      "crema"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Крем: crema, нею доглядаємо за шкірою."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Por la mañana uso [desodorante|gracias|hola].",
+     "why": "Por la mañana uso desodorante: зранку користуюся дезодорантом."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про туалет і догляд.",
+     "right": [
+      "El inodoro",
+      "El desodorante",
+      "La crema"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El inodoro, el desodorante, la crema: унітаз, дезодорант, крем."
+    }
+   ]
+  },
+  {
+   "title": "Ванна: повідомлення",
+   "goal": "Прочитати повідомлення про покупки для ванної.",
+   "repeat": [
+    "El peine",
+    "Peinarse",
+    "La maquinilla de afeitar",
+    "Afeitarse",
+    "El papel higiénico",
+    "El inodoro",
+    "El desodorante",
+    "La crema"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. En casa no hay papel higiénico. Voy al supermercado. ¿Necesitas desodorante o crema?",
+     "question": "Що Марта питає в Пабло?",
+     "right": "Чи потрібні йому дезодорант або крем",
+     "wrong": [
+      "Де його рушник",
+      "Скільки коштує пральна машина"
+     ],
+     "why": "¿Necesitas desodorante o crema?: питання, що купити."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El papel higiénico",
+       "туалетний папір"
+      ],
+      [
+       "El inodoro",
+       "унітаз"
+      ],
+      [
+       "El desodorante",
+       "дезодорант"
+      ],
+      [
+       "Peinarse",
+       "розчісуватися"
+      ],
+      [
+       "La crema",
+       "крем"
+      ]
+     ],
+     "why": "Туалетний папір, унітаз, дезодорант, розчісуватися і крем."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Compra también una maquinilla de afeitar, por favor. Quiero afeitarme esta noche.",
+     "question": "Що Пабло просить купити?",
+     "right": "Бритву",
+     "wrong": [
+      "Гребінець",
+      "Мило"
+     ],
+     "why": "Una maquinilla de afeitar: бритва."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Afeitarse» означає «голитися».",
+     "answer": true,
+     "why": "Afeitarse: голитися."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Necesitas algo más?"
+      ]
+     ],
+     "right": "Sí, desodorante.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи ще щось треба. Так, дезодорант: sí, desodorante."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що гребінець у ванній.",
+     "right": "El peine está en el baño.",
+     "wrong": [
+      "El peine está en el baño la silla y la luz.",
+      "El peine está en el baño el pan y la cama."
+     ],
+     "why": "Гребінець у ванній: el peine está en el baño."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Піду розчешуся». Почни зі слова «Voy».",
+     "sentence": "Voy a peinarme",
+     "why": "Фраза: voy a peinarme."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En el baño hay [papel higiénico|gracias|hola].",
+     "why": "En el baño hay papel higiénico: у ванній є туалетний папір."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про догляд.",
+     "right": [
+      "La maquinilla de afeitar",
+      "El desodorante",
+      "La crema"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La maquinilla de afeitar, el desodorante, la crema: бритва, дезодорант, крем."
+    }
+   ]
+  },
+  {
+   "title": "Ванна й гігієна: повторення",
+   "goal": "Закріпити гігієну: душ, руки, зуби, фен і догляд.",
+   "repeat": [
+    "La toalla",
+    "El cepillo de dientes",
+    "Lavarse las manos",
+    "El agua fría",
+    "Ducharse",
+    "El secador",
+    "Afeitarse",
+    "El desodorante"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La toalla» означає «рушник».",
+     "answer": true,
+     "why": "La toalla: рушник."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Зуби чи тіло?",
+     "groups": {
+      "Зуби": [
+       "El cepillo de dientes",
+       "La pasta de dientes",
+       "El hilo dental"
+      ],
+      "Тіло": [
+       "El jabón",
+       "El desodorante",
+       "La crema"
+      ]
+     },
+     "why": "Щітка, паста, нитка: зуби. Мило, дезодорант, крем: догляд за тілом."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Pongo {pasta} de dientes en el cepillo.",
+      "El {inodoro} está en el baño.",
+      "Uso {jabón} y agua fría."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Pasta, inodoro, jabón. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Lavarse las manos",
+       "мити руки"
+      ],
+      [
+       "El agua fría",
+       "холодна вода"
+      ],
+      [
+       "Ducharse",
+       "приймати душ"
+      ],
+      [
+       "El secador",
+       "фен"
+      ],
+      [
+       "Afeitarse",
+       "голитися"
+      ]
+     ],
+     "why": "Мити руки, холодна вода, приймати душ, фен і голитися."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що рушник на стільці.",
+     "right": "La toalla está en la silla.",
+     "wrong": [
+      "La toalla está en la silla la silla y la luz.",
+      "La toalla está en la silla el pan y la cama."
+     ],
+     "why": "Рушник на стільці: la toalla está en la silla."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «рушник». Слово починається на t.",
+     "sentence": "Me seco con la ___.",
+     "answers": [
+      "toalla"
+     ],
+     "hint": "Шість літер.",
+     "why": "Рушник: toalla, ним витираємося."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Tienes el cepillo de dientes?"
+      ]
+     ],
+     "right": "Sí, en mi bolsa.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про зубну щітку. Вона в сумці: sí, en mi bolsa."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про душ.",
+     "right": [
+      "Ducharse",
+      "El gel de ducha",
+      "El champú"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Ducharse, el gel de ducha, el champú: приймати душ, гель для душу, шампунь."
+    }
+   ]
+  }
+ ]
+}
