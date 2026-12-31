@@ -1,0 +1,1318 @@
+{
+ "id": "es-a0-u025",
+ "lessons": [
+  {
+   "title": "Я тут новий",
+   "goal": "Сказати, що ти тут новий, давно тут і трохи говориш іспанською.",
+   "repeat": [
+    "Me llamo",
+    "Vivo aquí",
+    "Perdone"
+   ],
+   "words": [
+    {
+     "cs": "Llevo una semana",
+     "uk": "я тут тиждень",
+     "say": "йєво уна семана",
+     "exCs": "Llevo una semana aquí.",
+     "exUk": "Я тут уже тиждень."
+    },
+    {
+     "cs": "Estoy aprendiendo",
+     "uk": "я вчуся",
+     "say": "естой апрендієндо",
+     "exCs": "Estoy aprendiendo español.",
+     "exUk": "Я вчу іспанську."
+    },
+    {
+     "cs": "Hablo un poco",
+     "uk": "говорю трохи",
+     "say": "абло ун поко",
+     "exCs": "Hablo un poco, gracias.",
+     "exUk": "Я трохи говорю, дякую."
+    },
+    {
+     "cs": "Soy nuevo aquí",
+     "uk": "я тут новий",
+     "say": "сой нуево акі",
+     "exCs": "Hola, soy nuevo aquí.",
+     "exUk": "Привіт, я тут новий."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ти тут тиждень. Ти чоловік.",
+     "right": "Llevo una semana aquí.",
+     "wrong": [
+      "Vivo una semana la silla y la luz.",
+      "Soy una semana y la cama, gracias."
+     ],
+     "why": "Я тут тиждень: llevo una semana aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Llevo una semana",
+       "я тут тиждень"
+      ],
+      [
+       "Estoy aprendiendo",
+       "я вчуся"
+      ],
+      [
+       "Hablo un poco",
+       "говорю трохи"
+      ],
+      [
+       "Soy nuevo aquí",
+       "я тут новий"
+      ]
+     ],
+     "why": "Чотири фрази про тебе."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що трохи говориш іспанською.",
+     "right": "Hablo un poco, gracias.",
+     "wrong": [
+      "Hablo un pan, gracias, adiós.",
+      "Hablo una silla, gracias, adiós."
+     ],
+     "why": "Говорю трохи: hablo un poco."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Vivo aquí» означає «я тут живу».",
+     "answer": true,
+     "why": "Vivo aquí: я тут живу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "Hola, soy Marta. ¿Y tú?"
+      ]
+     ],
+     "right": "Me llamo Pablo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта представилась. Відповідаємо: Me llamo Pablo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «новий». Слово починається на n.",
+     "sentence": "Soy ___ aquí.",
+     "answers": [
+      "nuevo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Новий: nuevo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, [estoy aprendiendo|gracias|hola].",
+     "why": "Estoy aprendiendo: я вчуся."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про себе.",
+     "right": [
+      "Llevo una semana",
+      "Hablo un poco",
+      "Soy nuevo aquí"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Llevo una semana, hablo un poco, soy nuevo aquí: про себе."
+    }
+   ]
+  },
+  {
+   "title": "Спочатку, потім, нарешті",
+   "goal": "Розповісти, що ти робиш спочатку, що потім і що нарешті.",
+   "repeat": [
+    "Me ducho",
+    "Desayuno",
+    "Vuelvo a casa"
+   ],
+   "words": [
+    {
+     "cs": "Primero",
+     "uk": "спочатку",
+     "say": "прімеро",
+     "exCs": "Primero me ducho.",
+     "exUk": "Спочатку я приймаю душ."
+    },
+    {
+     "cs": "Luego",
+     "uk": "потім",
+     "say": "луего",
+     "exCs": "Luego desayuno.",
+     "exUk": "Потім я снідаю."
+    },
+    {
+     "cs": "Por fin",
+     "uk": "нарешті",
+     "say": "пор фін",
+     "exCs": "Por fin vuelvo a casa.",
+     "exUk": "Нарешті я повертаюся додому."
+    },
+    {
+     "cs": "Ya está",
+     "uk": "готово",
+     "say": "я еста",
+     "exCs": "Ya está, gracias.",
+     "exUk": "Готово, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Primero",
+       "спочатку"
+      ],
+      [
+       "Luego",
+       "потім"
+      ],
+      [
+       "Por fin",
+       "нарешті"
+      ],
+      [
+       "Ya está",
+       "готово"
+      ]
+     ],
+     "why": "Чотири слова про порядок дій."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що спочатку приймаєш душ.",
+     "right": "Primero me ducho.",
+     "wrong": [
+      "Luego me ducho la silla y la luz.",
+      "Por fin me ducho la cama y el pan."
+     ],
+     "why": "Спочатку приймаю душ: primero me ducho."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти закінчив роботу й кажеш: готово.",
+     "right": "Ya está, gracias.",
+     "wrong": [
+      "Ya está la silla, la luz, gracias.",
+      "Ya está el pan, la cama, gracias."
+     ],
+     "why": "Готово: ya está."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué haces por la mañana?"
+      ]
+     ],
+     "right": "Primero desayuno.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що ти робиш вранці. Відповідаємо: Primero desayuno."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Luego» означає «спочатку».",
+     "answer": false,
+     "why": "Luego: потім, а спочатку: primero."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «потім». Слово починається на l.",
+     "sentence": "Primero como, ___ bebo.",
+     "answers": [
+      "luego"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Потім: luego."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про порядок.",
+     "right": [
+      "Primero",
+      "Luego",
+      "Por fin"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Primero, luego, por fin: про порядок."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Por fin [vuelvo a casa|gracias|hola].",
+     "why": "Por fin: нарешті."
+    }
+   ]
+  },
+  {
+   "title": "Порядок і мова: практика",
+   "goal": "Закріпити фрази про себе й про порядок дій.",
+   "repeat": [
+    "Llevo una semana",
+    "Estoy aprendiendo",
+    "Hablo un poco",
+    "Soy nuevo aquí",
+    "Primero",
+    "Luego",
+    "Por fin",
+    "Ya está"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Por fin» означає «нарешті».",
+     "answer": true,
+     "why": "Por fin: нарешті."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Vecina: ¿Cuánto tiempo lleva aquí?",
+      "Pablo: Llevo una semana.",
+      "Vecina: ¿Y habla español?",
+      "Pablo: Hablo un poco, estoy aprendiendo."
+     ],
+     "why": "Спершу питання, скільки ти тут, і відповідь, далі питання про мову і відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Soy nuevo aquí",
+       "я тут новий"
+      ],
+      [
+       "Llevo una semana",
+       "я тут тиждень"
+      ],
+      [
+       "Primero",
+       "спочатку"
+      ],
+      [
+       "Luego",
+       "потім"
+      ],
+      [
+       "Ya está",
+       "готово"
+      ]
+     ],
+     "why": "Слова про тебе й порядок."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що трохи говориш іспанською.",
+     "right": "Hablo un poco.",
+     "wrong": [
+      "Hablo un poco la silla y la luz.",
+      "Hablo un poco el pan y la cama."
+     ],
+     "why": "Говорю трохи: hablo un poco."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вчуся». Слово починається на a.",
+     "sentence": "Estoy ___ español.",
+     "answers": [
+      "aprendiendo"
+     ],
+     "hint": "Одинадцять літер.",
+     "why": "Вчуся: aprendiendo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Primero como, [luego|gracias|hola] bebo.",
+     "why": "Luego: потім."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ти тут новий. Ти чоловік.",
+     "right": "Soy nuevo aquí.",
+     "wrong": [
+      "Soy nuevo la silla y la luz.",
+      "Soy viejo aquí, la parada, gracias."
+     ],
+     "why": "Я тут новий: soy nuevo aquí."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про тебе.",
+     "right": [
+      "Llevo una semana",
+      "Hablo un poco",
+      "Estoy aprendiendo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Llevo una semana, hablo un poco, estoy aprendiendo: про тебе."
+    }
+   ]
+  },
+  {
+   "title": "Вихідні",
+   "goal": "Сказати, що ти робиш цього тижня й на вихідних.",
+   "repeat": [
+    "Estoy cansado",
+    "Libre",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El fin de semana",
+     "uk": "вихідні",
+     "say": "ел фін де семана",
+     "exCs": "El fin de semana descanso.",
+     "exUk": "На вихідних я відпочиваю."
+    },
+    {
+     "cs": "Esta semana",
+     "uk": "цього тижня",
+     "say": "еста семана",
+     "exCs": "Esta semana trabajo mucho.",
+     "exUk": "Цього тижня я багато працюю."
+    },
+    {
+     "cs": "Un día libre",
+     "uk": "вихідний день",
+     "say": "ун діа лібре",
+     "exCs": "Tengo un día libre.",
+     "exUk": "У мене вихідний день."
+    },
+    {
+     "cs": "Voy a descansar",
+     "uk": "піду відпочити",
+     "say": "бой а дескансар",
+     "exCs": "Voy a descansar hoy.",
+     "exUk": "Сьогодні я піду відпочити."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Un día libre» означає «вихідний день».",
+     "answer": true,
+     "why": "Un día libre: вихідний день."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що на вихідних підеш відпочити.",
+     "right": "El fin de semana voy a descansar.",
+     "wrong": [
+      "El fin de semana voy a la silla y la luz.",
+      "El fin de semana voy a la cama y el pan."
+     ],
+     "why": "Піду відпочити: voy a descansar."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El fin de semana",
+       "вихідні"
+      ],
+      [
+       "Esta semana",
+       "цього тижня"
+      ],
+      [
+       "Un día libre",
+       "вихідний день"
+      ],
+      [
+       "Voy a descansar",
+       "піду відпочити"
+      ]
+     ],
+     "why": "Чотири фрази про тиждень."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що цього тижня працюєш щодня.",
+     "right": "Esta semana trabajo todos los días.",
+     "wrong": [
+      "Esta semana trabajo la silla, la luz, la cama.",
+      "Esta semana trabajo el pan y la cena y la luz."
+     ],
+     "why": "Цього тижня працюю щодня: esta semana trabajo todos los días."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Pablo, ¿estás libre hoy?"
+      ]
+     ],
+     "right": "Sí, tengo un día libre.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи ти вільний. Відповідаємо: Sí, tengo un día libre."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «відпочити». Слово починається на d.",
+     "sentence": "Estoy cansado, voy a ___ hoy.",
+     "answers": [
+      "descansar"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Відпочити: descansar."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про тиждень.",
+     "right": [
+      "El fin de semana",
+      "Esta semana",
+      "Un día libre"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El fin de semana, esta semana, un día libre: про тиждень."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Esta semana|Gracias|Hola] trabajo todos los días.",
+     "why": "Esta semana: цього тижня."
+    }
+   ]
+  },
+  {
+   "title": "Завтра й ще ні",
+   "goal": "Сказати, що буде завтра, післязавтра, що вже є й чого ще нема.",
+   "repeat": [
+    "Hoy trabajo",
+    "Descanso",
+    "Desayuno"
+   ],
+   "words": [
+    {
+     "cs": "Mañana",
+     "uk": "завтра",
+     "say": "маньяна",
+     "exCs": "Mañana trabajo.",
+     "exUk": "Завтра я працюю."
+    },
+    {
+     "cs": "Pasado mañana",
+     "uk": "післязавтра",
+     "say": "пасадо маньяна",
+     "exCs": "Pasado mañana descanso.",
+     "exUk": "Післязавтра я відпочиваю."
+    },
+    {
+     "cs": "Todavía no",
+     "uk": "ще ні",
+     "say": "тодавія но",
+     "exCs": "Todavía no desayuno.",
+     "exUk": "Я ще не снідаю."
+    },
+    {
+     "cs": "Ya",
+     "uk": "вже",
+     "say": "я",
+     "exCs": "Ya como.",
+     "exUk": "Я вже їм."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що вже снідаєш.",
+     "right": "Ya desayuno.",
+     "wrong": [
+      "Ya desayuno la silla y la luz.",
+      "Mañana desayuno el pan, la cama."
+     ],
+     "why": "Вже снідаю: ya desayuno."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що завтра працюєш.",
+     "right": "Mañana trabajo.",
+     "wrong": [
+      "Mañana trabajo la silla, la luz.",
+      "Mañana trabajo el pan y la cama."
+     ],
+     "why": "Завтра працюю: mañana trabajo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Mañana",
+       "завтра"
+      ],
+      [
+       "Pasado mañana",
+       "післязавтра"
+      ],
+      [
+       "Todavía no",
+       "ще ні"
+      ],
+      [
+       "Ya",
+       "вже"
+      ]
+     ],
+     "why": "Чотири слова про час."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Todavía no» означає «ще ні».",
+     "answer": true,
+     "why": "Todavía no: ще ні."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Trabajas hoy y mañana?"
+      ]
+     ],
+     "right": "Hoy trabajo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про роботу. Відповідаємо: Hoy trabajo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Pasado mañana|Gracias|Hola] descanso.",
+     "why": "Pasado mañana: післязавтра."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «завтра». Слово починається на m.",
+     "sentence": "___ voy a descansar.",
+     "answers": [
+      "manana"
+     ],
+     "hint": "Шість літер.",
+     "why": "Завтра: mañana."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про час.",
+     "right": [
+      "Mañana",
+      "Pasado mañana",
+      "Todavía no"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Mañana, pasado mañana, todavía no: про час."
+    }
+   ]
+  },
+  {
+   "title": "Тиждень: практика",
+   "goal": "Закріпити слова про тиждень і час.",
+   "repeat": [
+    "El fin de semana",
+    "Esta semana",
+    "Un día libre",
+    "Voy a descansar",
+    "Mañana",
+    "Pasado mañana",
+    "Todavía no",
+    "Ya"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El fin de semana",
+       "вихідні"
+      ],
+      [
+       "Esta semana",
+       "цього тижня"
+      ],
+      [
+       "Un día libre",
+       "вихідний день"
+      ],
+      [
+       "Todavía no",
+       "ще ні"
+      ],
+      [
+       "Ya",
+       "вже"
+      ]
+     ],
+     "why": "Слова про тиждень і час."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Trabajas mañana?",
+      "Pablo: Sí, mañana trabajo.",
+      "Marta: ¿Y pasado mañana?",
+      "Pablo: Pasado mañana tengo un día libre."
+     ],
+     "why": "Спершу питання про завтра і відповідь, далі питання про післязавтра і відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Voy a descansar» означає «піду відпочити».",
+     "answer": true,
+     "why": "Voy a descansar: піду відпочити."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що цього тижня працюєш.",
+     "right": "Esta semana trabajo.",
+     "wrong": [
+      "Esta semana trabajo la silla y la luz.",
+      "Esta semana trabajo el pan y la cama."
+     ],
+     "why": "Цього тижня працюю: esta semana trabajo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вже». Слово починається на y.",
+     "sentence": "___ como.",
+     "answers": [
+      "ya"
+     ],
+     "hint": "Дві літери.",
+     "why": "Як сказати «вже»: коротке слово ya."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El fin de semana|Gracias|Hola] descanso.",
+     "why": "El fin de semana: вихідні."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про час.",
+     "right": [
+      "Mañana",
+      "Pasado mañana",
+      "Un día libre"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Mañana, pasado mañana, un día libre: про час."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ще не їси.",
+     "right": "Todavía no como.",
+     "wrong": [
+      "Todavía no como la silla y la luz.",
+      "Mañana como el pan, la cama."
+     ],
+     "why": "Ще не їм: todavía no como."
+    }
+   ]
+  },
+  {
+   "title": "Ввічливі відповіді",
+   "goal": "Ввічливо погодитися, сказати «звісно» і «неважливо».",
+   "repeat": [
+    "Un momento",
+    "Gracias",
+    "Vale"
+   ],
+   "words": [
+    {
+     "cs": "Claro que sí",
+     "uk": "звичайно",
+     "say": "кларо ке сі",
+     "exCs": "Claro que sí, gracias.",
+     "exUk": "Звичайно так, дякую."
+    },
+    {
+     "cs": "Por supuesto",
+     "uk": "звісно",
+     "say": "пор супуесто",
+     "exCs": "Por supuesto, un momento.",
+     "exUk": "Звісно, хвилинку."
+    },
+    {
+     "cs": "No importa",
+     "uk": "неважливо",
+     "say": "но імпорта",
+     "exCs": "No importa, gracias.",
+     "exUk": "Неважливо, дякую."
+    },
+    {
+     "cs": "Vamos",
+     "uk": "ходімо",
+     "say": "бамос",
+     "exCs": "Vamos a casa.",
+     "exUk": "Ходімо додому."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Colega",
+       "Vamos a casa, ¿vale?"
+      ]
+     ],
+     "right": "Claro que sí.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Колега кличе додому. Відповідаємо: Claro que sí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Claro que sí",
+       "звичайно"
+      ],
+      [
+       "Por supuesto",
+       "звісно"
+      ],
+      [
+       "No importa",
+       "неважливо"
+      ],
+      [
+       "Vamos",
+       "ходімо"
+      ]
+     ],
+     "why": "Чотири ввічливі фрази."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Тебе просять про допомогу. Ти кажеш: звичайно.",
+     "right": "Claro que sí.",
+     "wrong": [
+      "Claro que no, la silla.",
+      "Claro que sí, la luz y la cama."
+     ],
+     "why": "Звичайно: claro que sí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«No importa» означає «неважливо».",
+     "answer": true,
+     "why": "No importa: неважливо."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Хтось просить хвилинку. Ти кажеш: звісно.",
+     "right": "Por supuesto, un momento.",
+     "wrong": [
+      "Por supuesto, la silla y la luz.",
+      "Por supuesto, el pan y la cama."
+     ],
+     "why": "Звісно: por supuesto."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ходімо». Слово починається на v.",
+     "sentence": "___ a casa.",
+     "answers": [
+      "vamos"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Ходімо: vamos."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери ввічливі відповіді.",
+     "right": [
+      "Claro que sí",
+      "Por supuesto",
+      "No importa"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Claro que sí, por supuesto, no importa: ввічливі відповіді."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Claro que sí|Gracias|Hola].",
+     "why": "Claro que sí: звичайно."
+    }
+   ]
+  },
+  {
+   "title": "Реакції",
+   "goal": "Відреагувати: порадіти, побажати щастя, привітати, злякатися.",
+   "repeat": [
+    "Gracias",
+    "Hola",
+    "Mi hijo"
+   ],
+   "words": [
+    {
+     "cs": "Me alegro",
+     "uk": "я радий",
+     "say": "ме алегро",
+     "exCs": "Me alegro, Marta.",
+     "exUk": "Я радий, Марто."
+    },
+    {
+     "cs": "Buena suerte",
+     "uk": "щасти",
+     "say": "буена суерте",
+     "exCs": "Buena suerte, Pablo.",
+     "exUk": "Щасти, Пабло."
+    },
+    {
+     "cs": "Enhorabuena",
+     "uk": "вітаю",
+     "say": "енорабуена",
+     "exCs": "Enhorabuena, Marta.",
+     "exUk": "Вітаю, Марто."
+    },
+    {
+     "cs": "Qué susto",
+     "uk": "який переляк",
+     "say": "ке сусто",
+     "exCs": "Qué susto, perdone.",
+     "exUk": "Який переляк, вибачте."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Подруга знайшла роботу. Ти кажеш: вітаю.",
+     "right": "Enhorabuena, Marta.",
+     "wrong": [
+      "Enhorabuena, la silla, Marta.",
+      "Buena suerte la cama, Marta."
+     ],
+     "why": "Вітаю: enhorabuena."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Друг іде на співбесіду. Ти кажеш: щасти.",
+     "right": "Buena suerte, Pablo.",
+     "wrong": [
+      "Qué susto la silla, Pablo.",
+      "Enhorabuena la luz, Pablo."
+     ],
+     "why": "Щасти: buena suerte."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Me alegro",
+       "я радий"
+      ],
+      [
+       "Buena suerte",
+       "щасти"
+      ],
+      [
+       "Enhorabuena",
+       "вітаю"
+      ],
+      [
+       "Qué susto",
+       "який переляк"
+      ]
+     ],
+     "why": "Чотири фрази-реакції."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Qué susto» означає «який переляк».",
+     "answer": true,
+     "why": "Qué susto: який переляк."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Mi hijo está bien."
+      ]
+     ],
+     "right": "Me alegro, Marta.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта каже, що син здоровий. Відповідаємо: Me alegro, Marta."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «щасти». Слово починається на s.",
+     "sentence": "Buena ___, Pablo.",
+     "answers": [
+      "suerte"
+     ],
+     "hint": "Шість літер.",
+     "why": "Щасти: suerte."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Me alegro|Gracias|Hola], Marta.",
+     "why": "Me alegro: я радий."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази-реакції.",
+     "right": [
+      "Me alegro",
+      "Buena suerte",
+      "Enhorabuena"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Me alegro, buena suerte, enhorabuena: фрази-реакції."
+    }
+   ]
+  },
+  {
+   "title": "Мій перший тиждень: повідомлення",
+   "goal": "Прочитати повідомлення про перший тиждень у новому місці.",
+   "repeat": [
+    "Llevo una semana",
+    "Soy nuevo aquí",
+    "Primero",
+    "Luego",
+    "Por fin",
+    "Mañana",
+    "Un día libre",
+    "Qué susto"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Llevo una semana aquí. Primero, trabajo. Luego, descanso. Mañana tengo un día libre. ¿Y tú?",
+     "question": "Що Марта має завтра?",
+     "right": "Вільний день",
+     "wrong": [
+      "Нову роботу й нову квартиру",
+      "Довгу дорогу до іншого міста"
+     ],
+     "why": "Mañana tengo un día libre: завтра вільний день."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Llevo una semana",
+       "я тут тиждень"
+      ],
+      [
+       "Primero",
+       "спочатку"
+      ],
+      [
+       "Luego",
+       "потім"
+      ],
+      [
+       "Por fin",
+       "нарешті"
+      ],
+      [
+       "Un día libre",
+       "вихідний день"
+      ]
+     ],
+     "why": "Слова про перший тиждень."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Vecino",
+     "body": "Buenos días. Soy nuevo aquí. Por fin tengo piso. No tengo la llave. Qué susto.",
+     "question": "Що в сусіда?",
+     "right": "Нова квартира без ключа",
+     "wrong": [
+      "Стара квартира, але без телефону й сумки",
+      "Нова робота, але без квитка й грошей"
+     ],
+     "why": "Por fin tengo piso, no tengo la llave: квартира є, ключа нема."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Mañana» означає «завтра».",
+     "answer": true,
+     "why": "Mañana: завтра."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cuándo tienes un día libre?"
+      ]
+     ],
+     "right": "Mañana, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про вихідний. Відповідаємо: Mañana, gracias."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що спочатку працюєш, потім відпочиваєш.",
+     "right": "Primero trabajo, luego descanso.",
+     "wrong": [
+      "Primero trabajo, luego la silla y la luz.",
+      "Luego trabajo, primero la silla y la cama."
+     ],
+     "why": "Спочатку працюю, потім відпочиваю: primero trabajo, luego descanso."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Я тут тиждень». Почни зі слова «Llevo».",
+     "sentence": "Llevo una semana aquí",
+     "why": "Спершу llevo, потім una semana, потім aquí."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hola, [soy nuevo aquí|gracias|adiós].",
+     "why": "Soy nuevo aquí: я тут новий."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про перший тиждень.",
+     "right": [
+      "Llevo una semana",
+      "Soy nuevo aquí",
+      "Qué susto"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Llevo una semana, soy nuevo aquí, qué susto: про перший тиждень."
+    }
+   ]
+  },
+  {
+   "title": "Мій перший тиждень: практика",
+   "goal": "Повторити головні фрази першого тижня на новому місці.",
+   "repeat": [
+    "Me llamo",
+    "Vivo aquí",
+    "Necesito ayuda",
+    "Lo siento",
+    "Tengo prisa",
+    "Estoy cansado",
+    "Me levanto",
+    "Hoy trabajo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Me llamo» означає «мене звати».",
+     "answer": true,
+     "why": "Me llamo: мене звати."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Про себе чи прохання?",
+     "groups": {
+      "Про себе": [
+       "Me llamo",
+       "Vivo aquí",
+       "Me levanto"
+      ],
+      "Прохання й вибачення": [
+       "Necesito ayuda",
+       "Lo siento",
+       "Perdone"
+      ]
+     },
+     "why": "Me llamo, vivo aquí, me levanto: про себе. Necesito ayuda, lo siento, perdone: прохання й вибачення."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "{Me} llamo Pablo.",
+      "{Vivo} aquí.",
+      "{Tengo} prisa."
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Me, vivo, tengo. Gracias тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Necesito ayuda",
+       "мені потрібна допомога"
+      ],
+      [
+       "Lo siento",
+       "вибачте"
+      ],
+      [
+       "Tengo prisa",
+       "я поспішаю"
+      ],
+      [
+       "Estoy cansado",
+       "я втомився"
+      ]
+     ],
+     "why": "Фрази першої потреби."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що встаєш і сьогодні працюєш.",
+     "right": "Me levanto y hoy trabajo.",
+     "wrong": [
+      "Me levanto la silla y hoy la luz.",
+      "Me levanto el pan y hoy la cama."
+     ],
+     "why": "Встаю й сьогодні працюю: me levanto y hoy trabajo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вибач». Слово починається на s.",
+     "sentence": "Lo ___, un momento.",
+     "answers": [
+      "siento"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Вибач: lo siento."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "Hola. ¿Cómo se llama?"
+      ]
+     ],
+     "right": "Me llamo Pablo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусідка питає ім’я. Відповідаємо: Me llamo Pablo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про себе.",
+     "right": [
+      "Me llamo",
+      "Vivo aquí",
+      "Hoy trabajo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Me llamo, vivo aquí, hoy trabajo: про себе."
+    }
+   ]
+  }
+ ]
+}
