@@ -1,0 +1,1320 @@
+{
+ "id": "es-a0-u007",
+ "lessons": [
+  {
+   "title": "Відкрито чи закрито",
+   "goal": "Прочитати на дверях, чи відкрито сьогодні.",
+   "repeat": [
+    "Hola",
+    "Gracias",
+    "Por favor",
+    "Adiós"
+   ],
+   "words": [
+    {
+     "cs": "Abierto",
+     "uk": "відкрито",
+     "say": "абьєрто",
+     "exCs": "Abierto, gracias.",
+     "exUk": "Відкрито, дякую."
+    },
+    {
+     "cs": "Cerrado",
+     "uk": "закрито",
+     "say": "серрадо",
+     "exCs": "Cerrado, adiós.",
+     "exUk": "Закрито, до побачення."
+    },
+    {
+     "cs": "Abierto hoy",
+     "uk": "сьогодні відкрито",
+     "say": "абьєрто ой",
+     "exCs": "Abierto hoy.",
+     "exUk": "Сьогодні відкрито."
+    },
+    {
+     "cs": "Cerrado hoy",
+     "uk": "сьогодні закрито",
+     "say": "серрадо ой",
+     "exCs": "Cerrado hoy.",
+     "exUk": "Сьогодні закрито."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "На дверях написано «Abierto hoy». Що це означає?",
+     "right": "Сьогодні відкрито",
+     "wrong": [
+      "Сьогодні закрито",
+      "Тут нікого немає"
+     ],
+     "why": "Abierto: відкрито. Hoy: сьогодні."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Abierto",
+       "відкрито"
+      ],
+      [
+       "Cerrado",
+       "закрито"
+      ],
+      [
+       "Abierto hoy",
+       "сьогодні відкрито"
+      ],
+      [
+       "Cerrado hoy",
+       "сьогодні закрито"
+      ]
+     ],
+     "why": "Чотири написи на дверях."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Cerrado» означає «відкрито».",
+     "answer": false,
+     "why": "Cerrado: закрито. Відкрито: abierto."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "El café está cerrado hoy."
+      ]
+     ],
+     "right": "No pasa nada, gracias.",
+     "wrong": [
+      "Un café, por favor.",
+      "Hay pan, gracias."
+     ],
+     "why": "Кафе сьогодні закрите. Нічого страшного: No pasa nada."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «відкрито». Слово починається на a.",
+     "sentence": "___ hoy.",
+     "answers": [
+      "abierto"
+     ],
+     "hint": "Сім літер.",
+     "why": "Abierto: відкрито."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Cerrado|Hola|Adiós] hoy.",
+     "why": "Cerrado hoy: сьогодні закрито."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова з написів на дверях.",
+     "right": [
+      "Abierto",
+      "Cerrado"
+     ],
+     "wrong": [
+      "Quiero",
+      "Gracias"
+     ],
+     "why": "Abierto й cerrado пишуть на дверях."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На дверях «Cerrado hoy». Що зробиш?",
+     "right": "Прийду іншого дня",
+     "wrong": [
+      "Зайду зараз",
+      "Попрошу каву"
+     ],
+     "why": "Сьогодні закрито, тож прийдемо іншого дня."
+    }
+   ]
+  },
+  {
+   "title": "Штовхати чи тягнути",
+   "goal": "Зрозуміти написи на ручках дверей і знайти вхід та вихід.",
+   "repeat": [
+    "Gracias",
+    "De nada",
+    "Abierto",
+    "Cerrado"
+   ],
+   "words": [
+    {
+     "cs": "Empujar",
+     "uk": "штовхати",
+     "say": "емпухар",
+     "exCs": "Empujar, por favor.",
+     "exUk": "Штовхати, будь ласка."
+    },
+    {
+     "cs": "Tirar",
+     "uk": "тягнути",
+     "say": "тірар",
+     "exCs": "Tirar, gracias.",
+     "exUk": "Тягнути, дякую."
+    },
+    {
+     "cs": "Entrada",
+     "uk": "вхід",
+     "say": "ентрада",
+     "exCs": "La entrada, por favor.",
+     "exUk": "Вхід, будь ласка."
+    },
+    {
+     "cs": "Salida de emergencia",
+     "uk": "аварійний вихід",
+     "say": "саліда де емергенсія",
+     "exCs": "Salida de emergencia.",
+     "exUk": "Аварійний вихід."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "На ручці дверей «Empujar». Що робиш?",
+     "right": "Штовхаю двері",
+     "wrong": [
+      "Тягну двері",
+      "Чекаю"
+     ],
+     "why": "Empujar: штовхати."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Empujar",
+       "штовхати"
+      ],
+      [
+       "Tirar",
+       "тягнути"
+      ],
+      [
+       "Entrada",
+       "вхід"
+      ],
+      [
+       "Salida de emergencia",
+       "аварійний вихід"
+      ]
+     ],
+     "why": "Чотири написи біля дверей."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Tirar» означає «штовхати».",
+     "answer": false,
+     "why": "Tirar: тягнути. Штовхати: empujar."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Está abierto. La entrada es por aquí."
+      ]
+     ],
+     "right": "Gracias.",
+     "wrong": [
+      "De nada, Marta.",
+      "Salida de emergencia, adiós."
+     ],
+     "why": "Марта показує вхід. Дякуємо: Gracias."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова для дверей.",
+     "right": [
+      "Empujar",
+      "Tirar"
+     ],
+     "wrong": [
+      "Zumo",
+      "Bolsa"
+     ],
+     "why": "Empujar й tirar пишуть на дверях."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вхід». Слово починається на e.",
+     "sentence": "La ___ es por aquí.",
+     "answers": [
+      "entrada"
+     ],
+     "hint": "Сім літер.",
+     "why": "Entrada: вхід."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш аварійний вихід. Який напис шукати?",
+     "right": "Salida de emergencia",
+     "wrong": [
+      "Entrada",
+      "Empujar"
+     ],
+     "why": "Аварійний вихід: salida de emergencia."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hoy está [cerrado|gracias|hola].",
+     "why": "Hoy está cerrado: сьогодні закрито."
+    }
+   ]
+  },
+  {
+   "title": "Двері без помилок",
+   "goal": "Прочитати написи на дверях і відповісти.",
+   "repeat": [
+    "Abierto",
+    "Cerrado",
+    "Abierto hoy",
+    "Cerrado hoy",
+    "Empujar",
+    "Tirar",
+    "Entrada",
+    "Gracias"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Perdone, ¿está abierto?",
+      "Marta: Sí, está abierto hoy.",
+      "Pablo: Gracias.",
+      "Marta: De nada."
+     ],
+     "why": "Спершу питання, потім відповідь, а далі подяка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На дверях «Cerrado hoy». Що це означає?",
+     "right": "Сьогодні закрито",
+     "wrong": [
+      "Сьогодні відкрито",
+      "Тут вхід"
+     ],
+     "why": "Cerrado hoy: сьогодні закрито."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Abierto hoy",
+       "сьогодні відкрито"
+      ],
+      [
+       "Cerrado hoy",
+       "сьогодні закрито"
+      ],
+      [
+       "Empujar",
+       "штовхати"
+      ],
+      [
+       "Tirar",
+       "тягнути"
+      ],
+      [
+       "Entrada",
+       "вхід"
+      ]
+     ],
+     "why": "Написи з перших уроків про двері."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "На дверях «Tirar»: двері треба тягнути.",
+     "answer": true,
+     "why": "Tirar: тягнути."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «закрито». Слово починається на c.",
+     "sentence": "___ hoy.",
+     "answers": [
+      "cerrado"
+     ],
+     "hint": "Сім літер.",
+     "why": "Cerrado: закрито."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Abierto|Gracias|Hola] hoy.",
+     "why": "Abierto hoy: сьогодні відкрито."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Що це?",
+     "groups": {
+      "Двері": [
+       "Empujar",
+       "Tirar"
+      ],
+      "Відкрито чи закрито": [
+       "Abierto",
+       "Cerrado",
+       "Cerrado hoy"
+      ]
+     },
+     "why": "Empujar й tirar: як відчинити. Abierto й cerrado: чи можна зайти."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти шукаєш аварійний вихід.",
+     "right": "Salida de emergencia",
+     "wrong": [
+      "Entrada",
+      "Empujar"
+     ],
+     "why": "Аварійний вихід: salida de emergencia."
+    }
+   ]
+  },
+  {
+   "title": "Де туалет?",
+   "goal": "Спитати, де туалет, і знайти двері для чоловіків чи жінок.",
+   "repeat": [
+    "Perdone",
+    "Gracias",
+    "Por favor",
+    "Hasta mañana"
+   ],
+   "words": [
+    {
+     "cs": "Baño",
+     "uk": "туалет",
+     "say": "баньо",
+     "exCs": "El baño, por favor.",
+     "exUk": "Туалет, будь ласка."
+    },
+    {
+     "cs": "Hombres",
+     "uk": "чоловіки",
+     "say": "омбрес",
+     "exCs": "Hombres.",
+     "exUk": "Чоловіки."
+    },
+    {
+     "cs": "Mujeres",
+     "uk": "жінки",
+     "say": "мухерес",
+     "exCs": "Mujeres.",
+     "exUk": "Жінки."
+    },
+    {
+     "cs": "Dónde está el baño",
+     "uk": "де туалет",
+     "say": "донде ета ель баньо",
+     "exCs": "Perdone, ¿dónde está el baño?",
+     "exUk": "Перепрошую, де туалет?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, де туалет.",
+     "right": "Perdone, ¿dónde está el baño?",
+     "wrong": [
+      "Perdone, el baño, adiós.",
+      "Perdone, ¿cuánto es el baño?"
+     ],
+     "why": "Питаємо, де туалет: ¿Dónde está el baño?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Baño",
+       "туалет"
+      ],
+      [
+       "Hombres",
+       "чоловіки"
+      ],
+      [
+       "Mujeres",
+       "жінки"
+      ],
+      [
+       "Dónde está el baño",
+       "де туалет"
+      ]
+     ],
+     "why": "Чотири слова для пошуку туалету."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Mujeres» означає «чоловіки».",
+     "answer": false,
+     "why": "Mujeres: жінки. Чоловіки: hombres."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На дверях туалету «Hombres». Хто заходить?",
+     "right": "Чоловіки",
+     "wrong": [
+      "Жінки",
+      "Діти"
+     ],
+     "why": "Hombres: чоловіки."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "El baño está aquí."
+      ]
+     ],
+     "right": "Gracias.",
+     "wrong": [
+      "Por favor, Marta.",
+      "Hasta mañana, Marta."
+     ],
+     "why": "Марта показує туалет: дякуємо."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «туалет». Слово починається на b.",
+     "sentence": "¿Dónde está el ___?",
+     "answers": [
+      "bano"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Baño: туалет."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, ¿dónde [está|quiero|hola] el baño?",
+     "why": "Dónde está el baño: де туалет."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери написи на туалетах.",
+     "right": [
+      "Hombres",
+      "Mujeres"
+     ],
+     "wrong": [
+      "Entrada",
+      "Cerrado"
+     ],
+     "why": "Hombres й mujeres пишуть на туалетах."
+    }
+   ]
+  },
+  {
+   "title": "Вільно, зайнято, обережно",
+   "goal": "Зрозуміти, чи вільний туалет, і прочитати застереження.",
+   "repeat": [
+    "Baño",
+    "Hombres",
+    "Gracias",
+    "Hasta mañana"
+   ],
+   "words": [
+    {
+     "cs": "Libre",
+     "uk": "вільно",
+     "say": "лібре",
+     "exCs": "El baño está libre.",
+     "exUk": "Туалет вільний."
+    },
+    {
+     "cs": "Ocupado",
+     "uk": "зайнято",
+     "say": "окупадо",
+     "exCs": "El baño está ocupado.",
+     "exUk": "Туалет зайнятий."
+    },
+    {
+     "cs": "Cuidado",
+     "uk": "обережно",
+     "say": "куйдадо",
+     "exCs": "¡Cuidado!",
+     "exUk": "Обережно!"
+    },
+    {
+     "cs": "Prohibido fumar",
+     "uk": "не курити",
+     "say": "проїбідо фумар",
+     "exCs": "Prohibido fumar.",
+     "exUk": "Не курити."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Ocupado» означає «вільно».",
+     "answer": false,
+     "why": "Ocupado: зайнято. Вільно: libre."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На дверях туалету «Ocupado». Що робити?",
+     "right": "Почекати",
+     "wrong": [
+      "Зайти зараз",
+      "Штовхнути двері"
+     ],
+     "why": "Ocupado: зайнято, тож чекаємо."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Libre",
+       "вільно"
+      ],
+      [
+       "Ocupado",
+       "зайнято"
+      ],
+      [
+       "Cuidado",
+       "обережно"
+      ],
+      [
+       "Prohibido fumar",
+       "не курити"
+      ]
+     ],
+     "why": "Чотири написи на дверях."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш попередити друга: обережно!",
+     "right": "¡Cuidado!",
+     "wrong": [
+      "¡Gracias!",
+      "¡Libre!"
+     ],
+     "why": "Попереджаємо: Cuidado."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Prohibido|Libre|Hola] fumar.",
+     "why": "Prohibido fumar: не курити."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вільно». Слово починається на l.",
+     "sentence": "El baño está ___.",
+     "answers": [
+      "libre"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Libre: вільно."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¡Cuidado!"
+      ]
+     ],
+     "right": "Gracias, Marta.",
+     "wrong": [
+      "De nada, Marta.",
+      "Hasta mañana, Marta."
+     ],
+     "why": "Марта попереджає тебе: дякуємо."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери написи-застереження.",
+     "right": [
+      "Cuidado",
+      "Prohibido fumar"
+     ],
+     "wrong": [
+      "Libre",
+      "Hombres"
+     ],
+     "why": "Cuidado й prohibido fumar: застереження."
+    }
+   ]
+  },
+  {
+   "title": "Туалет і написи",
+   "goal": "Спитати про туалет і прочитати застереження.",
+   "repeat": [
+    "Baño",
+    "Libre",
+    "Ocupado",
+    "Cuidado",
+    "Prohibido fumar",
+    "Hombres",
+    "Mujeres",
+    "Perdone"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "На дверях туалету «Libre». Що це означає?",
+     "right": "Вільно",
+     "wrong": [
+      "Зайнято",
+      "Закрито"
+     ],
+     "why": "Libre: вільно."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Perdone, ¿dónde está el baño?",
+      "Marta: Está aquí.",
+      "Pablo: ¿Está libre?",
+      "Marta: Sí, está libre."
+     ],
+     "why": "Спершу питання про туалет, потім відповідь, а далі «вільно?»."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Libre",
+       "вільно"
+      ],
+      [
+       "Ocupado",
+       "зайнято"
+      ],
+      [
+       "Cuidado",
+       "обережно"
+      ],
+      [
+       "Prohibido fumar",
+       "не курити"
+      ],
+      [
+       "Mujeres",
+       "жінки"
+      ]
+     ],
+     "why": "Написи з уроків про туалет."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Prohibido fumar» означає «можна курити».",
+     "answer": false,
+     "why": "Prohibido fumar: не курити."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «зайнято». Слово починається на o.",
+     "sentence": "El baño está ___.",
+     "answers": [
+      "ocupado"
+     ],
+     "hint": "Сім літер.",
+     "why": "Ocupado: зайнято."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿Está [libre|gracias|hola]?",
+     "why": "¿Está libre?: вільно?"
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Що це?",
+     "groups": {
+      "Туалет": [
+       "Baño",
+       "Hombres",
+       "Mujeres"
+      ],
+      "Застереження": [
+       "Cuidado",
+       "Prohibido fumar"
+      ]
+     },
+     "why": "Baño, hombres, mujeres: туалет. Решта: застереження."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш спитати, де туалет.",
+     "right": "Perdone, ¿dónde está el baño?",
+     "wrong": [
+      "Perdone, ¿cuánto es el baño?",
+      "Perdone, el baño, buenos días."
+     ],
+     "why": "Питаємо, де туалет: ¿Dónde está el baño?"
+    }
+   ]
+  },
+  {
+   "title": "Ліфт і сходи",
+   "goal": "Знайти ліфт, сходи й потрібний поверх.",
+   "repeat": [
+    "Perdone",
+    "Gracias",
+    "Hasta mañana",
+    "Baño"
+   ],
+   "words": [
+    {
+     "cs": "Ascensor",
+     "uk": "ліфт",
+     "say": "асенсор",
+     "exCs": "El ascensor, por favor.",
+     "exUk": "Ліфт, будь ласка."
+    },
+    {
+     "cs": "Escaleras",
+     "uk": "сходи",
+     "say": "ескалерас",
+     "exCs": "Las escaleras, gracias.",
+     "exUk": "Сходи, дякую."
+    },
+    {
+     "cs": "Planta baja",
+     "uk": "перший поверх на рівні вулиці",
+     "say": "планта баха",
+     "exCs": "El baño está en la planta baja.",
+     "exUk": "Туалет на першому поверсі."
+    },
+    {
+     "cs": "Primera planta",
+     "uk": "другий поверх",
+     "say": "прімера планта",
+     "exCs": "La caja está en la primera planta.",
+     "exUk": "Каса на другому поверсі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Ascensor",
+       "ліфт"
+      ],
+      [
+       "Escaleras",
+       "сходи"
+      ],
+      [
+       "Planta baja",
+       "перший поверх на рівні вулиці"
+      ],
+      [
+       "Primera planta",
+       "другий поверх"
+      ]
+     ],
+     "why": "Чотири слова про поверхи."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш їхати ліфтом. Яке слово шукати?",
+     "right": "Ascensor",
+     "wrong": [
+      "Escaleras",
+      "Entrada"
+     ],
+     "why": "Ліфт: ascensor."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, де ліфт.",
+     "right": "Perdone, ¿dónde está el ascensor?",
+     "wrong": [
+      "Perdone, ¿cuánto es el ascensor?",
+      "Perdone, quiero el ascensor, adiós."
+     ],
+     "why": "Питаємо, де ліфт: ¿Dónde está el ascensor?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Planta baja» означає поверх на рівні вулиці.",
+     "answer": true,
+     "why": "Planta baja: перший поверх на рівні вулиці."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El baño está en la [planta|nada|hola] baja.",
+     "why": "Planta baja: перший поверх на рівні вулиці."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сходи». Слово починається на e.",
+     "sentence": "¿Ascensor o ___?",
+     "answers": [
+      "escaleras"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Escaleras: сходи."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "El baño está en la planta baja."
+      ]
+     ],
+     "right": "Gracias, Marta.",
+     "wrong": [
+      "De nada, Marta.",
+      "Hasta mañana, Marta."
+     ],
+     "why": "Марта показує, де туалет: дякуємо."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери, як піднятися на інший поверх.",
+     "right": [
+      "Ascensor",
+      "Escaleras"
+     ],
+     "wrong": [
+      "Zumo",
+      "Bolsa"
+     ],
+     "why": "Ліфт і сходи: ascensor й escaleras."
+    }
+   ]
+  },
+  {
+   "title": "Каса, інформація, розклад",
+   "goal": "Знайти касу й інформацію та прочитати напис про ремонт.",
+   "repeat": [
+    "Cerrado",
+    "Gracias",
+    "Perdone",
+    "Adiós"
+   ],
+   "words": [
+    {
+     "cs": "Caja",
+     "uk": "каса",
+     "say": "каха",
+     "exCs": "La caja, por favor.",
+     "exUk": "Касу, будь ласка."
+    },
+    {
+     "cs": "Información",
+     "uk": "інформація",
+     "say": "інформасьон",
+     "exCs": "La información está aquí.",
+     "exUk": "Інформація тут."
+    },
+    {
+     "cs": "Horario",
+     "uk": "розклад роботи",
+     "say": "орарио",
+     "exCs": "El horario está aquí.",
+     "exUk": "Розклад роботи тут."
+    },
+    {
+     "cs": "Cerrado por obras",
+     "uk": "закрито через ремонт",
+     "say": "серрадо пор обрас",
+     "exCs": "Cerrado por obras.",
+     "exUk": "Закрито через ремонт."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш оплатити покупки. Куди йти?",
+     "right": "Caja",
+     "wrong": [
+      "Salida",
+      "Escaleras"
+     ],
+     "why": "Платимо на касі: caja."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Caja",
+       "каса"
+      ],
+      [
+       "Información",
+       "інформація"
+      ],
+      [
+       "Horario",
+       "розклад роботи"
+      ],
+      [
+       "Cerrado por obras",
+       "закрито через ремонт"
+      ]
+     ],
+     "why": "Чотири написи в крамниці."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На дверях «Cerrado por obras». Що це означає?",
+     "right": "Закрито через ремонт",
+     "wrong": [
+      "Закрито на обід",
+      "Відкрито сьогодні"
+     ],
+     "why": "Obras: ремонт. Cerrado por obras: закрито через ремонт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Horario» означає «розклад роботи».",
+     "answer": true,
+     "why": "Horario: розклад роботи."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "La información está en la planta baja."
+      ]
+     ],
+     "right": "Gracias, Marta.",
+     "wrong": [
+      "De nada, Marta.",
+      "Cerrado por obras, adiós."
+     ],
+     "why": "Марта показує, де інформація: дякуємо."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Cerrado|Gracias|Hola] por obras.",
+     "why": "Cerrado por obras: закрито через ремонт."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «каса». Слово починається на c.",
+     "sentence": "La ___, por favor.",
+     "answers": [
+      "caja"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Caja: каса."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Спитай: «Перепрошую, де каса?». Почни зі слова «Perdone,».",
+     "sentence": "Perdone, ¿dónde está la caja?",
+     "why": "Спершу Perdone, потім dónde está й la caja."
+    }
+   ]
+  },
+  {
+   "title": "Оголошення на дверях",
+   "goal": "Прочитати напис на дверях і коротке повідомлення.",
+   "repeat": [
+    "Baño",
+    "Caja",
+    "Horario",
+    "Empujar",
+    "Ocupado",
+    "Cuidado",
+    "Abierto",
+    "Cerrado"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай оголошення.",
+     "title": "Horario",
+     "fields": [
+      [
+       "Entrada",
+       "Abierto"
+      ],
+      [
+       "Caja",
+       "Cerrado hoy"
+      ],
+      [
+       "Baño",
+       "Libre"
+      ],
+      [
+       "Información",
+       "Planta baja"
+      ]
+     ],
+     "question": "Що сьогодні закрито?",
+     "right": "Каса",
+     "wrong": [
+      "Вхід",
+      "Туалет"
+     ],
+     "why": "Біля Caja написано «Cerrado hoy»."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Tienda",
+     "body": "Hola. Cerrado por obras. Abierto mañana. Gracias.",
+     "question": "Коли крамниця відкрита?",
+     "right": "завтра",
+     "wrong": [
+      "сьогодні",
+      "ніколи"
+     ],
+     "why": "Abierto mañana: відкрито завтра."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти шукаєш ліфт.",
+     "right": "Perdone, ¿dónde está el ascensor?",
+     "wrong": [
+      "Perdone, quiero el ascensor, adiós.",
+      "Perdone, ¿cuánto es el ascensor?"
+     ],
+     "why": "Питаємо, де ліфт: ¿Dónde está el ascensor?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "Напис «Salida de emergencia» вказує на аварійний вихід.",
+     "answer": true,
+     "why": "Salida de emergencia: аварійний вихід."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Caja",
+       "каса"
+      ],
+      [
+       "Horario",
+       "розклад роботи"
+      ],
+      [
+       "Empujar",
+       "штовхати"
+      ],
+      [
+       "Ocupado",
+       "зайнято"
+      ]
+     ],
+     "why": "Написи з уроків про двері."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "El baño está ocupado."
+      ]
+     ],
+     "right": "No pasa nada, gracias.",
+     "wrong": [
+      "Libre, gracias.",
+      "Cerrado hoy, adiós."
+     ],
+     "why": "Туалет зайнятий. Нічого страшного: No pasa nada."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «обережно». Слово починається на c.",
+     "sentence": "¡___!",
+     "answers": [
+      "cuidado"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Cuidado: обережно."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Está [ocupado|gracias|hola].",
+     "why": "Está ocupado: зайнято."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Спитай: «Перепрошую, де ліфт?». Почни зі слова «Perdone,».",
+     "sentence": "Perdone, ¿dónde está el ascensor?",
+     "why": "Спершу Perdone, потім dónde está й el ascensor."
+    }
+   ]
+  },
+  {
+   "title": "Усі написи",
+   "goal": "Закріпити написи на дверях, туалетах і поверхах.",
+   "repeat": [
+    "Abierto",
+    "Cerrado",
+    "Empujar",
+    "Tirar",
+    "Baño",
+    "Libre",
+    "Ocupado",
+    "Ascensor",
+    "Escaleras",
+    "Caja"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Libre» й «ocupado» можна побачити на дверях туалету.",
+     "answer": true,
+     "why": "Libre: вільно. Ocupado: зайнято."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Можна зайти чи ні?",
+     "groups": {
+      "Можна зайти": [
+       "Abierto hoy",
+       "Libre",
+       "Entrada"
+      ],
+      "Не зараз": [
+       "Cerrado hoy",
+       "Ocupado",
+       "Cerrado por obras"
+      ]
+     },
+     "why": "Abierto, libre, entrada: заходимо. Cerrado й ocupado: не зараз."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "El baño está {libre}.",
+      "{Cerrado} por obras.",
+      "¿Ascensor o {escaleras}?"
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Libre, cerrado, escaleras. Gracias тут не підходить."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш сказати, що туалет зайнятий.",
+     "right": "El baño está ocupado.",
+     "wrong": [
+      "El baño está libre.",
+      "El baño está en la planta baja."
+     ],
+     "why": "Зайнято: ocupado."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На дверях «Empujar». Як відчинити?",
+     "right": "Штовхнути",
+     "wrong": [
+      "Потягнути",
+      "Постукати"
+     ],
+     "why": "Empujar: штовхати."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Ascensor o escaleras?"
+      ]
+     ],
+     "right": "Escaleras, gracias.",
+     "wrong": [
+      "Caja, por favor.",
+      "Cerrado, adiós."
+     ],
+     "why": "Марта питає: ліфт чи сходи. Обираємо сходи."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «тягнути». Слово починається на t.",
+     "sentence": "Empujar o ___.",
+     "answers": [
+      "tirar"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Tirar: тягнути."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Abierto",
+       "відкрито"
+      ],
+      [
+       "Caja",
+       "каса"
+      ],
+      [
+       "Escaleras",
+       "сходи"
+      ],
+      [
+       "Tirar",
+       "тягнути"
+      ]
+     ],
+     "why": "Чотири слова з написів."
+    }
+   ]
+  }
+ ]
+}
