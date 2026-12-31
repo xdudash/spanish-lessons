@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u031",
+ "lessons": [
+  {
+   "title": "Холодні напої",
+   "goal": "Назвати холодні напої: лимонад, коктейль, орчату й безалкогольний напій.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El refresco",
+     "uk": "безалкогольний напій",
+     "say": "ель рефреско",
+     "exCs": "El refresco está frío.",
+     "exUk": "Безалкогольний напій холодний."
+    },
+    {
+     "cs": "La limonada",
+     "uk": "лимонад",
+     "say": "ла лімонада",
+     "exCs": "La limonada está fría.",
+     "exUk": "Лимонад холодний."
+    },
+    {
+     "cs": "El batido",
+     "uk": "молочний коктейль",
+     "say": "ель батідо",
+     "exCs": "El batido de fresa, por favor.",
+     "exUk": "Полуничний коктейль, будь ласка."
+    },
+    {
+     "cs": "La horchata",
+     "uk": "орчата",
+     "say": "ла орчата",
+     "exCs": "La horchata está fría.",
+     "exUk": "Орчата холодна."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що лимонад тут.",
+     "right": "La limonada está aquí.",
+     "wrong": [
+      "La limonada está aquí la silla y la luz.",
+      "La limonada está aquí el pan y la cama."
+     ],
+     "why": "Лимонад тут: la limonada está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El refresco",
+       "безалкогольний напій"
+      ],
+      [
+       "La limonada",
+       "лимонад"
+      ],
+      [
+       "El batido",
+       "молочний коктейль"
+      ],
+      [
+       "La horchata",
+       "орчата"
+      ]
+     ],
+     "why": "Безалкогольний напій, лимонад, молочний коктейль і орчата."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що коктейль на столі.",
+     "right": "El batido está en la mesa.",
+     "wrong": [
+      "El batido está en la mesa la silla, la luz.",
+      "El batido está en la mesa el pan, gracias."
+     ],
+     "why": "Коктейль на столі: el batido está en la mesa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El refresco» означає «безалкогольний напій».",
+     "answer": true,
+     "why": "El refresco: безалкогольний напій."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціанту.",
+     "dialogue": [
+      [
+       "Camarero",
+       "Buenas tardes, ¿qué desea?"
+      ]
+     ],
+     "right": "Un batido, por favor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Офіціант питає, що ти хочеш. Просимо коктейль: un batido, por favor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «лимонад». Слово починається на l.",
+     "sentence": "Quiero una ___ fría.",
+     "answers": [
+      "limonada"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Лимонад: limonada, холодний напій."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hoy tomo [una horchata|gracias|hola] fría.",
+     "why": "Hoy tomo una horchata fría: сьогодні п’ю холодну орчату."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про холодні напої.",
+     "right": [
+      "El refresco",
+      "La limonada",
+      "El batido"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El refresco, la limonada, el batido: безалкогольний напій, лимонад, коктейль."
+    }
+   ]
+  },
+  {
+   "title": "Вода",
+   "goal": "Замовити воду з газом, без газу, мінеральну й з-під крана.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El agua con gas",
+     "uk": "вода з газом",
+     "say": "ель агуа кон гас",
+     "exCs": "El agua con gas, por favor.",
+     "exUk": "Воду з газом, будь ласка."
+    },
+    {
+     "cs": "El agua sin gas",
+     "uk": "вода без газу",
+     "say": "ель агуа сін гас",
+     "exCs": "El agua sin gas, por favor.",
+     "exUk": "Воду без газу, будь ласка."
+    },
+    {
+     "cs": "El agua del grifo",
+     "uk": "вода з-під крана",
+     "say": "ель агуа дель гріфо",
+     "exCs": "El agua del grifo está fría.",
+     "exUk": "Вода з-під крана холодна."
+    },
+    {
+     "cs": "El agua mineral",
+     "uk": "мінеральна вода",
+     "say": "ель агуа мінераль",
+     "exCs": "El agua mineral está aquí.",
+     "exUk": "Мінеральна вода тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El agua con gas",
+       "вода з газом"
+      ],
+      [
+       "El agua sin gas",
+       "вода без газу"
+      ],
+      [
+       "El agua del grifo",
+       "вода з-під крана"
+      ],
+      [
+       "El agua mineral",
+       "мінеральна вода"
+      ]
+     ],
+     "why": "Вода з газом, без газу, з-під крана і мінеральна."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що мінеральна вода тут.",
+     "right": "El agua mineral está aquí.",
+     "wrong": [
+      "El agua mineral está aquí la silla y la luz.",
+      "El agua mineral está aquí el pan y la cama."
+     ],
+     "why": "Мінеральна вода тут: el agua mineral está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що вода з-під крана на столі.",
+     "right": "El agua del grifo está en la mesa.",
+     "wrong": [
+      "El agua del grifo está en la mesa la silla, la luz.",
+      "El agua del grifo está en la mesa el pan, gracias."
+     ],
+     "why": "Вода з-під крана на столі: el agua del grifo está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціанту.",
+     "dialogue": [
+      [
+       "Camarero",
+       "¿Con gas o sin gas?"
+      ]
+     ],
+     "right": "Sin gas, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Офіціант питає про газ. Хочемо без газу: sin gas, gracias."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El agua sin gas» означає «вода без газу».",
+     "answer": true,
+     "why": "El agua sin gas: вода без газу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «мінеральна». Слово починається на m.",
+     "sentence": "El agua ___ está fría.",
+     "answers": [
+      "mineral"
+     ],
+     "hint": "Сім літер.",
+     "why": "Мінеральна: mineral, вода з пляшки."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про воду.",
+     "right": [
+      "El agua con gas",
+      "El agua del grifo",
+      "El agua mineral"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El agua con gas, del grifo, mineral: вода з газом, з-під крана, мінеральна."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El agua [con gas|gracias|hola] tiene burbujas.",
+     "why": "El agua con gas tiene burbujas: вода з газом має бульбашки."
+    }
+   ]
+  },
+  {
+   "title": "Напої: практика",
+   "goal": "Закріпити холодні напої та воду.",
+   "repeat": [
+    "El refresco",
+    "La limonada",
+    "El batido",
+    "La horchata",
+    "El agua con gas",
+    "El agua sin gas",
+    "El agua del grifo",
+    "El agua mineral"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La horchata» означає «орчата».",
+     "answer": true,
+     "why": "La horchata: орчата."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Camarero: Buenas tardes. ¿Qué desea?",
+      "Pablo: Una limonada y un agua, por favor.",
+      "Camarero: ¿El agua con gas o sin gas?",
+      "Pablo: Sin gas, gracias."
+     ],
+     "why": "Спершу питання офіціанта, далі замовлення, уточнення про газ і відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El refresco",
+       "безалкогольний напій"
+      ],
+      [
+       "La limonada",
+       "лимонад"
+      ],
+      [
+       "El batido",
+       "молочний коктейль"
+      ],
+      [
+       "El agua con gas",
+       "вода з газом"
+      ],
+      [
+       "El agua del grifo",
+       "вода з-під крана"
+      ]
+     ],
+     "why": "Безалкогольний напій, лимонад, коктейль, вода з газом і з-під крана."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що вода без газу холодна.",
+     "right": "El agua sin gas está fría.",
+     "wrong": [
+      "El agua sin gas está fría la silla y la luz.",
+      "El agua sin gas está fría el pan y la cama."
+     ],
+     "why": "Вода без газу холодна: el agua sin gas está fría."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «коктейль». Слово починається на b.",
+     "sentence": "Quiero un ___ de fresa.",
+     "answers": [
+      "batido"
+     ],
+     "hint": "Шість літер.",
+     "why": "Коктейль: batido, молочний напій з фруктами."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para la cena tomo [un refresco|gracias|hola].",
+     "why": "Para la cena tomo un refresco: на вечерю п’ю безалкогольний напій."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що мінеральна вода на столі.",
+     "right": "El agua mineral está en la mesa.",
+     "wrong": [
+      "El agua mineral está en la mesa la silla, la luz.",
+      "El agua mineral está en la mesa el pan, gracias."
+     ],
+     "why": "Мінеральна вода на столі: el agua mineral está en la mesa."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про воду.",
+     "right": [
+      "El agua con gas",
+      "El agua sin gas",
+      "El agua mineral"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El agua con gas, sin gas, mineral: вода з газом, без газу, мінеральна."
+    }
+   ]
+  },
+  {
+   "title": "Кава й чай",
+   "goal": "Замовити каву з молоком, кортадо, чорну каву й трав’яний чай.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El café con leche",
+     "uk": "кава з молоком",
+     "say": "ель кафе кон лече",
+     "exCs": "Un café con leche, por favor.",
+     "exUk": "Каву з молоком, будь ласка."
+    },
+    {
+     "cs": "El cortado",
+     "uk": "кортадо",
+     "say": "ель кортадо",
+     "exCs": "El cortado está caliente.",
+     "exUk": "Кортадо гаряче."
+    },
+    {
+     "cs": "El café solo",
+     "uk": "чорна кава",
+     "say": "ель кафе соло",
+     "exCs": "Un café solo, por favor.",
+     "exUk": "Чорну каву, будь ласка."
+    },
+    {
+     "cs": "La infusión",
+     "uk": "трав’яний чай",
+     "say": "ла інфусьон",
+     "exCs": "La infusión está caliente.",
+     "exUk": "Трав’яний чай гарячий."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El café solo» означає «чорна кава».",
+     "answer": true,
+     "why": "El café solo: чорна кава."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кортадо тут.",
+     "right": "El cortado está aquí.",
+     "wrong": [
+      "El cortado está aquí la silla y la luz.",
+      "El cortado está aquí el pan y la cama."
+     ],
+     "why": "Кортадо тут: el cortado está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El café con leche",
+       "кава з молоком"
+      ],
+      [
+       "El cortado",
+       "кортадо"
+      ],
+      [
+       "El café solo",
+       "чорна кава"
+      ],
+      [
+       "La infusión",
+       "трав’яний чай"
+      ]
+     ],
+     "why": "Кава з молоком, кортадо, чорна кава і трав’яний чай."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що трав’яний чай на столі.",
+     "right": "La infusión está en la mesa.",
+     "wrong": [
+      "La infusión está en la mesa la silla, la luz.",
+      "La infusión está en la mesa el pan, gracias."
+     ],
+     "why": "Трав’яний чай на столі: la infusión está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціанту.",
+     "dialogue": [
+      [
+       "Camarero",
+       "¿Qué va a tomar?"
+      ]
+     ],
+     "right": "Un café con leche.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Офіціант питає, що пити. Просимо каву з молоком: un café con leche."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кортадо». Слово починається на c.",
+     "sentence": "Tomo un ___ después de comer.",
+     "answers": [
+      "cortado"
+     ],
+     "hint": "Сім літер.",
+     "why": "Кортадо: cortado, кава з краплею молока."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про гарячі напої.",
+     "right": [
+      "El café con leche",
+      "El cortado",
+      "La infusión"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El café con leche, el cortado, la infusión: кава з молоком, кортадо, трав’яний чай."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Por la mañana tomo [un café con leche|gracias|hola].",
+     "why": "Por la mañana tomo un café con leche: зранку п’ю каву з молоком."
+    }
+   ]
+  },
+  {
+   "title": "Вино, пиво, сидр",
+   "goal": "Замовити червоне чи біле вино, маленьке пиво й сидр.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El vino tinto",
+     "uk": "червоне вино",
+     "say": "ель віно тінто",
+     "exCs": "El vino tinto está aquí.",
+     "exUk": "Червоне вино тут."
+    },
+    {
+     "cs": "El vino blanco",
+     "uk": "біле вино",
+     "say": "ель віно бланко",
+     "exCs": "El vino blanco está frío.",
+     "exUk": "Біле вино холодне."
+    },
+    {
+     "cs": "La caña",
+     "uk": "маленьке пиво",
+     "say": "ла канья",
+     "exCs": "Una caña, por favor.",
+     "exUk": "Маленьке пиво, будь ласка."
+    },
+    {
+     "cs": "La sidra",
+     "uk": "сидр",
+     "say": "ла сідра",
+     "exCs": "La sidra está fría.",
+     "exUk": "Сидр холодний."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що червоне вино на столі.",
+     "right": "El vino tinto está en la mesa.",
+     "wrong": [
+      "El vino tinto está en la mesa la silla, la luz.",
+      "El vino tinto está en la mesa el pan, gracias."
+     ],
+     "why": "Червоне вино на столі: el vino tinto está en la mesa."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що біле вино тут.",
+     "right": "El vino blanco está aquí.",
+     "wrong": [
+      "El vino blanco está aquí la silla y la luz.",
+      "El vino blanco está aquí el pan y la cama."
+     ],
+     "why": "Біле вино тут: el vino blanco está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El vino tinto",
+       "червоне вино"
+      ],
+      [
+       "El vino blanco",
+       "біле вино"
+      ],
+      [
+       "La caña",
+       "маленьке пиво"
+      ],
+      [
+       "La sidra",
+       "сидр"
+      ]
+     ],
+     "why": "Червоне вино, біле вино, маленьке пиво і сидр."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La caña» означає «маленьке пиво».",
+     "answer": true,
+     "why": "La caña: маленька склянка пива."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціанту.",
+     "dialogue": [
+      [
+       "Camarero",
+       "¿Qué quiere beber?"
+      ]
+     ],
+     "right": "Una caña, por favor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Офіціант питає, що пити. Просимо маленьке пиво: una caña, por favor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сидр». Слово починається на s.",
+     "sentence": "Quiero un vaso de ___ fría.",
+     "answers": [
+      "sidra"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Сидр: sidra, напій із яблук."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Con la comida pido [vino tinto|gracias|hola].",
+     "why": "Con la comida pido vino tinto: до обіду прошу червоне вино."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про алкоголь.",
+     "right": [
+      "El vino tinto",
+      "El vino blanco",
+      "La sidra"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El vino tinto, el vino blanco, la sidra: червоне вино, біле вино, сидр."
+    }
+   ]
+  },
+  {
+   "title": "Напої: бар",
+   "goal": "Закріпити каву, чай, вино, пиво й сидр.",
+   "repeat": [
+    "El café con leche",
+    "El cortado",
+    "El café solo",
+    "La infusión",
+    "El vino tinto",
+    "El vino blanco",
+    "La caña",
+    "La sidra"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El café con leche",
+       "кава з молоком"
+      ],
+      [
+       "El cortado",
+       "кортадо"
+      ],
+      [
+       "El vino tinto",
+       "червоне вино"
+      ],
+      [
+       "La caña",
+       "маленьке пиво"
+      ],
+      [
+       "La sidra",
+       "сидр"
+      ]
+     ],
+     "why": "Кава з молоком, кортадо, червоне вино, маленьке пиво і сидр."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Camarero: Buenas noches. ¿Qué va a tomar?",
+      "Pablo: Un vino tinto, por favor.",
+      "Camarero: ¿Algo más?",
+      "Pablo: Sí, y un cortado para Marta."
+     ],
+     "why": "Спершу питання офіціанта, далі замовлення, «algo más?» і додаткова кава."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La infusión» означає «трав’яний чай».",
+     "answer": true,
+     "why": "La infusión: трав’яний чай."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тобі подобається чорна кава.",
+     "right": "Me gusta el café solo.",
+     "wrong": [
+      "Me gusta el café solo la silla y la luz.",
+      "Me gusta el café solo el pan y la cama."
+     ],
+     "why": "Чорна кава мені подобається: me gusta el café solo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «біле». Слово починається на b.",
+     "sentence": "Con el pescado, vino ___.",
+     "answers": [
+      "blanco"
+     ],
+     "hint": "Шість літер.",
+     "why": "Біле: blanco, до риби беруть біле вино."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Después de comer tomo [un cortado|gracias|hola].",
+     "why": "Después de comer tomo un cortado: після обіду п’ю кортадо."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про кафе.",
+     "right": [
+      "El café con leche",
+      "El café solo",
+      "La infusión"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El café con leche, el café solo, la infusión: кава з молоком, чорна кава, трав’яний чай."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що біле вино в холодильнику.",
+     "right": "El vino blanco está en la nevera.",
+     "wrong": [
+      "El vino blanco está en la nevera la silla, la luz.",
+      "El vino blanco está en la nevera el pan, gracias."
+     ],
+     "why": "Біле вино в холодильнику: el vino blanco está en la nevera."
+    }
+   ]
+  },
+  {
+   "title": "Лід і соломинка",
+   "goal": "Попросити напій з льодом, дуже холодний, із соломинкою.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Con hielo",
+     "uk": "з льодом",
+     "say": "кон йело",
+     "exCs": "Un refresco con hielo.",
+     "exUk": "Безалкогольний напій з льодом."
+    },
+    {
+     "cs": "Bien frío",
+     "uk": "дуже холодний",
+     "say": "бьєн фріо",
+     "exCs": "El agua está bien fría.",
+     "exUk": "Вода дуже холодна."
+    },
+    {
+     "cs": "La pajita",
+     "uk": "соломинка",
+     "say": "ла пахіта",
+     "exCs": "La pajita está aquí.",
+     "exUk": "Соломинка тут."
+    },
+    {
+     "cs": "El zumo de naranja",
+     "uk": "апельсиновий сік",
+     "say": "ель сумо де наранха",
+     "exCs": "Un zumo de naranja, por favor.",
+     "exUk": "Апельсиновий сік, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціанту.",
+     "dialogue": [
+      [
+       "Camarero",
+       "¿Lo quiere con hielo?"
+      ]
+     ],
+     "right": "Sí, bien frío.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Офіціант питає про лід. Так, дуже холодний: sí, bien frío."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Con hielo",
+       "з льодом"
+      ],
+      [
+       "Bien frío",
+       "дуже холодний"
+      ],
+      [
+       "La pajita",
+       "соломинка"
+      ],
+      [
+       "El zumo de naranja",
+       "апельсиновий сік"
+      ]
+     ],
+     "why": "З льодом, дуже холодний, соломинка і апельсиновий сік."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що соломинка тут.",
+     "right": "La pajita está aquí.",
+     "wrong": [
+      "La pajita está aquí la silla y la luz.",
+      "La pajita está aquí el pan y la cama."
+     ],
+     "why": "Соломинка тут: la pajita está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Con hielo» означає «з льодом».",
+     "answer": true,
+     "why": "Con hielo: з льодом."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що апельсиновий сік на столі.",
+     "right": "El zumo de naranja está en la mesa.",
+     "wrong": [
+      "El zumo de naranja está en la mesa la silla, la luz.",
+      "El zumo de naranja está en la mesa el pan, gracias."
+     ],
+     "why": "Апельсиновий сік на столі: el zumo de naranja está en la mesa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «соломинка». Слово починається на p.",
+     "sentence": "Quiero una ___ para el batido.",
+     "answers": [
+      "pajita"
+     ],
+     "hint": "Шість літер.",
+     "why": "Соломинка: pajita, нею п’ють коктейль."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про холодні напої.",
+     "right": [
+      "Con hielo",
+      "Bien frío",
+      "El zumo de naranja"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Con hielo, bien frío, el zumo de naranja: з льодом, дуже холодний, апельсиновий сік."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero un [zumo de naranja|gracias|hola] bien frío.",
+     "why": "Quiero un zumo de naranja bien frío: хочу дуже холодний апельсиновий сік."
+    }
+   ]
+  },
+  {
+   "title": "Тост і замовлення",
+   "goal": "Сказати «будьмо», піднести тост і замовити раунд напоїв.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Salud",
+     "uk": "будьмо",
+     "say": "салуд",
+     "exCs": "¡Salud, amigos!",
+     "exUk": "Будьмо, друзі!"
+    },
+    {
+     "cs": "El brindis",
+     "uk": "тост",
+     "say": "ель бріндіс",
+     "exCs": "El brindis es por Marta.",
+     "exUk": "Тост за Марту."
+    },
+    {
+     "cs": "Una ronda",
+     "uk": "раунд напоїв",
+     "say": "уна ронда",
+     "exCs": "Pago yo esta ronda.",
+     "exUk": "Цей раунд плачу я."
+    },
+    {
+     "cs": "¿Qué va a tomar?",
+     "uk": "що ви будете пити?",
+     "say": "ке ба а томар",
+     "exCs": "¿Qué va a tomar, señora?",
+     "exUk": "Що ви будете пити, пані?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тост за Марту.",
+     "right": "El brindis es por Marta.",
+     "wrong": [
+      "El brindis es por Marta la silla y la luz.",
+      "El brindis es por Marta el pan y la cama."
+     ],
+     "why": "Тост за Марту: el brindis es por Marta."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що цей раунд платиш ти.",
+     "right": "Esta ronda la pago yo.",
+     "wrong": [
+      "Esta ronda la pago yo la silla, la luz.",
+      "Esta ronda la pago yo el pan, gracias."
+     ],
+     "why": "Цей раунд плачу я: esta ronda la pago yo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Salud",
+       "будьмо"
+      ],
+      [
+       "El brindis",
+       "тост"
+      ],
+      [
+       "Una ronda",
+       "раунд напоїв"
+      ],
+      [
+       "¿Qué va a tomar?",
+       "що ви будете пити?"
+      ]
+     ],
+     "why": "Будьмо, тост, раунд напоїв і «що ви будете пити?»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Salud» означає «будьмо».",
+     "answer": true,
+     "why": "Salud: будьмо, коли піднімаємо келихи."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціанту.",
+     "dialogue": [
+      [
+       "Camarero",
+       "¿Qué va a tomar?"
+      ]
+     ],
+     "right": "Una ronda de cañas.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Офіціант питає, що пити. Просимо раунд пива: una ronda de cañas."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «тост». Слово починається на b.",
+     "sentence": "Hago un ___ por mi amigo.",
+     "answers": [
+      "brindis"
+     ],
+     "hint": "Сім літер.",
+     "why": "Тост: brindis, слова перед тим, як випити."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Levantamos el vaso y decimos: ¡[salud|gracias|hola]!",
+     "why": "Levantamos el vaso y decimos: ¡salud!: піднімаємо склянки й кажемо «будьмо»."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про тост.",
+     "right": [
+      "Salud",
+      "El brindis",
+      "Una ronda"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Salud, el brindis, una ronda: будьмо, тост, раунд напоїв."
+    }
+   ]
+  },
+  {
+   "title": "Напої: повідомлення",
+   "goal": "Прочитати повідомлення про день народження, тост і напої.",
+   "repeat": [
+    "Con hielo",
+    "Bien frío",
+    "La pajita",
+    "El zumo de naranja",
+    "Salud",
+    "El brindis",
+    "Una ronda",
+    "¿Qué va a tomar?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Hoy es mi cumpleaños. Pago yo la primera ronda. Yo quiero un zumo de naranja bien frío, con hielo.",
+     "question": "Що хоче випити Марта?",
+     "right": "Апельсиновий сік",
+     "wrong": [
+      "Червоне вино",
+      "Воду без газу"
+     ],
+     "why": "Yo quiero un zumo de naranja: Марта хоче апельсиновий сік."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El zumo de naranja",
+       "апельсиновий сік"
+      ],
+      [
+       "Una ronda",
+       "раунд напоїв"
+      ],
+      [
+       "¿Qué va a tomar?",
+       "що ви будете пити?"
+      ],
+      [
+       "La pajita",
+       "соломинка"
+      ],
+      [
+       "Bien frío",
+       "дуже холодний"
+      ]
+     ],
+     "why": "Апельсиновий сік, раунд напоїв, «що ви будете пити?», соломинка, дуже холодний."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. ¡Feliz cumpleaños! El brindis es por ti. ¡Salud! Yo tomo una caña.",
+     "question": "За кого тост?",
+     "right": "За Марту",
+     "wrong": [
+      "За офіціанта",
+      "За Пабло"
+     ],
+     "why": "El brindis es por ti: тост за Марту."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El brindis» означає «тост».",
+     "answer": true,
+     "why": "El brindis: тост."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Quieres hielo en el zumo?"
+      ]
+     ],
+     "right": "Sí, con hielo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про лід. Так, з льодом: sí, con hielo."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що просиш соломинку.",
+     "right": "Quiero una pajita, por favor.",
+     "wrong": [
+      "Quiero una pajita, por favor la silla y la luz.",
+      "Quiero una pajita, por favor el pan y la cama."
+     ],
+     "why": "Просимо соломинку: quiero una pajita, por favor."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Цей раунд плачу я». Почни зі слова «Pago».",
+     "sentence": "Pago yo la ronda",
+     "why": "Фраза: pago yo la ronda."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero el zumo [con hielo|gracias|hola].",
+     "why": "Quiero el zumo con hielo: хочу сік з льодом."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про напій у барі.",
+     "right": [
+      "Con hielo",
+      "Bien frío",
+      "La pajita"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Con hielo, bien frío, la pajita: з льодом, дуже холодний, соломинка."
+    }
+   ]
+  },
+  {
+   "title": "Напої: повторення",
+   "goal": "Закріпити воду, каву, вино, лід і тост.",
+   "repeat": [
+    "La limonada",
+    "El agua sin gas",
+    "El cortado",
+    "El vino blanco",
+    "La sidra",
+    "Bien frío",
+    "La pajita",
+    "Salud"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La limonada» означає «лимонад».",
+     "answer": true,
+     "why": "La limonada: лимонад."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Гарячі чи холодні напої?",
+     "groups": {
+      "Гарячі": [
+       "El café con leche",
+       "El cortado",
+       "La infusión"
+      ],
+      "Холодні": [
+       "La limonada",
+       "El batido",
+       "La horchata"
+      ]
+     },
+     "why": "Café con leche, cortado, infusión: гарячі. Limonada, batido, horchata: холодні."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Pido el agua sin {gas}, por favor.",
+      "Levantamos la {copa} y decimos salud.",
+      "Quiero el {zumo} de naranja con hielo."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Gas, copa, zumo. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El agua sin gas",
+       "вода без газу"
+      ],
+      [
+       "El cortado",
+       "кортадо"
+      ],
+      [
+       "El vino blanco",
+       "біле вино"
+      ],
+      [
+       "La sidra",
+       "сидр"
+      ],
+      [
+       "Bien frío",
+       "дуже холодний"
+      ]
+     ],
+     "why": "Вода без газу, кортадо, біле вино, сидр, дуже холодний."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що соломинка в склянці.",
+     "right": "La pajita está en el vaso.",
+     "wrong": [
+      "La pajita está en el vaso la silla y la luz.",
+      "La pajita está en el vaso el pan y la cama."
+     ],
+     "why": "Соломинка в склянці: la pajita está en el vaso."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «безалкогольний напій». Слово починається на r.",
+     "sentence": "Con la pizza quiero un ___.",
+     "answers": [
+      "refresco"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Безалкогольний напій: refresco, його п’ють із піцою."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Levanto el vaso. ¡Salud!"
+      ]
+     ],
+     "right": "¡Salud, Marta!",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта підіймає склянку. Відповідаємо: ¡salud, Marta!"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про алкоголь.",
+     "right": [
+      "El vino blanco",
+      "La sidra",
+      "La caña"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El vino blanco, la sidra, la caña: біле вино, сидр, маленьке пиво."
+    }
+   ]
+  }
+ ]
+}
