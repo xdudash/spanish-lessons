@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u011",
+ "lessons": [
+  {
+   "title": "Рік, день народження, свято",
+   "goal": "Назвати рік, день народження й свято та привітати з днем народження.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El año",
+     "uk": "рік",
+     "say": "ель аньо",
+     "exCs": "El año es nuevo.",
+     "exUk": "Рік новий."
+    },
+    {
+     "cs": "El cumpleaños",
+     "uk": "день народження",
+     "say": "ель кумпліаньос",
+     "exCs": "El cumpleaños está aquí.",
+     "exUk": "День народження тут."
+    },
+    {
+     "cs": "La fiesta",
+     "uk": "свято",
+     "say": "ла фьєста",
+     "exCs": "La fiesta está aquí.",
+     "exUk": "Свято тут."
+    },
+    {
+     "cs": "Feliz cumpleaños",
+     "uk": "з днем народження",
+     "say": "феліс кумпліаньос",
+     "exCs": "Feliz cumpleaños, Marta.",
+     "exUk": "З днем народження, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що свято тут.",
+     "right": "La fiesta está aquí.",
+     "wrong": [
+      "La fiesta está aquí la silla y la luz.",
+      "La fiesta está aquí el pan y la cama."
+     ],
+     "why": "Свято тут: la fiesta está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El año",
+       "рік"
+      ],
+      [
+       "El cumpleaños",
+       "день народження"
+      ],
+      [
+       "La fiesta",
+       "свято"
+      ],
+      [
+       "Feliz cumpleaños",
+       "з днем народження"
+      ]
+     ],
+     "why": "Рік, день народження, свято й привітання."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що свято в тебе вдома.",
+     "right": "La fiesta está en mi casa.",
+     "wrong": [
+      "La fiesta está en mi casa la silla, la luz.",
+      "La fiesta está en mi casa el pan, gracias."
+     ],
+     "why": "Свято вдома: la fiesta está en mi casa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El año» означає «рік».",
+     "answer": true,
+     "why": "El año: рік."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Привітай подругу.",
+     "dialogue": [
+      [
+       "Marta",
+       "Es mi fiesta."
+      ]
+     ],
+     "right": "Feliz cumpleaños.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта запрошує на своє свято. Вітаємо: feliz cumpleaños."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «рік». Слово починається на a.",
+     "sentence": "Un ___ más.",
+     "answers": [
+      "ano"
+     ],
+     "hint": "Три літери.",
+     "why": "Рік: año, ще один рік життя."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La fiesta [es en mi casa|gracias|hola].",
+     "why": "La fiesta es en mi casa: свято в мене вдома."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про свято.",
+     "right": [
+      "El año",
+      "El cumpleaños",
+      "La fiesta"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El año, el cumpleaños, la fiesta: рік, день народження, свято."
+    }
+   ]
+  },
+  {
+   "title": "Подарунок, торт, свічка",
+   "goal": "Назвати подарунок, торт і свічку та сказати «подарунок для тебе».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El regalo",
+     "uk": "подарунок",
+     "say": "ель регало",
+     "exCs": "El regalo está aquí.",
+     "exUk": "Подарунок тут."
+    },
+    {
+     "cs": "La tarta",
+     "uk": "торт",
+     "say": "ла тарта",
+     "exCs": "La tarta está aquí.",
+     "exUk": "Торт тут."
+    },
+    {
+     "cs": "La vela",
+     "uk": "свічка",
+     "say": "ла бела",
+     "exCs": "La vela está aquí.",
+     "exUk": "Свічка тут."
+    },
+    {
+     "cs": "Un regalo para ti",
+     "uk": "подарунок для тебе",
+     "say": "ун регало пара ті",
+     "exCs": "Un regalo para ti, Marta.",
+     "exUk": "Подарунок для тебе, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El regalo",
+       "подарунок"
+      ],
+      [
+       "La tarta",
+       "торт"
+      ],
+      [
+       "La vela",
+       "свічка"
+      ],
+      [
+       "Un regalo para ti",
+       "подарунок для тебе"
+      ]
+     ],
+     "why": "Подарунок, торт, свічка і фраза про подарунок."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш подрузі, що це подарунок для неї.",
+     "right": "Un regalo para ti.",
+     "wrong": [
+      "Un regalo para ti la silla y la luz.",
+      "Un regalo para ti el pan y la cama."
+     ],
+     "why": "Подарунок для тебе: un regalo para ti."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що торт тут.",
+     "right": "La tarta está aquí.",
+     "wrong": [
+      "La tarta está aquí la silla, la luz.",
+      "La tarta está aquí el pan, gracias."
+     ],
+     "why": "Торт тут: la tarta está aquí."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué es?"
+      ]
+     ],
+     "right": "Un regalo para ti.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що це. Відповідаємо: un regalo para ti."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La vela» означає «свічка».",
+     "answer": true,
+     "why": "La vela: свічка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «торт». Слово починається на t.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "tarta"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Торт: tarta."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про свято.",
+     "right": [
+      "El regalo",
+      "La tarta",
+      "La vela"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El regalo, la tarta, la vela: подарунок, торт, свічка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[La tarta|Gracias|Hola] es rica.",
+     "why": "La tarta es rica: торт смачний."
+    }
+   ]
+  },
+  {
+   "title": "Свято: практика",
+   "goal": "Закріпити рік, день народження, свято, подарунок і торт.",
+   "repeat": [
+    "El año",
+    "El cumpleaños",
+    "La fiesta",
+    "Feliz cumpleaños",
+    "El regalo",
+    "La tarta",
+    "La vela",
+    "Un regalo para ti"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El cumpleaños» означає «день народження».",
+     "answer": true,
+     "why": "El cumpleaños: день народження."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Feliz cumpleaños.",
+      "Pablo: Gracias.",
+      "Marta: Un regalo para ti.",
+      "Pablo: Qué bonito."
+     ],
+     "why": "Спершу вітання й подяка, далі подарунок і радісна відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El año",
+       "рік"
+      ],
+      [
+       "El cumpleaños",
+       "день народження"
+      ],
+      [
+       "La fiesta",
+       "свято"
+      ],
+      [
+       "El regalo",
+       "подарунок"
+      ],
+      [
+       "La tarta",
+       "торт"
+      ]
+     ],
+     "why": "Рік, день народження, свято, подарунок, торт."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що свічка тут.",
+     "right": "La vela está aquí.",
+     "wrong": [
+      "La vela está aquí la silla y la luz.",
+      "La vela está aquí el pan y la cama."
+     ],
+     "why": "Свічка тут: la vela está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «подарунок». Слово починається на r.",
+     "sentence": "Un ___ para ti.",
+     "answers": [
+      "regalo"
+     ],
+     "hint": "Шість літер.",
+     "why": "Подарунок: regalo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El regalo [está aquí|gracias|hola].",
+     "why": "El regalo está aquí: подарунок тут."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що торт на святі.",
+     "right": "La tarta está en la fiesta.",
+     "wrong": [
+      "La tarta está en la fiesta la silla, la luz.",
+      "La tarta está en la fiesta el pan, gracias."
+     ],
+     "why": "Торт на святі: la tarta está en la fiesta."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про свято.",
+     "right": [
+      "La tarta",
+      "El regalo",
+      "La vela"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La tarta, el regalo, la vela: торт, подарунок, свічка."
+    }
+   ]
+  },
+  {
+   "title": "Гість, кулька, сюрприз",
+   "goal": "Назвати гостя, кульку й сюрприз та сказати, що в тебе день народження.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El invitado",
+     "uk": "гість",
+     "say": "ель інвітадо",
+     "exCs": "El invitado está aquí.",
+     "exUk": "Гість тут."
+    },
+    {
+     "cs": "El globo",
+     "uk": "повітряна кулька",
+     "say": "ель глобо",
+     "exCs": "El globo está aquí.",
+     "exUk": "Кулька тут."
+    },
+    {
+     "cs": "La sorpresa",
+     "uk": "сюрприз",
+     "say": "ла сорпреса",
+     "exCs": "La sorpresa está aquí.",
+     "exUk": "Сюрприз тут."
+    },
+    {
+     "cs": "Es mi cumpleaños",
+     "uk": "у мене день народження",
+     "say": "ес мі кумпліаньос",
+     "exCs": "Es mi cumpleaños, gracias.",
+     "exUk": "У мене день народження, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La sorpresa» означає «сюрприз».",
+     "answer": true,
+     "why": "La sorpresa: сюрприз."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що в тебе день народження.",
+     "right": "Es mi cumpleaños.",
+     "wrong": [
+      "Es mi cumpleaños la silla y la luz.",
+      "Es mi cumpleaños el pan y la cama."
+     ],
+     "why": "У тебе день народження: es mi cumpleaños."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El invitado",
+       "гість"
+      ],
+      [
+       "El globo",
+       "повітряна кулька"
+      ],
+      [
+       "La sorpresa",
+       "сюрприз"
+      ],
+      [
+       "Es mi cumpleaños",
+       "у мене день народження"
+      ]
+     ],
+     "why": "Гість, кулька, сюрприз і фраза про день народження."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кулька тут.",
+     "right": "El globo está aquí.",
+     "wrong": [
+      "El globo está aquí la silla, la luz.",
+      "El globo está aquí el pan, gracias."
+     ],
+     "why": "Кулька тут: el globo está aquí."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай гостю.",
+     "dialogue": [
+      [
+       "Invitado",
+       "¿Qué fiesta es?"
+      ]
+     ],
+     "right": "Es mi cumpleaños.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Гість питає, що за свято. Відповідаємо: es mi cumpleaños."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кулька». Слово починається на g.",
+     "sentence": "El ___ está aquí.",
+     "answers": [
+      "globo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Кулька: globo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про свято.",
+     "right": [
+      "El invitado",
+      "El globo",
+      "La sorpresa"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El invitado, el globo, la sorpresa: гість, кулька, сюрприз."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El invitado|Gracias|Hola] está aquí.",
+     "why": "El invitado está aquí: гість тут."
+    }
+   ]
+  },
+  {
+   "title": "Листівка, запрошення, питання",
+   "goal": "Спитати про день народження й запросити на свято.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La tarjeta",
+     "uk": "листівка",
+     "say": "ла тархета",
+     "exCs": "La tarjeta está aquí.",
+     "exUk": "Листівка тут."
+    },
+    {
+     "cs": "La invitación",
+     "uk": "запрошення",
+     "say": "ла інвітасьон",
+     "exCs": "La invitación está aquí.",
+     "exUk": "Запрошення тут."
+    },
+    {
+     "cs": "¿Cuándo es tu cumpleaños?",
+     "uk": "коли твій день народження?",
+     "say": "куандо ес ту кумпліаньос",
+     "exCs": "¿Cuándo es tu cumpleaños, Marta?",
+     "exUk": "Коли твій день народження, Марто?"
+    },
+    {
+     "cs": "¿Vienes a la fiesta?",
+     "uk": "прийдеш на свято?",
+     "say": "бьєнес а ла фьєста",
+     "exCs": "¿Vienes a la fiesta, Pablo?",
+     "exUk": "Прийдеш на свято, Павле?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що запрошення для тебе.",
+     "right": "La invitación es para ti.",
+     "wrong": [
+      "La invitación es para ti la silla, la luz.",
+      "La invitación es para ti el pan, gracias."
+     ],
+     "why": "Запрошення для тебе: la invitación es para ti."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що листівка тут.",
+     "right": "La tarjeta está aquí.",
+     "wrong": [
+      "La tarjeta está aquí la silla y la luz.",
+      "La tarjeta está aquí el pan y la cama."
+     ],
+     "why": "Листівка тут: la tarjeta está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La tarjeta",
+       "листівка"
+      ],
+      [
+       "La invitación",
+       "запрошення"
+      ],
+      [
+       "¿Cuándo es tu cumpleaños?",
+       "коли твій день народження?"
+      ],
+      [
+       "¿Vienes a la fiesta?",
+       "прийдеш на свято?"
+      ]
+     ],
+     "why": "Листівка, запрошення та два питання."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La invitación» означає «запрошення».",
+     "answer": true,
+     "why": "La invitación: запрошення."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Vienes a la fiesta?"
+      ]
+     ],
+     "right": "Sí, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи прийдеш на свято. Відповідаємо: sí, gracias."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿Cuándo [es tu cumpleaños|gracias|hola]?",
+     "why": "¿Cuándo es tu cumpleaños?: коли твій день народження?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «запрошення». Слово починається на i.",
+     "sentence": "La ___ es para ti.",
+     "answers": [
+      "invitacion"
+     ],
+     "hint": "Десять літер.",
+     "why": "Запрошення: invitación."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про свято.",
+     "right": [
+      "La tarjeta",
+      "La invitación",
+      "La sorpresa"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La tarjeta, la invitación, la sorpresa: листівка, запрошення, сюрприз."
+    }
+   ]
+  },
+  {
+   "title": "Свято: ще практика",
+   "goal": "Закріпити гостя, кульку, сюрприз, листівку й запрошення.",
+   "repeat": [
+    "El invitado",
+    "El globo",
+    "La sorpresa",
+    "Es mi cumpleaños",
+    "La tarjeta",
+    "La invitación",
+    "¿Cuándo es tu cumpleaños?",
+    "¿Vienes a la fiesta?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El invitado",
+       "гість"
+      ],
+      [
+       "El globo",
+       "повітряна кулька"
+      ],
+      [
+       "La sorpresa",
+       "сюрприз"
+      ],
+      [
+       "La tarjeta",
+       "листівка"
+      ],
+      [
+       "La invitación",
+       "запрошення"
+      ]
+     ],
+     "why": "Гість, кулька, сюрприз, листівка, запрошення."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Hola, Pablo.",
+      "Pablo: Hola, Marta. ¿Cuándo es tu cumpleaños?",
+      "Marta: Es en mayo. ¿Vienes a la fiesta?",
+      "Pablo: Sí, gracias."
+     ],
+     "why": "Спершу вітання, далі питання про день народження, відповідь із запрошенням і згода."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El globo» означає «повітряна кулька».",
+     "answer": true,
+     "why": "El globo: повітряна кулька."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що гість тут.",
+     "right": "El invitado está aquí.",
+     "wrong": [
+      "El invitado está aquí la silla y la luz.",
+      "El invitado está aquí el pan y la cama."
+     ],
+     "why": "Гість тут: el invitado está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сюрприз». Слово починається на s.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "sorpresa"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Сюрприз: sorpresa."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo: [Es mi cumpleaños|gracias|hola].",
+     "why": "Es mi cumpleaños: у мене день народження."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про свято.",
+     "right": [
+      "El invitado",
+      "El globo",
+      "La tarjeta"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El invitado, el globo, la tarjeta: гість, кулька, листівка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що запрошення тут.",
+     "right": "La invitación está aquí.",
+     "wrong": [
+      "La invitación está aquí la silla, la luz.",
+      "La invitación está aquí el pan, gracias."
+     ],
+     "why": "Запрошення тут: la invitación está aquí."
+    }
+   ]
+  },
+  {
+   "title": "Сьогодні, вчора, я народився",
+   "goal": "Сказати, що сьогодні день народження, і коли ти народився.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Hoy",
+     "uk": "сьогодні",
+     "say": "ой",
+     "exCs": "Hoy es la fiesta.",
+     "exUk": "Сьогодні свято."
+    },
+    {
+     "cs": "Ayer",
+     "uk": "вчора",
+     "say": "айєр",
+     "exCs": "Ayer es el año.",
+     "exUk": "Вчора рік."
+    },
+    {
+     "cs": "Cumplo años hoy",
+     "uk": "мені сьогодні виповнюється рік",
+     "say": "кумпло аньос ой",
+     "exCs": "Cumplo años hoy, gracias.",
+     "exUk": "Мені сьогодні виповнюється рік, дякую."
+    },
+    {
+     "cs": "Nací en mayo",
+     "uk": "я народився в травні",
+     "say": "насі ен майо",
+     "exCs": "Nací en mayo, gracias.",
+     "exUk": "Я народився в травні, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cuándo naciste?"
+      ]
+     ],
+     "right": "Nací en mayo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, коли ти народився. Відповідаємо: nací en mayo."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що сьогодні в тебе день народження.",
+     "right": "Cumplo años hoy.",
+     "wrong": [
+      "Cumplo años hoy la silla y la luz.",
+      "Cumplo años hoy el pan y la cama."
+     ],
+     "why": "Сьогодні день народження: cumplo años hoy."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Hoy",
+       "сьогодні"
+      ],
+      [
+       "Ayer",
+       "вчора"
+      ],
+      [
+       "Cumplo años hoy",
+       "мені сьогодні виповнюється рік"
+      ],
+      [
+       "Nací en mayo",
+       "я народився в травні"
+      ]
+     ],
+     "why": "Сьогодні, вчора й дві фрази про вік."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Ayer» означає «вчора».",
+     "answer": true,
+     "why": "Ayer: вчора."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що народився в травні.",
+     "right": "Nací en mayo.",
+     "wrong": [
+      "Nací en mayo la silla, la luz.",
+      "Nací en mayo el pan, gracias."
+     ],
+     "why": "Народився в травні: nací en mayo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сьогодні». Слово починається на h.",
+     "sentence": "Cumplo años ___.",
+     "answers": [
+      "hoy"
+     ],
+     "hint": "Три літери.",
+     "why": "Сьогодні: hoy."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про час.",
+     "right": [
+      "Hoy",
+      "Ayer",
+      "Cumplo años hoy"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Hoy, ayer, cumplo años hoy: слова про час і вік."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Hoy|Gracias|Hola] es mi cumpleaños.",
+     "why": "Hoy es mi cumpleaños: сьогодні мій день народження."
+    }
+   ]
+  },
+  {
+   "title": "Вітаю, дякую, святкуймо",
+   "goal": "Привітати, подякувати за подарунок і запропонувати святкувати.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "El regalo"
+   ],
+   "words": [
+    {
+     "cs": "Felicidades",
+     "uk": "вітаю",
+     "say": "фелісідадес",
+     "exCs": "Felicidades, Marta.",
+     "exUk": "Вітаю, Марто."
+    },
+    {
+     "cs": "Gracias por el regalo",
+     "uk": "дякую за подарунок",
+     "say": "грасьяс пор ель регало",
+     "exCs": "Gracias por el regalo, Marta.",
+     "exUk": "Дякую за подарунок, Марто."
+    },
+    {
+     "cs": "Qué sorpresa",
+     "uk": "який сюрприз",
+     "say": "ке сорпреса",
+     "exCs": "Qué sorpresa, gracias.",
+     "exUk": "Який сюрприз, дякую."
+    },
+    {
+     "cs": "Vamos a celebrar",
+     "uk": "святкуймо",
+     "say": "бамос а селебрар",
+     "exCs": "Vamos a celebrar, Marta.",
+     "exUk": "Святкуймо, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти вітаєш подругу.",
+     "right": "Felicidades.",
+     "wrong": [
+      "Felicidades la silla y la luz.",
+      "Felicidades el pan y la cama."
+     ],
+     "why": "Вітаємо: felicidades."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти дякуєш за подарунок.",
+     "right": "Gracias por el regalo.",
+     "wrong": [
+      "Gracias por el regalo la silla, la luz.",
+      "Gracias por el regalo el pan, gracias."
+     ],
+     "why": "Дякуєш за подарунок: gracias por el regalo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Felicidades",
+       "вітаю"
+      ],
+      [
+       "Gracias por el regalo",
+       "дякую за подарунок"
+      ],
+      [
+       "Qué sorpresa",
+       "який сюрприз"
+      ],
+      [
+       "Vamos a celebrar",
+       "святкуймо"
+      ]
+     ],
+     "why": "Чотири фрази для свята."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Qué sorpresa» означає «який сюрприз».",
+     "answer": true,
+     "why": "Qué sorpresa: який сюрприз."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Un regalo para ti."
+      ]
+     ],
+     "right": "Qué sorpresa.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта дарує тобі подарунок. Відповідаємо: qué sorpresa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «подарунок». Слово починається на r.",
+     "sentence": "Gracias por el ___.",
+     "answers": [
+      "regalo"
+     ],
+     "hint": "Шість літер.",
+     "why": "Подарунок: regalo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¡Es tu cumpleaños! [Felicidades|Hasta luego|Perdone], Marta.",
+     "why": "Це її день народження, тому вітаємо: felicidades."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази для свята.",
+     "right": [
+      "Felicidades",
+      "Qué sorpresa",
+      "Vamos a celebrar"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Felicidades, qué sorpresa, vamos a celebrar: фрази для свята."
+    }
+   ]
+  },
+  {
+   "title": "Свято: повідомлення",
+   "goal": "Прочитати повідомлення про день народження.",
+   "repeat": [
+    "El cumpleaños",
+    "La fiesta",
+    "El regalo",
+    "La tarta",
+    "Un regalo para ti",
+    "Felicidades",
+    "La tarjeta",
+    "Hoy"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Hoy es mi cumpleaños. La fiesta es en mi casa. ¿Vienes? Hay una tarta y un regalo.",
+     "question": "Де свято?",
+     "right": "У Марти вдома",
+     "wrong": [
+      "У ресторані в центрі",
+      "На пляжі біля моря"
+     ],
+     "why": "La fiesta es en mi casa: свято в Марти вдома."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El cumpleaños",
+       "день народження"
+      ],
+      [
+       "La tarta",
+       "торт"
+      ],
+      [
+       "El regalo",
+       "подарунок"
+      ],
+      [
+       "El año",
+       "рік"
+      ],
+      [
+       "La fiesta",
+       "свято"
+      ]
+     ],
+     "why": "День народження, торт, подарунок, рік, свято."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Juan",
+     "body": "Hola, Marta. Felicidades. Un regalo para ti y una tarjeta. Es una sorpresa.",
+     "question": "Що Хуан дарує?",
+     "right": "Подарунок і листівку",
+     "wrong": [
+      "Торт і кульки на свято",
+      "Квіти й запрошення на свято"
+     ],
+     "why": "Un regalo y una tarjeta: подарунок і листівка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La fiesta» означає «свято».",
+     "answer": true,
+     "why": "La fiesta: свято."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Hay una tarta?"
+      ]
+     ],
+     "right": "Sí, hay una tarta.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи є торт. Відповідаємо: sí, hay una tarta."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що подарунок тут.",
+     "right": "El regalo está aquí.",
+     "wrong": [
+      "El regalo está aquí la silla y la luz.",
+      "El regalo está aquí el pan y la cama."
+     ],
+     "why": "Подарунок тут: el regalo está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Сьогодні мій день народження». Почни зі слова «Hoy».",
+     "sentence": "Hoy es mi cumpleaños",
+     "why": "Спершу hoy, потім es mi cumpleaños."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta [cumple años hoy|gracias|hola].",
+     "why": "Marta cumple años hoy: Марті сьогодні виповнюється рік."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про свято.",
+     "right": [
+      "La tarjeta",
+      "La invitación",
+      "El globo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La tarjeta, la invitación, el globo: листівка, запрошення, кулька."
+    }
+   ]
+  },
+  {
+   "title": "Свято: повторення",
+   "goal": "Закріпити слова про день народження й привітання.",
+   "repeat": [
+    "El cumpleaños",
+    "La fiesta",
+    "El regalo",
+    "La tarta",
+    "La tarjeta",
+    "El globo",
+    "Felicidades",
+    "Feliz cumpleaños"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Nací en mayo» означає «я народився в травні».",
+     "answer": true,
+     "why": "Nací en mayo: я народився в травні."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Річ чи слова привітання?",
+     "groups": {
+      "Речі": [
+       "El regalo",
+       "El globo",
+       "La tarjeta"
+      ],
+      "Привітання": [
+       "Felicidades",
+       "Feliz cumpleaños",
+       "Qué sorpresa"
+      ]
+     },
+     "why": "El regalo, el globo, la tarjeta: речі. Felicidades, feliz cumpleaños, qué sorpresa: слова привітання."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Feliz {cumpleaños}.",
+      "La {tarta} está en la mesa.",
+      "Vamos a {celebrar}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Cumpleaños, tarta, celebrar. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Hoy",
+       "сьогодні"
+      ],
+      [
+       "Ayer",
+       "вчора"
+      ],
+      [
+       "La tarta",
+       "торт"
+      ],
+      [
+       "El cumpleaños",
+       "день народження"
+      ],
+      [
+       "La invitación",
+       "запрошення"
+      ]
+     ],
+     "why": "Сьогодні, вчора, торт, день народження, запрошення."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що сьогодні свято.",
+     "right": "Hoy es la fiesta.",
+     "wrong": [
+      "Hoy es la fiesta la silla y la luz.",
+      "Hoy es la fiesta el pan y la cama."
+     ],
+     "why": "Сьогодні свято: hoy es la fiesta."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «свято». Слово починається на f.",
+     "sentence": "La ___ es hoy.",
+     "answers": [
+      "fiesta"
+     ],
+     "hint": "Шість літер.",
+     "why": "Свято: fiesta."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde es la fiesta?"
+      ]
+     ],
+     "right": "Es en mi casa.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де свято. Відповідаємо: es en mi casa."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про свято.",
+     "right": [
+      "El invitado",
+      "La sorpresa",
+      "La invitación"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El invitado, la sorpresa, la invitación: гість, сюрприз, запрошення."
+    }
+   ]
+  }
+ ]
+}
