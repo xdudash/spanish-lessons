@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u013",
+ "lessons": [
+  {
+   "title": "Дядько, тітка, двоюрідний брат",
+   "goal": "Назвати дядька, тітку й двоюрідного брата та сказати, де живе дядько.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El tío",
+     "uk": "дядько",
+     "say": "ель тіо",
+     "exCs": "Mi tío está aquí.",
+     "exUk": "Мій дядько тут."
+    },
+    {
+     "cs": "La tía",
+     "uk": "тітка",
+     "say": "ла тіа",
+     "exCs": "Mi tía está aquí.",
+     "exUk": "Моя тітка тут."
+    },
+    {
+     "cs": "El primo",
+     "uk": "двоюрідний брат",
+     "say": "ель прімо",
+     "exCs": "Mi primo está aquí.",
+     "exUk": "Мій двоюрідний брат тут."
+    },
+    {
+     "cs": "Mi tío vive aquí",
+     "uk": "мій дядько живе тут",
+     "say": "мі тіо бібе акі",
+     "exCs": "Mi tío vive aquí, Marta.",
+     "exUk": "Мій дядько живе тут, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що твій дядько тут.",
+     "right": "Mi tío está aquí.",
+     "wrong": [
+      "Mi tío está aquí la silla y la luz.",
+      "Mi tío está aquí el pan y la cama."
+     ],
+     "why": "Дядько тут: mi tío está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El tío",
+       "дядько"
+      ],
+      [
+       "La tía",
+       "тітка"
+      ],
+      [
+       "El primo",
+       "двоюрідний брат"
+      ],
+      [
+       "Mi tío vive aquí",
+       "мій дядько живе тут"
+      ]
+     ],
+     "why": "Дядько, тітка, двоюрідний брат і фраза про дядька."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що твоя тітка вдома.",
+     "right": "Mi tía está en casa.",
+     "wrong": [
+      "Mi tía está en casa la silla, la luz.",
+      "Mi tía está en casa el pan, gracias."
+     ],
+     "why": "Тітка вдома: mi tía está en casa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La tía» означає «тітка».",
+     "answer": true,
+     "why": "La tía: тітка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde vive tu tío?"
+      ]
+     ],
+     "right": "Mi tío vive aquí.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де живе дядько. Відповідаємо: mi tío vive aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «двоюрідний брат». Слово починається на p.",
+     "sentence": "Mi ___ está aquí.",
+     "answers": [
+      "primo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Двоюрідний брат: primo, син дядька чи тітки."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Es de mi familia. Mi [tía|gracias|hola] está aquí.",
+     "why": "Es de mi familia: mi tía, тітка, тут."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про родичів.",
+     "right": [
+      "El tío",
+      "La tía",
+      "El primo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El tío, la tía, el primo: дядько, тітка, двоюрідний брат."
+    }
+   ]
+  },
+  {
+   "title": "Двоюрідна сестра, племінник, племінниця",
+   "goal": "Назвати двоюрідну сестру, племінника й племінницю та сказати, скільки в тебе кузенів.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La prima",
+     "uk": "двоюрідна сестра",
+     "say": "ла пріма",
+     "exCs": "Mi prima está aquí.",
+     "exUk": "Моя двоюрідна сестра тут."
+    },
+    {
+     "cs": "El sobrino",
+     "uk": "племінник",
+     "say": "ель собріно",
+     "exCs": "Mi sobrino está aquí.",
+     "exUk": "Мій племінник тут."
+    },
+    {
+     "cs": "La sobrina",
+     "uk": "племінниця",
+     "say": "ла собріна",
+     "exCs": "Mi sobrina está aquí.",
+     "exUk": "Моя племінниця тут."
+    },
+    {
+     "cs": "Tengo dos primos",
+     "uk": "у мене двоє двоюрідних",
+     "say": "тенго дос прімос",
+     "exCs": "Tengo dos primos, Marta.",
+     "exUk": "У мене двоє двоюрідних, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La prima",
+       "двоюрідна сестра"
+      ],
+      [
+       "El sobrino",
+       "племінник"
+      ],
+      [
+       "La sobrina",
+       "племінниця"
+      ],
+      [
+       "Tengo dos primos",
+       "у мене двоє двоюрідних"
+      ]
+     ],
+     "why": "Двоюрідна сестра, племінник, племінниця і фраза про кузенів."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що твоя двоюрідна сестра тут.",
+     "right": "Mi prima está aquí.",
+     "wrong": [
+      "Mi prima está aquí la silla y la luz.",
+      "Mi prima está aquí el pan y la cama."
+     ],
+     "why": "Двоюрідна сестра тут: mi prima está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що племінник вдома.",
+     "right": "Mi sobrino está en casa.",
+     "wrong": [
+      "Mi sobrino está en casa la silla, la luz.",
+      "Mi sobrino está en casa el pan, gracias."
+     ],
+     "why": "Племінник вдома: mi sobrino está en casa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Tienes primos?"
+      ]
+     ],
+     "right": "Tengo dos primos.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи є кузени. Відповідаємо: tengo dos primos."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El sobrino» означає «племінник».",
+     "answer": true,
+     "why": "El sobrino: племінник."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «племінниця». Слово починається на s.",
+     "sentence": "Mi ___ es pequeña.",
+     "answers": [
+      "sobrina"
+     ],
+     "hint": "Сім літер.",
+     "why": "Племінниця: sobrina, донька брата чи сестри."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про родичів.",
+     "right": [
+      "La prima",
+      "El sobrino",
+      "La sobrina"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La prima, el sobrino, la sobrina: двоюрідна сестра, племінник, племінниця."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi [sobrina|gracias|hola] es pequeña.",
+     "why": "Mi sobrina es pequeña: племінниця маленька."
+    }
+   ]
+  },
+  {
+   "title": "Дядьки й кузени: практика",
+   "goal": "Закріпити дядька, тітку, кузенів і племінників.",
+   "repeat": [
+    "El tío",
+    "La tía",
+    "El primo",
+    "Mi tío vive aquí",
+    "La prima",
+    "El sobrino",
+    "La sobrina",
+    "Tengo dos primos"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La prima» означає «двоюрідна сестра».",
+     "answer": true,
+     "why": "La prima: двоюрідна сестра."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Dónde vive tu tío?",
+      "Pablo: Mi tío vive aquí.",
+      "Marta: ¿Y tienes primos?",
+      "Pablo: Tengo dos primos."
+     ],
+     "why": "Спершу питання про дядька й відповідь, далі питання про кузенів і відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El tío",
+       "дядько"
+      ],
+      [
+       "La tía",
+       "тітка"
+      ],
+      [
+       "El primo",
+       "двоюрідний брат"
+      ],
+      [
+       "La prima",
+       "двоюрідна сестра"
+      ],
+      [
+       "El sobrino",
+       "племінник"
+      ]
+     ],
+     "why": "Дядько, тітка, двоюрідний брат, двоюрідна сестра, племінник."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що племінниця тут.",
+     "right": "La sobrina está aquí.",
+     "wrong": [
+      "La sobrina está aquí la silla y la luz.",
+      "La sobrina está aquí el pan y la cama."
+     ],
+     "why": "Племінниця тут: la sobrina está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дядько». Слово починається на t.",
+     "sentence": "Mi ___ está en casa.",
+     "answers": [
+      "tio"
+     ],
+     "hint": "Три літери.",
+     "why": "Дядько: tío, брат батька чи матері."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta: ¿Cómo está tu [tía|gracias|hola]?",
+     "why": "Marta питає про тітку: tía."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що двоюрідна сестра вдома.",
+     "right": "La prima está en casa.",
+     "wrong": [
+      "La prima está en casa la silla, la luz.",
+      "La prima está en casa el pan, gracias."
+     ],
+     "why": "Двоюрідна сестра вдома: la prima está en casa."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про родичів.",
+     "right": [
+      "El tío",
+      "El sobrino",
+      "La sobrina"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El tío, el sobrino, la sobrina: дядько, племінник, племінниця."
+    }
+   ]
+  },
+  {
+   "title": "Дідусь, бабуся, онук",
+   "goal": "Назвати дідуся, бабусю й онука та сказати, що бабуся з дідусем живуть тут.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El abuelo",
+     "uk": "дідусь",
+     "say": "ель абуело",
+     "exCs": "El abuelo está aquí.",
+     "exUk": "Дідусь тут."
+    },
+    {
+     "cs": "La abuela",
+     "uk": "бабуся",
+     "say": "ла абуела",
+     "exCs": "La abuela está aquí.",
+     "exUk": "Бабуся тут."
+    },
+    {
+     "cs": "El nieto",
+     "uk": "онук",
+     "say": "ель ньєто",
+     "exCs": "El nieto está aquí.",
+     "exUk": "Онук тут."
+    },
+    {
+     "cs": "Mis abuelos viven aquí",
+     "uk": "мої бабуся й дідусь живуть тут",
+     "say": "міс абуелос бібен акі",
+     "exCs": "Mis abuelos viven aquí, Marta.",
+     "exUk": "Мої бабуся й дідусь живуть тут, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El nieto» означає «онук».",
+     "answer": true,
+     "why": "El nieto: онук."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що дідусь тут.",
+     "right": "El abuelo está aquí.",
+     "wrong": [
+      "El abuelo está aquí la silla y la luz.",
+      "El abuelo está aquí el pan y la cama."
+     ],
+     "why": "Дідусь тут: el abuelo está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El abuelo",
+       "дідусь"
+      ],
+      [
+       "La abuela",
+       "бабуся"
+      ],
+      [
+       "El nieto",
+       "онук"
+      ],
+      [
+       "Mis abuelos viven aquí",
+       "мої бабуся й дідусь живуть тут"
+      ]
+     ],
+     "why": "Дідусь, бабуся, онук і фраза про бабусю з дідусем."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що бабуся вдома.",
+     "right": "La abuela está en casa.",
+     "wrong": [
+      "La abuela está en casa la silla, la luz.",
+      "La abuela está en casa el pan, gracias."
+     ],
+     "why": "Бабуся вдома: la abuela está en casa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Quién es?"
+      ]
+     ],
+     "right": "Es mi abuela.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, хто це. Відповідаємо: es mi abuela."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «онук». Слово починається на n.",
+     "sentence": "El ___ está aquí.",
+     "answers": [
+      "nieto"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Онук: nieto, син сина чи доньки."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про родичів.",
+     "right": [
+      "El abuelo",
+      "La abuela",
+      "El nieto"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El abuelo, la abuela, el nieto: дідусь, бабуся, онук."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta: ¿Dónde están tus abuelos? Pablo: [Mis abuelos viven aquí|Gracias|Hola].",
+     "why": "Марта питає про бабусю з дідусем: mis abuelos viven aquí."
+    }
+   ]
+  },
+  {
+   "title": "Син, донька, чоловік",
+   "goal": "Назвати сина, доньку й чоловіка та представити доньку.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El hijo",
+     "uk": "син",
+     "say": "ель іхо",
+     "exCs": "Mi hijo está aquí.",
+     "exUk": "Мій син тут."
+    },
+    {
+     "cs": "La hija",
+     "uk": "донька",
+     "say": "ла іха",
+     "exCs": "Mi hija está aquí.",
+     "exUk": "Моя донька тут."
+    },
+    {
+     "cs": "El marido",
+     "uk": "чоловік",
+     "say": "ель марідо",
+     "exCs": "Mi marido está aquí.",
+     "exUk": "Мій чоловік тут."
+    },
+    {
+     "cs": "Esta es mi hija",
+     "uk": "це моя донька",
+     "say": "еста ес мі іха",
+     "exCs": "Esta es mi hija, Marta.",
+     "exUk": "Це моя донька, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що твій чоловік вдома.",
+     "right": "Mi marido está en casa.",
+     "wrong": [
+      "Mi marido está en casa la silla, la luz.",
+      "Mi marido está en casa el pan, gracias."
+     ],
+     "why": "Чоловік вдома: mi marido está en casa."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що твій син тут.",
+     "right": "Mi hijo está aquí.",
+     "wrong": [
+      "Mi hijo está aquí la silla y la luz.",
+      "Mi hijo está aquí el pan y la cama."
+     ],
+     "why": "Син тут: mi hijo está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El hijo",
+       "син"
+      ],
+      [
+       "La hija",
+       "донька"
+      ],
+      [
+       "El marido",
+       "чоловік"
+      ],
+      [
+       "Esta es mi hija",
+       "це моя донька"
+      ]
+     ],
+     "why": "Син, донька, чоловік і фраза про доньку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La hija» означає «донька».",
+     "answer": true,
+     "why": "La hija: донька."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Quién es la niña?"
+      ]
+     ],
+     "right": "Esta es mi hija.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про дівчинку. Відповідаємо: esta es mi hija."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Es mi familia: mi [hijo|gracias|hola] está aquí.",
+     "why": "Es mi familia: mi hijo, син, тут."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «чоловік». Слово починається на m.",
+     "sentence": "Mi ___ está en casa.",
+     "answers": [
+      "marido"
+     ],
+     "hint": "Шість літер.",
+     "why": "Чоловік: marido, коли говориш про свого чоловіка."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про родичів.",
+     "right": [
+      "El hijo",
+      "La hija",
+      "El marido"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El hijo, la hija, el marido: син, донька, чоловік."
+    }
+   ]
+  },
+  {
+   "title": "Родина: ще практика",
+   "goal": "Закріпити дідуся, бабусю, онука, сина, доньку й чоловіка.",
+   "repeat": [
+    "El abuelo",
+    "La abuela",
+    "El nieto",
+    "Mis abuelos viven aquí",
+    "El hijo",
+    "La hija",
+    "El marido",
+    "Esta es mi hija"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El abuelo",
+       "дідусь"
+      ],
+      [
+       "La abuela",
+       "бабуся"
+      ],
+      [
+       "El nieto",
+       "онук"
+      ],
+      [
+       "El hijo",
+       "син"
+      ],
+      [
+       "El marido",
+       "чоловік"
+      ]
+     ],
+     "why": "Дідусь, бабуся, онук, син, чоловік."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Quién es el señor?",
+      "Pablo: Es mi abuelo.",
+      "Marta: ¿Y la niña?",
+      "Pablo: Esta es mi hija."
+     ],
+     "why": "Спершу питання про чоловіка й відповідь, далі питання про дівчинку й відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El hijo» означає «син».",
+     "answer": true,
+     "why": "El hijo: син."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що донька тут.",
+     "right": "La hija está aquí.",
+     "wrong": [
+      "La hija está aquí la silla y la luz.",
+      "La hija está aquí el pan y la cama."
+     ],
+     "why": "Донька тут: la hija está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «бабуся». Слово починається на a.",
+     "sentence": "La ___ está en casa.",
+     "answers": [
+      "abuela"
+     ],
+     "hint": "Шість літер.",
+     "why": "Бабуся: abuela, мати батька чи матері."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo: Este es mi abuelo y esta es mi [abuela|gracias|hola].",
+     "why": "Це дідусь і бабуся: esta es mi abuela."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про родичів.",
+     "right": [
+      "El abuelo",
+      "El hijo",
+      "El marido"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El abuelo, el hijo, el marido: дідусь, син, чоловік."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що бабуся з дідусем живуть тут.",
+     "right": "Mis abuelos viven aquí.",
+     "wrong": [
+      "Mis abuelos viven aquí la silla, la luz.",
+      "Mis abuelos viven aquí el pan, gracias."
+     ],
+     "why": "Бабуся з дідусем живуть тут: mis abuelos viven aquí."
+    }
+   ]
+  },
+  {
+   "title": "Дружина, хлопець, дівчина",
+   "goal": "Назвати дружину, хлопця й дівчину та сказати «це моя дружина».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La esposa",
+     "uk": "дружина",
+     "say": "ла еспоса",
+     "exCs": "Mi esposa está aquí.",
+     "exUk": "Моя дружина тут."
+    },
+    {
+     "cs": "El novio",
+     "uk": "хлопець",
+     "say": "ель новьо",
+     "exCs": "Marta tiene novio.",
+     "exUk": "У Марти є хлопець."
+    },
+    {
+     "cs": "La novia",
+     "uk": "дівчина",
+     "say": "ла новья",
+     "exCs": "Pablo tiene novia.",
+     "exUk": "У Павла є дівчина."
+    },
+    {
+     "cs": "Es mi esposa",
+     "uk": "це моя дружина",
+     "say": "ес мі еспоса",
+     "exCs": "Es mi esposa, Marta.",
+     "exUk": "Це моя дружина, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Quién es ella?"
+      ]
+     ],
+     "right": "Es mi esposa.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, хто ця жінка. Відповідаємо: es mi esposa."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La esposa",
+       "дружина"
+      ],
+      [
+       "El novio",
+       "хлопець"
+      ],
+      [
+       "La novia",
+       "дівчина"
+      ],
+      [
+       "Es mi esposa",
+       "це моя дружина"
+      ]
+     ],
+     "why": "Дружина, хлопець, дівчина і фраза про дружину."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що твоя дружина тут.",
+     "right": "Mi esposa está aquí.",
+     "wrong": [
+      "Mi esposa está aquí la silla y la luz.",
+      "Mi esposa está aquí el pan y la cama."
+     ],
+     "why": "Дружина тут: mi esposa está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La novia» означає «дівчина».",
+     "answer": true,
+     "why": "La novia: дівчина, кохана."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в Марти є хлопець.",
+     "right": "Marta tiene novio.",
+     "wrong": [
+      "Marta tiene novio la silla, la luz.",
+      "Marta tiene novio el pan, gracias."
+     ],
+     "why": "У Марти є хлопець: Marta tiene novio."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дружина». Слово починається на e.",
+     "sentence": "Mi ___ está aquí.",
+     "answers": [
+      "esposa"
+     ],
+     "hint": "Шість літер.",
+     "why": "Дружина: esposa, коли говориш про свою жінку."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про родичів.",
+     "right": [
+      "La esposa",
+      "El novio",
+      "La novia"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La esposa, el novio, la novia: дружина, хлопець, дівчина."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo tiene [novia|gracias|hola] y es feliz.",
+     "why": "Pablo tiene novia: у Павла є дівчина."
+    }
+   ]
+  },
+  {
+   "title": "Тесть, теща, швагер",
+   "goal": "Назвати тестя, тещу й швагра та сказати, що в вас велика родина.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El suegro",
+     "uk": "тесть",
+     "say": "ель суегро",
+     "exCs": "Mi suegro está aquí.",
+     "exUk": "Мій тесть тут."
+    },
+    {
+     "cs": "La suegra",
+     "uk": "теща",
+     "say": "ла суегра",
+     "exCs": "Mi suegra está aquí.",
+     "exUk": "Моя теща тут."
+    },
+    {
+     "cs": "El cuñado",
+     "uk": "швагер",
+     "say": "ель куньядо",
+     "exCs": "Mi cuñado está aquí.",
+     "exUk": "Мій швагер тут."
+    },
+    {
+     "cs": "Somos una familia grande",
+     "uk": "ми велика родина",
+     "say": "сомос уна фаміліа гранде",
+     "exCs": "Somos una familia grande, Marta.",
+     "exUk": "Ми велика родина, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тесть тут.",
+     "right": "Mi suegro está aquí.",
+     "wrong": [
+      "Mi suegro está aquí la silla y la luz.",
+      "Mi suegro está aquí el pan y la cama."
+     ],
+     "why": "Тесть тут: mi suegro está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що теща вдома.",
+     "right": "Mi suegra está en casa.",
+     "wrong": [
+      "Mi suegra está en casa la silla, la luz.",
+      "Mi suegra está en casa el pan, gracias."
+     ],
+     "why": "Теща вдома: mi suegra está en casa."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El suegro",
+       "тесть"
+      ],
+      [
+       "La suegra",
+       "теща"
+      ],
+      [
+       "El cuñado",
+       "швагер"
+      ],
+      [
+       "Somos una familia grande",
+       "ми велика родина"
+      ]
+     ],
+     "why": "Тесть, теща, швагер і фраза про велику родину."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El cuñado» означає «швагер».",
+     "answer": true,
+     "why": "El cuñado: швагер, брат дружини чи чоловіка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Quién es la señora?"
+      ]
+     ],
+     "right": "Es mi suegra.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про жінку. Відповідаємо: es mi suegra."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «швагер». Слово починається на c.",
+     "sentence": "Mi ___ está aquí.",
+     "answers": [
+      "cunado"
+     ],
+     "hint": "Шість літер.",
+     "why": "Швагер: cuñado, брат дружини чи чоловіка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta: ¿Cómo es tu familia? Pablo: [Somos una familia grande|Gracias|Hola].",
+     "why": "Марта питає про родину: somos una familia grande."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про родичів.",
+     "right": [
+      "El suegro",
+      "La suegra",
+      "El cuñado"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El suegro, la suegra, el cuñado: тесть, теща, швагер."
+    }
+   ]
+  },
+  {
+   "title": "Родина: повідомлення",
+   "goal": "Прочитати повідомлення про родичів.",
+   "repeat": [
+    "El tío",
+    "La abuela",
+    "El hijo",
+    "La esposa",
+    "El nieto",
+    "Esta es mi hija",
+    "Mis abuelos viven aquí",
+    "Somos una familia grande"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Mi tío y mi tía vienen mañana. Mi prima y mi sobrino también. Somos una familia grande.",
+     "question": "Хто приходить завтра?",
+     "right": "Дядько з тіткою, кузина й племінник",
+     "wrong": [
+      "Тільки бабуся з дідусем",
+      "Чоловік і двоє дітей"
+     ],
+     "why": "Mi tío y mi tía, mi prima y mi sobrino: дядько з тіткою, кузина й племінник."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El tío",
+       "дядько"
+      ],
+      [
+       "La abuela",
+       "бабуся"
+      ],
+      [
+       "El hijo",
+       "син"
+      ],
+      [
+       "La esposa",
+       "дружина"
+      ],
+      [
+       "El nieto",
+       "онук"
+      ]
+     ],
+     "why": "Дядько, бабуся, син, дружина, онук."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Juan",
+     "body": "Hola, Marta. Esta es mi esposa. Mi hija está aquí. Mis abuelos viven aquí.",
+     "question": "Хто тут з Хуаном?",
+     "right": "Дружина й донька",
+     "wrong": [
+      "Тітка й двоюрідний брат",
+      "Тесть і теща"
+     ],
+     "why": "Mi esposa y mi hija: дружина й донька."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El marido» означає «чоловік».",
+     "answer": true,
+     "why": "El marido: чоловік."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Tienes hijos?"
+      ]
+     ],
+     "right": "Sí, tengo una hija.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи є діти. Відповідаємо: sí, tengo una hija."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що онук тут.",
+     "right": "El nieto está aquí.",
+     "wrong": [
+      "El nieto está aquí la silla y la luz.",
+      "El nieto está aquí el pan y la cama."
+     ],
+     "why": "Онук тут: el nieto está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Це моя родина». Почни зі слова «Esta».",
+     "sentence": "Esta es mi familia",
+     "why": "Спершу esta es, потім mi familia."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo es el [marido|gracias|hola] de Marta.",
+     "why": "Pablo es el marido de Marta: Павло чоловік Марти."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про родичів.",
+     "right": [
+      "La novia",
+      "El suegro",
+      "El cuñado"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La novia, el suegro, el cuñado: дівчина, тесть, швагер."
+    }
+   ]
+  },
+  {
+   "title": "Родина: повторення",
+   "goal": "Закріпити слова про родичів.",
+   "repeat": [
+    "El primo",
+    "La sobrina",
+    "El abuelo",
+    "La hija",
+    "El marido",
+    "El novio",
+    "El suegro",
+    "La suegra"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La sobrina» означає «племінниця».",
+     "answer": true,
+     "why": "La sobrina: племінниця."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Старші чи молодші?",
+     "groups": {
+      "Старші": [
+       "El abuelo",
+       "La abuela",
+       "El suegro"
+      ],
+      "Молодші": [
+       "El nieto",
+       "La sobrina",
+       "El hijo"
+      ]
+     },
+     "why": "El abuelo, la abuela, el suegro: старші. El nieto, la sobrina, el hijo: молодші."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "El {tío} es el hermano de mi madre.",
+      "La {abuela} es la madre de mi madre.",
+      "El {nieto} es el hijo de mi hijo."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Tío, abuela, nieto. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El primo",
+       "двоюрідний брат"
+      ],
+      [
+       "La sobrina",
+       "племінниця"
+      ],
+      [
+       "El abuelo",
+       "дідусь"
+      ],
+      [
+       "La hija",
+       "донька"
+      ],
+      [
+       "El marido",
+       "чоловік"
+      ]
+     ],
+     "why": "Двоюрідний брат, племінниця, дідусь, донька, чоловік."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що хлопець тут.",
+     "right": "El novio está aquí.",
+     "wrong": [
+      "El novio está aquí la silla y la luz.",
+      "El novio está aquí el pan y la cama."
+     ],
+     "why": "Хлопець тут: el novio está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дружина». Слово починається на e.",
+     "sentence": "Marta es la ___ de Pablo.",
+     "answers": [
+      "esposa"
+     ],
+     "hint": "Шість літер.",
+     "why": "Дружина: esposa, коли говориш про жінку."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Quién es el señor?"
+      ]
+     ],
+     "right": "Es mi suegro.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про чоловіка. Відповідаємо: es mi suegro."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про родичів.",
+     "right": [
+      "El suegro",
+      "La suegra",
+      "El abuelo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El suegro, la suegra, el abuelo: тесть, теща, дідусь."
+    }
+   ]
+  }
+ ]
+}
