@@ -1,0 +1,1328 @@
+{
+ "id": "es-a1-u012",
+ "lessons": [
+  {
+   "title": "Радий, сумний, злий",
+   "goal": "Сказати, що ти радий, сумний чи злий, і спитати друга, що з ним.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Contento",
+     "uk": "радий",
+     "say": "контенто",
+     "exCs": "Pablo está contento.",
+     "exUk": "Павло радий."
+    },
+    {
+     "cs": "Triste",
+     "uk": "сумний",
+     "say": "трісте",
+     "exCs": "Marta está triste.",
+     "exUk": "Марта сумна."
+    },
+    {
+     "cs": "Enfadado",
+     "uk": "злий",
+     "say": "енфададо",
+     "exCs": "Pablo está enfadado.",
+     "exUk": "Павло злий."
+    },
+    {
+     "cs": "¿Qué te pasa?",
+     "uk": "що з тобою?",
+     "say": "ке те паса",
+     "exCs": "¿Qué te pasa, Pablo?",
+     "exUk": "Що з тобою, Павле?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що Павло радий.",
+     "right": "Pablo está contento.",
+     "wrong": [
+      "Pablo está contento la silla y la luz.",
+      "Pablo está contento el pan y la cama."
+     ],
+     "why": "Павло радий: Pablo está contento."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Contento",
+       "радий"
+      ],
+      [
+       "Triste",
+       "сумний"
+      ],
+      [
+       "Enfadado",
+       "злий"
+      ],
+      [
+       "¿Qué te pasa?",
+       "що з тобою?"
+      ]
+     ],
+     "why": "Радий, сумний, злий і питання до друга."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що Марта сумна.",
+     "right": "Marta está triste.",
+     "wrong": [
+      "Marta está triste la silla, la luz.",
+      "Marta está triste el pan, gracias."
+     ],
+     "why": "Марта сумна: Marta está triste."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Triste» означає «сумний».",
+     "answer": true,
+     "why": "Triste: сумний."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué te pasa?"
+      ]
+     ],
+     "right": "Estoy triste.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що з тобою. Відповідаємо: estoy triste."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «злий». Слово починається на e.",
+     "sentence": "Pablo está ___.",
+     "answers": [
+      "enfadado"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Злий: enfadado, коли хтось сердиться."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hay fiesta y Pablo está [contento|gracias|hola].",
+     "why": "Hay fiesta, тому Pablo está contento: Павло радий."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про настрій.",
+     "right": [
+      "Contento",
+      "Triste",
+      "Enfadado"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Contento, triste, enfadado: радий, сумний, злий."
+    }
+   ]
+  },
+  {
+   "title": "Здивований, нервовий, спокійний",
+   "goal": "Сказати, що ти здивований, нервовий чи спокійний, і вигукнути «який переляк».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Sorprendido",
+     "uk": "здивований",
+     "say": "сорпрендідо",
+     "exCs": "Pablo está sorprendido.",
+     "exUk": "Павло здивований."
+    },
+    {
+     "cs": "Nervioso",
+     "uk": "нервовий",
+     "say": "нербьосо",
+     "exCs": "Pablo está nervioso.",
+     "exUk": "Павло нервовий."
+    },
+    {
+     "cs": "Tranquilo",
+     "uk": "спокійний",
+     "say": "транкіло",
+     "exCs": "Pablo está tranquilo.",
+     "exUk": "Павло спокійний."
+    },
+    {
+     "cs": "¡Qué susto!",
+     "uk": "який переляк!",
+     "say": "ке сусто",
+     "exCs": "¡Qué susto, Marta!",
+     "exUk": "Який переляк, Марто!"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Sorprendido",
+       "здивований"
+      ],
+      [
+       "Nervioso",
+       "нервовий"
+      ],
+      [
+       "Tranquilo",
+       "спокійний"
+      ],
+      [
+       "¡Qué susto!",
+       "який переляк!"
+      ]
+     ],
+     "why": "Здивований, нервовий, спокійний і вигук."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що Павло спокійний.",
+     "right": "Pablo está tranquilo.",
+     "wrong": [
+      "Pablo está tranquilo la silla y la luz.",
+      "Pablo está tranquilo el pan y la cama."
+     ],
+     "why": "Павло спокійний: Pablo está tranquilo."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що Павло здивований.",
+     "right": "Pablo está sorprendido.",
+     "wrong": [
+      "Pablo está sorprendido la silla, la luz.",
+      "Pablo está sorprendido el pan, gracias."
+     ],
+     "why": "Павло здивований: Pablo está sorprendido."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¡Sorpresa!"
+      ]
+     ],
+     "right": "¡Qué susto!",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта вистрибує з-за дверей. Відповідаємо: ¡qué susto!"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Nervioso» означає «нервовий».",
+     "answer": true,
+     "why": "Nervioso: нервовий."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «спокійний». Слово починається на t.",
+     "sentence": "Pablo está ___.",
+     "answers": [
+      "tranquilo"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Спокійний: tranquilo, без хвилювань."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про настрій.",
+     "right": [
+      "Sorprendido",
+      "Nervioso",
+      "Tranquilo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Sorprendido, nervioso, tranquilo: здивований, нервовий, спокійний."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo no tiene prisa y está [tranquilo|gracias|hola].",
+     "why": "Pablo no tiene prisa: він спокійний, tranquilo."
+    }
+   ]
+  },
+  {
+   "title": "Настрій: практика",
+   "goal": "Закріпити слова про настрій і питання «що з тобою».",
+   "repeat": [
+    "Contento",
+    "Triste",
+    "Enfadado",
+    "¿Qué te pasa?",
+    "Sorprendido",
+    "Nervioso",
+    "Tranquilo",
+    "¡Qué susto!"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Enfadado» означає «злий».",
+     "answer": true,
+     "why": "Enfadado: злий."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Qué te pasa?",
+      "Pablo: Estoy nervioso.",
+      "Marta: Tranquilo, Pablo.",
+      "Pablo: Gracias, Marta."
+     ],
+     "why": "Питання, відповідь, заспокоєння й подяка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Contento",
+       "радий"
+      ],
+      [
+       "Triste",
+       "сумний"
+      ],
+      [
+       "Enfadado",
+       "злий"
+      ],
+      [
+       "Sorprendido",
+       "здивований"
+      ],
+      [
+       "Nervioso",
+       "нервовий"
+      ]
+     ],
+     "why": "Радий, сумний, злий, здивований, нервовий."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Estás bien?"
+      ]
+     ],
+     "right": "Sí, tranquilo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи ти в порядку. Відповідаємо: sí, tranquilo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сумний». Слово починається на t.",
+     "sentence": "Marta está ___.",
+     "answers": [
+      "triste"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Сумний: triste, коли погано на душі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta salta detrás de la puerta. Pablo dice: [¡Qué susto!|gracias|hola]",
+     "why": "Марта вискакує з-за дверей: ¡qué susto!, який переляк."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що Павло здивований.",
+     "right": "Pablo está sorprendido.",
+     "wrong": [
+      "Pablo está sorprendido la silla y la luz.",
+      "Pablo está sorprendido el pan y la cama."
+     ],
+     "why": "Павло здивований: Pablo está sorprendido."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про настрій.",
+     "right": [
+      "Contento",
+      "Tranquilo",
+      "Sorprendido"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Contento, tranquilo, sorprendido: радий, спокійний, здивований."
+    }
+   ]
+  },
+  {
+   "title": "Наляканий, стурбований, знудьгований",
+   "goal": "Сказати, що ти наляканий, стурбований чи знудьгований, і що тобі страшно.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Asustado",
+     "uk": "наляканий",
+     "say": "асустадо",
+     "exCs": "Pablo está asustado.",
+     "exUk": "Павло наляканий."
+    },
+    {
+     "cs": "Preocupado",
+     "uk": "стурбований",
+     "say": "преокупадо",
+     "exCs": "Pablo está preocupado.",
+     "exUk": "Павло стурбований."
+    },
+    {
+     "cs": "Aburrido",
+     "uk": "знудьгований",
+     "say": "абурідо",
+     "exCs": "Pablo está aburrido.",
+     "exUk": "Павло знудьгований."
+    },
+    {
+     "cs": "Tengo miedo",
+     "uk": "мені страшно",
+     "say": "тенго мьєдо",
+     "exCs": "Tengo miedo, Marta.",
+     "exUk": "Мені страшно, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Aburrido» означає «знудьгований».",
+     "answer": true,
+     "why": "Aburrido: знудьгований."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тобі страшно.",
+     "right": "Tengo miedo.",
+     "wrong": [
+      "Tengo miedo la silla y la luz.",
+      "Tengo miedo el pan y la cama."
+     ],
+     "why": "Тобі страшно: tengo miedo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Asustado",
+       "наляканий"
+      ],
+      [
+       "Preocupado",
+       "стурбований"
+      ],
+      [
+       "Aburrido",
+       "знудьгований"
+      ],
+      [
+       "Tengo miedo",
+       "мені страшно"
+      ]
+     ],
+     "why": "Наляканий, стурбований, знудьгований і фраза про страх."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що Павло стурбований.",
+     "right": "Pablo está preocupado.",
+     "wrong": [
+      "Pablo está preocupado la silla, la luz.",
+      "Pablo está preocupado el pan, gracias."
+     ],
+     "why": "Павло стурбований: Pablo está preocupado."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай другові.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿Qué te pasa?"
+      ]
+     ],
+     "right": "Tengo miedo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Павло питає, що з тобою. Відповідаємо: tengo miedo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «страх». Слово починається на m.",
+     "sentence": "Tengo ___.",
+     "answers": [
+      "miedo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Страх: miedo, коли страшно."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про настрій.",
+     "right": [
+      "Asustado",
+      "Preocupado",
+      "Aburrido"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Asustado, preocupado, aburrido: наляканий, стурбований, знудьгований."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo grita y está [asustado|gracias|hola].",
+     "why": "Pablo grita від страху: він наляканий, asustado."
+    }
+   ]
+  },
+  {
+   "title": "Щасливий, як ти почуваєшся",
+   "goal": "Спитати, як почувається друг, і розповісти про своє самопочуття.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Feliz",
+     "uk": "щасливий",
+     "say": "фелис",
+     "exCs": "Pablo está feliz.",
+     "exUk": "Павло щасливий."
+    },
+    {
+     "cs": "Estoy nervioso",
+     "uk": "я нервую",
+     "say": "естой нербьосо",
+     "exCs": "Estoy nervioso, Marta.",
+     "exUk": "Я нервую, Марто."
+    },
+    {
+     "cs": "¿Cómo te sientes?",
+     "uk": "як ти себе почуваєш?",
+     "say": "комо те сьєнтес",
+     "exCs": "¿Cómo te sientes, Pablo?",
+     "exUk": "Як ти себе почуваєш, Павле?"
+    },
+    {
+     "cs": "Me siento bien",
+     "uk": "я почуваюся добре",
+     "say": "ме сьєнто бьєн",
+     "exCs": "Me siento bien, gracias.",
+     "exUk": "Я почуваюся добре, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що почуваєшся добре.",
+     "right": "Me siento bien.",
+     "wrong": [
+      "Me siento bien la silla, la luz.",
+      "Me siento bien el pan, gracias."
+     ],
+     "why": "Почуваєшся добре: me siento bien."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що Павло щасливий.",
+     "right": "Pablo está feliz.",
+     "wrong": [
+      "Pablo está feliz la silla y la luz.",
+      "Pablo está feliz el pan y la cama."
+     ],
+     "why": "Павло щасливий: Pablo está feliz."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Feliz",
+       "щасливий"
+      ],
+      [
+       "Estoy nervioso",
+       "я нервую"
+      ],
+      [
+       "¿Cómo te sientes?",
+       "як ти себе почуваєш?"
+      ],
+      [
+       "Me siento bien",
+       "я почуваюся добре"
+      ]
+     ],
+     "why": "Щасливий і три фрази про самопочуття."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Feliz» означає «щасливий».",
+     "answer": true,
+     "why": "Feliz: щасливий."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo te sientes?"
+      ]
+     ],
+     "right": "Me siento bien.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про самопочуття. Відповідаємо: me siento bien."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿Cómo [te sientes|gracias|hola]?",
+     "why": "¿Cómo te sientes?: як ти себе почуваєш?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «щасливий». Слово починається на f.",
+     "sentence": "Pablo está ___.",
+     "answers": [
+      "feliz"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Щасливий: feliz, коли все добре."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про самопочуття.",
+     "right": [
+      "Feliz",
+      "Estoy nervioso",
+      "Me siento bien"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Feliz, estoy nervioso, me siento bien: слова про самопочуття."
+    }
+   ]
+  },
+  {
+   "title": "Настрій: ще практика",
+   "goal": "Закріпити страх, нудьгу, щастя й питання про самопочуття.",
+   "repeat": [
+    "Asustado",
+    "Preocupado",
+    "Aburrido",
+    "Tengo miedo",
+    "Feliz",
+    "Estoy nervioso",
+    "¿Cómo te sientes?",
+    "Me siento bien"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Asustado",
+       "наляканий"
+      ],
+      [
+       "Preocupado",
+       "стурбований"
+      ],
+      [
+       "Aburrido",
+       "знудьгований"
+      ],
+      [
+       "Feliz",
+       "щасливий"
+      ],
+      [
+       "Estoy nervioso",
+       "я нервую"
+      ]
+     ],
+     "why": "Наляканий, стурбований, знудьгований, щасливий, я нервую."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Hola, Pablo.",
+      "Pablo: Hola. Tengo miedo.",
+      "Marta: ¿Cómo te sientes?",
+      "Pablo: Me siento bien, gracias."
+     ],
+     "why": "Спершу вітання, далі страх, питання про самопочуття і відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Tengo miedo» означає «мені страшно».",
+     "answer": true,
+     "why": "Tengo miedo: мені страшно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що Павло наляканий.",
+     "right": "Pablo está asustado.",
+     "wrong": [
+      "Pablo está asustado la silla y la luz.",
+      "Pablo está asustado el pan y la cama."
+     ],
+     "why": "Павло наляканий: Pablo está asustado."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «стурбований». Слово починається на p.",
+     "sentence": "Pablo está ___.",
+     "answers": [
+      "preocupado"
+     ],
+     "hint": "Десять літер.",
+     "why": "Стурбований: preocupado, коли хвилюєшся."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo: [Me siento bien|gracias|hola].",
+     "why": "Me siento bien: я почуваюся добре."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про самопочуття.",
+     "right": [
+      "Asustado",
+      "Feliz",
+      "Aburrido"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Asustado, feliz, aburrido: наляканий, щасливий, знудьгований."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що Павло знудьгований.",
+     "right": "Pablo está aburrido.",
+     "wrong": [
+      "Pablo está aburrido la silla, la luz.",
+      "Pablo está aburrido el pan, gracias."
+     ],
+     "why": "Павло знудьгований: Pablo está aburrido."
+    }
+   ]
+  },
+  {
+   "title": "Яка радість, яка шкода",
+   "goal": "Відреагувати на новину вигуком і сказати, що тобі нудно або тривожно.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "¡Qué alegría!",
+     "uk": "яка радість!",
+     "say": "ке алегріа",
+     "exCs": "¡Qué alegría, Marta!",
+     "exUk": "Яка радість, Марто!"
+    },
+    {
+     "cs": "¡Qué pena!",
+     "uk": "яка шкода!",
+     "say": "ке пена",
+     "exCs": "¡Qué pena, Pablo!",
+     "exUk": "Яка шкода, Павле!"
+    },
+    {
+     "cs": "Estoy preocupado",
+     "uk": "я стурбований",
+     "say": "естой преокупадо",
+     "exCs": "Estoy preocupado, Marta.",
+     "exUk": "Я стурбований, Марто."
+    },
+    {
+     "cs": "Estoy aburrido",
+     "uk": "мені нудно",
+     "say": "естой абурідо",
+     "exCs": "Estoy aburrido, Marta.",
+     "exUk": "Мені нудно, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Mañana no hay fiesta."
+      ]
+     ],
+     "right": "¡Qué pena!",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта каже, що завтра свята не буде. Відповідаємо: ¡qué pena!"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "¡Qué alegría!",
+       "яка радість!"
+      ],
+      [
+       "¡Qué pena!",
+       "яка шкода!"
+      ],
+      [
+       "Estoy preocupado",
+       "я стурбований"
+      ],
+      [
+       "Estoy aburrido",
+       "мені нудно"
+      ]
+     ],
+     "why": "Два вигуки й дві фрази про настрій."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ти знудьгований.",
+     "right": "Estoy aburrido.",
+     "wrong": [
+      "Estoy aburrido la silla y la luz.",
+      "Estoy aburrido el pan y la cama."
+     ],
+     "why": "Ти знудьгований: estoy aburrido."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«¡Qué pena!» означає «яка шкода!».",
+     "answer": true,
+     "why": "¡Qué pena!: яка шкода!"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ти стурбований.",
+     "right": "Estoy preocupado.",
+     "wrong": [
+      "Estoy preocupado la silla, la luz.",
+      "Estoy preocupado el pan, gracias."
+     ],
+     "why": "Ти стурбований: estoy preocupado."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «радість». Слово починається на a.",
+     "sentence": "¡Qué ___!",
+     "answers": [
+      "alegria"
+     ],
+     "hint": "Сім літер.",
+     "why": "Радість: alegría, коли добра новина."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про настрій.",
+     "right": [
+      "¡Qué alegría!",
+      "¡Qué pena!",
+      "Estoy aburrido"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "¡Qué alegría!, ¡qué pena!, estoy aburrido: фрази про настрій."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta viene a la fiesta. [¡Qué alegría!|Gracias|Hola]",
+     "why": "Marta приходить: ¡qué alegría!"
+    }
+   ]
+  },
+  {
+   "title": "Дуже радий, трохи сумний",
+   "goal": "Сказати, наскільки ти радий, сумний чи здивований.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Estoy sorprendido",
+     "uk": "я здивований",
+     "say": "естой сорпрендідо",
+     "exCs": "Estoy sorprendido, Marta.",
+     "exUk": "Я здивований, Марто."
+    },
+    {
+     "cs": "Estoy feliz",
+     "uk": "я щасливий",
+     "say": "естой фелис",
+     "exCs": "Estoy feliz, Marta.",
+     "exUk": "Я щасливий, Марто."
+    },
+    {
+     "cs": "Muy contento",
+     "uk": "дуже радий",
+     "say": "муй контенто",
+     "exCs": "Pablo está muy contento.",
+     "exUk": "Павло дуже радий."
+    },
+    {
+     "cs": "Un poco triste",
+     "uk": "трохи сумний",
+     "say": "ун поко трісте",
+     "exCs": "Estoy un poco triste.",
+     "exUk": "Я трохи сумний."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ти сумуєш.",
+     "right": "Estoy un poco triste.",
+     "wrong": [
+      "Estoy un poco triste la silla y la luz.",
+      "Estoy un poco triste el pan y la cama."
+     ],
+     "why": "Ти трохи сумний: estoy un poco triste."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ти щасливий.",
+     "right": "Estoy feliz.",
+     "wrong": [
+      "Estoy feliz la silla, la luz.",
+      "Estoy feliz el pan, gracias."
+     ],
+     "why": "Ти щасливий: estoy feliz."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Estoy sorprendido",
+       "я здивований"
+      ],
+      [
+       "Estoy feliz",
+       "я щасливий"
+      ],
+      [
+       "Muy contento",
+       "дуже радий"
+      ],
+      [
+       "Un poco triste",
+       "трохи сумний"
+      ]
+     ],
+     "why": "Чотири фрази про настрій."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Muy contento» означає «дуже радий».",
+     "answer": true,
+     "why": "Muy contento: дуже радий."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Estás contento?"
+      ]
+     ],
+     "right": "Sí, muy contento.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи ти радий. Відповідаємо: sí, muy contento."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «трохи». Слово починається на p.",
+     "sentence": "Un ___ triste.",
+     "answers": [
+      "poco"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Трохи: poco, не дуже сильно."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo está [muy contento|gracias|hola].",
+     "why": "Pablo muy contento: Павло дуже радий."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про настрій.",
+     "right": [
+      "Estoy sorprendido",
+      "Estoy feliz",
+      "Muy contento"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Estoy sorprendido, estoy feliz, muy contento: фрази про настрій."
+    }
+   ]
+  },
+  {
+   "title": "Настрій: повідомлення",
+   "goal": "Прочитати повідомлення про настрій і самопочуття.",
+   "repeat": [
+    "Contento",
+    "Triste",
+    "¿Qué te pasa?",
+    "Feliz",
+    "Estoy nervioso",
+    "Me siento bien",
+    "Tengo miedo",
+    "Tranquilo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Mañana es mi examen. Estoy nervioso y tengo miedo. ¿Y tú? ¿Cómo te sientes?",
+     "question": "Як почувається Марта?",
+     "right": "Нервує й боїться",
+     "wrong": [
+      "Дуже радіє й сміється",
+      "Нудьгує вдома без справ"
+     ],
+     "why": "Estoy nervioso y tengo miedo: Марта нервує й боїться."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Contento",
+       "радий"
+      ],
+      [
+       "Triste",
+       "сумний"
+      ],
+      [
+       "Feliz",
+       "щасливий"
+      ],
+      [
+       "Tranquilo",
+       "спокійний"
+      ],
+      [
+       "¿Qué te pasa?",
+       "що з тобою?"
+      ]
+     ],
+     "why": "Радий, сумний, щасливий, спокійний, що з тобою."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Tranquila. Estoy contento y me siento bien. Mañana es un buen día.",
+     "question": "Що Павло каже про себе?",
+     "right": "Він радий і почувається добре",
+     "wrong": [
+      "Він злий і втомлений",
+      "Він наляканий і стурбований"
+     ],
+     "why": "Estoy contento y me siento bien: Павло радий і почувається добре."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Estoy nervioso» означає «я нервую».",
+     "answer": true,
+     "why": "Estoy nervioso: я нервую."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Tienes miedo?"
+      ]
+     ],
+     "right": "Sí, un poco.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи тобі страшно. Відповідаємо: sí, un poco."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що Марта спокійна.",
+     "right": "Marta está tranquila.",
+     "wrong": [
+      "Marta está tranquila la silla y la luz.",
+      "Marta está tranquila el pan y la cama."
+     ],
+     "why": "Марта спокійна: Marta está tranquila."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Я нервую, і мені страшно». Почни зі слова «Estoy».",
+     "sentence": "Estoy nervioso y tengo miedo",
+     "why": "Спершу estoy nervioso, потім y tengo miedo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta está nerviosa, pero Pablo [está tranquilo|gracias|hola].",
+     "why": "Pablo спокійний: está tranquilo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про настрій.",
+     "right": [
+      "Contento",
+      "Feliz",
+      "Triste"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Contento, feliz, triste: радий, щасливий, сумний."
+    }
+   ]
+  },
+  {
+   "title": "Настрій: повторення",
+   "goal": "Закріпити слова про настрій і самопочуття.",
+   "repeat": [
+    "Aburrido",
+    "Asustado",
+    "Sorprendido",
+    "Nervioso",
+    "Preocupado",
+    "Contento",
+    "Triste",
+    "Feliz"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Estoy preocupado» означає «я стурбований».",
+     "answer": true,
+     "why": "Estoy preocupado: я стурбований."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Добрий настрій чи поганий?",
+     "groups": {
+      "Добрий": [
+       "Contento",
+       "Feliz",
+       "¡Qué alegría!"
+      ],
+      "Поганий": [
+       "Triste",
+       "Enfadado",
+       "¡Qué pena!"
+      ]
+     },
+     "why": "Contento, feliz, ¡qué alegría!: добрий настрій. Triste, enfadado, ¡qué pena!: поганий."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Hay tarta y Pablo está {contento}.",
+      "No hay fiesta y Marta está {triste}.",
+      "Tengo {miedo}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Contento, triste, miedo. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Aburrido",
+       "знудьгований"
+      ],
+      [
+       "Asustado",
+       "наляканий"
+      ],
+      [
+       "Sorprendido",
+       "здивований"
+      ],
+      [
+       "Nervioso",
+       "нервовий"
+      ],
+      [
+       "Preocupado",
+       "стурбований"
+      ]
+     ],
+     "why": "Знудьгований, наляканий, здивований, нервовий, стурбований."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що Марта нервує.",
+     "right": "Marta está nerviosa.",
+     "wrong": [
+      "Marta está nerviosa la silla y la luz.",
+      "Marta está nerviosa el pan y la cama."
+     ],
+     "why": "Марта нервує: Marta está nerviosa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «наляканий». Слово починається на a.",
+     "sentence": "Pablo está ___.",
+     "answers": [
+      "asustado"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Наляканий: asustado, коли злякався."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué te pasa?"
+      ]
+     ],
+     "right": "Estoy aburrido.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що з тобою. Відповідаємо: estoy aburrido."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про настрій.",
+     "right": [
+      "Tranquilo",
+      "Asustado",
+      "Enfadado"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Tranquilo, asustado, enfadado: спокійний, наляканий, злий."
+    }
+   ]
+  }
+ ]
+}
