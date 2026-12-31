@@ -78,3 +78,7 @@ IVA
 codigo
 cupon
 garantia
+Póngame
+póngame
+ecologico
+упаковки

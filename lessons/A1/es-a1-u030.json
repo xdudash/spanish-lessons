@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u030",
+ "lessons": [
+  {
+   "title": "Ринок і порції",
+   "goal": "Назвати прилавок, кілограм, дюжину й пучок на ринку.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El puesto",
+     "uk": "прилавок",
+     "say": "ель пуесто",
+     "exCs": "El puesto está aquí.",
+     "exUk": "Прилавок тут."
+    },
+    {
+     "cs": "El kilo",
+     "uk": "кілограм",
+     "say": "ель кіло",
+     "exCs": "Un kilo, por favor.",
+     "exUk": "Кілограм, будь ласка."
+    },
+    {
+     "cs": "La docena",
+     "uk": "дюжина",
+     "say": "ла досена",
+     "exCs": "La docena está aquí.",
+     "exUk": "Дюжина тут."
+    },
+    {
+     "cs": "El manojo",
+     "uk": "пучок",
+     "say": "ель манохо",
+     "exCs": "El manojo está aquí.",
+     "exUk": "Пучок тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що прилавок тут.",
+     "right": "El puesto está aquí.",
+     "wrong": [
+      "El puesto está aquí la silla y la luz.",
+      "El puesto está aquí el pan y la cama."
+     ],
+     "why": "Прилавок тут: el puesto está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El puesto",
+       "прилавок"
+      ],
+      [
+       "El kilo",
+       "кілограм"
+      ],
+      [
+       "La docena",
+       "дюжина"
+      ],
+      [
+       "El manojo",
+       "пучок"
+      ]
+     ],
+     "why": "Прилавок, кілограм, дюжина і пучок."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що дюжина яєць на столі.",
+     "right": "La docena está en la mesa.",
+     "wrong": [
+      "La docena está en la mesa la silla, la luz.",
+      "La docena está en la mesa el pan, gracias."
+     ],
+     "why": "Дюжина на столі: la docena está en la mesa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El kilo» означає «кілограм».",
+     "answer": true,
+     "why": "El kilo: кілограм."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Cuánto quiere?"
+      ]
+     ],
+     "right": "Un kilo, por favor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, скільки треба. Просимо кілограм: un kilo, por favor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дюжина». Слово починається на d.",
+     "sentence": "Compro una ___ de huevos.",
+     "answers": [
+      "docena"
+     ],
+     "hint": "Шість літер.",
+     "why": "Дюжина: docena, дванадцять штук."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero [un manojo|gracias|hola] de perejil.",
+     "why": "Quiero un manojo de perejil: хочу пучок петрушки."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про ринок.",
+     "right": [
+      "El puesto",
+      "El kilo",
+      "El manojo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El puesto, el kilo, el manojo: прилавок, кілограм, пучок."
+    }
+   ]
+  },
+  {
+   "title": "Свіже й стигле",
+   "goal": "Сказати «свіжий» і «стиглий» та назвати гроно й жменю.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Fresco",
+     "uk": "свіжий",
+     "say": "фреско",
+     "exCs": "El pan está fresco.",
+     "exUk": "Хліб свіжий."
+    },
+    {
+     "cs": "Maduro",
+     "uk": "стиглий",
+     "say": "мадуро",
+     "exCs": "El plátano está maduro.",
+     "exUk": "Банан стиглий."
+    },
+    {
+     "cs": "El racimo",
+     "uk": "гроно",
+     "say": "ель расімо",
+     "exCs": "El racimo está aquí.",
+     "exUk": "Гроно тут."
+    },
+    {
+     "cs": "Un puñado",
+     "uk": "жменя",
+     "say": "ун пуньядо",
+     "exCs": "Un puñado, por favor.",
+     "exUk": "Жменю, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Fresco",
+       "свіжий"
+      ],
+      [
+       "Maduro",
+       "стиглий"
+      ],
+      [
+       "El racimo",
+       "гроно"
+      ],
+      [
+       "Un puñado",
+       "жменя"
+      ]
+     ],
+     "why": "Свіжий, стиглий, гроно і жменя."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що хліб свіжий.",
+     "right": "El pan está fresco.",
+     "wrong": [
+      "El pan está fresco la silla y la luz.",
+      "El pan está fresco el pan y la cama."
+     ],
+     "why": "Хліб свіжий: el pan está fresco."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що гроно на столі.",
+     "right": "El racimo está en la mesa.",
+     "wrong": [
+      "El racimo está en la mesa la silla, la luz.",
+      "El racimo está en la mesa el pan, gracias."
+     ],
+     "why": "Гроно на столі: el racimo está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Cómo quiere las uvas?"
+      ]
+     ],
+     "right": "Un racimo, por favor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає про виноград. Просимо гроно: un racimo, por favor."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Maduro» означає «стиглий».",
+     "answer": true,
+     "why": "Maduro: стиглий."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «стиглий». Слово починається на m.",
+     "sentence": "El mango está ___.",
+     "answers": [
+      "maduro"
+     ],
+     "hint": "Шість літер.",
+     "why": "Стиглий: maduro, готовий до їжі."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про свіжі продукти.",
+     "right": [
+      "Maduro",
+      "El racimo",
+      "Un puñado"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Maduro, el racimo, un puñado: стиглий, гроно, жменя."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero [un puñado|gracias|hola] de nueces.",
+     "why": "Quiero un puñado de nueces: хочу жменю горіхів."
+    }
+   ]
+  },
+  {
+   "title": "Ринок: практика",
+   "goal": "Закріпити прилавок, кілограм, дюжину, свіже й стигле.",
+   "repeat": [
+    "El puesto",
+    "El kilo",
+    "La docena",
+    "El manojo",
+    "Fresco",
+    "Maduro",
+    "El racimo",
+    "Un puñado"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El manojo» означає «пучок».",
+     "answer": true,
+     "why": "El manojo: пучок."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Buenos días. Una docena de huevos, por favor.",
+      "Vendedor: Aquí tiene. ¿Algo más?",
+      "Pablo: Sí, un kilo de tomates maduros.",
+      "Vendedor: Muy bien. Son cinco euros."
+     ],
+     "why": "Спершу замовлення, далі «aquí tiene», додаткова покупка і ціна."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El puesto",
+       "прилавок"
+      ],
+      [
+       "El kilo",
+       "кілограм"
+      ],
+      [
+       "La docena",
+       "дюжина"
+      ],
+      [
+       "Fresco",
+       "свіжий"
+      ],
+      [
+       "Maduro",
+       "стиглий"
+      ]
+     ],
+     "why": "Прилавок, кілограм, дюжина, свіжий, стиглий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що хочеш жменю горіхів.",
+     "right": "Quiero un puñado de nueces.",
+     "wrong": [
+      "Quiero un puñado de nueces la silla y la luz.",
+      "Quiero un puñado de nueces el pan y la cama."
+     ],
+     "why": "Жменя горіхів: quiero un puñado de nueces."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «гроно». Слово починається на r.",
+     "sentence": "Compro un ___ de uvas.",
+     "answers": [
+      "racimo"
+     ],
+     "hint": "Шість літер.",
+     "why": "Гроно: racimo, на ньому багато ягід."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hoy el pan está [fresco|gracias|hola].",
+     "why": "Hoy el pan está fresco: сьогодні хліб свіжий."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що прилавок на ринку.",
+     "right": "El puesto está en el mercado.",
+     "wrong": [
+      "El puesto está en el mercado la silla, la luz.",
+      "El puesto está en el mercado el pan, gracias."
+     ],
+     "why": "Прилавок на ринку: el puesto está en el mercado."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про кількість.",
+     "right": [
+      "El kilo",
+      "La docena",
+      "El manojo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El kilo, la docena, el manojo: кілограм, дюжина, пучок."
+    }
+   ]
+  },
+  {
+   "title": "Замовлення й торг",
+   "goal": "Попросити кілограм, зважити товар і сказати «трохи менше».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Póngame un kilo",
+     "uk": "дайте мені кілограм",
+     "say": "понгаме ун кіло",
+     "exCs": "Póngame un kilo, por favor.",
+     "exUk": "Дайте мені кілограм, будь ласка."
+    },
+    {
+     "cs": "Un poco menos",
+     "uk": "трохи менше",
+     "say": "ун почо менос",
+     "exCs": "Un poco menos, por favor.",
+     "exUk": "Трохи менше, будь ласка."
+    },
+    {
+     "cs": "Regatear",
+     "uk": "торгуватися",
+     "say": "регатеар",
+     "exCs": "No me gusta regatear.",
+     "exUk": "Не люблю торгуватися."
+    },
+    {
+     "cs": "Pesar",
+     "uk": "зважувати",
+     "say": "песар",
+     "exCs": "¿Puede pesar esto?",
+     "exUk": "Ви можете це зважити?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Regatear» означає «торгуватися».",
+     "answer": true,
+     "why": "Regatear: торгуватися."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що просиш кілограм.",
+     "right": "Póngame un kilo, por favor.",
+     "wrong": [
+      "Póngame un kilo, por favor la silla y la luz.",
+      "Póngame un kilo, por favor el pan y la cama."
+     ],
+     "why": "Просимо кілограм: póngame un kilo, por favor."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Póngame un kilo",
+       "дайте мені кілограм"
+      ],
+      [
+       "Un poco menos",
+       "трохи менше"
+      ],
+      [
+       "Regatear",
+       "торгуватися"
+      ],
+      [
+       "Pesar",
+       "зважувати"
+      ]
+     ],
+     "why": "Дайте кілограм, трохи менше, торгуватися і зважувати."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що зараз зважиш фрукти.",
+     "right": "Voy a pesar la fruta.",
+     "wrong": [
+      "Voy a pesar la fruta la silla, la luz.",
+      "Voy a pesar la fruta el pan, gracias."
+     ],
+     "why": "Зважуємо фрукти: voy a pesar la fruta."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Qué le pongo?"
+      ]
+     ],
+     "right": "Póngame un kilo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, що покласти. Просимо кілограм: póngame un kilo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «зважувати». Слово починається на p.",
+     "sentence": "¿Puede ___ esto, por favor?",
+     "answers": [
+      "pesar"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Зважувати: pesar, так роблять на вагах."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про купівлю на вагу.",
+     "right": [
+      "Póngame un kilo",
+      "Pesar",
+      "Un poco menos"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Póngame un kilo, pesar, un poco menos: дайте кілограм, зважувати, трохи менше."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En el mercadillo se puede [regatear|gracias|hola].",
+     "why": "En el mercadillo se puede regatear: на барахолці можна торгуватися."
+    }
+   ]
+  },
+  {
+   "title": "Еко й на вагу",
+   "goal": "Сказати «екологічний», «на вагу» й «дуже свіжий».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Ecológico",
+     "uk": "екологічний",
+     "say": "еколохіко",
+     "exCs": "El tomate es ecológico.",
+     "exUk": "Помідор екологічний."
+    },
+    {
+     "cs": "A granel",
+     "uk": "на вагу",
+     "say": "а гранель",
+     "exCs": "Compro las nueces a granel.",
+     "exUk": "Купую горіхи на вагу."
+    },
+    {
+     "cs": "El tendero",
+     "uk": "крамар",
+     "say": "ель тендеро",
+     "exCs": "El tendero está aquí.",
+     "exUk": "Крамар тут."
+    },
+    {
+     "cs": "Está muy fresco",
+     "uk": "дуже свіжий",
+     "say": "ести муй фреско",
+     "exCs": "El pescado está muy fresco.",
+     "exUk": "Риба дуже свіжа."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що помідор екологічний.",
+     "right": "El tomate es ecológico.",
+     "wrong": [
+      "El tomate es ecológico la silla, la luz.",
+      "El tomate es ecológico el pan, gracias."
+     ],
+     "why": "Помідор екологічний: el tomate es ecológico."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що крамар тут.",
+     "right": "El tendero está aquí.",
+     "wrong": [
+      "El tendero está aquí la silla y la luz.",
+      "El tendero está aquí el pan y la cama."
+     ],
+     "why": "Крамар тут: el tendero está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Ecológico",
+       "екологічний"
+      ],
+      [
+       "A granel",
+       "на вагу"
+      ],
+      [
+       "El tendero",
+       "крамар"
+      ],
+      [
+       "Está muy fresco",
+       "дуже свіжий"
+      ]
+     ],
+     "why": "Екологічний, на вагу, крамар і «дуже свіжий»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«A granel» означає «на вагу».",
+     "answer": true,
+     "why": "A granel: без упаковки, на вагу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай крамарю.",
+     "dialogue": [
+      [
+       "Tendero",
+       "¿Lo quiere envasado?"
+      ]
+     ],
+     "right": "No, a granel.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Крамар питає, чи пакувати. Хочемо на вагу: no, a granel."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «екологічний». Слово починається на e.",
+     "sentence": "Este tomate es ___.",
+     "answers": [
+      "ecologico"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Екологічний: ecológico, вирощений без хімії."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El pescado [está muy fresco|gracias|hola].",
+     "why": "El pescado está muy fresco: риба дуже свіжа."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про ринкові продукти.",
+     "right": [
+      "Ecológico",
+      "A granel",
+      "Está muy fresco"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Ecológico, a granel, está muy fresco: екологічний, на вагу, дуже свіжий."
+    }
+   ]
+  },
+  {
+   "title": "Ринок: розмова",
+   "goal": "Закріпити замовлення, торг, вагу й «екологічний».",
+   "repeat": [
+    "Póngame un kilo",
+    "Un poco menos",
+    "Regatear",
+    "Pesar",
+    "Ecológico",
+    "A granel",
+    "El tendero",
+    "Está muy fresco"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Póngame un kilo",
+       "дайте мені кілограм"
+      ],
+      [
+       "Un poco menos",
+       "трохи менше"
+      ],
+      [
+       "Regatear",
+       "торгуватися"
+      ],
+      [
+       "Pesar",
+       "зважувати"
+      ],
+      [
+       "A granel",
+       "на вагу"
+      ]
+     ],
+     "why": "Дайте кілограм, трохи менше, торгуватися, зважувати, на вагу."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Buenos días. ¿Los tomates son ecológicos?",
+      "Tendero: Sí, y están muy frescos.",
+      "Pablo: Póngame un kilo, por favor.",
+      "Tendero: Un kilo justo. Aquí tiene."
+     ],
+     "why": "Спершу питання про томати, далі відповідь, замовлення й видача."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Ecológico» означає «екологічний».",
+     "answer": true,
+     "why": "Ecológico: екологічний."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що крамар зважує хліб.",
+     "right": "El tendero pesa el pan.",
+     "wrong": [
+      "El tendero pesa el pan la silla y la luz.",
+      "El tendero pesa el pan el pan y la cama."
+     ],
+     "why": "Крамар зважує хліб: el tendero pesa el pan."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «торгуватися». Слово починається на r.",
+     "sentence": "Me gusta ___ en el mercado.",
+     "answers": [
+      "regatear"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Торгуватися: regatear, домовлятися про ціну."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El tomate [está muy fresco|gracias|hola].",
+     "why": "El tomate está muy fresco: помідор дуже свіжий."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про розмову з крамарем.",
+     "right": [
+      "Póngame un kilo",
+      "Un poco menos",
+      "Pesar"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Póngame un kilo, un poco menos, pesar: дайте кілограм, трохи менше, зважувати."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що купуєш рис на вагу.",
+     "right": "Compro el arroz a granel.",
+     "wrong": [
+      "Compro el arroz a granel la silla, la luz.",
+      "Compro el arroz a granel el pan, gracias."
+     ],
+     "why": "Рис на вагу: compro el arroz a granel."
+    }
+   ]
+  },
+  {
+   "title": "Грами",
+   "goal": "Назвати грами й попросити сто чи двісті грамів.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El gramo",
+     "uk": "грам",
+     "say": "ель грамо",
+     "exCs": "Un gramo no es mucho.",
+     "exUk": "Один грам — це небагато."
+    },
+    {
+     "cs": "Cien gramos",
+     "uk": "сто грамів",
+     "say": "сьєн грамос",
+     "exCs": "Cien gramos de queso, por favor.",
+     "exUk": "Сто грамів сиру, будь ласка."
+    },
+    {
+     "cs": "Quinientos gramos",
+     "uk": "п’ятсот грамів",
+     "say": "кіньєнтос грамос",
+     "exCs": "Quinientos gramos de arroz.",
+     "exUk": "П’ятсот грамів рису."
+    },
+    {
+     "cs": "Doscientos gramos",
+     "uk": "двісті грамів",
+     "say": "досьєнтос грамос",
+     "exCs": "Doscientos gramos de jamón.",
+     "exUk": "Двісті грамів шинки."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Cuánto jamón quiere?"
+      ]
+     ],
+     "right": "Cien gramos.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, скільки шинки. Просимо сто грамів: cien gramos."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El gramo",
+       "грам"
+      ],
+      [
+       "Cien gramos",
+       "сто грамів"
+      ],
+      [
+       "Quinientos gramos",
+       "п’ятсот грамів"
+      ],
+      [
+       "Doscientos gramos",
+       "двісті грамів"
+      ]
+     ],
+     "why": "Грам, сто грамів, п’ятсот грамів і двісті грамів."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що просиш сто грамів сиру.",
+     "right": "Cien gramos de queso, por favor.",
+     "wrong": [
+      "Cien gramos de queso, por favor la silla y la luz.",
+      "Cien gramos de queso, por favor el pan y la cama."
+     ],
+     "why": "Сто грамів сиру: cien gramos de queso, por favor."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El gramo» означає «грам».",
+     "answer": true,
+     "why": "El gramo: грам."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що п’ятсот грамів на вазі.",
+     "right": "Quinientos gramos están en la balanza.",
+     "wrong": [
+      "Quinientos gramos están en la balanza la silla, la luz.",
+      "Quinientos gramos están en la balanza el pan, gracias."
+     ],
+     "why": "П’ятсот грамів на вазі: quinientos gramos están en la balanza."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «грам». Слово починається на g.",
+     "sentence": "Cien ___ de queso.",
+     "answers": [
+      "gramos"
+     ],
+     "hint": "Шість літер.",
+     "why": "Грам: gramo. Сто грамів: cien gramos."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про вагу.",
+     "right": [
+      "El gramo",
+      "Cien gramos",
+      "Quinientos gramos"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El gramo, cien gramos, quinientos gramos: грам, сто грамів, п’ятсот грамів."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero [doscientos gramos|gracias|hola] de jamón.",
+     "why": "Quiero doscientos gramos de jamón: хочу двісті грамів шинки."
+    }
+   ]
+  },
+  {
+   "title": "Це все, дякую",
+   "goal": "Сказати «це все» і назвати продукт, город та ціну за кілограм.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Es todo",
+     "uk": "це все",
+     "say": "ес тодо",
+     "exCs": "Es todo, gracias.",
+     "exUk": "Це все, дякую."
+    },
+    {
+     "cs": "El producto",
+     "uk": "продукт",
+     "say": "ель продукто",
+     "exCs": "El producto está aquí.",
+     "exUk": "Продукт тут."
+    },
+    {
+     "cs": "La huerta",
+     "uk": "город",
+     "say": "ла уерта",
+     "exCs": "Los tomates son de la huerta.",
+     "exUk": "Помідори з городу."
+    },
+    {
+     "cs": "Un euro el kilo",
+     "uk": "євро за кілограм",
+     "say": "ун еуро ель кіло",
+     "exCs": "Las peras, a un euro el kilo.",
+     "exUk": "Груші по євро за кілограм."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що продукт свіжий.",
+     "right": "El producto es fresco.",
+     "wrong": [
+      "El producto es fresco la silla y la luz.",
+      "El producto es fresco el pan y la cama."
+     ],
+     "why": "Продукт свіжий: el producto es fresco."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що продукт на прилавку.",
+     "right": "El producto está en el puesto.",
+     "wrong": [
+      "El producto está en el puesto la silla, la luz.",
+      "El producto está en el puesto el pan, gracias."
+     ],
+     "why": "Продукт на прилавку: el producto está en el puesto."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Es todo",
+       "це все"
+      ],
+      [
+       "El producto",
+       "продукт"
+      ],
+      [
+       "La huerta",
+       "город"
+      ],
+      [
+       "Un euro el kilo",
+       "євро за кілограм"
+      ]
+     ],
+     "why": "Це все, продукт, город і «євро за кілограм»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La huerta» означає «город».",
+     "answer": true,
+     "why": "La huerta: город, де ростуть овочі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Algo más?"
+      ]
+     ],
+     "right": "Es todo, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, чи ще щось треба. Більше нічого: es todo, gracias."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «город». Слово починається на h.",
+     "sentence": "Los tomates son de la ___.",
+     "answers": [
+      "huerta"
+     ],
+     "hint": "Шість літер.",
+     "why": "Город: huerta, там ростуть овочі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Las peras están [a un euro el kilo|gracias|hola].",
+     "why": "Las peras están a un euro el kilo: груші по євро за кілограм."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова з розмови на ринку.",
+     "right": [
+      "El producto",
+      "La huerta",
+      "Es todo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El producto, la huerta, es todo: продукт, город, це все."
+    }
+   ]
+  },
+  {
+   "title": "Ринок: повідомлення",
+   "goal": "Прочитати повідомлення про ринок, граму й покупки.",
+   "repeat": [
+    "El gramo",
+    "Cien gramos",
+    "Quinientos gramos",
+    "Doscientos gramos",
+    "Es todo",
+    "El producto",
+    "La huerta",
+    "Un euro el kilo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Voy al mercado. ¿Quieres un kilo de tomates o una docena de huevos?",
+     "question": "Що Марта питає в Пабло?",
+     "right": "Що він хоче купити",
+     "wrong": [
+      "Котра зараз година",
+      "Де знаходиться банк"
+     ],
+     "why": "Quieres un kilo de tomates o una docena de huevos: питання, що купити."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El gramo",
+       "грам"
+      ],
+      [
+       "Doscientos gramos",
+       "двісті грамів"
+      ],
+      [
+       "El producto",
+       "продукт"
+      ],
+      [
+       "La huerta",
+       "город"
+      ],
+      [
+       "Quinientos gramos",
+       "п’ятсот грамів"
+      ]
+     ],
+     "why": "Грам, двісті грамів, продукт, город, п’ятсот грамів."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Quiero cien gramos de jamón y un manojo de perejil. Todo ecológico, por favor. Es todo.",
+     "question": "Що Пабло хоче купити?",
+     "right": "Шинку й пучок петрушки",
+     "wrong": [
+      "Хліб і молоко",
+      "Взуття й сумку"
+     ],
+     "why": "Cien gramos de jamón y un manojo de perejil: шинка й петрушка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Es todo» означає «це все».",
+     "answer": true,
+     "why": "Es todo: це все."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cuánto cuestan las peras?"
+      ]
+     ],
+     "right": "Un euro el kilo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає ціну груш. Відповідаємо: un euro el kilo."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що продукт з городу.",
+     "right": "El producto es de la huerta.",
+     "wrong": [
+      "El producto es de la huerta la silla y la luz.",
+      "El producto es de la huerta el pan y la cama."
+     ],
+     "why": "Продукт з городу: el producto es de la huerta."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Двісті грамів шинки». Почни зі слова «Doscientos».",
+     "sentence": "Doscientos gramos de jamón",
+     "why": "Фраза: doscientos gramos de jamón."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero [cien gramos|gracias|hola] de queso.",
+     "why": "Quiero cien gramos de queso: хочу сто грамів сиру."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про вагу.",
+     "right": [
+      "El gramo",
+      "Doscientos gramos",
+      "Quinientos gramos"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El gramo, doscientos gramos, quinientos gramos: грам, двісті грамів, п’ятсот грамів."
+    }
+   ]
+  },
+  {
+   "title": "Ринок: повторення",
+   "goal": "Закріпити вагу, свіжість, замовлення й слова ринку.",
+   "repeat": [
+    "El kilo",
+    "La docena",
+    "Fresco",
+    "Maduro",
+    "Póngame un kilo",
+    "Pesar",
+    "Cien gramos",
+    "Es todo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La docena» означає «дюжина».",
+     "answer": true,
+     "why": "La docena: дюжина."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Скільки чи який?",
+     "groups": {
+      "Скільки": [
+       "El kilo",
+       "La docena",
+       "Cien gramos"
+      ],
+      "Який": [
+       "Fresco",
+       "Maduro",
+       "Ecológico"
+      ]
+     },
+     "why": "El kilo, la docena, cien gramos: кількість. Fresco, maduro, ecológico: який продукт."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "El pescado está {fresco} hoy.",
+      "¿Puede {pesar} el queso, por favor?",
+      "Póngame un {kilo} de peras."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Fresco, pesar, kilo. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Fresco",
+       "свіжий"
+      ],
+      [
+       "Maduro",
+       "стиглий"
+      ],
+      [
+       "Pesar",
+       "зважувати"
+      ],
+      [
+       "Es todo",
+       "це все"
+      ],
+      [
+       "Cien gramos",
+       "сто грамів"
+      ]
+     ],
+     "why": "Свіжий, стиглий, зважувати, це все, сто грамів."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що просиш кілограм яблук.",
+     "right": "Un kilo de manzanas, por favor.",
+     "wrong": [
+      "Un kilo de manzanas, por favor la silla y la luz.",
+      "Un kilo de manzanas, por favor el pan y la cama."
+     ],
+     "why": "Кілограм яблук: un kilo de manzanas, por favor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «прилавок». Слово починається на p.",
+     "sentence": "El ___ del mercado está abierto.",
+     "answers": [
+      "puesto"
+     ],
+     "hint": "Шість літер.",
+     "why": "Прилавок: puesto, там продають товар."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "Buenos días, ¿qué desea?"
+      ]
+     ],
+     "right": "Póngame un kilo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, що треба. Просимо кілограм: póngame un kilo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про вагу.",
+     "right": [
+      "El kilo",
+      "Cien gramos",
+      "Pesar"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El kilo, cien gramos, pesar: кілограм, сто грамів, зважувати."
+    }
+   ]
+  }
+ ]
+}
