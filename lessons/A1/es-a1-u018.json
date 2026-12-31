@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u018",
+ "lessons": [
+  {
+   "title": "Обід, вечеря, салат",
+   "goal": "Назвати обід, вечерю й салат та спитати, що є поїсти.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El almuerzo",
+     "uk": "обід",
+     "say": "ель альмуерсо",
+     "exCs": "El almuerzo está aquí.",
+     "exUk": "Обід тут."
+    },
+    {
+     "cs": "La cena",
+     "uk": "вечеря",
+     "say": "ла сена",
+     "exCs": "La cena está aquí.",
+     "exUk": "Вечеря тут."
+    },
+    {
+     "cs": "La ensalada",
+     "uk": "салат",
+     "say": "ла енсалада",
+     "exCs": "La ensalada está aquí.",
+     "exUk": "Салат тут."
+    },
+    {
+     "cs": "¿Qué hay de comer?",
+     "uk": "що є поїсти?",
+     "say": "ке ай де комер",
+     "exCs": "¿Qué hay de comer, Marta?",
+     "exUk": "Що є поїсти, Марто?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що обід тут.",
+     "right": "El almuerzo está aquí.",
+     "wrong": [
+      "El almuerzo está aquí la silla y la luz.",
+      "El almuerzo está aquí el pan y la cama."
+     ],
+     "why": "Обід тут: el almuerzo está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El almuerzo",
+       "обід"
+      ],
+      [
+       "La cena",
+       "вечеря"
+      ],
+      [
+       "La ensalada",
+       "салат"
+      ],
+      [
+       "¿Qué hay de comer?",
+       "що є поїсти?"
+      ]
+     ],
+     "why": "Обід, вечеря, салат і питання «що є поїсти?»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що салат на столі.",
+     "right": "La ensalada está en la mesa.",
+     "wrong": [
+      "La ensalada está en la mesa la silla, la luz.",
+      "La ensalada está en la mesa el pan, gracias."
+     ],
+     "why": "Салат на столі: la ensalada está en la mesa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La cena» означає «вечеря».",
+     "answer": true,
+     "why": "La cena: вечеря."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Tengo hambre."
+      ]
+     ],
+     "right": "¿Qué hay de comer?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта голодна. Питаємо: що є поїсти? ¿Qué hay de comer?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вечеря». Слово починається на c.",
+     "sentence": "La ___ es a las nueve.",
+     "answers": [
+      "cena"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Вечеря: cena, вечірня їжа."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hoy en el almuerzo hay [ensalada|gracias|hola].",
+     "why": "Hoy en el almuerzo hay ensalada: сьогодні на обід салат."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про їжу.",
+     "right": [
+      "El almuerzo",
+      "La cena",
+      "La ensalada"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El almuerzo, la cena, la ensalada: обід, вечеря, салат."
+    }
+   ]
+  },
+  {
+   "title": "Паста, картопля, омлет",
+   "goal": "Назвати пасту, картоплю й омлет та сказати «смачно».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La pasta",
+     "uk": "паста",
+     "say": "ла паста",
+     "exCs": "La pasta está aquí.",
+     "exUk": "Паста тут."
+    },
+    {
+     "cs": "Las patatas",
+     "uk": "картопля",
+     "say": "лас пататас",
+     "exCs": "Las patatas están aquí.",
+     "exUk": "Картопля тут."
+    },
+    {
+     "cs": "La tortilla",
+     "uk": "омлет",
+     "say": "ла тортілья",
+     "exCs": "La tortilla está aquí.",
+     "exUk": "Омлет тут."
+    },
+    {
+     "cs": "Está rico",
+     "uk": "смачно",
+     "say": "ест рико",
+     "exCs": "El pollo está rico.",
+     "exUk": "Курка смачна."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La pasta",
+       "паста"
+      ],
+      [
+       "Las patatas",
+       "картопля"
+      ],
+      [
+       "La tortilla",
+       "омлет"
+      ],
+      [
+       "Está rico",
+       "смачно"
+      ]
+     ],
+     "why": "Паста, картопля, омлет і слова «смачно»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що паста тут.",
+     "right": "La pasta está aquí.",
+     "wrong": [
+      "La pasta está aquí la silla y la luz.",
+      "La pasta está aquí el pan y la cama."
+     ],
+     "why": "Паста тут: la pasta está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що картопля в тарілці.",
+     "right": "Las patatas están en el plato.",
+     "wrong": [
+      "Las patatas están en el plato la silla, la luz.",
+      "Las patatas están en el plato el pan, gracias."
+     ],
+     "why": "Картопля в тарілці: las patatas están en el plato."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo está el pollo?"
+      ]
+     ],
+     "right": "Está rico.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про курку. Відповідаємо: está rico."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La tortilla» означає «омлет».",
+     "answer": true,
+     "why": "La tortilla: омлет."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «картопля». Слово починається на p.",
+     "sentence": "Las ___ están en el plato.",
+     "answers": [
+      "patatas"
+     ],
+     "hint": "Сім літер.",
+     "why": "Картопля: patatas, їх варять або смажать."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про їжу.",
+     "right": [
+      "La pasta",
+      "Las patatas",
+      "La tortilla"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La pasta, las patatas, la tortilla: паста, картопля, омлет."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El pollo [está rico|gracias|hola].",
+     "why": "El pollo está rico: курка смачна."
+    }
+   ]
+  },
+  {
+   "title": "Обід: практика",
+   "goal": "Закріпити обід, вечерю, салат, пасту, картоплю й омлет.",
+   "repeat": [
+    "El almuerzo",
+    "La cena",
+    "La ensalada",
+    "¿Qué hay de comer?",
+    "La pasta",
+    "Las patatas",
+    "La tortilla",
+    "Está rico"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Está rico» означає «смачно».",
+     "answer": true,
+     "why": "Está rico: смачно."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Hola, Marta. ¿Qué hay de comer?",
+      "Marta: Hay pasta y ensalada.",
+      "Pablo: Gracias. ¿Hay tortilla?",
+      "Marta: Sí, aquí está. Está rica."
+     ],
+     "why": "Спершу вітання й питання, потім відповідь, нове питання й відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El almuerzo",
+       "обід"
+      ],
+      [
+       "La cena",
+       "вечеря"
+      ],
+      [
+       "La ensalada",
+       "салат"
+      ],
+      [
+       "La pasta",
+       "паста"
+      ],
+      [
+       "Las patatas",
+       "картопля"
+      ]
+     ],
+     "why": "Обід, вечеря, салат, паста, картопля."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що омлет тут.",
+     "right": "La tortilla está aquí.",
+     "wrong": [
+      "La tortilla está aquí la silla y la luz.",
+      "La tortilla está aquí el pan y la cama."
+     ],
+     "why": "Омлет тут: la tortilla está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «салат». Слово починається на e.",
+     "sentence": "La ___ está en la mesa.",
+     "answers": [
+      "ensalada"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Салат: ensalada, зелена страва."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La [cena|gracias|hola] es a las nueve.",
+     "why": "La cena es a las nueve: вечеря о дев’ятій."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що паста в тарілці.",
+     "right": "La pasta está en el plato.",
+     "wrong": [
+      "La pasta está en el plato la silla, la luz.",
+      "La pasta está en el plato el pan, gracias."
+     ],
+     "why": "Паста в тарілці: la pasta está en el plato."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про їжу.",
+     "right": [
+      "La tortilla",
+      "La ensalada",
+      "Las patatas"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La tortilla, la ensalada, las patatas: омлет, салат, картопля."
+    }
+   ]
+  },
+  {
+   "title": "Овочі, олія, десерт",
+   "goal": "Назвати овочі, олію й десерт та сказати «я ситий».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Las verduras",
+     "uk": "овочі",
+     "say": "лас вердурас",
+     "exCs": "Las verduras están aquí.",
+     "exUk": "Овочі тут."
+    },
+    {
+     "cs": "El aceite",
+     "uk": "олія",
+     "say": "ель асейте",
+     "exCs": "El aceite está aquí.",
+     "exUk": "Олія тут."
+    },
+    {
+     "cs": "El postre",
+     "uk": "десерт",
+     "say": "ель постре",
+     "exCs": "El postre está aquí.",
+     "exUk": "Десерт тут."
+    },
+    {
+     "cs": "Estoy lleno",
+     "uk": "я ситий",
+     "say": "естой льєно",
+     "exCs": "Estoy lleno, Marta.",
+     "exUk": "Я ситий, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Las verduras» означає «овочі».",
+     "answer": true,
+     "why": "Las verduras: овочі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що десерт тут.",
+     "right": "El postre está aquí.",
+     "wrong": [
+      "El postre está aquí la silla y la luz.",
+      "El postre está aquí el pan y la cama."
+     ],
+     "why": "Десерт тут: el postre está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Las verduras",
+       "овочі"
+      ],
+      [
+       "El aceite",
+       "олія"
+      ],
+      [
+       "El postre",
+       "десерт"
+      ],
+      [
+       "Estoy lleno",
+       "я ситий"
+      ]
+     ],
+     "why": "Овочі, олія, десерт і слова «я ситий»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що олія на столі.",
+     "right": "El aceite está en la mesa.",
+     "wrong": [
+      "El aceite está en la mesa la silla, la luz.",
+      "El aceite está en la mesa el pan, gracias."
+     ],
+     "why": "Олія на столі: el aceite está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Quieres más pasta?"
+      ]
+     ],
+     "right": "No, estoy lleno.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта пропонує ще пасти. Відповідаємо: no, estoy lleno."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «овочі». Слово починається на v.",
+     "sentence": "Las ___ están en el plato.",
+     "answers": [
+      "verduras"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Овочі: verduras, їх їдять щодня."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про їжу.",
+     "right": [
+      "Las verduras",
+      "El aceite",
+      "El postre"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Las verduras, el aceite, el postre: овочі, олія, десерт."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [postre|gracias|hola] es después de la cena.",
+     "why": "El postre es después de la cena: десерт після вечері."
+    }
+   ]
+  },
+  {
+   "title": "Морозиво, флан, меню",
+   "goal": "Назвати морозиво, флан і меню та вигукнути «як смачно!».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El helado",
+     "uk": "морозиво",
+     "say": "ель еладо",
+     "exCs": "El helado está aquí.",
+     "exUk": "Морозиво тут."
+    },
+    {
+     "cs": "El flan",
+     "uk": "флан",
+     "say": "ель флан",
+     "exCs": "El flan está aquí.",
+     "exUk": "Флан тут."
+    },
+    {
+     "cs": "El menú",
+     "uk": "меню",
+     "say": "ель меню",
+     "exCs": "El menú está aquí.",
+     "exUk": "Меню тут."
+    },
+    {
+     "cs": "¡Qué rico!",
+     "uk": "як смачно!",
+     "say": "ке рико",
+     "exCs": "¡Qué rico, Marta!",
+     "exUk": "Як смачно, Марто!"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що флан на тарілці.",
+     "right": "El flan está en el plato.",
+     "wrong": [
+      "El flan está en el plato la silla, la luz.",
+      "El flan está en el plato el pan, gracias."
+     ],
+     "why": "Флан на тарілці: el flan está en el plato."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що морозиво тут.",
+     "right": "El helado está aquí.",
+     "wrong": [
+      "El helado está aquí la silla y la luz.",
+      "El helado está aquí el pan y la cama."
+     ],
+     "why": "Морозиво тут: el helado está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El helado",
+       "морозиво"
+      ],
+      [
+       "El flan",
+       "флан"
+      ],
+      [
+       "El menú",
+       "меню"
+      ],
+      [
+       "¡Qué rico!",
+       "як смачно!"
+      ]
+     ],
+     "why": "Морозиво, флан, меню і вигук «як смачно!»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El menú» означає «меню».",
+     "answer": true,
+     "why": "El menú: меню."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Prueba el helado."
+      ]
+     ],
+     "right": "¡Qué rico!",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта дає спробувати морозиво. Кажемо: ¡qué rico!"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «морозиво». Слово починається на h.",
+     "sentence": "El ___ está frío.",
+     "answers": [
+      "helado"
+     ],
+     "hint": "Шість літер.",
+     "why": "Морозиво: helado, холодний десерт."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Miro [el menú|gracias|hola] en el restaurante.",
+     "why": "Miro el menú en el restaurante: дивлюся меню в ресторані."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про їжу.",
+     "right": [
+      "El helado",
+      "El flan",
+      "El menú"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El helado, el flan, el menú: морозиво, флан, меню."
+    }
+   ]
+  },
+  {
+   "title": "Десерт і меню: практика",
+   "goal": "Закріпити овочі, олію, десерт, морозиво, флан і меню.",
+   "repeat": [
+    "Las verduras",
+    "El aceite",
+    "El postre",
+    "Estoy lleno",
+    "El helado",
+    "El flan",
+    "El menú",
+    "¡Qué rico!"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Las verduras",
+       "овочі"
+      ],
+      [
+       "El aceite",
+       "олія"
+      ],
+      [
+       "El postre",
+       "десерт"
+      ],
+      [
+       "El helado",
+       "морозиво"
+      ],
+      [
+       "El flan",
+       "флан"
+      ]
+     ],
+     "why": "Овочі, олія, десерт, морозиво, флан."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Hola, Pablo. Aquí está el menú.",
+      "Pablo: Gracias. ¿Hay helado?",
+      "Marta: Sí. ¿Quieres el postre?",
+      "Pablo: Sí, un helado. ¡Qué rico!"
+     ],
+     "why": "Спершу вітання й меню, далі питання про морозиво, пропозиція десерту й відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Estoy lleno» означає «я ситий».",
+     "answer": true,
+     "why": "Estoy lleno: я ситий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що меню тут.",
+     "right": "El menú está aquí.",
+     "wrong": [
+      "El menú está aquí la silla y la luz.",
+      "El menú está aquí el pan y la cama."
+     ],
+     "why": "Меню тут: el menú está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «десерт». Слово починається на p.",
+     "sentence": "El ___ está en la mesa.",
+     "answers": [
+      "postre"
+     ],
+     "hint": "Шість літер.",
+     "why": "Десерт: postre, солодке після їжі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo prueba el helado: [¡Qué rico!|Adiós|Buenos días].",
+     "why": "Павло пробує десерт і каже: ¡qué rico!"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про їжу.",
+     "right": [
+      "El helado",
+      "El flan",
+      "Las verduras"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El helado, el flan, las verduras: морозиво, флан, овочі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що морозиво на столі.",
+     "right": "El helado está en la mesa.",
+     "wrong": [
+      "El helado está en la mesa la silla, la luz.",
+      "El helado está en la mesa el pan, gracias."
+     ],
+     "why": "Морозиво на столі: el helado está en la mesa."
+    }
+   ]
+  },
+  {
+   "title": "Гамбургер, піца, соус",
+   "goal": "Назвати гамбургер, піцу й соус та спитати «ти голодний?».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La hamburguesa",
+     "uk": "гамбургер",
+     "say": "ла амбургеса",
+     "exCs": "La hamburguesa está aquí.",
+     "exUk": "Гамбургер тут."
+    },
+    {
+     "cs": "La pizza",
+     "uk": "піца",
+     "say": "ла піса",
+     "exCs": "La pizza está aquí.",
+     "exUk": "Піца тут."
+    },
+    {
+     "cs": "La salsa",
+     "uk": "соус",
+     "say": "ла сальса",
+     "exCs": "La salsa está aquí.",
+     "exUk": "Соус тут."
+    },
+    {
+     "cs": "¿Tienes hambre?",
+     "uk": "ти голодний?",
+     "say": "тьєнес амбре",
+     "exCs": "¿Tienes hambre, Marta?",
+     "exUk": "Ти голодна, Марто?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Tienes hambre?"
+      ]
+     ],
+     "right": "Sí, mucha.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи ти голодний. Відповідаємо: sí, mucha."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La hamburguesa",
+       "гамбургер"
+      ],
+      [
+       "La pizza",
+       "піца"
+      ],
+      [
+       "La salsa",
+       "соус"
+      ],
+      [
+       "¿Tienes hambre?",
+       "ти голодний?"
+      ]
+     ],
+     "why": "Гамбургер, піца, соус і питання «ти голодний?»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що піца тут.",
+     "right": "La pizza está aquí.",
+     "wrong": [
+      "La pizza está aquí la silla y la luz.",
+      "La pizza está aquí el pan y la cama."
+     ],
+     "why": "Піца тут: la pizza está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La hamburguesa» означає «гамбургер».",
+     "answer": true,
+     "why": "La hamburguesa: гамбургер."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що соус у тарілці.",
+     "right": "La salsa está en el plato.",
+     "wrong": [
+      "La salsa está en el plato la silla, la luz.",
+      "La salsa está en el plato el pan, gracias."
+     ],
+     "why": "Соус у тарілці: la salsa está en el plato."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «соус». Слово починається на s.",
+     "sentence": "La ___ está en el plato.",
+     "answers": [
+      "salsa"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Соус: salsa, до м’яса й пасти."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про їжу.",
+     "right": [
+      "La hamburguesa",
+      "La pizza",
+      "La salsa"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La hamburguesa, la pizza, la salsa: гамбургер, піца, соус."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Como la pizza con [la salsa|gracias|hola].",
+     "why": "Como la pizza con la salsa: їм піцу з соусом."
+    }
+   ]
+  },
+  {
+   "title": "Сочевиця, паелья, полуденок",
+   "goal": "Назвати сочевицю, паелью й полуденок та відповісти «я йду».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Las lentejas",
+     "uk": "сочевиця",
+     "say": "лас лентехас",
+     "exCs": "Las lentejas están aquí.",
+     "exUk": "Сочевиця тут."
+    },
+    {
+     "cs": "La paella",
+     "uk": "паелья",
+     "say": "ла паелья",
+     "exCs": "La paella está aquí.",
+     "exUk": "Паелья тут."
+    },
+    {
+     "cs": "La merienda",
+     "uk": "полуденок",
+     "say": "ла мерьєнда",
+     "exCs": "La merienda está aquí.",
+     "exUk": "Полуденок тут."
+    },
+    {
+     "cs": "Ya voy",
+     "uk": "я йду",
+     "say": "я бой",
+     "exCs": "Ya voy, Marta.",
+     "exUk": "Я йду, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що сочевиця тут.",
+     "right": "Las lentejas están aquí.",
+     "wrong": [
+      "Las lentejas están aquí la silla y la luz.",
+      "Las lentejas están aquí el pan y la cama."
+     ],
+     "why": "Сочевиця тут: las lentejas están aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що паелья на столі.",
+     "right": "La paella está en la mesa.",
+     "wrong": [
+      "La paella está en la mesa la silla, la luz.",
+      "La paella está en la mesa el pan, gracias."
+     ],
+     "why": "Паелья на столі: la paella está en la mesa."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Las lentejas",
+       "сочевиця"
+      ],
+      [
+       "La paella",
+       "паелья"
+      ],
+      [
+       "La merienda",
+       "полуденок"
+      ],
+      [
+       "Ya voy",
+       "я йду"
+      ]
+     ],
+     "why": "Сочевиця, паелья, полуденок і слова «я йду»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La merienda» означає «полуденок».",
+     "answer": true,
+     "why": "La merienda: полуденок."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¡A comer!"
+      ]
+     ],
+     "right": "Ya voy.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта кличе їсти. Відповідаємо: ya voy."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сочевиця». Слово починається на l.",
+     "sentence": "Las ___ están en la mesa.",
+     "answers": [
+      "lentejas"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Сочевиця: lentejas, дрібна кругла крупа."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La [paella|gracias|hola] está caliente.",
+     "why": "La paella está caliente: паелья гаряча."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про їжу.",
+     "right": [
+      "Las lentejas",
+      "La paella",
+      "La merienda"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Las lentejas, la paella, la merienda: сочевиця, паелья, полуденок."
+    }
+   ]
+  },
+  {
+   "title": "Вечеря: повідомлення",
+   "goal": "Прочитати повідомлення про вечерю й про те, що ти ситий.",
+   "repeat": [
+    "Las verduras",
+    "El aceite",
+    "La salsa",
+    "La paella",
+    "La merienda",
+    "Ya voy",
+    "¿Qué hay de comer?",
+    "Estoy lleno"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. La cena es a las nueve. Hay pasta, ensalada y tortilla. ¿Tienes hambre? Hay helado de postre. ¡A comer!",
+     "question": "Що на десерт?",
+     "right": "Морозиво",
+     "wrong": [
+      "Флан",
+      "Піца"
+     ],
+     "why": "Hay helado de postre: на десерт морозиво."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Las verduras",
+       "овочі"
+      ],
+      [
+       "El aceite",
+       "олія"
+      ],
+      [
+       "La salsa",
+       "соус"
+      ],
+      [
+       "La paella",
+       "паелья"
+      ],
+      [
+       "La merienda",
+       "полуденок"
+      ]
+     ],
+     "why": "Овочі, олія, соус, паелья, полуденок."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Ya voy. La pasta está rica. No quiero más, estoy lleno. ¿Me pasas el menú? Gracias.",
+     "question": "Чому Пабло не хоче більше?",
+     "right": "Він ситий",
+     "wrong": [
+      "Паста гаряча",
+      "Немає хліба"
+     ],
+     "why": "Estoy lleno: Пабло ситий."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Ya voy» означає «я йду».",
+     "answer": true,
+     "why": "Ya voy: я йду."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué hay de cena?"
+      ]
+     ],
+     "right": "Hay pizza.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про вечерю. Відповідаємо: hay pizza."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що гамбургер тут.",
+     "right": "La hamburguesa está aquí.",
+     "wrong": [
+      "La hamburguesa está aquí la silla y la luz.",
+      "La hamburguesa está aquí el pan y la cama."
+     ],
+     "why": "Гамбургер тут: la hamburguesa está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Я вже ситий». Почни зі слова «Ya».",
+     "sentence": "Ya estoy lleno",
+     "why": "Спершу ya, потім estoy lleno."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [flan|gracias|hola] es de postre.",
+     "why": "El flan es de postre: флан на десерт."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про їжу.",
+     "right": [
+      "Las lentejas",
+      "La pizza",
+      "El flan"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Las lentejas, la pizza, el flan: сочевиця, піца, флан."
+    }
+   ]
+  },
+  {
+   "title": "Обід і вечеря: повторення",
+   "goal": "Закріпити страви, десерти й фрази за столом.",
+   "repeat": [
+    "El almuerzo",
+    "La hamburguesa",
+    "El menú",
+    "La tortilla",
+    "Las patatas",
+    "La pasta",
+    "La ensalada",
+    "El postre"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«¡Qué rico!» означає «як смачно!».",
+     "answer": true,
+     "why": "¡Qué rico!: як смачно!"
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Основна страва чи десерт?",
+     "groups": {
+      "Основне": [
+       "La pasta",
+       "La paella",
+       "Las lentejas"
+      ],
+      "Десерт": [
+       "El helado",
+       "El flan",
+       "La tarta"
+      ]
+     },
+     "why": "La pasta, la paella, las lentejas: основні страви. El helado, el flan, la tarta: десерт."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "La {cena} es a las nueve.",
+      "Pongo el {aceite} en la ensalada.",
+      "De postre hay {helado}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Cena, aceite, helado. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El almuerzo",
+       "обід"
+      ],
+      [
+       "La hamburguesa",
+       "гамбургер"
+      ],
+      [
+       "El menú",
+       "меню"
+      ],
+      [
+       "La tortilla",
+       "омлет"
+      ],
+      [
+       "Las patatas",
+       "картопля"
+      ]
+     ],
+     "why": "Обід, гамбургер, меню, омлет, картопля."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що паелья тут.",
+     "right": "La paella está aquí.",
+     "wrong": [
+      "La paella está aquí la silla y la luz.",
+      "La paella está aquí el pan y la cama."
+     ],
+     "why": "Паелья тут: la paella está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «обід». Слово починається на a.",
+     "sentence": "El ___ es a las dos.",
+     "answers": [
+      "almuerzo"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Обід: almuerzo, головна їжа дня."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo está la tortilla?"
+      ]
+     ],
+     "right": "¡Qué rico!",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про омлет. Відповідаємо: ¡qué rico!"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про їжу.",
+     "right": [
+      "La merienda",
+      "La salsa",
+      "Las verduras"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La merienda, la salsa, las verduras: полуденок, соус, овочі."
+    }
+   ]
+  }
+ ]
+}
