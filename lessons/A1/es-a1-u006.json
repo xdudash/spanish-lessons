@@ -1,0 +1,1338 @@
+{
+ "id": "es-a1-u006",
+ "lessons": [
+  {
+   "title": "Солодкий, солоний, гіркий",
+   "goal": "Назвати три смаки й сказати, яка на смак кава чи хліб.",
+   "repeat": [
+    "Está muy rico",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Dulce",
+     "uk": "солодкий",
+     "say": "дульсе",
+     "exCs": "El café está dulce.",
+     "exUk": "Кава солодка."
+    },
+    {
+     "cs": "Salado",
+     "uk": "солоний",
+     "say": "саладо",
+     "exCs": "El pan está salado.",
+     "exUk": "Хліб солоний."
+    },
+    {
+     "cs": "Amargo",
+     "uk": "гіркий",
+     "say": "амарго",
+     "exCs": "El café está amargo.",
+     "exUk": "Кава гірка."
+    },
+    {
+     "cs": "Está dulce",
+     "uk": "воно солодке",
+     "say": "еста дульсе",
+     "exCs": "Está dulce, gracias.",
+     "exUk": "Воно солодке, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кава солодка.",
+     "right": "El café está dulce.",
+     "wrong": [
+      "El café está dulce la silla y la luz.",
+      "El café está dulce el pan y la cama."
+     ],
+     "why": "Кава солодка: el café está dulce."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Dulce",
+       "солодкий"
+      ],
+      [
+       "Salado",
+       "солоний"
+      ],
+      [
+       "Amargo",
+       "гіркий"
+      ],
+      [
+       "Está dulce",
+       "воно солодке"
+      ]
+     ],
+     "why": "Солодкий, солоний, гіркий."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хліб солоний.",
+     "right": "El pan está salado.",
+     "wrong": [
+      "El pan está salado la silla, la luz.",
+      "El pan está salado el pan, gracias."
+     ],
+     "why": "Хліб солоний: el pan está salado."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Amargo» означає «гіркий».",
+     "answer": true,
+     "why": "Amargo: гіркий."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo está el café?"
+      ]
+     ],
+     "right": "Está muy rico.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про каву. Відповідаємо: está muy rico."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «гіркий». Слово починається на a.",
+     "sentence": "El café está ___.",
+     "answers": [
+      "amargo"
+     ],
+     "hint": "Шість літер.",
+     "why": "Гіркий: amargo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El café [está dulce|gracias|hola].",
+     "why": "El café está dulce: кава солодка."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери смаки.",
+     "right": [
+      "Dulce",
+      "Salado",
+      "Amargo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Dulce, salado, amargo: солодкий, солоний, гіркий."
+    }
+   ]
+  },
+  {
+   "title": "Кислий і гострий",
+   "goal": "Сказати, що їжа кисла, гостра або солона.",
+   "repeat": [
+    "Dulce",
+    "Salado",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Ácido",
+     "uk": "кислий",
+     "say": "асідо",
+     "exCs": "El café está ácido.",
+     "exUk": "Кава кисла."
+    },
+    {
+     "cs": "Picante",
+     "uk": "гострий",
+     "say": "піканте",
+     "exCs": "La comida está picante.",
+     "exUk": "Страва гостра."
+    },
+    {
+     "cs": "Está picante",
+     "uk": "воно гостре",
+     "say": "еста піканте",
+     "exCs": "Está picante, gracias.",
+     "exUk": "Воно гостре, дякую."
+    },
+    {
+     "cs": "Está salado",
+     "uk": "воно солоне",
+     "say": "еста саладо",
+     "exCs": "Está salado, gracias.",
+     "exUk": "Воно солоне, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Ácido",
+       "кислий"
+      ],
+      [
+       "Picante",
+       "гострий"
+      ],
+      [
+       "Está picante",
+       "воно гостре"
+      ],
+      [
+       "Está salado",
+       "воно солоне"
+      ],
+      [
+       "Dulce",
+       "солодкий"
+      ]
+     ],
+     "why": "Кислий, гострий, солоний, солодкий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що страва гостра.",
+     "right": "La comida está picante.",
+     "wrong": [
+      "La comida está picante la silla y la luz.",
+      "La comida está picante el pan y la cama."
+     ],
+     "why": "Страва гостра: la comida está picante."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кава кисла.",
+     "right": "El café está ácido.",
+     "wrong": [
+      "El café está ácido la silla, la luz.",
+      "El café está ácido el pan, gracias."
+     ],
+     "why": "Кава кисла: el café está ácido."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Colega",
+       "¿Qué tal la comida?"
+      ]
+     ],
+     "right": "Está muy picante.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Колега питає про їжу. Відповідаємо: está muy picante."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Picante» означає «гострий».",
+     "answer": true,
+     "why": "Picante: гострий."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «гострий». Слово починається на p.",
+     "sentence": "La comida está ___.",
+     "answers": [
+      "picante"
+     ],
+     "hint": "Сім літер.",
+     "why": "Гострий: picante."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери смаки.",
+     "right": [
+      "Ácido",
+      "Picante",
+      "Salado"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Ácido, picante, salado: кислий, гострий, солоний."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El pan [está salado|gracias|hola].",
+     "why": "El pan está salado: хліб солоний."
+    }
+   ]
+  },
+  {
+   "title": "Смаки: практика",
+   "goal": "Закріпити п’ять смаків і фрази «воно солодке, гостре, солоне».",
+   "repeat": [
+    "Dulce",
+    "Salado",
+    "Amargo",
+    "Está dulce",
+    "Ácido",
+    "Picante",
+    "Está picante",
+    "Está salado"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Ácido» означає «кислий».",
+     "answer": true,
+     "why": "Ácido: кислий."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Cómo está la comida?",
+      "Pablo: Está picante.",
+      "Marta: ¿Y el pan?",
+      "Pablo: Está salado."
+     ],
+     "why": "Спершу питання про їжу й відповідь, далі питання про хліб і відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Dulce",
+       "солодкий"
+      ],
+      [
+       "Amargo",
+       "гіркий"
+      ],
+      [
+       "Ácido",
+       "кислий"
+      ],
+      [
+       "Picante",
+       "гострий"
+      ],
+      [
+       "Salado",
+       "солоний"
+      ]
+     ],
+     "why": "П’ять смаків: солодкий, гіркий, кислий, гострий, солоний."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кава гірка.",
+     "right": "El café está amargo.",
+     "wrong": [
+      "El café está amargo la silla y la luz.",
+      "El café está amargo el pan y la cama."
+     ],
+     "why": "Кава гірка: el café está amargo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «солодкий». Слово починається на d.",
+     "sentence": "El café está ___.",
+     "answers": [
+      "dulce"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Солодкий: dulce."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El té [está dulce|gracias|hola].",
+     "why": "El té está dulce: чай солодкий."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хліб дуже солоний.",
+     "right": "El pan está muy salado.",
+     "wrong": [
+      "El pan está muy salado la silla, la luz.",
+      "El pan está muy salado el pan, gracias."
+     ],
+     "why": "Хліб дуже солоний: el pan está muy salado."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери смаки.",
+     "right": [
+      "Dulce",
+      "Amargo",
+      "Picante"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Dulce, amargo, picante: солодкий, гіркий, гострий."
+    }
+   ]
+  },
+  {
+   "title": "Сік, молоко, вода",
+   "goal": "Попросити сік, молоко, воду або склянку води.",
+   "repeat": [
+    "Con leche",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El zumo",
+     "uk": "сік",
+     "say": "ель сумо",
+     "exCs": "Un zumo, por favor.",
+     "exUk": "Сік, будь ласка."
+    },
+    {
+     "cs": "La leche",
+     "uk": "молоко",
+     "say": "ла лече",
+     "exCs": "Quiero leche.",
+     "exUk": "Хочу молока."
+    },
+    {
+     "cs": "El agua",
+     "uk": "вода",
+     "say": "ель агуа",
+     "exCs": "Quiero agua.",
+     "exUk": "Хочу води."
+    },
+    {
+     "cs": "Un vaso de agua",
+     "uk": "склянка води",
+     "say": "ун васо де агуа",
+     "exCs": "Un vaso de agua, gracias.",
+     "exUk": "Склянка води, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La leche» означає «молоко».",
+     "answer": true,
+     "why": "La leche: молоко."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш сік.",
+     "right": "Un zumo, por favor.",
+     "wrong": [
+      "Un zumo, por favor la silla y la luz.",
+      "Un zumo, por favor el pan y la cama."
+     ],
+     "why": "Просиш сік: un zumo, por favor."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El zumo",
+       "сік"
+      ],
+      [
+       "La leche",
+       "молоко"
+      ],
+      [
+       "El agua",
+       "вода"
+      ],
+      [
+       "Un vaso de agua",
+       "склянка води"
+      ],
+      [
+       "Con leche",
+       "з молоком"
+      ]
+     ],
+     "why": "Сік, молоко, вода."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш молока.",
+     "right": "Quiero leche.",
+     "wrong": [
+      "Quiero leche la silla, la luz.",
+      "Quiero leche el pan, gracias."
+     ],
+     "why": "Хочеш молока: quiero leche."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціантці.",
+     "dialogue": [
+      [
+       "Camarera",
+       "¿Qué desea?"
+      ]
+     ],
+     "right": "Un vaso de agua.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Офіціантка питає, що хочеш. Відповідаємо: un vaso de agua."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «молоко». Слово починається на l.",
+     "sentence": "Quiero ___ con café.",
+     "answers": [
+      "leche"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Молоко: leche."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери напої.",
+     "right": [
+      "El zumo",
+      "La leche",
+      "El agua"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El zumo, la leche, el agua: сік, молоко, вода."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El zumo|Gracias|Hola], por favor.",
+     "why": "El zumo, por favor: сік, будь ласка."
+    }
+   ]
+  },
+  {
+   "title": "Вино, пиво, чай, кава",
+   "goal": "Назвати вино, пиво, чай і попросити каву з молоком.",
+   "repeat": [
+    "El zumo",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El vino",
+     "uk": "вино",
+     "say": "ель віно",
+     "exCs": "El vino es rico.",
+     "exUk": "Вино смачне."
+    },
+    {
+     "cs": "La cerveza",
+     "uk": "пиво",
+     "say": "ла сервеса",
+     "exCs": "Una cerveza, por favor.",
+     "exUk": "Пиво, будь ласка."
+    },
+    {
+     "cs": "El té",
+     "uk": "чай",
+     "say": "ель те",
+     "exCs": "Un té, por favor.",
+     "exUk": "Чай, будь ласка."
+    },
+    {
+     "cs": "Un café con leche",
+     "uk": "кава з молоком",
+     "say": "ун кафе кон леч",
+     "exCs": "Un café con leche, gracias.",
+     "exUk": "Кава з молоком, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш чай.",
+     "right": "Un té, por favor.",
+     "wrong": [
+      "Un té, por favor la silla, la luz.",
+      "Un té, por favor el pan, gracias."
+     ],
+     "why": "Просиш чай: un té, por favor."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш каву з молоком.",
+     "right": "Un café con leche, por favor.",
+     "wrong": [
+      "Un café con leche, por favor la silla y la luz.",
+      "Un café con leche, por favor el pan y la cama."
+     ],
+     "why": "Просиш каву з молоком: un café con leche, por favor."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El vino",
+       "вино"
+      ],
+      [
+       "La cerveza",
+       "пиво"
+      ],
+      [
+       "El té",
+       "чай"
+      ],
+      [
+       "Un café con leche",
+       "кава з молоком"
+      ],
+      [
+       "El zumo",
+       "сік"
+      ]
+     ],
+     "why": "Вино, пиво, чай, кава."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La cerveza» означає «пиво».",
+     "answer": true,
+     "why": "La cerveza: пиво."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціанту.",
+     "dialogue": [
+      [
+       "Camarero",
+       "¿Qué desea?"
+      ]
+     ],
+     "right": "Un café con leche.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Офіціант питає, що хочеш. Відповідаємо: un café con leche."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El vino|Gracias|Hola] es rico.",
+     "why": "El vino es rico: вино смачне."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «пиво». Слово починається на c.",
+     "sentence": "Una ___, por favor.",
+     "answers": [
+      "cerveza"
+     ],
+     "hint": "Сім літер.",
+     "why": "Пиво: cerveza."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери напої.",
+     "right": [
+      "El vino",
+      "La cerveza",
+      "El té"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El vino, la cerveza, el té: вино, пиво, чай."
+    }
+   ]
+  },
+  {
+   "title": "Напої: практика",
+   "goal": "Закріпити напої й фразу про склянку води та каву з молоком.",
+   "repeat": [
+    "El zumo",
+    "La leche",
+    "El agua",
+    "Un vaso de agua",
+    "El vino",
+    "La cerveza",
+    "El té",
+    "Un café con leche"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El zumo",
+       "сік"
+      ],
+      [
+       "La leche",
+       "молоко"
+      ],
+      [
+       "El agua",
+       "вода"
+      ],
+      [
+       "El vino",
+       "вино"
+      ],
+      [
+       "La cerveza",
+       "пиво"
+      ]
+     ],
+     "why": "Сік, молоко, вода, вино, пиво: напої."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Camarero: ¿Qué desea?",
+      "Pablo: Un café con leche.",
+      "Camarero: ¿Algo más?",
+      "Pablo: Un vaso de agua."
+     ],
+     "why": "Спершу питання, що хочеш, і відповідь, далі питання «щось ще?» і відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El té» означає «чай».",
+     "answer": true,
+     "why": "El té: чай."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш склянку води.",
+     "right": "Un vaso de agua, por favor.",
+     "wrong": [
+      "Un vaso de agua, por favor la silla y la luz.",
+      "Un vaso de agua, por favor el pan y la cama."
+     ],
+     "why": "Просиш склянку води: un vaso de agua, por favor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вино». Слово починається на v.",
+     "sentence": "Un ___, por favor.",
+     "answers": [
+      "vino"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Вино: vino."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El té|Gracias|Hola] está caliente.",
+     "why": "El té está caliente: чай гарячий."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери напої.",
+     "right": [
+      "El zumo",
+      "La cerveza",
+      "El agua"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El zumo, la cerveza, el agua: напої."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш каву з молоком.",
+     "right": "Un café con leche, por favor.",
+     "wrong": [
+      "Un café con leche, por favor la silla, la luz.",
+      "Un café con leche, por favor el pan, gracias."
+     ],
+     "why": "Просиш каву з молоком: un café con leche, por favor."
+    }
+   ]
+  },
+  {
+   "title": "Склянка, чашка, пляшка",
+   "goal": "Попросити склянку, чашку чи пляшку.",
+   "repeat": [
+    "El agua",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El vaso",
+     "uk": "склянка",
+     "say": "ель васо",
+     "exCs": "Un vaso, por favor.",
+     "exUk": "Склянку, будь ласка."
+    },
+    {
+     "cs": "La taza",
+     "uk": "чашка",
+     "say": "ла таса",
+     "exCs": "Una taza de té.",
+     "exUk": "Чашка чаю."
+    },
+    {
+     "cs": "La botella",
+     "uk": "пляшка",
+     "say": "ла ботейя",
+     "exCs": "La botella está aquí.",
+     "exUk": "Пляшка тут."
+    },
+    {
+     "cs": "Una botella de agua",
+     "uk": "пляшка води",
+     "say": "уна ботейя де агуа",
+     "exCs": "Una botella de agua, por favor.",
+     "exUk": "Пляшку води, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціанту.",
+     "dialogue": [
+      [
+       "Camarero",
+       "¿Una taza o un vaso?"
+      ]
+     ],
+     "right": "Una taza, por favor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Офіціант питає про посуд. Відповідаємо: una taza, por favor."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El vaso",
+       "склянка"
+      ],
+      [
+       "La taza",
+       "чашка"
+      ],
+      [
+       "La botella",
+       "пляшка"
+      ],
+      [
+       "Una botella de agua",
+       "пляшка води"
+      ],
+      [
+       "El agua",
+       "вода"
+      ]
+     ],
+     "why": "Склянка, чашка, пляшка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш пляшку води.",
+     "right": "Una botella de agua, por favor.",
+     "wrong": [
+      "Una botella de agua, por favor la silla y la luz.",
+      "Una botella de agua, por favor el pan y la cama."
+     ],
+     "why": "Просиш пляшку води: una botella de agua, por favor."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La taza» означає «чашка».",
+     "answer": true,
+     "why": "La taza: чашка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш чашку чаю.",
+     "right": "Una taza de té, por favor.",
+     "wrong": [
+      "Una taza de té, por favor la silla, la luz.",
+      "Una taza de té, por favor el pan, gracias."
+     ],
+     "why": "Просиш чашку чаю: una taza de té, por favor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «склянка». Слово починається на v.",
+     "sentence": "Un ___ de agua.",
+     "answers": [
+      "vaso"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Склянка: vaso."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери посуд.",
+     "right": [
+      "El vaso",
+      "La taza",
+      "La botella"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El vaso, la taza, la botella: склянка, чашка, пляшка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[La botella|Gracias|Hola] está aquí.",
+     "why": "La botella está aquí: пляшка тут."
+    }
+   ]
+  },
+  {
+   "title": "Цукор, сіль, гаряче",
+   "goal": "Сказати, що з цукром, дуже гаряче, і попросити апельсиновий сік.",
+   "repeat": [
+    "Sin azúcar",
+    "Caliente",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Con azúcar",
+     "uk": "з цукром",
+     "say": "кон асукар",
+     "exCs": "Un café con azúcar.",
+     "exUk": "Кава з цукром."
+    },
+    {
+     "cs": "La sal",
+     "uk": "сіль",
+     "say": "ла саль",
+     "exCs": "La sal, por favor.",
+     "exUk": "Сіль, будь ласка."
+    },
+    {
+     "cs": "Está muy caliente",
+     "uk": "воно дуже гаряче",
+     "say": "еста муй кал’єнте",
+     "exCs": "El café está muy caliente.",
+     "exUk": "Кава дуже гаряча."
+    },
+    {
+     "cs": "Quiero un zumo de naranja",
+     "uk": "хочу апельсиновий сік",
+     "say": "к’єро ун сумо де наранха",
+     "exCs": "Quiero un zumo de naranja, gracias.",
+     "exUk": "Хочу апельсиновий сік, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кава дуже гаряча.",
+     "right": "El café está muy caliente.",
+     "wrong": [
+      "El café está muy caliente la silla y la luz.",
+      "El café está muy caliente el pan y la cama."
+     ],
+     "why": "Кава дуже гаряча: el café está muy caliente."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш апельсиновий сік.",
+     "right": "Quiero un zumo de naranja.",
+     "wrong": [
+      "Quiero un zumo de naranja la silla, la luz.",
+      "Quiero un zumo de naranja el pan, gracias."
+     ],
+     "why": "Просиш апельсиновий сік: quiero un zumo de naranja."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Con azúcar",
+       "з цукром"
+      ],
+      [
+       "La sal",
+       "сіль"
+      ],
+      [
+       "Está muy caliente",
+       "воно дуже гаряче"
+      ],
+      [
+       "Quiero un zumo de naranja",
+       "хочу апельсиновий сік"
+      ]
+     ],
+     "why": "Цукор, сіль, гаряче, апельсиновий сік."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La sal» означає «сіль».",
+     "answer": true,
+     "why": "La sal: сіль."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціантці.",
+     "dialogue": [
+      [
+       "Camarera",
+       "¿Con azúcar o sin azúcar?"
+      ]
+     ],
+     "right": "Sin azúcar, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Офіціантка питає про цукор. Відповідаємо: sin azúcar, gracias."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «цукор». Слово починається на a.",
+     "sentence": "Con ___, por favor.",
+     "answers": [
+      "azucar"
+     ],
+     "hint": "Шість літер.",
+     "why": "Цукор: azúcar."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El café [está muy caliente|gracias|hola].",
+     "why": "El café está muy caliente: кава дуже гаряча."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова для кафе.",
+     "right": [
+      "Con azúcar",
+      "La sal",
+      "Quiero un zumo de naranja"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Con azúcar, la sal, quiero un zumo de naranja: у кафе."
+    }
+   ]
+  },
+  {
+   "title": "Кафе й їжа: повідомлення",
+   "goal": "Прочитати повідомлення про каву, воду й смак їжі.",
+   "repeat": [
+    "Un café con leche",
+    "Sin azúcar",
+    "Está muy caliente",
+    "Está picante",
+    "Está salado",
+    "Una botella de agua",
+    "Dulce",
+    "Quiero un zumo de naranja"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. En el bar: un café con leche, sin azúcar. Está muy caliente. ¿Y tú?",
+     "question": "Що замовила Марта?",
+     "right": "Каву з молоком без цукру",
+     "wrong": [
+      "Чай із цукром і склянку молока",
+      "Апельсиновий сік і пляшку води"
+     ],
+     "why": "Un café con leche, sin azúcar: кава з молоком без цукру."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Dulce",
+       "солодкий"
+      ],
+      [
+       "Quiero un zumo de naranja",
+       "хочу апельсиновий сік"
+      ],
+      [
+       "La taza",
+       "чашка"
+      ],
+      [
+       "El vino",
+       "вино"
+      ],
+      [
+       "La sal",
+       "сіль"
+      ]
+     ],
+     "why": "Слова про смак і напої."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Jefe",
+     "body": "Buenos días. La comida está picante. El pan está salado. Quiero una botella de agua.",
+     "question": "Що шеф хоче пити?",
+     "right": "Воду",
+     "wrong": [
+      "Холодне пиво й сік разом",
+      "Чашку чаю з цукром"
+     ],
+     "why": "Quiero una botella de agua: шеф хоче воду."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El agua» означає «вода».",
+     "answer": true,
+     "why": "El agua: вода."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціанту.",
+     "dialogue": [
+      [
+       "Camarero",
+       "¿Qué desea beber?"
+      ]
+     ],
+     "right": "Un té, por favor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Офіціант питає, що хочеш пити. Відповідаємо: un té, por favor."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш склянку молока.",
+     "right": "Un vaso de leche, por favor.",
+     "wrong": [
+      "Un vaso de leche, por favor la silla y la luz.",
+      "Un vaso de leche, por favor el pan y la cama."
+     ],
+     "why": "Просиш склянку молока: un vaso de leche, por favor."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Кава з молоком». Почни зі слова «Un».",
+     "sentence": "Un café con leche",
+     "why": "Спершу un café, потім con leche."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero [una botella de agua|gracias|hola].",
+     "why": "Quiero una botella de agua: хочу пляшку води."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери посуд.",
+     "right": [
+      "El vaso",
+      "La taza",
+      "La botella"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El vaso, la taza, la botella: склянка, чашка, пляшка."
+    }
+   ]
+  },
+  {
+   "title": "Смаки й напої: повторення",
+   "goal": "Закріпити смаки, напої, цукор і сіль.",
+   "repeat": [
+    "Dulce",
+    "Amargo",
+    "Está picante",
+    "El zumo",
+    "La cerveza",
+    "Un vaso de agua",
+    "Con azúcar",
+    "La sal"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Está muy caliente» означає «воно дуже гаряче».",
+     "answer": true,
+     "why": "Está muy caliente: воно дуже гаряче."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Напій чи смак?",
+     "groups": {
+      "Напої": [
+       "El zumo",
+       "La leche",
+       "El vino"
+      ],
+      "Смаки": [
+       "Dulce",
+       "Amargo",
+       "Picante"
+      ]
+     },
+     "why": "El zumo, la leche, el vino: напої. Dulce, amargo, picante: смаки."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "El café está {amargo}.",
+      "Una {botella} de agua.",
+      "Quiero {leche}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Amargo, botella, leche. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Está picante",
+       "воно гостре"
+      ],
+      [
+       "La cerveza",
+       "пиво"
+      ],
+      [
+       "Un vaso de agua",
+       "склянка води"
+      ],
+      [
+       "Con azúcar",
+       "з цукром"
+      ],
+      [
+       "La sal",
+       "сіль"
+      ]
+     ],
+     "why": "Смаки й напої."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кава холодна.",
+     "right": "El café está frío.",
+     "wrong": [
+      "El café está frío la silla y la luz.",
+      "El café está frío el pan y la cama."
+     ],
+     "why": "Кава холодна: el café está frío."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сіль». Слово починається на s.",
+     "sentence": "Con ___, por favor.",
+     "answers": [
+      "sal"
+     ],
+     "hint": "Три літери.",
+     "why": "Сіль: sal."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo está el café?"
+      ]
+     ],
+     "right": "Está dulce.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про каву. Відповідаємо: está dulce."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери напої.",
+     "right": [
+      "El vino",
+      "El zumo",
+      "La cerveza"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El vino, el zumo, la cerveza: напої."
+    }
+   ]
+  }
+ ]
+}
