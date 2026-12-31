@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u024",
+ "lessons": [
+  {
+   "title": "Сніг, туман, хмари",
+   "goal": "Сказати «сніжить», «є туман», «хмарно» та спитати про погоду.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Nieva",
+     "uk": "сніжить",
+     "say": "ньєва",
+     "exCs": "Hoy nieva.",
+     "exUk": "Сьогодні сніжить."
+    },
+    {
+     "cs": "Hay niebla",
+     "uk": "є туман",
+     "say": "ай ньєбла",
+     "exCs": "Hay niebla hoy.",
+     "exUk": "Сьогодні туман."
+    },
+    {
+     "cs": "Está nublado",
+     "uk": "хмарно",
+     "say": "еста нублядо",
+     "exCs": "Está nublado hoy.",
+     "exUk": "Сьогодні хмарно."
+    },
+    {
+     "cs": "¿Qué tiempo hace?",
+     "uk": "яка погода?",
+     "say": "ке тьемпо асе",
+     "exCs": "¿Qué tiempo hace hoy?",
+     "exUk": "Яка сьогодні погода?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Скажи: «Сьогодні сніжить».",
+     "right": "Hoy nieva.",
+     "wrong": [
+      "Hoy nieva la silla y la luz.",
+      "Hoy nieva el pan y la cama."
+     ],
+     "why": "Сьогодні сніжить: hoy nieva."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Nieva",
+       "сніжить"
+      ],
+      [
+       "Hay niebla",
+       "є туман"
+      ],
+      [
+       "Está nublado",
+       "хмарно"
+      ],
+      [
+       "¿Qué tiempo hace?",
+       "яка погода?"
+      ]
+     ],
+     "why": "Сніжить, туман, хмарно і питання «яка погода?»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Скажи, що на вулиці туман.",
+     "right": "Hay niebla en la calle.",
+     "wrong": [
+      "Hay niebla en la calle la silla, la luz.",
+      "Hay niebla en la calle el pan, gracias."
+     ],
+     "why": "На вулиці туман: hay niebla en la calle."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Está nublado» означає «хмарно».",
+     "answer": true,
+     "why": "Está nublado: хмарно."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Buenos días, Pablo."
+      ]
+     ],
+     "right": "¿Qué tiempo hace?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Вітання. Питаємо про погоду: ¿qué tiempo hace?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «хмарно». Слово починається на n.",
+     "sentence": "Está ___ y no hay sol.",
+     "answers": [
+      "nublado"
+     ],
+     "hint": "Сім літер.",
+     "why": "Хмарно: nublado, сонця не видно."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hoy [nieva|gracias|hola] en la montaña.",
+     "why": "Hoy nieva en la montaña: сьогодні в горах сніжить."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про погоду.",
+     "right": [
+      "Nieva",
+      "Hay niebla",
+      "Está nublado"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Nieva, hay niebla, está nublado: сніжить, є туман, хмарно."
+    }
+   ]
+  },
+  {
+   "title": "Дощ, вітер, туман",
+   "goal": "Назвати дощ, вітер і туман та сказати «ясно».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La lluvia",
+     "uk": "дощ",
+     "say": "ла йювія",
+     "exCs": "La lluvia está aquí.",
+     "exUk": "Дощ тут."
+    },
+    {
+     "cs": "El viento",
+     "uk": "вітер",
+     "say": "ель вьєнто",
+     "exCs": "El viento está aquí.",
+     "exUk": "Вітер тут."
+    },
+    {
+     "cs": "La niebla",
+     "uk": "туман",
+     "say": "ла ньєбла",
+     "exCs": "La niebla está aquí.",
+     "exUk": "Туман тут."
+    },
+    {
+     "cs": "Está despejado",
+     "uk": "ясно",
+     "say": "еста деспехадо",
+     "exCs": "Está despejado hoy.",
+     "exUk": "Сьогодні ясно."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La lluvia",
+       "дощ"
+      ],
+      [
+       "El viento",
+       "вітер"
+      ],
+      [
+       "La niebla",
+       "туман"
+      ],
+      [
+       "Está despejado",
+       "ясно"
+      ]
+     ],
+     "why": "Дощ, вітер, туман і слово «ясно»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Скажи: «Сильний вітер».",
+     "right": "Hay mucho viento.",
+     "wrong": [
+      "Hay mucho viento la silla y la luz.",
+      "Hay mucho viento el pan y la cama."
+     ],
+     "why": "Сильний вітер: hay mucho viento."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Скажи, що сьогодні сильний дощ.",
+     "right": "Hoy llueve mucho.",
+     "wrong": [
+      "Hoy llueve mucho la silla, la luz.",
+      "Hoy llueve mucho el pan, gracias."
+     ],
+     "why": "Сьогодні сильний дощ: hoy llueve mucho."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo está el cielo?"
+      ]
+     ],
+     "right": "Está despejado.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про небо. Хмар немає: está despejado."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La lluvia» означає «дощ».",
+     "answer": true,
+     "why": "La lluvia: дощ."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вітер». Слово починається на v.",
+     "sentence": "Hay mucho ___ hoy.",
+     "answers": [
+      "viento"
+     ],
+     "hint": "Шість літер.",
+     "why": "Вітер: viento, він дме."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про погоду.",
+     "right": [
+      "La lluvia",
+      "El viento",
+      "La niebla"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La lluvia, el viento, la niebla: дощ, вітер, туман."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Con [la lluvia|gracias|hola] llevo paraguas.",
+     "why": "Con la lluvia llevo paraguas: під дощ беру парасольку."
+    }
+   ]
+  },
+  {
+   "title": "Погода: практика",
+   "goal": "Закріпити сніг, туман, хмари, дощ, вітер і ясну погоду.",
+   "repeat": [
+    "Nieva",
+    "Hay niebla",
+    "Está nublado",
+    "¿Qué tiempo hace?",
+    "La lluvia",
+    "El viento",
+    "La niebla",
+    "Está despejado"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Hay niebla» означає «є туман».",
+     "answer": true,
+     "why": "Hay niebla: є туман."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Buenos días, Pablo. ¿Qué tiempo hace?",
+      "Pablo: Está nublado y el viento es fuerte.",
+      "Marta: ¿Y mañana?",
+      "Pablo: Mañana nieva."
+     ],
+     "why": "Спершу вітання й питання, далі відповідь, уточнення й прогноз."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Nieva",
+       "сніжить"
+      ],
+      [
+       "Hay niebla",
+       "є туман"
+      ],
+      [
+       "La lluvia",
+       "дощ"
+      ],
+      [
+       "La niebla",
+       "туман"
+      ],
+      [
+       "Está despejado",
+       "ясно"
+      ]
+     ],
+     "why": "Сніжить, є туман, дощ, туман, ясно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Скажи: «Завтра сніжить».",
+     "right": "Mañana nieva.",
+     "wrong": [
+      "Mañana nieva la silla y la luz.",
+      "Mañana nieva el pan y la cama."
+     ],
+     "why": "Завтра сніжить: mañana nieva."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «туман». Слово починається на n.",
+     "sentence": "Hay ___ en la carretera.",
+     "answers": [
+      "niebla"
+     ],
+     "hint": "Шість літер.",
+     "why": "Туман: niebla, в ньому погано видно."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta pregunta por el tiempo: [¿Qué tiempo hace?|Adiós|Buenos días].",
+     "why": "Марта питає про погоду: ¿qué tiempo hace?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Скажи, що небо ясне.",
+     "right": "El cielo está despejado.",
+     "wrong": [
+      "El cielo está despejado la silla, la luz.",
+      "El cielo está despejado el pan, gracias."
+     ],
+     "why": "Небо ясне: el cielo está despejado."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про погоду.",
+     "right": [
+      "El viento",
+      "Hay niebla",
+      "La lluvia"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El viento, hay niebla, la lluvia: вітер, туман, дощ."
+    }
+   ]
+  },
+  {
+   "title": "Гроза, грім, блискавка",
+   "goal": "Назвати грозу, грім і блискавку та сказати «прохолодно».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La tormenta",
+     "uk": "гроза",
+     "say": "ла тормента",
+     "exCs": "La tormenta está aquí.",
+     "exUk": "Гроза тут."
+    },
+    {
+     "cs": "El trueno",
+     "uk": "грім",
+     "say": "ель труено",
+     "exCs": "El trueno está aquí.",
+     "exUk": "Грім тут."
+    },
+    {
+     "cs": "El relámpago",
+     "uk": "блискавка в небі",
+     "say": "ель релампаго",
+     "exCs": "El relámpago está aquí.",
+     "exUk": "Блискавка в небі."
+    },
+    {
+     "cs": "Hace fresco",
+     "uk": "прохолодно",
+     "say": "асе фреско",
+     "exCs": "Hace fresco hoy.",
+     "exUk": "Сьогодні прохолодно."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El relámpago» означає «блискавка в небі».",
+     "answer": true,
+     "why": "El relámpago: блискавка в небі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Скажи: «Сьогодні гроза».",
+     "right": "Hoy hay tormenta.",
+     "wrong": [
+      "Hoy hay tormenta la silla y la luz.",
+      "Hoy hay tormenta el pan y la cama."
+     ],
+     "why": "Сьогодні гроза: hoy hay tormenta."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La tormenta",
+       "гроза"
+      ],
+      [
+       "El trueno",
+       "грім"
+      ],
+      [
+       "El relámpago",
+       "блискавка в небі"
+      ],
+      [
+       "Hace fresco",
+       "прохолодно"
+      ]
+     ],
+     "why": "Гроза, грім, блискавка в небі і слово «прохолодно»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Скажи, що грім дуже сильний.",
+     "right": "El trueno es muy fuerte.",
+     "wrong": [
+      "El trueno es muy fuerte la silla, la luz.",
+      "El trueno es muy fuerte el pan, gracias."
+     ],
+     "why": "Грім дуже сильний: el trueno es muy fuerte."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Hace calor hoy?"
+      ]
+     ],
+     "right": "Hace fresco.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про спеку. Ні, прохолодно: hace fresco."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «гроза». Слово починається на t.",
+     "sentence": "Hoy hay ___ y llueve mucho.",
+     "answers": [
+      "tormenta"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Гроза: tormenta, з громом і дощем."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про погоду.",
+     "right": [
+      "La tormenta",
+      "El trueno",
+      "El relámpago"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La tormenta, el trueno, el relámpago: гроза, грім, блискавка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Después del [relámpago|gracias|hola] oigo el trueno.",
+     "why": "Después del relámpago oigo el trueno: після блискавки чую грім."
+    }
+   ]
+  },
+  {
+   "title": "Температура, градуси, прогноз",
+   "goal": "Назвати температуру, градуси й прогноз та сказати «парко».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La temperatura",
+     "uk": "температура",
+     "say": "ла температура",
+     "exCs": "La temperatura es buena.",
+     "exUk": "Температура добра."
+    },
+    {
+     "cs": "Los grados",
+     "uk": "градуси",
+     "say": "лос градос",
+     "exCs": "Los grados están aquí.",
+     "exUk": "Градуси тут."
+    },
+    {
+     "cs": "El pronóstico",
+     "uk": "прогноз",
+     "say": "ель пронострико",
+     "exCs": "El pronóstico es bueno.",
+     "exUk": "Прогноз добрий."
+    },
+    {
+     "cs": "Hace bochorno",
+     "uk": "парко",
+     "say": "асе бочорно",
+     "exCs": "Hace bochorno hoy.",
+     "exUk": "Сьогодні парко."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Скажи, що прогноз добрий.",
+     "right": "El pronóstico es bueno.",
+     "wrong": [
+      "El pronóstico es bueno la silla, la luz.",
+      "El pronóstico es bueno el pan, gracias."
+     ],
+     "why": "Прогноз добрий: el pronóstico es bueno."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Скажи: «Сьогодні двадцять градусів».",
+     "right": "Hoy hay veinte grados.",
+     "wrong": [
+      "Hoy hay veinte grados la silla y la luz.",
+      "Hoy hay veinte grados el pan y la cama."
+     ],
+     "why": "Сьогодні двадцять градусів: hoy hay veinte grados."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La temperatura",
+       "температура"
+      ],
+      [
+       "Los grados",
+       "градуси"
+      ],
+      [
+       "El pronóstico",
+       "прогноз"
+      ],
+      [
+       "Hace bochorno",
+       "парко"
+      ]
+     ],
+     "why": "Температура, градуси, прогноз і слово «парко»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La temperatura» означає «температура».",
+     "answer": true,
+     "why": "La temperatura: температура."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué tal en verano?"
+      ]
+     ],
+     "right": "Hace bochorno.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про літо. Парко: hace bochorno."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «градуси». Слово починається на g.",
+     "sentence": "Hoy hay veinte ___.",
+     "answers": [
+      "grados"
+     ],
+     "hint": "Шість літер.",
+     "why": "Градуси: grados, вони вимірюють тепло."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Según [el pronóstico|gracias|hola] mañana llueve.",
+     "why": "Según el pronóstico mañana llueve: за прогнозом завтра дощ."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про погоду.",
+     "right": [
+      "La temperatura",
+      "Los grados",
+      "El pronóstico"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La temperatura, los grados, el pronóstico: температура, градуси, прогноз."
+    }
+   ]
+  },
+  {
+   "title": "Гроза й температура: практика",
+   "goal": "Закріпити грозу, грім, блискавку, температуру, градуси й прогноз.",
+   "repeat": [
+    "La tormenta",
+    "El trueno",
+    "El relámpago",
+    "Hace fresco",
+    "La temperatura",
+    "Los grados",
+    "El pronóstico",
+    "Hace bochorno"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La tormenta",
+       "гроза"
+      ],
+      [
+       "El trueno",
+       "грім"
+      ],
+      [
+       "El relámpago",
+       "блискавка в небі"
+      ],
+      [
+       "Los grados",
+       "градуси"
+      ],
+      [
+       "Hace bochorno",
+       "парко"
+      ]
+     ],
+     "why": "Гроза, грім, блискавка в небі, градуси, парко."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Hola, Marta. ¿Qué dice el pronóstico?",
+      "Marta: Mañana hay tormenta.",
+      "Pablo: ¿Y la temperatura?",
+      "Marta: Veinte grados. Hace fresco."
+     ],
+     "why": "Спершу вітання й питання про прогноз, далі відповідь, уточнення й цифри."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El pronóstico» означає «прогноз».",
+     "answer": true,
+     "why": "El pronóstico: прогноз."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Скажи: «Грім і блискавки».",
+     "right": "Hay truenos y relámpagos.",
+     "wrong": [
+      "Hay truenos y relámpagos la silla y la luz.",
+      "Hay truenos y relámpagos el pan y la cama."
+     ],
+     "why": "Грім і блискавки: hay truenos y relámpagos."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «блискавка». Слово починається на r.",
+     "sentence": "Primero el ___ y luego el trueno.",
+     "answers": [
+      "relampago"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Блискавка: relámpago, її видно першою."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo dice que mañana [hace bochorno|gracias|hola].",
+     "why": "Pablo dice que mañana hace bochorno: Пабло каже, що завтра парко."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про погоду.",
+     "right": [
+      "El trueno",
+      "Los grados",
+      "La tormenta"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El trueno, los grados, la tormenta: грім, градуси, гроза."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Скажи, що температура приємна.",
+     "right": "La temperatura es agradable.",
+     "wrong": [
+      "La temperatura es agradable la silla, la luz.",
+      "La temperatura es agradable el pan, gracias."
+     ],
+     "why": "Температура приємна: la temperatura es agradable."
+    }
+   ]
+  },
+  {
+   "title": "Дощовик, калюжа, веселка",
+   "goal": "Назвати дощовик, калюжу й веселку та сказати «мокрий».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El impermeable",
+     "uk": "дощовик",
+     "say": "ель імпермеабле",
+     "exCs": "El impermeable está aquí.",
+     "exUk": "Дощовик тут."
+    },
+    {
+     "cs": "El charco",
+     "uk": "калюжа",
+     "say": "ель чарко",
+     "exCs": "El charco está aquí.",
+     "exUk": "Калюжа тут."
+    },
+    {
+     "cs": "El arcoíris",
+     "uk": "веселка",
+     "say": "ель аркоіріс",
+     "exCs": "El arcoíris está aquí.",
+     "exUk": "Веселка тут."
+    },
+    {
+     "cs": "Está mojado",
+     "uk": "мокрий",
+     "say": "еста мохадо",
+     "exCs": "Está mojado hoy.",
+     "exUk": "Сьогодні мокро."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo está el suelo?"
+      ]
+     ],
+     "right": "Está mojado.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про землю після дощу. Мокра: está mojado."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El impermeable",
+       "дощовик"
+      ],
+      [
+       "El charco",
+       "калюжа"
+      ],
+      [
+       "El arcoíris",
+       "веселка"
+      ],
+      [
+       "Está mojado",
+       "мокрий"
+      ]
+     ],
+     "why": "Дощовик, калюжа, веселка і слово «мокрий»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що дощовик тут.",
+     "right": "El impermeable está aquí.",
+     "wrong": [
+      "El impermeable está aquí la silla y la luz.",
+      "El impermeable está aquí el pan y la cama."
+     ],
+     "why": "Дощовик тут: el impermeable está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El arcoíris» означає «веселка».",
+     "answer": true,
+     "why": "El arcoíris: веселка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Скажи, що калюжа на вулиці.",
+     "right": "El charco está en la calle.",
+     "wrong": [
+      "El charco está en la calle la silla, la luz.",
+      "El charco está en la calle el pan, gracias."
+     ],
+     "why": "Калюжа на вулиці: el charco está en la calle."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «калюжа». Слово починається на c.",
+     "sentence": "Hay un ___ en la calle.",
+     "answers": [
+      "charco"
+     ],
+     "hint": "Шість літер.",
+     "why": "Калюжа: charco, вона лишається після дощу."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про погоду.",
+     "right": [
+      "El impermeable",
+      "El charco",
+      "El arcoíris"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El impermeable, el charco, el arcoíris: дощовик, калюжа, веселка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Después de la lluvia vemos [el arcoíris|gracias|hola].",
+     "why": "Después de la lluvia vemos el arcoíris: після дощу бачимо веселку."
+    }
+   ]
+  },
+  {
+   "title": "Лід, приморозок, вологість",
+   "goal": "Назвати лід, приморозок і вологість та сказати «сухий».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El hielo",
+     "uk": "лід",
+     "say": "ель єльо",
+     "exCs": "El hielo está aquí.",
+     "exUk": "Лід тут."
+    },
+    {
+     "cs": "La helada",
+     "uk": "приморозок",
+     "say": "ла елада",
+     "exCs": "La helada es fuerte.",
+     "exUk": "Приморозок сильний."
+    },
+    {
+     "cs": "La humedad",
+     "uk": "вологість",
+     "say": "ла умедад",
+     "exCs": "La humedad es alta.",
+     "exUk": "Вологість висока."
+    },
+    {
+     "cs": "Está seco",
+     "uk": "сухий",
+     "say": "еста секо",
+     "exCs": "Está seco hoy.",
+     "exUk": "Сьогодні сухо."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що лід тут.",
+     "right": "El hielo está aquí.",
+     "wrong": [
+      "El hielo está aquí la silla y la luz.",
+      "El hielo está aquí el pan y la cama."
+     ],
+     "why": "Лід тут: el hielo está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Скажи, що вночі приморозок.",
+     "right": "Hay helada por la noche.",
+     "wrong": [
+      "Hay helada por la noche la silla, la luz.",
+      "Hay helada por la noche el pan, gracias."
+     ],
+     "why": "Вночі приморозок: hay helada por la noche."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El hielo",
+       "лід"
+      ],
+      [
+       "La helada",
+       "приморозок"
+      ],
+      [
+       "La humedad",
+       "вологість"
+      ],
+      [
+       "Está seco",
+       "сухий"
+      ]
+     ],
+     "why": "Лід, приморозок, вологість і слово «сухий»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La humedad» означає «вологість».",
+     "answer": true,
+     "why": "La humedad: вологість."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo está el pan?"
+      ]
+     ],
+     "right": "Está seco.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про хліб. Він черствий: está seco."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «лід». Слово починається на h.",
+     "sentence": "En el vaso hay agua y ___.",
+     "answers": [
+      "hielo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Лід: hielo, він холодить воду."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hace frío y hay [hielo|gracias|hola] en la calle.",
+     "why": "Hace frío y hay hielo en la calle: холодно й на вулиці лід."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про погоду.",
+     "right": [
+      "El hielo",
+      "La helada",
+      "La humedad"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El hielo, la helada, la humedad: лід, приморозок, вологість."
+    }
+   ]
+  },
+  {
+   "title": "Погода: повідомлення",
+   "goal": "Прочитати повідомлення про дощ, лід і приморозок.",
+   "repeat": [
+    "El impermeable",
+    "El charco",
+    "El arcoíris",
+    "Está mojado",
+    "El hielo",
+    "La helada",
+    "La humedad",
+    "Está seco"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Hoy llueve mucho. Llevo el impermeable. Hay un charco grande en la calle. Todo está mojado.",
+     "question": "Що вдягла Марта?",
+     "right": "Дощовик",
+     "wrong": [
+      "Шарф",
+      "Кепку"
+     ],
+     "why": "Llevo el impermeable: Марта в дощовику."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El impermeable",
+       "дощовик"
+      ],
+      [
+       "El charco",
+       "калюжа"
+      ],
+      [
+       "El arcoíris",
+       "веселка"
+      ],
+      [
+       "El hielo",
+       "лід"
+      ],
+      [
+       "La humedad",
+       "вологість"
+      ]
+     ],
+     "why": "Дощовик, калюжа, веселка, лід, вологість."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Mañana hay helada y hielo en el camino. La humedad es alta. El pan está seco.",
+     "question": "Що буде завтра?",
+     "right": "Приморозок і лід",
+     "wrong": [
+      "Спека",
+      "Туман"
+     ],
+     "why": "Hay helada y hielo: буде приморозок і лід."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La helada» означає «приморозок».",
+     "answer": true,
+     "why": "La helada: приморозок."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo está el paraguas?"
+      ]
+     ],
+     "right": "Está mojado.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про парасольку після дощу. Мокра: está mojado."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що веселка в небі.",
+     "right": "El arcoíris está en el cielo.",
+     "wrong": [
+      "El arcoíris está en el cielo la silla y la luz.",
+      "El arcoíris está en el cielo el pan y la cama."
+     ],
+     "why": "Веселка в небі: el arcoíris está en el cielo."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Сьогодні сильний дощ». Почни зі слова «Hoy».",
+     "sentence": "Hoy llueve mucho",
+     "why": "Фраза: hoy llueve mucho."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El pan está [seco|gracias|hola].",
+     "why": "El pan está seco: хліб черствий."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про погоду.",
+     "right": [
+      "La helada",
+      "El hielo",
+      "El arcoíris"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La helada, el hielo, el arcoíris: приморозок, лід, веселка."
+    }
+   ]
+  },
+  {
+   "title": "Погода: повторення",
+   "goal": "Закріпити погоду, прогноз і одяг під дощ.",
+   "repeat": [
+    "La lluvia",
+    "El viento",
+    "Nieva",
+    "La tormenta",
+    "El pronóstico",
+    "El impermeable",
+    "El hielo",
+    "¿Qué tiempo hace?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Hace fresco» означає «прохолодно».",
+     "answer": true,
+     "why": "Hace fresco: прохолодно."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Тепло чи холодно?",
+     "groups": {
+      "Тепло": [
+       "Hace calor",
+       "Hace mucho calor",
+       "Hace bochorno"
+      ],
+      "Холодно": [
+       "Hace frío",
+       "Nieva",
+       "La helada"
+      ]
+     },
+     "why": "Hace calor, hace mucho calor, hace bochorno: тепло. Hace frío, nieva, la helada: холодно."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "En invierno {nieva} mucho.",
+      "Con la lluvia llevo el {impermeable}.",
+      "Hoy hay {tormenta} y truenos."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Nieva, impermeable, tormenta. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Nieva",
+       "сніжить"
+      ],
+      [
+       "La lluvia",
+       "дощ"
+      ],
+      [
+       "El viento",
+       "вітер"
+      ],
+      [
+       "El pronóstico",
+       "прогноз"
+      ],
+      [
+       "El hielo",
+       "лід"
+      ]
+     ],
+     "why": "Сніжить, дощ, вітер, прогноз, лід."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Скажи: «Завтра прохолодно».",
+     "right": "Mañana hace fresco.",
+     "wrong": [
+      "Mañana hace fresco la silla y la luz.",
+      "Mañana hace fresco el pan y la cama."
+     ],
+     "why": "Завтра прохолодно: mañana hace fresco."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дощ». Слово починається на l.",
+     "sentence": "Con la ___ llevo paraguas.",
+     "answers": [
+      "lluvia"
+     ],
+     "hint": "Шість літер.",
+     "why": "Дощ: lluvia, під нього беруть парасольку."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Voy a salir ahora."
+      ]
+     ],
+     "right": "¿Qué tiempo hace?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта виходить. Питаємо про погоду: ¿qué tiempo hace?"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про погоду.",
+     "right": [
+      "La tormenta",
+      "El impermeable",
+      "El hielo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La tormenta, el impermeable, el hielo: гроза, дощовик, лід."
+    }
+   ]
+  }
+ ]
+}
