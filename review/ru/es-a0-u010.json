@@ -1,0 +1,1 @@
+{"06": {"digest": "52228ffc7ecf", "answers": {"ex01": ["l1", "l2", "l3", "l4"], "ex02": true, "ex03": "¿Este autobús va a la estación?", "ex04": {"Este autobús": "этот автобус", "Va a": "едет до", "La estación": "станция", "El andén": "платформа"}, "ex05": "La próxima parada", "ex06": "parada", "ex07": ["Va a", "La próxima parada", "Es la mía"], "ex08": ["va"]}, "doubts": {}}}

@@ -6,3 +6,7 @@ ticket
 Ticket
 bano
 miercoles
+estacion
+proximo
+anden
+linea

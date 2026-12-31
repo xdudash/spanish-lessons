@@ -1,0 +1,1318 @@
+{
+ "id": "es-a0-u010",
+ "lessons": [
+  {
+   "title": "Метро, автобус, потяг",
+   "goal": "Назвати транспорт і спитати, де зупинка.",
+   "repeat": [
+    "Perdone",
+    "Cerca",
+    "Allí",
+    "Al lado"
+   ],
+   "words": [
+    {
+     "cs": "El metro",
+     "uk": "метро",
+     "say": "ель метро",
+     "exCs": "El metro está cerca.",
+     "exUk": "Метро близько."
+    },
+    {
+     "cs": "El autobús",
+     "uk": "автобус",
+     "say": "ель аутобус",
+     "exCs": "El autobús, por favor.",
+     "exUk": "Автобус, будь ласка."
+    },
+    {
+     "cs": "El tren",
+     "uk": "потяг",
+     "say": "ель трен",
+     "exCs": "El tren está allí.",
+     "exUk": "Потяг там."
+    },
+    {
+     "cs": "La parada",
+     "uk": "зупинка",
+     "say": "ла парада",
+     "exCs": "La parada está al lado.",
+     "exUk": "Зупинка поруч."
+    },
+    {
+     "cs": "Dónde está la parada",
+     "uk": "де зупинка",
+     "say": "донде ест ла парада",
+     "exCs": "Perdone, ¿dónde está la parada?",
+     "exUk": "Перепрошую, де зупинка?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти шукаєш зупинку й питаєш перехожого.",
+     "right": "Perdone, ¿dónde está la parada?",
+     "wrong": [
+      "Perdone, ¿cuánto es la parada?",
+      "Perdone, ¿qué hora es la parada?"
+     ],
+     "why": "Де зупинка: ¿Dónde está la parada?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El metro",
+       "метро"
+      ],
+      [
+       "El autobús",
+       "автобус"
+      ],
+      [
+       "El tren",
+       "потяг"
+      ],
+      [
+       "La parada",
+       "зупинка"
+      ]
+     ],
+     "why": "Чотири слова про транспорт."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти чекаєш на зупинці. Що під’їде?",
+     "right": "El autobús",
+     "wrong": [
+      "El tren",
+      "El pan"
+     ],
+     "why": "На зупинці чекають автобус: el autobús."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El tren» означає «потяг».",
+     "answer": true,
+     "why": "El tren: потяг."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай перехожому.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Perdone, ¿dónde está la parada?"
+      ]
+     ],
+     "right": "Está allí, al lado.",
+     "wrong": [
+      "Son las tres.",
+      "Hoy es lunes."
+     ],
+     "why": "Пабло питає, де зупинка. Відповідаємо: Está allí, al lado."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «метро». Слово починається на m.",
+     "sentence": "El ___ está cerca.",
+     "answers": [
+      "metro"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Metro: метро."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La [parada|gracias|hola] está allí.",
+     "why": "La parada: зупинка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Спитай: «Де зупинка?». Почни зі слова «Dónde».",
+     "sentence": "Dónde está la parada",
+     "why": "Спершу dónde está, потім la parada."
+    }
+   ]
+  },
+  {
+   "title": "Квиток",
+   "goal": "Попросити квиток і спитати ціну.",
+   "repeat": [
+    "Por favor",
+    "Hasta el lunes",
+    "Son las dos",
+    "Café"
+   ],
+   "words": [
+    {
+     "cs": "Un billete",
+     "uk": "квиток",
+     "say": "ун бієте",
+     "exCs": "Un billete, por favor.",
+     "exUk": "Один квиток, будь ласка."
+    },
+    {
+     "cs": "Ida y vuelta",
+     "uk": "туди й назад",
+     "say": "іда і буельта",
+     "exCs": "Un billete de ida y vuelta.",
+     "exUk": "Квиток туди й назад."
+    },
+    {
+     "cs": "El precio",
+     "uk": "ціна",
+     "say": "ель пресіо",
+     "exCs": "¿Cuál es el precio?",
+     "exUk": "Яка ціна?"
+    },
+    {
+     "cs": "Dos billetes",
+     "uk": "два квитки",
+     "say": "дос бієтес",
+     "exCs": "Dos billetes, por favor.",
+     "exUk": "Два квитки, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти в касі. Що скажеш?",
+     "right": "Un billete, por favor.",
+     "wrong": [
+      "Un café, por favor.",
+      "Una bolsa, por favor."
+     ],
+     "why": "У касі просимо квиток: un billete."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш ціну квитка.",
+     "right": "¿Cuánto cuesta el billete?",
+     "wrong": [
+      "¿Qué hora es el billete?",
+      "¿Dónde está el billete?"
+     ],
+     "why": "Ціна: ¿Cuánto cuesta?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Un billete",
+       "квиток"
+      ],
+      [
+       "Ida y vuelta",
+       "туди й назад"
+      ],
+      [
+       "El precio",
+       "ціна"
+      ],
+      [
+       "Dos billetes",
+       "два квитки"
+      ]
+     ],
+     "why": "Чотири фрази для каси."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай касирці.",
+     "dialogue": [
+      [
+       "Cajera",
+       "¿Qué desea?"
+      ]
+     ],
+     "right": "Dos billetes, por favor.",
+     "wrong": [
+      "Hasta mañana.",
+      "Son las tres."
+     ],
+     "why": "Касирка питає, що потрібно. Відповідаємо: Dos billetes, por favor."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Ida y vuelta» означає «туди й назад».",
+     "answer": true,
+     "why": "Ida y vuelta: туди й назад."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «квиток». Слово починається на b.",
+     "sentence": "Un ___, por favor.",
+     "answers": [
+      "billete"
+     ],
+     "hint": "Сім літер.",
+     "why": "Billete: квиток."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази для каси.",
+     "right": [
+      "Un billete",
+      "Dos billetes",
+      "El precio"
+     ],
+     "wrong": [
+      "Hasta el lunes",
+      "Son las dos"
+     ],
+     "why": "Un billete, dos billetes, el precio: для каси."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Un billete de [ida|gracias|hola] y vuelta.",
+     "why": "Ida y vuelta: туди й назад."
+    }
+   ]
+  },
+  {
+   "title": "Транспорт: практика",
+   "goal": "Спитати про зупинку й купити квиток.",
+   "repeat": [
+    "El metro",
+    "El autobús",
+    "El tren",
+    "La parada",
+    "Un billete",
+    "Dos billetes",
+    "Ida y vuelta",
+    "Cuánto cuesta"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Un billete, por favor.",
+      "Cajera: Son dos euros.",
+      "Pablo: Aquí tiene.",
+      "Cajera: Gracias a usted."
+     ],
+     "why": "Спершу прохання, потім ціна, а далі оплата й подяка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El metro",
+       "метро"
+      ],
+      [
+       "El tren",
+       "потяг"
+      ],
+      [
+       "La parada",
+       "зупинка"
+      ],
+      [
+       "Un billete",
+       "квиток"
+      ],
+      [
+       "Ida y vuelta",
+       "туди й назад"
+      ]
+     ],
+     "why": "Слова про транспорт і квиток."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Dos billetes» означає «два квитки».",
+     "answer": true,
+     "why": "Dos billetes: два квитки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, скільки коштує квиток.",
+     "right": "¿Cuánto cuesta el billete?",
+     "wrong": [
+      "¿Dónde cuesta el billete?",
+      "¿Qué hora cuesta el billete?"
+     ],
+     "why": "Ціна: ¿Cuánto cuesta?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «потяг». Слово починається на t.",
+     "sentence": "El ___ está allí.",
+     "answers": [
+      "tren"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Tren: потяг."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿Dónde está la [parada|gracias|hola]?",
+     "why": "La parada: зупинка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Тобі треба повернутися. Який квиток візьмеш?",
+     "right": "Ida y vuelta",
+     "wrong": [
+      "Dos billetes",
+      "Un euro"
+     ],
+     "why": "Туди й назад: ida y vuelta."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери транспорт.",
+     "right": [
+      "El metro",
+      "El autobús",
+      "El tren"
+     ],
+     "wrong": [
+      "La parada",
+      "Un billete"
+     ],
+     "why": "Metro, autobús, tren: транспорт."
+    }
+   ]
+  },
+  {
+   "title": "Станція й лінія",
+   "goal": "Назвати станцію, лінію й платформу.",
+   "repeat": [
+    "A la derecha",
+    "Cerca",
+    "Qué hora es",
+    "Cuánto es"
+   ],
+   "words": [
+    {
+     "cs": "La estación",
+     "uk": "станція",
+     "say": "ла естасьйон",
+     "exCs": "La estación está cerca.",
+     "exUk": "Станція близько."
+    },
+    {
+     "cs": "La línea",
+     "uk": "лінія",
+     "say": "ла лінеа",
+     "exCs": "¿Qué línea es?",
+     "exUk": "Яка це лінія?"
+    },
+    {
+     "cs": "El andén",
+     "uk": "платформа",
+     "say": "ель андень",
+     "exCs": "El andén está abajo.",
+     "exUk": "Платформа внизу."
+    },
+    {
+     "cs": "Qué línea",
+     "uk": "яка лінія",
+     "say": "ке лінеа",
+     "exCs": "¿Qué línea es?",
+     "exUk": "Яка це лінія?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "У метро ти питаєш, яка це лінія.",
+     "right": "¿Qué línea es?",
+     "wrong": [
+      "¿Qué hora es?",
+      "¿Cuánto es?"
+     ],
+     "why": "Яка лінія: ¿Qué línea es?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La estación",
+       "станція"
+      ],
+      [
+       "La línea",
+       "лінія"
+      ],
+      [
+       "El andén",
+       "платформа"
+      ],
+      [
+       "Qué línea",
+       "яка лінія"
+      ]
+     ],
+     "why": "Чотири слова про метро."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Де чекають потяг?",
+     "right": "En el andén",
+     "wrong": [
+      "En la bolsa",
+      "En la carta"
+     ],
+     "why": "Потяг чекають на платформі: en el andén."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La estación» означає «зупинка».",
+     "answer": false,
+     "why": "La estación: станція. Зупинка: la parada."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde está la estación?"
+      ]
+     ],
+     "right": "Está cerca, a la derecha.",
+     "wrong": [
+      "Son las cinco.",
+      "Es un euro."
+     ],
+     "why": "Марта питає, де станція. Відповідаємо: Está cerca, a la derecha."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «лінія». Слово починається на l.",
+     "sentence": "¿Qué ___ es?",
+     "answers": [
+      "linea"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Línea: лінія."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про метро.",
+     "right": [
+      "La estación",
+      "La línea",
+      "El andén"
+     ],
+     "wrong": [
+      "Un café",
+      "La carta"
+     ],
+     "why": "Estación, línea, andén: слова про метро."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [andén|gracias|hola] está abajo.",
+     "why": "El andén: платформа."
+    }
+   ]
+  },
+  {
+   "title": "Чи їде він туди?",
+   "goal": "Спитати, чи їде автобус куди треба, і назвати зупинку.",
+   "repeat": [
+    "Perdone",
+    "Plaza",
+    "Por favor",
+    "Café"
+   ],
+   "words": [
+    {
+     "cs": "Va a",
+     "uk": "їде до",
+     "say": "ба а",
+     "exCs": "¿Este autobús va a la plaza?",
+     "exUk": "Цей автобус їде на площу?"
+    },
+    {
+     "cs": "Este autobús",
+     "uk": "цей автобус",
+     "say": "есте аутобус",
+     "exCs": "Este autobús va al centro.",
+     "exUk": "Цей автобус їде в центр."
+    },
+    {
+     "cs": "La próxima parada",
+     "uk": "наступна зупинка",
+     "say": "ла проксіма парада",
+     "exCs": "La próxima parada es la mía.",
+     "exUk": "Наступна зупинка моя."
+    },
+    {
+     "cs": "Es la mía",
+     "uk": "це моя зупинка",
+     "say": "ес ла мія",
+     "exCs": "Perdone, es la mía.",
+     "exUk": "Перепрошую, це моя зупинка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Тобі виходити на наступній. Що скажеш?",
+     "right": "Perdone, es la mía.",
+     "wrong": [
+      "Perdone, es un billete.",
+      "Perdone, son las tres."
+     ],
+     "why": "Виходиш: Perdone, es la mía."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш знати, чи автобус їде на площу.",
+     "right": "¿Este autobús va a la plaza?",
+     "wrong": [
+      "¿Este autobús es la plaza?",
+      "¿Este autobús tiene plaza?"
+     ],
+     "why": "Чи їде автобус: ¿Va a la plaza?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Va a",
+       "їде до"
+      ],
+      [
+       "Este autobús",
+       "цей автобус"
+      ],
+      [
+       "La próxima parada",
+       "наступна зупинка"
+      ],
+      [
+       "Es la mía",
+       "це моя зупинка"
+      ]
+     ],
+     "why": "Чотири фрази для автобуса."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La próxima parada» означає «наступна зупинка».",
+     "answer": true,
+     "why": "La próxima parada: наступна зупинка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай водієві.",
+     "dialogue": [
+      [
+       "Conductor",
+       "¿Adónde va?"
+      ]
+     ],
+     "right": "Al centro, por favor.",
+     "wrong": [
+      "Un café, por favor.",
+      "Hoy es lunes."
+     ],
+     "why": "Водій питає, куди їдеш. Відповідаємо: Al centro, por favor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «цей». Слово починається на e.",
+     "sentence": "___ autobús va al centro.",
+     "answers": [
+      "este"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Este: цей."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Це моя зупинка». Почни зі слова «Es».",
+     "sentence": "Es la mía",
+     "why": "Спершу es, потім la mía."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La próxima [parada|gracias|hola] es la mía.",
+     "why": "La próxima parada: наступна зупинка."
+    }
+   ]
+  },
+  {
+   "title": "Автобус: практика",
+   "goal": "Спитати про автобус і вийти на своїй зупинці.",
+   "repeat": [
+    "Este autobús",
+    "Va a",
+    "La próxima parada",
+    "Es la mía",
+    "La estación",
+    "El andén",
+    "Un billete",
+    "Dónde está la parada"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Perdone, ¿este autobús va a la estación?",
+      "Conductor: Sí, va a la estación.",
+      "Pablo: Un billete, por favor.",
+      "Conductor: Son dos euros."
+     ],
+     "why": "Спершу питання, потім відповідь, а далі прохання й ціна."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Es la mía» кажуть, коли виходять на своїй зупинці.",
+     "answer": true,
+     "why": "Es la mía: це моя зупинка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, чи автобус їде на станцію.",
+     "right": "¿Este autobús va a la estación?",
+     "wrong": [
+      "¿Este autobús come la estación?",
+      "¿Este autobús es una estación?"
+     ],
+     "why": "Чи їде автобус: ¿Va a la estación?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Este autobús",
+       "цей автобус"
+      ],
+      [
+       "Va a",
+       "їде до"
+      ],
+      [
+       "La estación",
+       "станція"
+      ],
+      [
+       "El andén",
+       "платформа"
+      ]
+     ],
+     "why": "Слова про автобус і метро."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яка зупинка наступна?",
+     "right": "La próxima parada",
+     "wrong": [
+      "La última carta",
+      "El próximo pan"
+     ],
+     "why": "Наступна зупинка: la próxima parada."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «зупинка». Слово починається на p.",
+     "sentence": "La ___ está cerca.",
+     "answers": [
+      "parada"
+     ],
+     "hint": "Шість літер.",
+     "why": "Parada: зупинка."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази для автобуса.",
+     "right": [
+      "Va a",
+      "Es la mía",
+      "La próxima parada"
+     ],
+     "wrong": [
+      "Hasta el lunes",
+      "Con leche"
+     ],
+     "why": "Va a, es la mía, la próxima parada: для автобуса."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿Este autobús [va|gracias|hola] a la plaza?",
+     "why": "Va a: їде до."
+    }
+   ]
+  },
+  {
+   "title": "Підйом і вихід",
+   "goal": "Увійти, вийти й попросити пропустити.",
+   "repeat": [
+    "Es la mía",
+    "Un billete",
+    "Hasta mañana",
+    "Dos billetes"
+   ],
+   "words": [
+    {
+     "cs": "Subo aquí",
+     "uk": "я сідаю тут",
+     "say": "суво акі",
+     "exCs": "Subo aquí, gracias.",
+     "exUk": "Я сідаю тут, дякую."
+    },
+    {
+     "cs": "Bajo aquí",
+     "uk": "я виходжу тут",
+     "say": "бахо акі",
+     "exCs": "Bajo aquí, por favor.",
+     "exUk": "Я виходжу тут, будь ласка."
+    },
+    {
+     "cs": "Está libre",
+     "uk": "вільно",
+     "say": "ест лібре",
+     "exCs": "¿Está libre este sitio?",
+     "exUk": "Це місце вільне?"
+    },
+    {
+     "cs": "Sube",
+     "uk": "заходьте",
+     "say": "суве",
+     "exCs": "Sube, por favor.",
+     "exUk": "Заходьте, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "В автобусі тісно, а тобі виходити.",
+     "right": "Con permiso, bajo aquí.",
+     "wrong": [
+      "Con permiso, subo aquí.",
+      "Con tarjeta, bajo aquí."
+     ],
+     "why": "Просимо пропустити: Con permiso, bajo aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти виходиш. Що скажеш?",
+     "right": "Bajo aquí.",
+     "wrong": [
+      "Subo aquí.",
+      "Hasta mañana."
+     ],
+     "why": "Виходиш: Bajo aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Subo aquí",
+       "я сідаю тут"
+      ],
+      [
+       "Bajo aquí",
+       "я виходжу тут"
+      ],
+      [
+       "Está libre",
+       "вільно"
+      ],
+      [
+       "Sube",
+       "заходьте"
+      ]
+     ],
+     "why": "Чотири фрази для автобуса."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай пасажиру.",
+     "dialogue": [
+      [
+       "Pasajero",
+       "¿Baja aquí?"
+      ]
+     ],
+     "right": "Sí, bajo aquí.",
+     "wrong": [
+      "Dos billetes.",
+      "Son las diez."
+     ],
+     "why": "Пасажир питає, чи виходиш. Відповідаємо: Sí, bajo aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Subo aquí» означає «я виходжу тут».",
+     "answer": false,
+     "why": "Subo aquí: я сідаю тут. Виходжу: bajo aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «з дозволу». Слово починається на p.",
+     "sentence": "Con ___.",
+     "answers": [
+      "permiso"
+     ],
+     "hint": "Сім літер.",
+     "why": "Con permiso: з вашого дозволу."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази, коли виходиш.",
+     "right": [
+      "Bajo aquí",
+      "Con permiso",
+      "Es la mía"
+     ],
+     "wrong": [
+      "Subo aquí",
+      "Un billete"
+     ],
+     "why": "Bajo aquí, con permiso, es la mía: виходиш."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿Está [libre|gracias|hola] este sitio?",
+     "why": "Está libre: вільно."
+    }
+   ]
+  },
+  {
+   "title": "Коли наступний?",
+   "goal": "Спитати, коли їде наступний, і почути про затримку.",
+   "repeat": [
+    "Hoy es lunes",
+    "Un billete",
+    "Con permiso",
+    "Con tarjeta"
+   ],
+   "words": [
+    {
+     "cs": "El próximo",
+     "uk": "наступний",
+     "say": "ель проксімо",
+     "exCs": "¿Cuándo llega el próximo?",
+     "exUk": "Коли приїде наступний?"
+    },
+    {
+     "cs": "Cada diez minutos",
+     "uk": "кожні десять хвилин",
+     "say": "када дьєс мінутос",
+     "exCs": "Pasa cada diez minutos.",
+     "exUk": "Їде кожні десять хвилин."
+    },
+    {
+     "cs": "Hay retraso",
+     "uk": "є затримка",
+     "say": "ай ретрасо",
+     "exCs": "Hay retraso en el metro.",
+     "exUk": "У метро затримка."
+    },
+    {
+     "cs": "Ya llega",
+     "uk": "уже їде",
+     "say": "я єга",
+     "exCs": "Ya llega el autobús.",
+     "exUk": "Автобус уже їде."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Hay retraso» означає «є затримка».",
+     "answer": true,
+     "why": "Hay retraso: є затримка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El próximo",
+       "наступний"
+      ],
+      [
+       "Cada diez minutos",
+       "кожні десять хвилин"
+      ],
+      [
+       "Hay retraso",
+       "є затримка"
+      ],
+      [
+       "Ya llega",
+       "уже їде"
+      ]
+     ],
+     "why": "Чотири фрази про очікування."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, коли приїде наступний автобус.",
+     "right": "¿Cuándo llega el próximo?",
+     "wrong": [
+      "¿Cuánto cuesta el próximo?",
+      "¿Dónde está el próximo pan?"
+     ],
+     "why": "Коли приїде: ¿Cuándo llega?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Автобус уже видно. Що скажеш?",
+     "right": "Ya llega el autobús.",
+     "wrong": [
+      "Hay retraso.",
+      "Cada diez minutos."
+     ],
+     "why": "Автобус уже їде: ya llega."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cuándo llega el próximo?"
+      ]
+     ],
+     "right": "Pasa cada diez minutos.",
+     "wrong": [
+      "Con tarjeta, gracias.",
+      "Hoy es lunes."
+     ],
+     "why": "Марта питає, коли наступний. Відповідаємо: Pasa cada diez minutos."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «затримка». Слово починається на r.",
+     "sentence": "Hay ___.",
+     "answers": [
+      "retraso"
+     ],
+     "hint": "Сім літер.",
+     "why": "Retraso: затримка."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про очікування.",
+     "right": [
+      "El próximo",
+      "Hay retraso",
+      "Ya llega"
+     ],
+     "wrong": [
+      "Un billete",
+      "Con permiso"
+     ],
+     "why": "El próximo, hay retraso, ya llega: про очікування."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pasa cada [diez|gracias|hola] minutos.",
+     "why": "Cada diez minutos: кожні десять хвилин."
+    }
+   ]
+  },
+  {
+   "title": "Квиток і повідомлення",
+   "goal": "Прочитати квиток і повідомлення про поїздку.",
+   "repeat": [
+    "Un billete",
+    "Ida y vuelta",
+    "La línea",
+    "Hay retraso",
+    "La estación",
+    "El andén",
+    "Hasta mañana",
+    "Por favor"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Подивись на квиток.",
+     "title": "Billete de metro",
+     "fields": [
+      [
+       "Tipo",
+       "Ida y vuelta"
+      ],
+      [
+       "Línea",
+       "2"
+      ],
+      [
+       "Estación",
+       "Plaza"
+      ],
+      [
+       "Precio",
+       "4 euros"
+      ]
+     ],
+     "question": "Скільки коштує квиток?",
+     "right": "4 євро",
+     "wrong": [
+      "2 євро",
+      "10 євро"
+     ],
+     "why": "Precio: 4 euros. Квиток туди й назад."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Hay retraso en la línea 2. Nos vemos en la estación a las ocho. ¿Vale?",
+     "question": "Де зустріч?",
+     "right": "На станції",
+     "wrong": [
+      "У кафе",
+      "На зупинці"
+     ],
+     "why": "Nos vemos en la estación: зустрічаємось на станції."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш два квитки.",
+     "right": "Dos billetes, por favor.",
+     "wrong": [
+      "Dos andenes, por favor.",
+      "Dos paradas, por favor."
+     ],
+     "why": "Квитки: dos billetes."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Hay retraso» означає, що транспорт їде вчасно.",
+     "answer": false,
+     "why": "Hay retraso: є затримка, а не вчасно."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Bajo aquí",
+       "я виходжу тут"
+      ],
+      [
+       "Subo aquí",
+       "я сідаю тут"
+      ],
+      [
+       "Con permiso",
+       "з вашого дозволу"
+      ],
+      [
+       "Es la mía",
+       "це моя зупинка"
+      ]
+     ],
+     "why": "Фрази для автобуса."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай водієві.",
+     "dialogue": [
+      [
+       "Conductor",
+       "¿Baja aquí?"
+      ]
+     ],
+     "right": "Sí, es la mía.",
+     "wrong": [
+      "Un billete, por favor.",
+      "Hasta el lunes."
+     ],
+     "why": "Водій питає, чи виходиш. Відповідаємо: Sí, es la mía."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Un billete de ida y [vuelta|gracias|hola].",
+     "why": "Ida y vuelta: туди й назад."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «платформа». Слово починається на a.",
+     "sentence": "El ___ está abajo.",
+     "answers": [
+      "anden"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Andén: платформа."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Я виходжу тут, будь ласка». Почни зі слова «Bajo».",
+     "sentence": "Bajo aquí, por favor",
+     "why": "Спершу bajo aquí, а в кінці por favor."
+    }
+   ]
+  },
+  {
+   "title": "У транспорті",
+   "goal": "Закріпити слова про транспорт, квиток і вихід.",
+   "repeat": [
+    "El metro",
+    "El tren",
+    "La parada",
+    "Un billete",
+    "Dos billetes",
+    "Cuánto cuesta",
+    "Va a",
+    "Bajo aquí"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La línea» й «el andén» — слова про метро.",
+     "answer": true,
+     "why": "Línea й andén: слова про метро."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Куди це віднести?",
+     "groups": {
+      "Транспорт": [
+       "El metro",
+       "El tren",
+       "El autobús"
+      ],
+      "Квиток": [
+       "Un billete",
+       "Ida y vuelta",
+       "Dos billetes"
+      ]
+     },
+     "why": "Metro, tren, autobús: транспорт. Billete, ida y vuelta: квиток."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "¿Dónde está la {parada}?",
+      "Un {billete}, por favor.",
+      "{Bajo} aquí."
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Parada, billete, bajo. Gracias тут не підходить."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш знати, скільки коштує квиток.",
+     "right": "¿Cuánto cuesta el billete?",
+     "wrong": [
+      "¿Cuánto cuesta la parada?",
+      "¿Cuánto es la hora?"
+     ],
+     "why": "Ціна: ¿Cuánto cuesta?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Автобус стоїть, а тобі виходити. Що скажеш?",
+     "right": "Con permiso, bajo aquí.",
+     "wrong": [
+      "Con permiso, subo aquí.",
+      "Con permiso, un billete."
+     ],
+     "why": "Виходиш: Con permiso, bajo aquí."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай перехожому.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿El metro está cerca?"
+      ]
+     ],
+     "right": "Sí, a cinco minutos.",
+     "wrong": [
+      "Hoy es martes.",
+      "Un café, por favor."
+     ],
+     "why": "Пабло питає, чи метро близько. Відповідаємо: Sí, a cinco minutos."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «квитки». Слово починається на b.",
+     "sentence": "Dos ___, por favor.",
+     "answers": [
+      "billetes"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Billetes: квитки."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La estación",
+       "станція"
+      ],
+      [
+       "Hay retraso",
+       "є затримка"
+      ],
+      [
+       "Ya llega",
+       "уже їде"
+      ],
+      [
+       "Es la mía",
+       "це моя зупинка"
+      ]
+     ],
+     "why": "Слова про метро й автобус."
+    }
+   ]
+  }
+ ]
+}
