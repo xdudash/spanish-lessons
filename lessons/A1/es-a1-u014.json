@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u014",
+ "lessons": [
+  {
+   "title": "Друг, подруга, колега",
+   "goal": "Назвати друга, подругу й колегу та сказати «ми друзі».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El amigo",
+     "uk": "друг",
+     "say": "ель аміго",
+     "exCs": "Mi amigo está aquí.",
+     "exUk": "Мій друг тут."
+    },
+    {
+     "cs": "La amiga",
+     "uk": "подруга",
+     "say": "ла аміга",
+     "exCs": "Mi amiga está aquí.",
+     "exUk": "Моя подруга тут."
+    },
+    {
+     "cs": "El colega",
+     "uk": "колега",
+     "say": "ель колега",
+     "exCs": "Mi colega está aquí.",
+     "exUk": "Мій колега тут."
+    },
+    {
+     "cs": "Somos amigos",
+     "uk": "ми друзі",
+     "say": "сомос амігос",
+     "exCs": "Somos amigos, Marta.",
+     "exUk": "Ми друзі, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що твій друг тут.",
+     "right": "Mi amigo está aquí.",
+     "wrong": [
+      "Mi amigo está aquí la silla y la luz.",
+      "Mi amigo está aquí el pan y la cama."
+     ],
+     "why": "Друг тут: mi amigo está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El amigo",
+       "друг"
+      ],
+      [
+       "La amiga",
+       "подруга"
+      ],
+      [
+       "El colega",
+       "колега"
+      ],
+      [
+       "Somos amigos",
+       "ми друзі"
+      ]
+     ],
+     "why": "Друг, подруга, колега і фраза про дружбу."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що твоя подруга вдома.",
+     "right": "Mi amiga está en casa.",
+     "wrong": [
+      "Mi amiga está en casa la silla, la luz.",
+      "Mi amiga está en casa el pan, gracias."
+     ],
+     "why": "Подруга вдома: mi amiga está en casa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El colega» означає «колега».",
+     "answer": true,
+     "why": "El colega: колега по роботі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Quién es Juan?"
+      ]
+     ],
+     "right": "Es mi amigo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про Хуана. Відповідаємо: es mi amigo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «подруга». Слово починається на a.",
+     "sentence": "Mi ___ está aquí.",
+     "answers": [
+      "amiga"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Подруга: amiga, добра знайома."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta: ¿Conoces a Juan? Pablo: Sí. [Somos amigos|Gracias|Hola].",
+     "why": "Марта питає про Хуана: somos amigos, ми друзі."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про людей.",
+     "right": [
+      "El amigo",
+      "La amiga",
+      "El colega"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El amigo, la amiga, el colega: друг, подруга, колега."
+    }
+   ]
+  },
+  {
+   "title": "Район, будинок, сходи",
+   "goal": "Назвати район, будинок і сходи та сказати, де ти живеш.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El barrio",
+     "uk": "район",
+     "say": "ель баррьо",
+     "exCs": "El barrio está aquí.",
+     "exUk": "Район тут."
+    },
+    {
+     "cs": "El edificio",
+     "uk": "будинок",
+     "say": "ель едіфісьо",
+     "exCs": "El edificio está aquí.",
+     "exUk": "Будинок тут."
+    },
+    {
+     "cs": "La escalera",
+     "uk": "сходи",
+     "say": "ла ескалера",
+     "exCs": "La escalera está aquí.",
+     "exUk": "Сходи тут."
+    },
+    {
+     "cs": "Vivo en este barrio",
+     "uk": "я живу в цьому районі",
+     "say": "бібо ен есте баррьо",
+     "exCs": "Vivo en este barrio, Marta.",
+     "exUk": "Я живу в цьому районі, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El barrio",
+       "район"
+      ],
+      [
+       "El edificio",
+       "будинок"
+      ],
+      [
+       "La escalera",
+       "сходи"
+      ],
+      [
+       "Vivo en este barrio",
+       "я живу в цьому районі"
+      ]
+     ],
+     "why": "Район, будинок, сходи і фраза про район."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що будинок тут.",
+     "right": "El edificio está aquí.",
+     "wrong": [
+      "El edificio está aquí la silla y la luz.",
+      "El edificio está aquí el pan y la cama."
+     ],
+     "why": "Будинок тут: el edificio está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сходи тут.",
+     "right": "La escalera está en casa.",
+     "wrong": [
+      "La escalera está en casa la silla, la luz.",
+      "La escalera está en casa el pan, gracias."
+     ],
+     "why": "Сходи вдома: la escalera está en casa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde vives?"
+      ]
+     ],
+     "right": "Vivo en este barrio.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де ти живеш. Відповідаємо: vivo en este barrio."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El barrio» означає «район».",
+     "answer": true,
+     "why": "El barrio: район міста."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «будинок». Слово починається на e.",
+     "sentence": "El ___ es grande.",
+     "answers": [
+      "edificio"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Будинок: edificio, велика споруда."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про місце.",
+     "right": [
+      "El barrio",
+      "El edificio",
+      "La escalera"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El barrio, el edificio, la escalera: район, будинок, сходи."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi casa está en este [barrio|gracias|hola].",
+     "why": "Mi casa está en este barrio: мій дім у цьому районі."
+    }
+   ]
+  },
+  {
+   "title": "Друзі й район: практика",
+   "goal": "Закріпити друзів, район, будинок і сходи.",
+   "repeat": [
+    "El amigo",
+    "La amiga",
+    "El colega",
+    "Somos amigos",
+    "El barrio",
+    "El edificio",
+    "La escalera",
+    "Vivo en este barrio"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La escalera» означає «сходи».",
+     "answer": true,
+     "why": "La escalera: сходи."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Hola, Pablo. ¿Conoces a Juan?",
+      "Pablo: Sí, somos amigos.",
+      "Marta: ¿Y dónde vives?",
+      "Pablo: Vivo en este barrio."
+     ],
+     "why": "Спершу вітання й питання про Хуана, далі відповідь, потім питання про дім і відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El amigo",
+       "друг"
+      ],
+      [
+       "La amiga",
+       "подруга"
+      ],
+      [
+       "El colega",
+       "колега"
+      ],
+      [
+       "El barrio",
+       "район"
+      ],
+      [
+       "El edificio",
+       "будинок"
+      ]
+     ],
+     "why": "Друг, подруга, колега, район, будинок."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що колега тут.",
+     "right": "El colega está aquí.",
+     "wrong": [
+      "El colega está aquí la silla y la luz.",
+      "El colega está aquí el pan y la cama."
+     ],
+     "why": "Колега тут: el colega está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «район». Слово починається на b.",
+     "sentence": "Vivo en el ___.",
+     "answers": [
+      "barrio"
+     ],
+     "hint": "Шість літер.",
+     "why": "Район: barrio, частина міста."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi [amiga|gracias|hola] vive aquí.",
+     "why": "Mi amiga vive aquí: моя подруга живе тут."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що подруга вдома.",
+     "right": "La amiga está en casa.",
+     "wrong": [
+      "La amiga está en casa la silla, la luz.",
+      "La amiga está en casa el pan, gracias."
+     ],
+     "why": "Подруга вдома: la amiga está en casa."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про людей.",
+     "right": [
+      "El amigo",
+      "La amiga",
+      "El vecino"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El amigo, la amiga, el vecino: друг, подруга, сусід."
+    }
+   ]
+  },
+  {
+   "title": "Ліфт, вгорі, внизу",
+   "goal": "Назвати ліфт, сказати «вгорі», «внизу» і що ліфт не працює.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El ascensor",
+     "uk": "ліфт",
+     "say": "ель асенсор",
+     "exCs": "El ascensor está aquí.",
+     "exUk": "Ліфт тут."
+    },
+    {
+     "cs": "Arriba",
+     "uk": "вгорі",
+     "say": "арріба",
+     "exCs": "Mi casa está arriba.",
+     "exUk": "Мій дім вгорі."
+    },
+    {
+     "cs": "Abajo",
+     "uk": "внизу",
+     "say": "абахо",
+     "exCs": "El portal está abajo.",
+     "exUk": "Двері внизу."
+    },
+    {
+     "cs": "El ascensor no funciona",
+     "uk": "ліфт не працює",
+     "say": "ель асенсор но функсьона",
+     "exCs": "El ascensor no funciona, Marta.",
+     "exUk": "Ліфт не працює, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Arriba» означає «вгорі».",
+     "answer": true,
+     "why": "Arriba: вгорі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ліфт тут.",
+     "right": "El ascensor está aquí.",
+     "wrong": [
+      "El ascensor está aquí la silla y la luz.",
+      "El ascensor está aquí el pan y la cama."
+     ],
+     "why": "Ліфт тут: el ascensor está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El ascensor",
+       "ліфт"
+      ],
+      [
+       "Arriba",
+       "вгорі"
+      ],
+      [
+       "Abajo",
+       "внизу"
+      ],
+      [
+       "El ascensor no funciona",
+       "ліфт не працює"
+      ]
+     ],
+     "why": "Ліфт, вгорі, внизу і фраза про зламаний ліфт."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сходи вгорі.",
+     "right": "La escalera está arriba.",
+     "wrong": [
+      "La escalera está arriba la silla, la luz.",
+      "La escalera está arriba el pan, gracias."
+     ],
+     "why": "Сходи вгорі: la escalera está arriba."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde está el vecino?"
+      ]
+     ],
+     "right": "Está arriba.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про сусіда. Відповідаємо: está arriba."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «внизу». Слово починається на a.",
+     "sentence": "Arriba no. Está ___.",
+     "answers": [
+      "abajo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Внизу: abajo, протилежне до arriba."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дім.",
+     "right": [
+      "El ascensor",
+      "Arriba",
+      "Abajo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El ascensor, arriba, abajo: ліфт, вгорі, внизу."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta: ¿Funciona el ascensor? Pablo: [El ascensor no funciona|Gracias|Hola].",
+     "why": "Марта питає про ліфт: el ascensor no funciona."
+    }
+   ]
+  },
+  {
+   "title": "Навпроти, візит, шум",
+   "goal": "Сказати «навпроти», назвати візит і шум та попросити хвилинку.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Enfrente",
+     "uk": "навпроти",
+     "say": "енфренте",
+     "exCs": "Mi casa está enfrente.",
+     "exUk": "Мій дім навпроти."
+    },
+    {
+     "cs": "La visita",
+     "uk": "візит",
+     "say": "ла бісіта",
+     "exCs": "La visita está aquí.",
+     "exUk": "Візит тут."
+    },
+    {
+     "cs": "El ruido",
+     "uk": "шум",
+     "say": "ель руїдо",
+     "exCs": "El ruido está arriba.",
+     "exUk": "Шум угорі."
+    },
+    {
+     "cs": "¿Tienes un momento?",
+     "uk": "маєш хвилинку?",
+     "say": "тьєнес ун моменто",
+     "exCs": "¿Tienes un momento, Pablo?",
+     "exUk": "Маєш хвилинку, Павле?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сусід живе навпроти.",
+     "right": "El vecino vive enfrente.",
+     "wrong": [
+      "El vecino vive enfrente la silla, la luz.",
+      "El vecino vive enfrente el pan, gracias."
+     ],
+     "why": "Сусід навпроти: el vecino vive enfrente."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що гість тут.",
+     "right": "La visita está aquí.",
+     "wrong": [
+      "La visita está aquí la silla y la luz.",
+      "La visita está aquí el pan y la cama."
+     ],
+     "why": "Гість тут: la visita está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Enfrente",
+       "навпроти"
+      ],
+      [
+       "La visita",
+       "візит"
+      ],
+      [
+       "El ruido",
+       "шум"
+      ],
+      [
+       "¿Tienes un momento?",
+       "маєш хвилинку?"
+      ]
+     ],
+     "why": "Навпроти, візит, шум і питання про хвилинку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El ruido» означає «шум».",
+     "answer": true,
+     "why": "El ruido: шум."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Pablo, ¿tienes un momento?"
+      ]
+     ],
+     "right": "Sí, claro.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта просить хвилинку. Відповідаємо: sí, claro."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «шум». Слово починається на r.",
+     "sentence": "Vivo abajo y hay mucho ___.",
+     "answers": [
+      "ruido"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Шум: ruido, коли голосно."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La casa de Marta está [enfrente|gracias|hola].",
+     "why": "La casa de Marta está enfrente: дім Марти навпроти."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про сусідів.",
+     "right": [
+      "Enfrente",
+      "La visita",
+      "El ruido"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Enfrente, la visita, el ruido: навпроти, візит, шум."
+    }
+   ]
+  },
+  {
+   "title": "Ліфт і шум: практика",
+   "goal": "Закріпити ліфт, шум, візит і слова «вгорі», «внизу», «навпроти».",
+   "repeat": [
+    "El ascensor",
+    "Arriba",
+    "Abajo",
+    "El ascensor no funciona",
+    "Enfrente",
+    "La visita",
+    "El ruido",
+    "¿Tienes un momento?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Arriba",
+       "вгорі"
+      ],
+      [
+       "Abajo",
+       "внизу"
+      ],
+      [
+       "Enfrente",
+       "навпроти"
+      ],
+      [
+       "La visita",
+       "візит"
+      ],
+      [
+       "El ruido",
+       "шум"
+      ]
+     ],
+     "why": "Вгорі, внизу, навпроти, візит, шум."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Tienes un momento?",
+      "Pablo: Sí, claro.",
+      "Marta: El ascensor no funciona.",
+      "Pablo: Voy abajo."
+     ],
+     "why": "Спершу прохання, згода, проблема й реакція."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Enfrente» означає «навпроти».",
+     "answer": true,
+     "why": "Enfrente: навпроти."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ліфт внизу.",
+     "right": "El ascensor está abajo.",
+     "wrong": [
+      "El ascensor está abajo la silla y la luz.",
+      "El ascensor está abajo el pan y la cama."
+     ],
+     "why": "Ліфт внизу: el ascensor está abajo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «візит». Слово починається на v.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "visita"
+     ],
+     "hint": "Шість літер.",
+     "why": "Візит: visita, коли хтось прийшов."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hay mucho [ruido|gracias|hola] arriba.",
+     "why": "Hay mucho ruido arriba: угорі багато шуму."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про місце.",
+     "right": [
+      "Arriba",
+      "Abajo",
+      "Enfrente"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Arriba, abajo, enfrente: вгорі, внизу, навпроти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що візит навпроти.",
+     "right": "La visita está enfrente.",
+     "wrong": [
+      "La visita está enfrente la silla, la luz.",
+      "La visita está enfrente el pan, gracias."
+     ],
+     "why": "Візит навпроти: la visita está enfrente."
+    }
+   ]
+  },
+  {
+   "title": "Послуга, допомога, дякую за все",
+   "goal": "Попросити про послугу й допомогу та подякувати за все.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Un favor",
+     "uk": "послуга",
+     "say": "ун фабор",
+     "exCs": "Un favor, Marta.",
+     "exUk": "Послугу, Марто."
+    },
+    {
+     "cs": "¿Me haces un favor?",
+     "uk": "зробиш мені послугу?",
+     "say": "ме сасес ун фабор",
+     "exCs": "¿Me haces un favor, Marta?",
+     "exUk": "Зробиш мені послугу, Марто?"
+    },
+    {
+     "cs": "¿Me ayudas?",
+     "uk": "допоможеш мені?",
+     "say": "ме айудас",
+     "exCs": "¿Me ayudas, Pablo?",
+     "exUk": "Допоможеш мені, Павле?"
+    },
+    {
+     "cs": "Gracias por todo",
+     "uk": "дякую за все",
+     "say": "грасіас пор тодо",
+     "exCs": "Gracias por todo, Marta.",
+     "exUk": "Дякую за все, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Me haces un favor?"
+      ]
+     ],
+     "right": "Sí, claro.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта просить послугу. Відповідаємо: sí, claro."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Un favor",
+       "послуга"
+      ],
+      [
+       "¿Me haces un favor?",
+       "зробиш мені послугу?"
+      ],
+      [
+       "¿Me ayudas?",
+       "допоможеш мені?"
+      ],
+      [
+       "Gracias por todo",
+       "дякую за все"
+      ]
+     ],
+     "why": "Послуга й три фрази для прохання та подяки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш Марту про послугу.",
+     "right": "Un favor, Marta.",
+     "wrong": [
+      "Un favor, Marta la silla y la luz.",
+      "Un favor, Marta el pan y la cama."
+     ],
+     "why": "Прохання про послугу: un favor, Marta."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Un favor» означає «послуга».",
+     "answer": true,
+     "why": "Un favor: послуга."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти дякуєш за все.",
+     "right": "Gracias por todo.",
+     "wrong": [
+      "Gracias por todo la silla, la luz.",
+      "Gracias por todo el pan, gracias."
+     ],
+     "why": "Дякуєш за все: gracias por todo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «послуга». Слово починається на f.",
+     "sentence": "Un ___, por favor.",
+     "answers": [
+      "favor"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Послуга: favor, коли просиш допомоги."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази для прохання.",
+     "right": [
+      "Un favor",
+      "¿Me ayudas?",
+      "Gracias por todo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Un favor, ¿me ayudas?, gracias por todo: фрази для прохання й подяки."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta no puede sola. Pregunta: [¿Me ayudas?|gracias|hola]",
+     "why": "Марта не може сама й питає: ¿me ayudas?"
+    }
+   ]
+  },
+  {
+   "title": "Сусід по квартирі, колега, найкращий друг",
+   "goal": "Назвати сусіда по квартирі, колегу й найкращого друга та запропонувати зустрітися.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El compañero de piso",
+     "uk": "сусід по квартирі",
+     "say": "ель компаньєро де післо",
+     "exCs": "Mi compañero de piso está aquí.",
+     "exUk": "Мій сусід по квартирі тут."
+    },
+    {
+     "cs": "La compañera",
+     "uk": "колега",
+     "say": "ла компаньєра",
+     "exCs": "La compañera está aquí.",
+     "exUk": "Колега тут."
+    },
+    {
+     "cs": "¿Quedamos mañana?",
+     "uk": "зустрінемося завтра?",
+     "say": "кедамос маньяна",
+     "exCs": "¿Quedamos mañana, Marta?",
+     "exUk": "Зустрінемося завтра, Марто?"
+    },
+    {
+     "cs": "Mi mejor amigo",
+     "uk": "мій найкращий друг",
+     "say": "мі мехор аміго",
+     "exCs": "Mi mejor amigo está aquí.",
+     "exUk": "Мій найкращий друг тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що колега тут.",
+     "right": "La compañera está aquí.",
+     "wrong": [
+      "La compañera está aquí la silla y la luz.",
+      "La compañera está aquí el pan y la cama."
+     ],
+     "why": "Колега тут: la compañera está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сусід по квартирі вдома.",
+     "right": "Mi compañero de piso está en casa.",
+     "wrong": [
+      "Mi compañero de piso está en casa la silla, la luz.",
+      "Mi compañero de piso está en casa el pan, gracias."
+     ],
+     "why": "Сусід по квартирі вдома: mi compañero de piso está en casa."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El compañero de piso",
+       "сусід по квартирі"
+      ],
+      [
+       "La compañera",
+       "колега"
+      ],
+      [
+       "¿Quedamos mañana?",
+       "зустрінемося завтра?"
+      ],
+      [
+       "Mi mejor amigo",
+       "мій найкращий друг"
+      ]
+     ],
+     "why": "Сусід по квартирі, колега і дві фрази."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La compañera» означає «колега».",
+     "answer": true,
+     "why": "La compañera: колега чи подруга по роботі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Quedamos mañana?"
+      ]
+     ],
+     "right": "Sí, a las diez.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта пропонує зустрітися завтра. Відповідаємо: sí, a las diez."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «найкращий». Слово починається на m.",
+     "sentence": "Mi ___ amigo.",
+     "answers": [
+      "mejor"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Найкращий: mejor, коли кращого немає."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta: ¿Quién es Juan? Pablo: Es [mi mejor amigo|gracias|hola].",
+     "why": "Марта питає про Хуана: es mi mejor amigo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про людей.",
+     "right": [
+      "El compañero de piso",
+      "La compañera",
+      "Mi mejor amigo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El compañero de piso, la compañera, mi mejor amigo: слова про людей."
+    }
+   ]
+  },
+  {
+   "title": "Друзі й сусіди: повідомлення",
+   "goal": "Прочитати повідомлення про прохання й зустріч.",
+   "repeat": [
+    "El amigo",
+    "El barrio",
+    "La escalera",
+    "La visita",
+    "El ruido",
+    "¿Tienes un momento?",
+    "¿Me haces un favor?",
+    "El ascensor no funciona"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. ¿Tienes un momento? ¿Me haces un favor? El ascensor no funciona y vivo arriba.",
+     "question": "Яка проблема в Марти?",
+     "right": "Не працює ліфт, а вона живе вгорі",
+     "wrong": [
+      "Вдома дуже голосна музика",
+      "Гості приїхали вранці"
+     ],
+     "why": "El ascensor no funciona y vivo arriba: ліфт не працює, вона живе вгорі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El amigo",
+       "друг"
+      ],
+      [
+       "El barrio",
+       "район"
+      ],
+      [
+       "La escalera",
+       "сходи"
+      ],
+      [
+       "La visita",
+       "візит"
+      ],
+      [
+       "El ruido",
+       "шум"
+      ]
+     ],
+     "why": "Друг, район, сходи, візит, шум."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Juan",
+     "body": "Hola, Marta. Claro, te ayudo. ¿Quedamos mañana? Gracias por todo. Somos amigos.",
+     "question": "Коли Хуан пропонує зустрітися?",
+     "right": "Завтра",
+     "wrong": [
+      "Сьогодні ввечері",
+      "У понеділок вранці"
+     ],
+     "why": "¿Quedamos mañana?: Хуан пропонує зустрітися завтра."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Abajo» означає «внизу».",
+     "answer": true,
+     "why": "Abajo: внизу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde vive tu amigo?"
+      ]
+     ],
+     "right": "Vive enfrente.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про друга. Відповідаємо: vive enfrente."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що подруга тут.",
+     "right": "La amiga está aquí.",
+     "wrong": [
+      "La amiga está aquí la silla y la luz.",
+      "La amiga está aquí el pan y la cama."
+     ],
+     "why": "Подруга тут: la amiga está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Ми добрі друзі». Почни зі слова «Somos».",
+     "sentence": "Somos buenos amigos",
+     "why": "Спершу somos, потім buenos amigos."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi [compañero|gracias|hola] de piso es simpático.",
+     "why": "Mi compañero de piso es simpático: мій сусід по квартирі приємний."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про сусідів.",
+     "right": [
+      "Enfrente",
+      "Un favor",
+      "Mi mejor amigo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Enfrente, un favor, mi mejor amigo: слова про сусідів і друзів."
+    }
+   ]
+  },
+  {
+   "title": "Друзі й сусіди: повторення",
+   "goal": "Закріпити слова про друзів, сусідів і прохання.",
+   "repeat": [
+    "La amiga",
+    "El edificio",
+    "Abajo",
+    "Enfrente",
+    "¿Me ayudas?",
+    "Gracias por todo",
+    "La compañera",
+    "¿Quedamos mañana?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Gracias por todo» означає «дякую за все».",
+     "answer": true,
+     "why": "Gracias por todo: дякую за все."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Місце чи людина?",
+     "groups": {
+      "Місце": [
+       "El barrio",
+       "El edificio",
+       "La escalera"
+      ],
+      "Людина": [
+       "El amigo",
+       "El colega",
+       "El vecino"
+      ]
+     },
+     "why": "El barrio, el edificio, la escalera: місце. El amigo, el colega, el vecino: люди."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Mi {compañera} vive arriba.",
+      "Hay mucho {ruido} abajo.",
+      "El ascensor no {funciona}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Compañera, ruido, funciona. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La amiga",
+       "подруга"
+      ],
+      [
+       "El edificio",
+       "будинок"
+      ],
+      [
+       "Abajo",
+       "внизу"
+      ],
+      [
+       "Enfrente",
+       "навпроти"
+      ],
+      [
+       "La compañera",
+       "колега"
+      ]
+     ],
+     "why": "Подруга, будинок, внизу, навпроти, колега."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що район тут.",
+     "right": "El barrio está aquí.",
+     "wrong": [
+      "El barrio está aquí la silla y la luz.",
+      "El barrio está aquí el pan y la cama."
+     ],
+     "why": "Район тут: el barrio está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «колега». Слово починається на c.",
+     "sentence": "El ___ está aquí.",
+     "answers": [
+      "colega"
+     ],
+     "hint": "Шість літер.",
+     "why": "Колега: colega, людина з роботи."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Quedamos mañana?"
+      ]
+     ],
+     "right": "Sí, mañana.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта пропонує зустрітися. Відповідаємо: sí, mañana."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази для прохання.",
+     "right": [
+      "¿Me ayudas?",
+      "Un favor",
+      "¿Me haces un favor?"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "¿Me ayudas?, un favor, ¿me haces un favor?: фрази для прохання."
+    }
+   ]
+  }
+ ]
+}
