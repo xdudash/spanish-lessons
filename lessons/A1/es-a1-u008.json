@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u008",
+ "lessons": [
+  {
+   "title": "Кухар, кухарка, водій",
+   "goal": "Назвати кухаря, кухарку й водія та сказати, що ти водій.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El cocinero",
+     "uk": "кухар",
+     "say": "ель косінеро",
+     "exCs": "El cocinero está aquí.",
+     "exUk": "Кухар тут."
+    },
+    {
+     "cs": "La cocinera",
+     "uk": "кухарка",
+     "say": "ла косінера",
+     "exCs": "La cocinera está aquí.",
+     "exUk": "Кухарка тут."
+    },
+    {
+     "cs": "El conductor",
+     "uk": "водій",
+     "say": "ель кондуктор",
+     "exCs": "El conductor está aquí.",
+     "exUk": "Водій тут."
+    },
+    {
+     "cs": "Soy conductor",
+     "uk": "я водій",
+     "say": "сой кондуктор",
+     "exCs": "Hola, soy conductor.",
+     "exUk": "Привіт, я водій."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти — Павло. Кажеш, що ти водій.",
+     "right": "Soy conductor.",
+     "wrong": [
+      "Soy conductor la silla y la luz.",
+      "Soy conductor el pan y la cama."
+     ],
+     "why": "Ти Павло й кажеш про себе: soy conductor."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El cocinero",
+       "кухар"
+      ],
+      [
+       "La cocinera",
+       "кухарка"
+      ],
+      [
+       "El conductor",
+       "водій"
+      ],
+      [
+       "Soy conductor",
+       "я водій"
+      ]
+     ],
+     "why": "Кухар, кухарка, водій і фраза про себе."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що Марта кухарка.",
+     "right": "Marta es cocinera.",
+     "wrong": [
+      "Marta es cocinera la silla, la luz.",
+      "Marta es cocinera el pan, gracias."
+     ],
+     "why": "Марта кухарка: Marta es cocinera."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El cocinero» означає «кухар».",
+     "answer": true,
+     "why": "El cocinero: кухар."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай Марті.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Y tú, Pablo?"
+      ]
+     ],
+     "right": "Soy conductor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає Павла, ким він працює. Він відповідає: soy conductor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кухарка». Слово починається на c.",
+     "sentence": "Marta es ___.",
+     "answers": [
+      "cocinera"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Кухарка: cocinera."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo [es conductor|gracias|hola].",
+     "why": "Pablo es conductor: Павло водій."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери професії.",
+     "right": [
+      "El cocinero",
+      "La cocinera",
+      "El conductor"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El cocinero, la cocinera, el conductor: кухар, кухарка, водій."
+    }
+   ]
+  },
+  {
+   "title": "Продавець, офіціант, бар",
+   "goal": "Назвати продавця й офіціанта та сказати, що працюєш у барі.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El vendedor",
+     "uk": "продавець",
+     "say": "ель бендедор",
+     "exCs": "El vendedor está aquí.",
+     "exUk": "Продавець тут."
+    },
+    {
+     "cs": "La vendedora",
+     "uk": "продавчиня",
+     "say": "ла бендедора",
+     "exCs": "La vendedora está aquí.",
+     "exUk": "Продавчиня тут."
+    },
+    {
+     "cs": "El camarero",
+     "uk": "офіціант",
+     "say": "ель камареро",
+     "exCs": "El camarero está aquí.",
+     "exUk": "Офіціант тут."
+    },
+    {
+     "cs": "Trabajo en un bar",
+     "uk": "я працюю в барі",
+     "say": "трабахо ен ун бар",
+     "exCs": "Trabajo en un bar, gracias.",
+     "exUk": "Я працюю в барі, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El vendedor",
+       "продавець"
+      ],
+      [
+       "La vendedora",
+       "продавчиня"
+      ],
+      [
+       "El camarero",
+       "офіціант"
+      ],
+      [
+       "Trabajo en un bar",
+       "я працюю в барі"
+      ]
+     ],
+     "why": "Продавець, продавчиня, офіціант і фраза про роботу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що працюєш у барі.",
+     "right": "Trabajo en un bar.",
+     "wrong": [
+      "Trabajo en un bar la silla y la luz.",
+      "Trabajo en un bar el pan y la cama."
+     ],
+     "why": "Працюєш у барі: trabajo en un bar."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що Паула продавчиня.",
+     "right": "Paula es vendedora.",
+     "wrong": [
+      "Paula es vendedora la silla, la luz.",
+      "Paula es vendedora el pan, gracias."
+     ],
+     "why": "Паула продавчиня: Paula es vendedora."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde trabajas?"
+      ]
+     ],
+     "right": "Trabajo en un bar.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де ти працюєш. Відповідаємо: trabajo en un bar."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La vendedora» означає «продавчиня».",
+     "answer": true,
+     "why": "La vendedora: продавчиня."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «офіціант». Слово починається на c.",
+     "sentence": "Pablo es ___.",
+     "answers": [
+      "camarero"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Офіціант: camarero."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери професії.",
+     "right": [
+      "El vendedor",
+      "La vendedora",
+      "El camarero"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El vendedor, la vendedora, el camarero: продавець, продавчиня, офіціант."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El camarero|Gracias|Hola] trabaja en un bar.",
+     "why": "El camarero trabaja en un bar: офіціант працює в барі."
+    }
+   ]
+  },
+  {
+   "title": "Професії: практика",
+   "goal": "Закріпити кухаря, водія, продавця й офіціанта.",
+   "repeat": [
+    "El cocinero",
+    "La cocinera",
+    "El conductor",
+    "Soy conductor",
+    "El vendedor",
+    "La vendedora",
+    "El camarero",
+    "Trabajo en un bar"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El camarero» означає «офіціант».",
+     "answer": true,
+     "why": "El camarero: офіціант."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Dónde trabajas?",
+      "Pablo: Trabajo en un bar.",
+      "Marta: ¿Y Paula?",
+      "Pablo: Es vendedora."
+     ],
+     "why": "Спершу питання про роботу Павла й відповідь, далі питання про Паулу і відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El cocinero",
+       "кухар"
+      ],
+      [
+       "El conductor",
+       "водій"
+      ],
+      [
+       "El vendedor",
+       "продавець"
+      ],
+      [
+       "El camarero",
+       "офіціант"
+      ],
+      [
+       "Trabajo en un bar",
+       "я працюю в барі"
+      ]
+     ],
+     "why": "Кухар, водій, продавець, офіціант і фраза про бар."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що продавчиня тут.",
+     "right": "La vendedora está aquí.",
+     "wrong": [
+      "La vendedora está aquí la silla y la luz.",
+      "La vendedora está aquí el pan y la cama."
+     ],
+     "why": "Продавчиня тут: la vendedora está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «продавець». Слово починається на v.",
+     "sentence": "Pablo es ___.",
+     "answers": [
+      "vendedor"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Продавець: vendedor."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Yo [soy conductor|gracias|hola].",
+     "why": "Yo soy conductor: я водій."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кухарка тут.",
+     "right": "La cocinera está aquí.",
+     "wrong": [
+      "La cocinera está aquí la silla, la luz.",
+      "La cocinera está aquí el pan, gracias."
+     ],
+     "why": "Кухарка тут: la cocinera está aquí."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери професії.",
+     "right": [
+      "El conductor",
+      "El camarero",
+      "La cocinera"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El conductor, el camarero, la cocinera: водій, офіціант, кухарка."
+    }
+   ]
+  },
+  {
+   "title": "Будівельник, електрик, робітник",
+   "goal": "Назвати будівельника, електрика й робітника та сказати, що ти будівельник.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El albañil",
+     "uk": "будівельник",
+     "say": "ель альбаньіл",
+     "exCs": "El albañil está aquí.",
+     "exUk": "Будівельник тут."
+    },
+    {
+     "cs": "El electricista",
+     "uk": "електрик",
+     "say": "ель електрісіста",
+     "exCs": "El electricista está aquí.",
+     "exUk": "Електрик тут."
+    },
+    {
+     "cs": "El obrero",
+     "uk": "робітник",
+     "say": "ель обреро",
+     "exCs": "El obrero está aquí.",
+     "exUk": "Робітник тут."
+    },
+    {
+     "cs": "Soy albañil",
+     "uk": "я будівельник",
+     "say": "сой альбаньіл",
+     "exCs": "Hola, soy albañil.",
+     "exUk": "Привіт, я будівельник."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El obrero» означає «робітник».",
+     "answer": true,
+     "why": "El obrero: робітник."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти — Хуан. Кажеш, що ти будівельник.",
+     "right": "Soy albañil.",
+     "wrong": [
+      "Soy albañil la silla y la luz.",
+      "Soy albañil el pan y la cama."
+     ],
+     "why": "Ти Хуан і кажеш про себе: soy albañil."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El albañil",
+       "будівельник"
+      ],
+      [
+       "El electricista",
+       "електрик"
+      ],
+      [
+       "El obrero",
+       "робітник"
+      ],
+      [
+       "Soy albañil",
+       "я будівельник"
+      ]
+     ],
+     "why": "Будівельник, електрик, робітник і фраза про себе."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що Хуан електрик.",
+     "right": "Juan es electricista.",
+     "wrong": [
+      "Juan es electricista la silla, la luz.",
+      "Juan es electricista el pan, gracias."
+     ],
+     "why": "Хуан електрик: Juan es electricista."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусіду.",
+     "dialogue": [
+      [
+       "Vecino",
+       "¿Y usted?"
+      ]
+     ],
+     "right": "Soy albañil.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусід питає, ким ти працюєш. Відповідаємо: soy albañil."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «електрик». Слово починається на e.",
+     "sentence": "Juan es ___.",
+     "answers": [
+      "electricista"
+     ],
+     "hint": "Дванадцять літер.",
+     "why": "Електрик: electricista."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери професії.",
+     "right": [
+      "El albañil",
+      "El electricista",
+      "El obrero"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El albañil, el electricista, el obrero: будівельник, електрик, робітник."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El obrero [trabaja aquí|gracias|hola].",
+     "why": "El obrero trabaja aquí: робітник працює тут."
+    }
+   ]
+  },
+  {
+   "title": "Механік, маляр, перукар",
+   "goal": "Назвати механіка, маляра й перукаря та спитати «ким ти працюєш?».",
+   "repeat": [
+    "El albañil",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El mecánico",
+     "uk": "механік",
+     "say": "ель механіко",
+     "exCs": "El mecánico está aquí.",
+     "exUk": "Механік тут."
+    },
+    {
+     "cs": "El pintor",
+     "uk": "маляр",
+     "say": "ель пінтор",
+     "exCs": "El pintor está aquí.",
+     "exUk": "Маляр тут."
+    },
+    {
+     "cs": "El peluquero",
+     "uk": "перукар",
+     "say": "ель пелькеро",
+     "exCs": "El peluquero está aquí.",
+     "exUk": "Перукар тут."
+    },
+    {
+     "cs": "¿En qué trabajas?",
+     "uk": "ким ти працюєш?",
+     "say": "ен ке трабахас",
+     "exCs": "¿En qué trabajas, Juan?",
+     "exUk": "Ким ти працюєш, Хуане?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що Хуан механік.",
+     "right": "Juan es mecánico.",
+     "wrong": [
+      "Juan es mecánico la silla, la luz.",
+      "Juan es mecánico el pan, gracias."
+     ],
+     "why": "Хуан механік: Juan es mecánico."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що будівельник і маляр працюють тут.",
+     "right": "El albañil y el pintor trabajan aquí.",
+     "wrong": [
+      "El albañil y el pintor trabajan aquí la silla y la luz.",
+      "El albañil y el pintor trabajan aquí el pan y la cama."
+     ],
+     "why": "Будівельник і маляр працюють тут: el albañil y el pintor trabajan aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El mecánico",
+       "механік"
+      ],
+      [
+       "El pintor",
+       "маляр"
+      ],
+      [
+       "El peluquero",
+       "перукар"
+      ],
+      [
+       "¿En qué trabajas?",
+       "ким ти працюєш?"
+      ]
+     ],
+     "why": "Механік, маляр, перукар і питання про роботу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El peluquero» означає «перукар».",
+     "answer": true,
+     "why": "El peluquero: перукар."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай другу.",
+     "dialogue": [
+      [
+       "Amigo",
+       "¿En qué trabajas?"
+      ]
+     ],
+     "right": "Soy mecánico.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Друг питає, ким ти працюєш. Відповідаємо: soy mecánico."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El peluquero [trabaja aquí|gracias|hola].",
+     "why": "El peluquero trabaja aquí: перукар працює тут."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «маляр». Слово починається на p.",
+     "sentence": "Juan es ___.",
+     "answers": [
+      "pintor"
+     ],
+     "hint": "Шість літер.",
+     "why": "Маляр: pintor."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери професії.",
+     "right": [
+      "El mecánico",
+      "El pintor",
+      "El peluquero"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El mecánico, el pintor, el peluquero: механік, маляр, перукар."
+    }
+   ]
+  },
+  {
+   "title": "Робота руками: практика",
+   "goal": "Закріпити будівельника, електрика, механіка й маляра.",
+   "repeat": [
+    "El albañil",
+    "El electricista",
+    "El obrero",
+    "Soy albañil",
+    "El mecánico",
+    "El pintor",
+    "El peluquero",
+    "¿En qué trabajas?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El albañil",
+       "будівельник"
+      ],
+      [
+       "El electricista",
+       "електрик"
+      ],
+      [
+       "El obrero",
+       "робітник"
+      ],
+      [
+       "El mecánico",
+       "механік"
+      ],
+      [
+       "El pintor",
+       "маляр"
+      ]
+     ],
+     "why": "Будівельник, електрик, робітник, механік, маляр."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿En qué trabajas?",
+      "Pablo: Soy mecánico.",
+      "Marta: ¿Y Juan?",
+      "Pablo: Es albañil."
+     ],
+     "why": "Спершу питання про роботу Павла й відповідь, далі питання про Хуана і відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El mecánico» означає «механік».",
+     "answer": true,
+     "why": "El mecánico: механік."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що перукар тут.",
+     "right": "El peluquero está aquí.",
+     "wrong": [
+      "El peluquero está aquí la silla y la luz.",
+      "El peluquero está aquí el pan y la cama."
+     ],
+     "why": "Перукар тут: el peluquero está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «будівельник». Слово починається на a.",
+     "sentence": "El ___ trabaja aquí.",
+     "answers": [
+      "albanil"
+     ],
+     "hint": "Сім літер.",
+     "why": "Будівельник: albañil."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Yo [soy albañil|gracias|hola].",
+     "why": "Yo soy albañil: я будівельник."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери професії.",
+     "right": [
+      "El obrero",
+      "El pintor",
+      "El mecánico"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El obrero, el pintor, el mecánico: робітник, маляр, механік."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що електрик тут.",
+     "right": "El electricista está aquí.",
+     "wrong": [
+      "El electricista está aquí la silla, la luz.",
+      "El electricista está aquí el pan, gracias."
+     ],
+     "why": "Електрик тут: el electricista está aquí."
+    }
+   ]
+  },
+  {
+   "title": "Доглядальниця, швачка, пекар",
+   "goal": "Назвати доглядальницю, швачку й пекаря та сказати, що ти швачка.",
+   "repeat": [
+    "El pintor",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La cuidadora",
+     "uk": "доглядальниця",
+     "say": "ла куїдадора",
+     "exCs": "La cuidadora está aquí.",
+     "exUk": "Доглядальниця тут."
+    },
+    {
+     "cs": "La costurera",
+     "uk": "швачка",
+     "say": "ла костурера",
+     "exCs": "La costurera está aquí.",
+     "exUk": "Швачка тут."
+    },
+    {
+     "cs": "El panadero",
+     "uk": "пекар",
+     "say": "ель панадеро",
+     "exCs": "El panadero está aquí.",
+     "exUk": "Пекар тут."
+    },
+    {
+     "cs": "Soy costurera",
+     "uk": "я швачка",
+     "say": "сой костурера",
+     "exCs": "Hola, soy costurera.",
+     "exUk": "Привіт, я швачка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "¿Y usted, Marta?"
+      ]
+     ],
+     "right": "Soy costurera.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусідка питає Марту, ким вона працює. Марта відповідає: soy costurera."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La cuidadora",
+       "доглядальниця"
+      ],
+      [
+       "La costurera",
+       "швачка"
+      ],
+      [
+       "El panadero",
+       "пекар"
+      ],
+      [
+       "Soy costurera",
+       "я швачка"
+      ]
+     ],
+     "why": "Доглядальниця, швачка, пекар і фраза про себе."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти — Марта. Кажеш, що ти швачка.",
+     "right": "Soy costurera.",
+     "wrong": [
+      "Soy costurera la silla y la luz.",
+      "Soy costurera el pan y la cama."
+     ],
+     "why": "Ти Марта й кажеш про себе: soy costurera."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La cuidadora» означає «доглядальниця».",
+     "answer": true,
+     "why": "La cuidadora: доглядальниця."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що пекар і маляр тут.",
+     "right": "El panadero y el pintor están aquí.",
+     "wrong": [
+      "El panadero y el pintor están aquí la silla, la luz.",
+      "El panadero y el pintor están aquí el pan, gracias."
+     ],
+     "why": "Пекар і маляр тут: el panadero y el pintor están aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «пекар». Слово починається на p.",
+     "sentence": "El ___ trabaja aquí.",
+     "answers": [
+      "panadero"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Пекар: panadero."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери професії.",
+     "right": [
+      "La cuidadora",
+      "La costurera",
+      "El panadero"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La cuidadora, la costurera, el panadero: доглядальниця, швачка, пекар."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La cuidadora [trabaja aquí|gracias|hola].",
+     "why": "La cuidadora trabaja aquí: доглядальниця працює тут."
+    }
+   ]
+  },
+  {
+   "title": "Шукаю роботу, працюю багато",
+   "goal": "Сказати, що шукаєш роботу чи працюєш на кухні, і відповісти шефу.",
+   "repeat": [
+    "El cocinero",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Busco trabajo",
+     "uk": "шукаю роботу",
+     "say": "буско трабахо",
+     "exCs": "Hola, busco trabajo.",
+     "exUk": "Привіт, шукаю роботу."
+    },
+    {
+     "cs": "Trabajo mucho",
+     "uk": "я багато працюю",
+     "say": "трабахо мучо",
+     "exCs": "Trabajo mucho, gracias.",
+     "exUk": "Я багато працюю, дякую."
+    },
+    {
+     "cs": "¿En qué trabaja usted?",
+     "uk": "ким ви працюєте?",
+     "say": "ен ке трабаха устед",
+     "exCs": "¿En qué trabaja usted, señor?",
+     "exUk": "Ким ви працюєте, пане?"
+    },
+    {
+     "cs": "Trabajo en una cocina",
+     "uk": "я працюю на кухні",
+     "say": "трабахо ен уна косіна",
+     "exCs": "Trabajo en una cocina, gracias.",
+     "exUk": "Я працюю на кухні, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що шукаєш роботу.",
+     "right": "Busco trabajo.",
+     "wrong": [
+      "Busco trabajo la silla y la luz.",
+      "Busco trabajo el pan y la cama."
+     ],
+     "why": "Шукаєш роботу: busco trabajo."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що працюєш на кухні.",
+     "right": "Trabajo en una cocina.",
+     "wrong": [
+      "Trabajo en una cocina la silla, la luz.",
+      "Trabajo en una cocina el pan, gracias."
+     ],
+     "why": "Працюєш на кухні: trabajo en una cocina."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Busco trabajo",
+       "шукаю роботу"
+      ],
+      [
+       "Trabajo mucho",
+       "я багато працюю"
+      ],
+      [
+       "¿En qué trabaja usted?",
+       "ким ви працюєте?"
+      ],
+      [
+       "Trabajo en una cocina",
+       "я працюю на кухні"
+      ]
+     ],
+     "why": "Чотири фрази про роботу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Busco trabajo» означає «шукаю роботу».",
+     "answer": true,
+     "why": "Busco trabajo: шукаю роботу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай шефу.",
+     "dialogue": [
+      [
+       "Jefe",
+       "¿En qué trabaja usted?"
+      ]
+     ],
+     "right": "Trabajo en una cocina.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Шеф питає ввічливо, ким ти працюєш. Відповідаємо: trabajo en una cocina."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «роботу». Слово починається на t.",
+     "sentence": "Busco ___.",
+     "answers": [
+      "trabajo"
+     ],
+     "hint": "Сім літер.",
+     "why": "Робота: trabajo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El cocinero [busca trabajo|gracias|hola].",
+     "why": "El cocinero busca trabajo: кухар шукає роботу."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази.",
+     "right": [
+      "Busco trabajo",
+      "Trabajo mucho",
+      "Trabajo en una cocina"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Busco trabajo, trabajo mucho, trabajo en una cocina: фрази про роботу."
+    }
+   ]
+  },
+  {
+   "title": "Хто ким працює: повідомлення",
+   "goal": "Прочитати повідомлення про роботу друзів і сусідів.",
+   "repeat": [
+    "Busco trabajo",
+    "Soy costurera",
+    "El conductor",
+    "La vendedora",
+    "El camarero",
+    "El cocinero",
+    "Trabajo mucho",
+    "La cocinera"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Juan",
+     "body": "Hola, Pablo. Busco trabajo. Soy cocinero. Trabajo mucho. ¿Y tú?",
+     "question": "Що Хуан шукає?",
+     "right": "Роботу",
+     "wrong": [
+      "Нову кухню для бару",
+      "Кухаря в ресторан"
+     ],
+     "why": "Busco trabajo: Хуан шукає роботу."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El cocinero",
+       "кухар"
+      ],
+      [
+       "La cocinera",
+       "кухарка"
+      ],
+      [
+       "El conductor",
+       "водій"
+      ],
+      [
+       "La vendedora",
+       "продавчиня"
+      ],
+      [
+       "El camarero",
+       "офіціант"
+      ]
+     ],
+     "why": "Кухар, кухарка, водій, продавчиня, офіціант."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Mi vecina es vendedora. Mi vecino es conductor. Yo soy cocinera.",
+     "question": "Ким працює Марта?",
+     "right": "Кухаркою",
+     "wrong": [
+      "Продавчинею в барі",
+      "Водійкою автобуса"
+     ],
+     "why": "Yo soy cocinera: Марта кухарка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El conductor» означає «водій».",
+     "answer": true,
+     "why": "El conductor: водій."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай шефу.",
+     "dialogue": [
+      [
+       "Jefe",
+       "¿En qué trabaja usted?"
+      ]
+     ],
+     "right": "Soy cocinero.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Шеф питає ввічливо, ким ти працюєш. Відповідаємо: soy cocinero."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кухар тут.",
+     "right": "El cocinero está aquí.",
+     "wrong": [
+      "El cocinero está aquí la silla y la luz.",
+      "El cocinero está aquí el pan y la cama."
+     ],
+     "why": "Кухар тут: el cocinero está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Павло — водій». Почни зі слова «Pablo».",
+     "sentence": "Pablo es conductor",
+     "why": "Спершу Pablo, потім es conductor."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Yo [soy costurera|gracias|hola].",
+     "why": "Yo soy costurera: я швачка."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери професії.",
+     "right": [
+      "La vendedora",
+      "El camarero",
+      "La cocinera"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La vendedora, el camarero, la cocinera: продавчиня, офіціант, кухарка."
+    }
+   ]
+  },
+  {
+   "title": "Професії: повторення",
+   "goal": "Закріпити професії й фрази про роботу.",
+   "repeat": [
+    "El cocinero",
+    "La cocinera",
+    "El conductor",
+    "El camarero",
+    "La costurera",
+    "La vendedora",
+    "Busco trabajo",
+    "Trabajo en un bar"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La costurera» означає «швачка».",
+     "answer": true,
+     "why": "La costurera: швачка."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Він чи вона?",
+     "groups": {
+      "Він": [
+       "El cocinero",
+       "El conductor",
+       "El camarero"
+      ],
+      "Вона": [
+       "La cocinera",
+       "La vendedora",
+       "La costurera"
+      ]
+     },
+     "why": "El cocinero, el conductor, el camarero: чоловіки. La cocinera, la vendedora, la costurera: жінки."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Busco {trabajo}.",
+      "Trabajo en un {bar}.",
+      "Pablo es {conductor}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Trabajo, bar, conductor. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Busco trabajo",
+       "шукаю роботу"
+      ],
+      [
+       "Trabajo en un bar",
+       "я працюю в барі"
+      ],
+      [
+       "El mecánico",
+       "механік"
+      ],
+      [
+       "El pintor",
+       "маляр"
+      ],
+      [
+       "El albañil",
+       "будівельник"
+      ]
+     ],
+     "why": "Шукаю роботу, працюю в барі, механік, маляр, будівельник."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що Хуан багато працює.",
+     "right": "Juan trabaja mucho.",
+     "wrong": [
+      "Juan trabaja mucho la silla y la luz.",
+      "Juan trabaja mucho el pan y la cama."
+     ],
+     "why": "Хуан багато працює: Juan trabaja mucho."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кухар». Слово починається на c.",
+     "sentence": "Juan es ___.",
+     "answers": [
+      "cocinero"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Кухар: cocinero."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай другу.",
+     "dialogue": [
+      [
+       "Amigo",
+       "¿En qué trabajas?"
+      ]
+     ],
+     "right": "Soy cocinero.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Друг питає, ким ти працюєш. Відповідаємо: soy cocinero."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери професії.",
+     "right": [
+      "El albañil",
+      "La costurera",
+      "El panadero"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El albañil, la costurera, el panadero: будівельник, швачка, пекар."
+    }
+   ]
+  }
+ ]
+}
