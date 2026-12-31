@@ -1,0 +1,1334 @@
+{
+ "id": "es-a1-u005",
+ "lessons": [
+  {
+   "title": "Кіт, собака, птах",
+   "goal": "Назвати кота, собаку, птаха й сказати, що в тебе є кіт.",
+   "repeat": [
+    "Negro",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El gato",
+     "uk": "кіт",
+     "say": "ель гато",
+     "exCs": "El gato es negro.",
+     "exUk": "Кіт чорний."
+    },
+    {
+     "cs": "El perro",
+     "uk": "собака",
+     "say": "ель перро",
+     "exCs": "El perro es grande.",
+     "exUk": "Собака великий."
+    },
+    {
+     "cs": "El pájaro",
+     "uk": "птах",
+     "say": "ель пахаро",
+     "exCs": "El pájaro es azul.",
+     "exUk": "Птах синій."
+    },
+    {
+     "cs": "Tengo un gato",
+     "uk": "у мене є кіт",
+     "say": "тенго ун гато",
+     "exCs": "Tengo un gato, gracias.",
+     "exUk": "У мене є кіт, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що в тебе є кіт.",
+     "right": "Tengo un gato.",
+     "wrong": [
+      "Tengo un gato la silla y la luz.",
+      "Tengo un gato el pan y la cama."
+     ],
+     "why": "У тебе є кіт: tengo un gato."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El gato",
+       "кіт"
+      ],
+      [
+       "El perro",
+       "собака"
+      ],
+      [
+       "El pájaro",
+       "птах"
+      ],
+      [
+       "Tengo un gato",
+       "у мене є кіт"
+      ],
+      [
+       "Negro",
+       "чорний"
+      ]
+     ],
+     "why": "Кіт, собака, птах."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кіт чорний.",
+     "right": "El gato es negro.",
+     "wrong": [
+      "El gato es negro la silla, la luz.",
+      "El gato es negro el pan, gracias."
+     ],
+     "why": "Кіт чорний: el gato es negro."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El perro» означає «собака».",
+     "answer": true,
+     "why": "El perro: собака."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "¿Tiene mascota?"
+      ]
+     ],
+     "right": "Sí, tengo un gato.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусідка питає про тваринку. Відповідаємо: sí, tengo un gato."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «птах». Слово починається на p.",
+     "sentence": "El ___ es azul.",
+     "answers": [
+      "pajaro"
+     ],
+     "hint": "Шість літер.",
+     "why": "Птах: pájaro."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El perro|Gracias|Hola] es negro.",
+     "why": "El perro es negro: собака чорний."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери тварин.",
+     "right": [
+      "El gato",
+      "El perro",
+      "El pájaro"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El gato, el perro, el pájaro: кіт, собака, птах."
+    }
+   ]
+  },
+  {
+   "title": "Риба, кінь, корова",
+   "goal": "Назвати рибу, коня, корову й сказати, що в тебе є рибка.",
+   "repeat": [
+    "El gato",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El pez",
+     "uk": "риба",
+     "say": "ель пес",
+     "exCs": "El pez es azul.",
+     "exUk": "Риба синя."
+    },
+    {
+     "cs": "El caballo",
+     "uk": "кінь",
+     "say": "ель кабайо",
+     "exCs": "El caballo es grande.",
+     "exUk": "Кінь великий."
+    },
+    {
+     "cs": "La vaca",
+     "uk": "корова",
+     "say": "ла бака",
+     "exCs": "La vaca es grande.",
+     "exUk": "Корова велика."
+    },
+    {
+     "cs": "Tengo un pez",
+     "uk": "у мене є риба",
+     "say": "тенго ун пес",
+     "exCs": "Tengo un pez, gracias.",
+     "exUk": "У мене є риба, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El pez",
+       "риба"
+      ],
+      [
+       "El caballo",
+       "кінь"
+      ],
+      [
+       "La vaca",
+       "корова"
+      ],
+      [
+       "Tengo un pez",
+       "у мене є риба"
+      ],
+      [
+       "El gato",
+       "кіт"
+      ]
+     ],
+     "why": "Риба, кінь, корова."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що в тебе є рибка.",
+     "right": "Tengo un pez.",
+     "wrong": [
+      "Tengo un pez la silla y la luz.",
+      "Tengo un pez el pan y la cama."
+     ],
+     "why": "У тебе є рибка: tengo un pez."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кінь великий.",
+     "right": "El caballo es grande.",
+     "wrong": [
+      "El caballo es grande la silla, la luz.",
+      "El caballo es grande el pan, gracias."
+     ],
+     "why": "Кінь великий: el caballo es grande."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Tienes mascota?"
+      ]
+     ],
+     "right": "Sí, tengo un pez.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про тваринку. Відповідаємо: sí, tengo un pez."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La vaca» означає «корова».",
+     "answer": true,
+     "why": "La vaca: корова."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «корова». Слово починається на v.",
+     "sentence": "La ___ es grande.",
+     "answers": [
+      "vaca"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Корова: vaca."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери тварин.",
+     "right": [
+      "El pez",
+      "El caballo",
+      "La vaca"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El pez, el caballo, la vaca: риба, кінь, корова."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El pez|Gracias|Hola] es azul.",
+     "why": "El pez es azul: риба синя."
+    }
+   ]
+  },
+  {
+   "title": "Тварини: практика",
+   "goal": "Закріпити кота, собаку, птаха, рибу, коня й корову.",
+   "repeat": [
+    "El gato",
+    "El perro",
+    "El pájaro",
+    "Tengo un gato",
+    "El pez",
+    "El caballo",
+    "La vaca",
+    "Tengo un pez"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El pájaro» означає «птах».",
+     "answer": true,
+     "why": "El pájaro: птах."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Vecina: ¿Tiene mascota?",
+      "Pablo: Sí, tengo un gato.",
+      "Vecina: ¿Y un perro?",
+      "Pablo: No, un perro no."
+     ],
+     "why": "Спершу питання про тваринку й відповідь, далі питання про собаку й відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El gato",
+       "кіт"
+      ],
+      [
+       "El perro",
+       "собака"
+      ],
+      [
+       "El pájaro",
+       "птах"
+      ],
+      [
+       "El pez",
+       "риба"
+      ],
+      [
+       "El caballo",
+       "кінь"
+      ]
+     ],
+     "why": "П’ять тварин: кіт, собака, птах, риба, кінь."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що в тебе є собака.",
+     "right": "Tengo un perro.",
+     "wrong": [
+      "Tengo un perro la silla y la luz.",
+      "Tengo un perro el pan y la cama."
+     ],
+     "why": "У тебе є собака: tengo un perro."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кінь». Слово починається на c.",
+     "sentence": "El ___ es grande.",
+     "answers": [
+      "caballo"
+     ],
+     "hint": "Сім літер.",
+     "why": "Кінь: caballo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[La vaca|Gracias|Hola] es grande.",
+     "why": "La vaca es grande: корова велика."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в тебе є рибка.",
+     "right": "Tengo un pez.",
+     "wrong": [
+      "Tengo un pez la silla, la luz.",
+      "Tengo un pez el pan, gracias."
+     ],
+     "why": "У тебе є рибка: tengo un pez."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери тварин.",
+     "right": [
+      "El perro",
+      "El pez",
+      "La vaca"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El perro, el pez, la vaca: собака, риба, корова."
+    }
+   ]
+  },
+  {
+   "title": "Ферма: курка, вівця, свиня",
+   "goal": "Назвати тварин на фермі й сказати, що працюєш на фермі.",
+   "repeat": [
+    "La vaca",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La gallina",
+     "uk": "курка",
+     "say": "ла гайіна",
+     "exCs": "La gallina come mucho.",
+     "exUk": "Курка багато їсть."
+    },
+    {
+     "cs": "La oveja",
+     "uk": "вівця",
+     "say": "ла обеха",
+     "exCs": "Trabajo con la oveja.",
+     "exUk": "Я працюю з вівцею."
+    },
+    {
+     "cs": "El cerdo",
+     "uk": "свиня",
+     "say": "ель сердо",
+     "exCs": "El cerdo es grande.",
+     "exUk": "Свиня велика."
+    },
+    {
+     "cs": "Trabajo en una granja",
+     "uk": "працюю на фермі",
+     "say": "трабахо ен уна гранха",
+     "exCs": "Trabajo en una granja, gracias.",
+     "exUk": "Я працюю на фермі, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El cerdo» означає «свиня».",
+     "answer": true,
+     "why": "El cerdo: свиня."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що працюєш на фермі.",
+     "right": "Trabajo en una granja.",
+     "wrong": [
+      "Trabajo en una granja la silla y la luz.",
+      "Trabajo en una granja el pan y la cama."
+     ],
+     "why": "Працюєш на фермі: trabajo en una granja."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La gallina",
+       "курка"
+      ],
+      [
+       "La oveja",
+       "вівця"
+      ],
+      [
+       "El cerdo",
+       "свиня"
+      ],
+      [
+       "Trabajo en una granja",
+       "працюю на фермі"
+      ],
+      [
+       "La vaca",
+       "корова"
+      ]
+     ],
+     "why": "Ферма: курка, вівця, свиня, корова."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що працюєш з вівцями.",
+     "right": "Trabajo con las ovejas.",
+     "wrong": [
+      "Trabajo con las ovejas la silla, la luz.",
+      "Trabajo con las ovejas el pan, gracias."
+     ],
+     "why": "Працюєш з вівцями: trabajo con las ovejas."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "¿Dónde trabaja?"
+      ]
+     ],
+     "right": "Trabajo en una granja.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусідка питає, де працюєш. Відповідаємо: trabajo en una granja."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «курка». Слово починається на g.",
+     "sentence": "La ___ come mucho.",
+     "answers": [
+      "gallina"
+     ],
+     "hint": "Сім літер.",
+     "why": "Курка: gallina."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери тварин на фермі.",
+     "right": [
+      "La gallina",
+      "La oveja",
+      "El cerdo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La gallina, la oveja, el cerdo: курка, вівця, свиня."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Trabajo con [la oveja|gracias|hola].",
+     "why": "Trabajo con la oveja: працюю з вівцею."
+    }
+   ]
+  },
+  {
+   "title": "Гавкає, спить, не кусається",
+   "goal": "Сказати, що собака гавкає, кіт спить, і попередити про собаку.",
+   "repeat": [
+    "El perro",
+    "El gato",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El perro ladra",
+     "uk": "собака гавкає",
+     "say": "ель перро ладра",
+     "exCs": "El perro ladra mucho.",
+     "exUk": "Собака багато гавкає."
+    },
+    {
+     "cs": "El gato duerme",
+     "uk": "кіт спить",
+     "say": "ель гато дуерме",
+     "exCs": "El gato duerme aquí.",
+     "exUk": "Кіт спить тут."
+    },
+    {
+     "cs": "Cuidado con el perro",
+     "uk": "обережно з собакою",
+     "say": "куїдадо кон ель перро",
+     "exCs": "Cuidado con el perro, gracias.",
+     "exUk": "Обережно, собака, дякую."
+    },
+    {
+     "cs": "No muerde",
+     "uk": "не кусається",
+     "say": "но муерде",
+     "exCs": "El perro no muerde.",
+     "exUk": "Собака не кусається."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кіт спить.",
+     "right": "El gato duerme.",
+     "wrong": [
+      "El gato duerme la silla, la luz.",
+      "El gato duerme el pan, gracias."
+     ],
+     "why": "Кіт спить: el gato duerme."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти попереджаєш про собаку.",
+     "right": "Cuidado con el perro.",
+     "wrong": [
+      "Cuidado con el perro la silla y la luz.",
+      "Cuidado con el perro el pan y la cama."
+     ],
+     "why": "Попереджаємо про собаку: cuidado con el perro."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El perro ladra",
+       "собака гавкає"
+      ],
+      [
+       "El gato duerme",
+       "кіт спить"
+      ],
+      [
+       "Cuidado con el perro",
+       "обережно з собакою"
+      ],
+      [
+       "No muerde",
+       "не кусається"
+      ]
+     ],
+     "why": "Собака, кіт і обережність."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«No muerde» означає «не кусається».",
+     "answer": true,
+     "why": "No muerde: не кусається."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусіду.",
+     "dialogue": [
+      [
+       "Vecino",
+       "¿Ladra mucho su perro?"
+      ]
+     ],
+     "right": "Sí, pero no muerde.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусід питає про собаку. Відповідаємо: sí, pero no muerde."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El perro ladra|Gracias|Hola].",
+     "why": "El perro ladra: собака гавкає."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «спить». Слово починається на d.",
+     "sentence": "El gato ___ mucho.",
+     "answers": [
+      "duerme"
+     ],
+     "hint": "Шість літер.",
+     "why": "Спить: duerme."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про тварин.",
+     "right": [
+      "El perro ladra",
+      "El gato duerme",
+      "No muerde"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El perro ladra, el gato duerme, no muerde: про тварин."
+    }
+   ]
+  },
+  {
+   "title": "Ферма й собака: практика",
+   "goal": "Закріпити тварин на фермі й фрази про собаку та кота.",
+   "repeat": [
+    "La gallina",
+    "La oveja",
+    "El cerdo",
+    "Trabajo en una granja",
+    "El perro ladra",
+    "El gato duerme",
+    "Cuidado con el perro",
+    "No muerde"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La gallina",
+       "курка"
+      ],
+      [
+       "La oveja",
+       "вівця"
+      ],
+      [
+       "El cerdo",
+       "свиня"
+      ],
+      [
+       "Trabajo en una granja",
+       "працюю на фермі"
+      ],
+      [
+       "Cuidado con el perro",
+       "обережно з собакою"
+      ]
+     ],
+     "why": "Ферма й собака."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Vecino: ¿Ladra mucho su perro?",
+      "Pablo: Sí, pero no muerde.",
+      "Vecino: ¿Y su gato?",
+      "Pablo: El gato duerme."
+     ],
+     "why": "Спершу питання про собаку й відповідь, далі питання про кота й відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El perro ladra» означає «собака гавкає».",
+     "answer": true,
+     "why": "El perro ladra: собака гавкає."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що собака не кусається.",
+     "right": "El perro no muerde.",
+     "wrong": [
+      "El perro no muerde la silla y la luz.",
+      "El perro no muerde el pan y la cama."
+     ],
+     "why": "Собака не кусається: el perro no muerde."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вівця». Слово починається на o.",
+     "sentence": "Trabajo con la ___.",
+     "answers": [
+      "oveja"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Вівця: oveja."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Cuidado con [el perro|gracias|hola].",
+     "why": "Cuidado con el perro: обережно, собака."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери тварин на фермі.",
+     "right": [
+      "La gallina",
+      "El cerdo",
+      "La oveja"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La gallina, el cerdo, la oveja: тварини на фермі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що працюєш на фермі.",
+     "right": "Trabajo en una granja.",
+     "wrong": [
+      "Trabajo en una granja la silla, la luz.",
+      "Trabajo en una granja el pan, gracias."
+     ],
+     "why": "Працюєш на фермі: trabajo en una granja."
+    }
+   ]
+  },
+  {
+   "title": "Мій собака, мій кіт",
+   "goal": "Розповісти про свою тваринку: мій собака, мій кіт, який він.",
+   "repeat": [
+    "Es grande",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Mi perro",
+     "uk": "мій собака",
+     "say": "мі перро",
+     "exCs": "Mi perro es grande.",
+     "exUk": "Мій собака великий."
+    },
+    {
+     "cs": "Mi gato",
+     "uk": "мій кіт",
+     "say": "мі гато",
+     "exCs": "Mi gato duerme mucho.",
+     "exUk": "Мій кіт багато спить."
+    },
+    {
+     "cs": "Es muy listo",
+     "uk": "дуже розумний",
+     "say": "ес муй лісто",
+     "exCs": "Mi perro es muy listo.",
+     "exUk": "Мій собака дуже розумний."
+    },
+    {
+     "cs": "Es muy simpático",
+     "uk": "дуже милий",
+     "say": "ес муй сімпатіко",
+     "exCs": "Mi gato es muy simpático.",
+     "exUk": "Мій кіт дуже милий."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Colega",
+       "¿Cómo es tu perro?"
+      ]
+     ],
+     "right": "Es muy listo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Колега питає про собаку. Відповідаємо: es muy listo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Mi perro",
+       "мій собака"
+      ],
+      [
+       "Mi gato",
+       "мій кіт"
+      ],
+      [
+       "Es muy listo",
+       "дуже розумний"
+      ],
+      [
+       "Es muy simpático",
+       "дуже милий"
+      ],
+      [
+       "Es grande",
+       "великий"
+      ]
+     ],
+     "why": "Мій собака, мій кіт і який він."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що твій собака дуже розумний.",
+     "right": "Mi perro es muy listo.",
+     "wrong": [
+      "Mi perro es muy listo la silla y la luz.",
+      "Mi perro es muy listo el pan y la cama."
+     ],
+     "why": "Собака дуже розумний: mi perro es muy listo."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Es muy listo» означає «дуже розумний».",
+     "answer": true,
+     "why": "Es muy listo: дуже розумний."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що твій кіт дуже милий.",
+     "right": "Mi gato es muy simpático.",
+     "wrong": [
+      "Mi gato es muy simpático la silla, la luz.",
+      "Mi gato es muy simpático el pan, gracias."
+     ],
+     "why": "Кіт дуже милий: mi gato es muy simpático."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кіт». Слово починається на g.",
+     "sentence": "Mi ___ es muy simpático.",
+     "answers": [
+      "gato"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Кіт: gato."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про тварин.",
+     "right": [
+      "Mi perro",
+      "Mi gato",
+      "Es muy listo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Mi perro, mi gato, es muy listo: про тварин."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Mi perro|Gracias|Hola] es muy listo.",
+     "why": "Mi perro es muy listo: мій собака дуже розумний."
+    }
+   ]
+  },
+  {
+   "title": "Ветеринар і їжа",
+   "goal": "Сказати, що тварина голодна, багато їсть, і назвати ветеринара.",
+   "repeat": [
+    "Mi perro",
+    "Mi gato",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "El veterinario",
+     "uk": "ветеринар",
+     "say": "ель ветерінар’йо",
+     "exCs": "El veterinario está aquí.",
+     "exUk": "Ветеринар тут."
+    },
+    {
+     "cs": "La comida",
+     "uk": "їжа",
+     "say": "ла коміда",
+     "exCs": "La comida del gato.",
+     "exUk": "Їжа для кота."
+    },
+    {
+     "cs": "Tiene hambre",
+     "uk": "він голодний",
+     "say": "т’єне амбре",
+     "exCs": "Mi gato tiene hambre.",
+     "exUk": "Мій кіт голодний."
+    },
+    {
+     "cs": "Come mucho",
+     "uk": "багато їсть",
+     "say": "коме мучо",
+     "exCs": "Mi perro come mucho.",
+     "exUk": "Мій собака багато їсть."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що твій собака багато їсть.",
+     "right": "Mi perro come mucho.",
+     "wrong": [
+      "Mi perro come mucho la silla y la luz.",
+      "Mi perro come mucho el pan y la cama."
+     ],
+     "why": "Собака багато їсть: mi perro come mucho."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що твій кіт голодний.",
+     "right": "Mi gato tiene hambre.",
+     "wrong": [
+      "Mi gato tiene hambre la silla, la luz.",
+      "Mi gato tiene hambre el pan, gracias."
+     ],
+     "why": "Кіт голодний: mi gato tiene hambre."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El veterinario",
+       "ветеринар"
+      ],
+      [
+       "La comida",
+       "їжа"
+      ],
+      [
+       "Tiene hambre",
+       "він голодний"
+      ],
+      [
+       "Come mucho",
+       "багато їсть"
+      ]
+     ],
+     "why": "Ветеринар і їжа."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La comida» означає «їжа».",
+     "answer": true,
+     "why": "La comida: їжа."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай ветеринару.",
+     "dialogue": [
+      [
+       "Veterinario",
+       "¿Qué le pasa al gato?"
+      ]
+     ],
+     "right": "Tiene hambre.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Ветеринар питає, що з котом. Відповідаємо: tiene hambre."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «їжа». Слово починається на c.",
+     "sentence": "Es la ___ del gato.",
+     "answers": [
+      "comida"
+     ],
+     "hint": "Шість літер.",
+     "why": "Їжа: comida."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El veterinario|Gracias|Hola] está aquí.",
+     "why": "El veterinario: ветеринар."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про тварину.",
+     "right": [
+      "El veterinario",
+      "La comida",
+      "Tiene hambre"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El veterinario, la comida, tiene hambre: про тварину."
+    }
+   ]
+  },
+  {
+   "title": "Тварини в повідомленнях",
+   "goal": "Прочитати повідомлення про собаку, кота й ветеринара.",
+   "repeat": [
+    "Cuidado con el perro",
+    "No muerde",
+    "Tiene hambre",
+    "Come mucho",
+    "Es muy simpático",
+    "El veterinario",
+    "Trabajo en una granja",
+    "El perro ladra"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Vecina",
+     "body": "Buenos días. El perro ladra mucho, pero no muerde. Cuidado con el perro, por favor.",
+     "question": "Що сусідка каже про собаку?",
+     "right": "Гавкає, але не кусає",
+     "wrong": [
+      "Кусає, тому треба бути обережним",
+      "Спить і їсть цілий день удвох"
+     ],
+     "why": "El perro ladra, pero no muerde: гавкає, але не кусає."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El veterinario",
+       "ветеринар"
+      ],
+      [
+       "Trabajo en una granja",
+       "працюю на фермі"
+      ],
+      [
+       "La comida",
+       "їжа"
+      ],
+      [
+       "La oveja",
+       "вівця"
+      ],
+      [
+       "Mi gato",
+       "мій кіт"
+      ]
+     ],
+     "why": "Слова про тварин."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Mi gato tiene hambre. Come mucho. Es muy simpático.",
+     "question": "Який кіт у Марти?",
+     "right": "Милий і голодний",
+     "wrong": [
+      "Великий, чорний, не їсть зовсім",
+      "Старий і спить цілий день удень"
+     ],
+     "why": "Tiene hambre, come mucho, es muy simpático: голодний і милий."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El gato duerme» означає «кіт спить».",
+     "answer": true,
+     "why": "El gato duerme: кіт спить."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Tienes mascota?"
+      ]
+     ],
+     "right": "Sí, tengo un perro.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про тваринку. Відповідаємо: sí, tengo un perro."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що собака гавкає.",
+     "right": "El perro ladra.",
+     "wrong": [
+      "El perro ladra la silla y la luz.",
+      "El perro ladra el pan y la cama."
+     ],
+     "why": "Собака гавкає: el perro ladra."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Мій кіт дуже милий». Почни зі слова «Mi».",
+     "sentence": "Mi gato es muy simpático",
+     "why": "Спершу mi gato, потім es muy, потім simpático."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi perro [come mucho|gracias|hola].",
+     "why": "Mi perro come mucho: мій собака багато їсть."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про тварину.",
+     "right": [
+      "Tiene hambre",
+      "Es muy simpático",
+      "Come mucho"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Tiene hambre, es muy simpático, come mucho: про тварину."
+    }
+   ]
+  },
+  {
+   "title": "Тварини: повторення",
+   "goal": "Закріпити домашніх і фермерських тварин та фрази про них.",
+   "repeat": [
+    "El gato",
+    "El pájaro",
+    "El caballo",
+    "La gallina",
+    "El perro ladra",
+    "Mi perro",
+    "Tiene hambre",
+    "Es muy listo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El caballo» означає «кінь».",
+     "answer": true,
+     "why": "El caballo: кінь."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Вдома чи на фермі?",
+     "groups": {
+      "Вдома": [
+       "El gato",
+       "El perro",
+       "El pez"
+      ],
+      "На фермі": [
+       "La vaca",
+       "La oveja",
+       "El cerdo"
+      ]
+     },
+     "why": "El gato, el perro, el pez: вдома. La vaca, la oveja, el cerdo: на фермі."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "El {perro} ladra.",
+      "Mi gato {duerme} mucho.",
+      "Tengo un {pez} azul."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Perro, duerme, pez. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El caballo",
+       "кінь"
+      ],
+      [
+       "La gallina",
+       "курка"
+      ],
+      [
+       "Tiene hambre",
+       "він голодний"
+      ],
+      [
+       "Es muy listo",
+       "дуже розумний"
+      ]
+     ],
+     "why": "Тварини й які вони."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що твій кіт голодний.",
+     "right": "Mi gato tiene hambre.",
+     "wrong": [
+      "Mi gato tiene hambre la silla y la luz.",
+      "Mi gato tiene hambre el pan y la cama."
+     ],
+     "why": "Кіт голодний: mi gato tiene hambre."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кінь». Слово починається на c.",
+     "sentence": "Trabajo con el ___.",
+     "answers": [
+      "caballo"
+     ],
+     "hint": "Сім літер.",
+     "why": "Кінь: caballo."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "¿Cómo es su perro?"
+      ]
+     ],
+     "right": "Es muy listo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусідка питає про собаку. Відповідаємо: es muy listo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери тварин.",
+     "right": [
+      "La gallina",
+      "El caballo",
+      "El pájaro"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La gallina, el caballo, el pájaro: тварини."
+    }
+   ]
+  }
+ ]
+}
