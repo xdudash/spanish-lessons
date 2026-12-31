@@ -1,0 +1,1330 @@
+{
+ "id": "es-a0-u006",
+ "lessons": [
+  {
+   "title": "Кава, чай, сік",
+   "goal": "Замовити каву, чай чи сік у кафе.",
+   "repeat": [
+    "Buenos días",
+    "Por favor",
+    "Gracias",
+    "Quiero"
+   ],
+   "words": [
+    {
+     "cs": "Café",
+     "uk": "кава",
+     "say": "кафе",
+     "exCs": "Café, por favor.",
+     "exUk": "Каву, будь ласка."
+    },
+    {
+     "cs": "Té",
+     "uk": "чай",
+     "say": "те",
+     "exCs": "Té, gracias.",
+     "exUk": "Чай, дякую."
+    },
+    {
+     "cs": "Zumo",
+     "uk": "сік",
+     "say": "сумо",
+     "exCs": "Quiero zumo.",
+     "exUk": "Я хочу сік."
+    },
+    {
+     "cs": "Un café, por favor",
+     "uk": "одну каву будь ласка",
+     "say": "ун кафе пор фабор",
+     "exCs": "Buenos días. Un café, por favor.",
+     "exUk": "Доброго ранку. Одну каву, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти зайшов у кафе й хочеш каву.",
+     "right": "Buenos días. Un café, por favor.",
+     "wrong": [
+      "Buenos días. Un té, adiós.",
+      "Buenos días. Zumo, hasta luego."
+     ],
+     "why": "Привітайся й попроси: Un café, por favor."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Café",
+       "кава"
+      ],
+      [
+       "Té",
+       "чай"
+      ],
+      [
+       "Zumo",
+       "сік"
+      ],
+      [
+       "Un café, por favor",
+       "одну каву будь ласка"
+      ]
+     ],
+     "why": "Три напої й одна фраза для кафе."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціантці.",
+     "dialogue": [
+      [
+       "Marta",
+       "Hola. ¿Café o té?"
+      ]
+     ],
+     "right": "Café, por favor.",
+     "wrong": [
+      "Eso es todo, gracias.",
+      "Hasta mañana, Marta."
+     ],
+     "why": "Марта питає: кава чи чай. Обираємо каву."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Zumo» означає «чай».",
+     "answer": false,
+     "why": "Zumo: сік. Чай: té."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке слово означає «чай»?",
+     "right": "té",
+     "wrong": [
+      "café",
+      "zumo"
+     ],
+     "why": "Té означає чай, а café означає каву."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сік». Слово починається на z.",
+     "sentence": "Quiero ___, por favor.",
+     "answers": [
+      "zumo"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Zumo: сік."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Un [zumo|nada|hasta], por favor.",
+     "why": "Un zumo, por favor: один сік, будь ласка."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери напої.",
+     "right": [
+      "Café",
+      "Té",
+      "Zumo"
+     ],
+     "wrong": [
+      "Pan",
+      "Bolsa"
+     ],
+     "why": "Café, té й zumo п’ють. Pan і bolsa не напої."
+    }
+   ]
+  },
+  {
+   "title": "Тост і бутерброд",
+   "goal": "Замовити до кави тост, бутерброд чи печиво.",
+   "repeat": [
+    "Café",
+    "Té",
+    "Gracias",
+    "Por favor"
+   ],
+   "words": [
+    {
+     "cs": "Tostada",
+     "uk": "тост",
+     "say": "тостада",
+     "exCs": "Una tostada, por favor.",
+     "exUk": "Тост, будь ласка."
+    },
+    {
+     "cs": "Bocadillo",
+     "uk": "бутерброд",
+     "say": "бокадійо",
+     "exCs": "Quiero un bocadillo.",
+     "exUk": "Я хочу бутерброд."
+    },
+    {
+     "cs": "Galleta",
+     "uk": "печиво",
+     "say": "ґайєта",
+     "exCs": "Una galleta, gracias.",
+     "exUk": "Печиво, дякую."
+    },
+    {
+     "cs": "Un café y una tostada",
+     "uk": "кава й тост",
+     "say": "ун кафе і уна тостада",
+     "exCs": "Un café y una tostada, por favor.",
+     "exUk": "Каву й тост, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Tostada",
+       "тост"
+      ],
+      [
+       "Bocadillo",
+       "бутерброд"
+      ],
+      [
+       "Galleta",
+       "печиво"
+      ],
+      [
+       "Un café y una tostada",
+       "кава й тост"
+      ]
+     ],
+     "why": "Три слова до кави й одна фраза."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке слово означає «бутерброд»?",
+     "right": "bocadillo",
+     "wrong": [
+      "tostada",
+      "galleta"
+     ],
+     "why": "Bocadillo: бутерброд."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш каву й тост.",
+     "right": "Un café y una tostada, por favor.",
+     "wrong": [
+      "Un café y un té, por favor.",
+      "Una tostada y una galleta, adiós."
+     ],
+     "why": "Каву й тост просимо разом: Un café y una tostada."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Un café y una [tostada|hola|gracias], por favor.",
+     "why": "Un café y una tostada: кава й тост."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Galleta» означає «печиво».",
+     "answer": true,
+     "why": "Galleta: печиво."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Каву й тост, будь ласка». Почни зі слова «Un».",
+     "sentence": "Un café y una tostada, por favor.",
+     "why": "Спершу кава, потім y й тост, а в кінці por favor."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціантці.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Algo más?"
+      ]
+     ],
+     "right": "Sí, una galleta, por favor.",
+     "wrong": [
+      "Hay pan, gracias.",
+      "No hay, adiós."
+     ],
+     "why": "Хочеш іще щось: Sí й назва. Una galleta, por favor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «бутерброд». Слово починається на b.",
+     "sentence": "Un ___ y un café.",
+     "answers": [
+      "bocadillo"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Bocadillo: бутерброд."
+    }
+   ]
+  },
+  {
+   "title": "Замовляємо в кафе",
+   "goal": "Замовити напій і їжу та закінчити розмову.",
+   "repeat": [
+    "Café",
+    "Té",
+    "Zumo",
+    "Tostada",
+    "Bocadillo",
+    "Galleta",
+    "Quiero",
+    "Por favor"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Buenos días. ¿Café o té?",
+      "Pablo: Un café, por favor.",
+      "Marta: ¿Algo más?",
+      "Pablo: Una tostada, gracias."
+     ],
+     "why": "Спершу питання про напій, потім відповідь, а далі тост."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш сік і печиво.",
+     "right": "Un zumo y una galleta, por favor.",
+     "wrong": [
+      "Un té y un bocadillo, por favor.",
+      "Quiero un zumo, adiós."
+     ],
+     "why": "Сік і печиво: Un zumo y una galleta."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Café",
+       "кава"
+      ],
+      [
+       "Té",
+       "чай"
+      ],
+      [
+       "Zumo",
+       "сік"
+      ],
+      [
+       "Tostada",
+       "тост"
+      ],
+      [
+       "Galleta",
+       "печиво"
+      ]
+     ],
+     "why": "Напої й їжа з перших уроків про кафе."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Bocadillo» і «tostada» це їжа.",
+     "answer": true,
+     "why": "Bocadillo й tostada їдять. Напої: café, té, zumo."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш бутерброд. Що скажеш?",
+     "right": "Quiero un bocadillo, por favor.",
+     "wrong": [
+      "Quiero un zumo, por favor.",
+      "Quiero una galleta, por favor."
+     ],
+     "why": "Бутерброд: bocadillo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «печиво». Слово починається на g.",
+     "sentence": "Un café y una ___.",
+     "answers": [
+      "galleta"
+     ],
+     "hint": "Сім літер.",
+     "why": "Galleta: печиво."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Що це?",
+     "groups": {
+      "Напої": [
+       "Café",
+       "Té",
+       "Zumo"
+      ],
+      "Їжа": [
+       "Tostada",
+       "Bocadillo",
+       "Galleta"
+      ]
+     },
+     "why": "Café, té, zumo п’ємо. Tostada, bocadillo, galleta їмо."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Un [té|nada|adiós] y una tostada.",
+     "why": "Un té y una tostada: чай і тост."
+    }
+   ]
+  },
+  {
+   "title": "Для мене чи з собою",
+   "goal": "Сказати, що це для тебе, і обрати «тут» чи «з собою».",
+   "repeat": [
+    "Café",
+    "Té",
+    "Por favor",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Para mí",
+     "uk": "для мене",
+     "say": "пара мі",
+     "exCs": "Para mí, un café.",
+     "exUk": "Для мене кава."
+    },
+    {
+     "cs": "Para llevar",
+     "uk": "з собою",
+     "say": "пара йєвар",
+     "exCs": "Para llevar, por favor.",
+     "exUk": "З собою, будь ласка."
+    },
+    {
+     "cs": "Para tomar aquí",
+     "uk": "тут",
+     "say": "пара томар акі",
+     "exCs": "Para tomar aquí, gracias.",
+     "exUk": "Тут, дякую."
+    },
+    {
+     "cs": "Un café para llevar",
+     "uk": "кава з собою",
+     "say": "ун кафе пара йєвар",
+     "exCs": "Un café para llevar, por favor.",
+     "exUk": "Каву з собою, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціантці. Ти п’єш каву тут.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Para tomar aquí o para llevar?"
+      ]
+     ],
+     "right": "Para tomar aquí, gracias.",
+     "wrong": [
+      "Hasta luego, Marta.",
+      "Es un euro."
+     ],
+     "why": "Питають: тут чи з собою. Відповідаємо: Para tomar aquí."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш каву з собою.",
+     "right": "Un café para llevar, por favor.",
+     "wrong": [
+      "Un café para mí, adiós.",
+      "Un café para tomar aquí, por favor."
+     ],
+     "why": "Каву з собою просимо так: Un café para llevar."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Para mí",
+       "для мене"
+      ],
+      [
+       "Para llevar",
+       "з собою"
+      ],
+      [
+       "Para tomar aquí",
+       "тут"
+      ],
+      [
+       "Un café para llevar",
+       "кава з собою"
+      ]
+     ],
+     "why": "Чотири фрази для замовлення."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Para llevar» означає «тут».",
+     "answer": false,
+     "why": "Para llevar: з собою. Тут: para tomar aquí."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Un café para [llevar|hola|nada].",
+     "why": "Un café para llevar: кава з собою."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш випити каву за столиком. Що скажеш?",
+     "right": "Para tomar aquí, por favor.",
+     "wrong": [
+      "Para llevar, por favor.",
+      "Para mí, adiós."
+     ],
+     "why": "Пити тут: Para tomar aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «з собою». Слово починається на l.",
+     "sentence": "Un té para ___.",
+     "answers": [
+      "llevar"
+     ],
+     "hint": "Шість літер.",
+     "why": "Llevar: брати з собою."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про те, де п’єш каву.",
+     "right": [
+      "Para llevar",
+      "Para tomar aquí"
+     ],
+     "wrong": [
+      "Hasta luego",
+      "Eso es todo"
+     ],
+     "why": "Para llevar й para tomar aquí: з собою чи тут."
+    }
+   ]
+  },
+  {
+   "title": "Гаряче, холодне, з молоком",
+   "goal": "Сказати, який напій хочеш: гарячий чи холодний, з молоком чи без цукру.",
+   "repeat": [
+    "Café",
+    "Gracias",
+    "Zumo",
+    "Por favor"
+   ],
+   "words": [
+    {
+     "cs": "Caliente",
+     "uk": "гарячий",
+     "say": "кальєнте",
+     "exCs": "Un té caliente, por favor.",
+     "exUk": "Гарячий чай, будь ласка."
+    },
+    {
+     "cs": "Frío",
+     "uk": "холодний",
+     "say": "фріо",
+     "exCs": "Un zumo frío, gracias.",
+     "exUk": "Холодний сік, дякую."
+    },
+    {
+     "cs": "Con leche",
+     "uk": "з молоком",
+     "say": "кон лече",
+     "exCs": "Un café con leche.",
+     "exUk": "Кава з молоком."
+    },
+    {
+     "cs": "Sin azúcar",
+     "uk": "без цукру",
+     "say": "син асукар",
+     "exCs": "Un té sin azúcar.",
+     "exUk": "Чай без цукру."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Frío» означає «гарячий».",
+     "answer": false,
+     "why": "Frío: холодний. Гарячий: caliente."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке слово означає «гарячий»?",
+     "right": "caliente",
+     "wrong": [
+      "frío",
+      "azúcar"
+     ],
+     "why": "Caliente: гарячий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш каву з молоком.",
+     "right": "Un café con leche, por favor.",
+     "wrong": [
+      "Un café sin azúcar, por favor.",
+      "Un café frío, por favor."
+     ],
+     "why": "Кава з молоком: un café con leche."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Caliente",
+       "гарячий"
+      ],
+      [
+       "Frío",
+       "холодний"
+      ],
+      [
+       "Con leche",
+       "з молоком"
+      ],
+      [
+       "Sin azúcar",
+       "без цукру"
+      ]
+     ],
+     "why": "Чотири слова про напій."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Каву без цукру, будь ласка». Почни зі слова «Un».",
+     "sentence": "Un café sin azúcar, por favor.",
+     "why": "Спершу кава, потім sin azúcar, а в кінці por favor."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціантці.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Café caliente o frío?"
+      ]
+     ],
+     "right": "Caliente, gracias.",
+     "wrong": [
+      "Una bolsa, por favor.",
+      "Hasta luego, Marta."
+     ],
+     "why": "Марта питає: гарячий чи холодний. Обираємо гарячий."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Un zumo [frío|hola|adiós], por favor.",
+     "why": "Un zumo frío: холодний сік."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «без». Слово починається на s.",
+     "sentence": "Un café ___ azúcar.",
+     "answers": [
+      "sin"
+     ],
+     "hint": "Три літери.",
+     "why": "Sin azúcar: без цукру."
+    }
+   ]
+  },
+  {
+   "title": "Який напій?",
+   "goal": "Замовити напій так, як ти його любиш.",
+   "repeat": [
+    "Caliente",
+    "Frío",
+    "Con leche",
+    "Sin azúcar",
+    "Para llevar",
+    "Para mí",
+    "Café",
+    "Té"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш гарячий чай без цукру.",
+     "right": "Un té caliente sin azúcar, por favor.",
+     "wrong": [
+      "Un té frío con leche, por favor.",
+      "Un zumo frío sin azúcar, por favor."
+     ],
+     "why": "Гарячий чай без цукру: té caliente sin azúcar."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Hola. ¿Qué quiere?",
+      "Pablo: Un café con leche, por favor.",
+      "Marta: ¿Para tomar aquí o para llevar?",
+      "Pablo: Para llevar, gracias."
+     ],
+     "why": "Спершу питання, потім замовлення, а далі «тут чи з собою»."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Con leche",
+       "з молоком"
+      ],
+      [
+       "Sin azúcar",
+       "без цукру"
+      ],
+      [
+       "Para llevar",
+       "з собою"
+      ],
+      [
+       "Caliente",
+       "гарячий"
+      ],
+      [
+       "Frío",
+       "холодний"
+      ]
+     ],
+     "why": "Слова з уроків про напої."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Para mí» кажуть, коли замовляють для себе.",
+     "answer": true,
+     "why": "Para mí: для мене."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти не хочеш цукру. Що скажеш?",
+     "right": "Sin azúcar, por favor.",
+     "wrong": [
+      "Con leche, por favor.",
+      "Para llevar, por favor."
+     ],
+     "why": "Без цукру: sin azúcar."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «з молоком». Слово починається на c.",
+     "sentence": "Un café ___ leche.",
+     "answers": [
+      "con"
+     ],
+     "hint": "Три літери.",
+     "why": "Con leche: з молоком."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Un té [para|hola|gracias] llevar.",
+     "why": "Un té para llevar: чай з собою."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Що це?",
+     "groups": {
+      "Який напій": [
+       "Caliente",
+       "Frío"
+      ],
+      "Що в напої": [
+       "Con leche",
+       "Sin azúcar"
+      ],
+      "Куди": [
+       "Para llevar",
+       "Para tomar aquí"
+      ]
+     },
+     "why": "Caliente й frío: температура. Con leche й sin azúcar: що в напої. Решта: куди."
+    }
+   ]
+  },
+  {
+   "title": "Меню, стіл і рахунок",
+   "goal": "Попросити меню, стіл і рахунок.",
+   "repeat": [
+    "Por favor",
+    "Gracias",
+    "Hola",
+    "Adiós"
+   ],
+   "words": [
+    {
+     "cs": "La carta",
+     "uk": "меню",
+     "say": "ла карта",
+     "exCs": "La carta, por favor.",
+     "exUk": "Меню, будь ласка."
+    },
+    {
+     "cs": "La cuenta",
+     "uk": "рахунок",
+     "say": "ла куента",
+     "exCs": "La cuenta, por favor.",
+     "exUk": "Рахунок, будь ласка."
+    },
+    {
+     "cs": "Una mesa",
+     "uk": "столик",
+     "say": "уна меса",
+     "exCs": "Una mesa, por favor.",
+     "exUk": "Столик, будь ласка."
+    },
+    {
+     "cs": "La cuenta, por favor",
+     "uk": "рахунок будь ласка",
+     "say": "ла куента пор фабор",
+     "exCs": "Perdone, la cuenta, por favor.",
+     "exUk": "Перепрошую, рахунок, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціантці.",
+     "dialogue": [
+      [
+       "Marta",
+       "Aquí tiene la carta."
+      ]
+     ],
+     "right": "Gracias.",
+     "wrong": [
+      "De nada, Marta.",
+      "Hasta mañana, la carta."
+     ],
+     "why": "Тобі дали меню: дякуємо. Gracias."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш заплатити. Що скажеш?",
+     "right": "La cuenta, por favor.",
+     "wrong": [
+      "La carta, por favor.",
+      "Una mesa, por favor."
+     ],
+     "why": "Заплатити: la cuenta."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La carta",
+       "меню"
+      ],
+      [
+       "La cuenta",
+       "рахунок"
+      ],
+      [
+       "Una mesa",
+       "столик"
+      ],
+      [
+       "La cuenta, por favor",
+       "рахунок будь ласка"
+      ]
+     ],
+     "why": "Три слова для кафе й одна фраза."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш побачити меню.",
+     "right": "La carta, por favor.",
+     "wrong": [
+      "La cuenta, por favor.",
+      "Una mesa, gracias."
+     ],
+     "why": "Меню: la carta."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La cuenta» означає «меню».",
+     "answer": false,
+     "why": "La cuenta: рахунок. Меню: la carta."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[La|Hola|Adiós] cuenta, por favor.",
+     "why": "La cuenta, por favor: рахунок, будь ласка."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери те, що просять у кафе.",
+     "right": [
+      "La carta",
+      "La cuenta",
+      "Una mesa"
+     ],
+     "wrong": [
+      "Un euro",
+      "Nada más"
+     ],
+     "why": "Меню, рахунок і столик просять у кафе."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Рахунок, будь ласка». Почни зі слова «La».",
+     "sentence": "La cuenta, por favor.",
+     "why": "Спершу la cuenta, а в кінці por favor."
+    }
+   ]
+  },
+  {
+   "title": "Як смачно!",
+   "goal": "Сказати, що напій чи їжа смачні або холодні.",
+   "repeat": [
+    "Café",
+    "Frío",
+    "Perdone",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Rico",
+     "uk": "смачний",
+     "say": "рико",
+     "exCs": "El café está rico.",
+     "exUk": "Кава смачна."
+    },
+    {
+     "cs": "Qué rico",
+     "uk": "як смачно",
+     "say": "ке рико",
+     "exCs": "Qué rico, gracias.",
+     "exUk": "Як смачно, дякую."
+    },
+    {
+     "cs": "Está muy rico",
+     "uk": "дуже смачно",
+     "say": "ета муй рико",
+     "exCs": "Está muy rico, gracias.",
+     "exUk": "Дуже смачно, дякую."
+    },
+    {
+     "cs": "Está frío",
+     "uk": "воно холодне",
+     "say": "ета фріо",
+     "exCs": "Perdone, está frío.",
+     "exUk": "Перепрошую, воно холодне."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Кава дуже смачна. Ти дякуєш Марті.",
+     "right": "Está muy rico, gracias.",
+     "wrong": [
+      "Está muy frío, gracias.",
+      "Es un euro, gracias."
+     ],
+     "why": "Смачно: Está muy rico."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Rico",
+       "смачний"
+      ],
+      [
+       "Qué rico",
+       "як смачно"
+      ],
+      [
+       "Está muy rico",
+       "дуже смачно"
+      ],
+      [
+       "Está frío",
+       "воно холодне"
+      ]
+     ],
+     "why": "Чотири фрази про смак."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Твій чай холодний. Що скажеш?",
+     "right": "Perdone, está frío.",
+     "wrong": [
+      "Qué rico.",
+      "Está muy rico."
+     ],
+     "why": "Чай холодний: Está frío."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Qué rico» кажуть, коли смачно.",
+     "answer": true,
+     "why": "Qué rico: як смачно."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціантці.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué tal el café?"
+      ]
+     ],
+     "right": "Está muy rico, gracias.",
+     "wrong": [
+      "Es un euro.",
+      "Hasta mañana, Marta."
+     ],
+     "why": "Марта питає про каву. Відповідаємо: Está muy rico."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «смачний». Слово починається на r.",
+     "sentence": "Qué ___.",
+     "answers": [
+      "rico"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Rico: смачний."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Está [muy|hola|adiós] rico.",
+     "why": "Está muy rico: дуже смачно."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Це дуже смачно». Почни зі слова «Está».",
+     "sentence": "Está muy rico.",
+     "why": "Спершу está, потім muy й rico."
+    }
+   ]
+  },
+  {
+   "title": "Меню й записка",
+   "goal": "Прочитати меню кафе й коротке повідомлення.",
+   "repeat": [
+    "Café",
+    "Té",
+    "Zumo",
+    "Tostada",
+    "Bocadillo",
+    "Galleta",
+    "La cuenta",
+    "Con leche"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_menu",
+     "instruction": "Подивись на меню й дай відповіді.",
+     "items": [
+      [
+       "Comida",
+       "tostada",
+       "2 €"
+      ],
+      [
+       "Comida",
+       "bocadillo",
+       "3 €"
+      ],
+      [
+       "Bebidas",
+       "café",
+       "2 €"
+      ],
+      [
+       "Bebidas",
+       "zumo",
+       "3 €"
+      ]
+     ],
+     "questions": [
+      {
+       "q": "Що з напоїв коштує 3 €?",
+       "right": "zumo",
+       "wrong": [
+        "café",
+        "bocadillo"
+       ]
+      },
+      {
+       "q": "Скільки коштують кава й тост разом?",
+       "right": "4 €",
+       "wrong": [
+        "3 €",
+        "5 €"
+       ]
+      }
+     ],
+     "why": "Zumo 3 €. Кава 2 € і тост 2 € разом 4 €."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Hay café y té. No hay zumo. Hasta mañana.",
+     "question": "Чого немає?",
+     "right": "соку",
+     "wrong": [
+      "кави",
+      "чаю"
+     ],
+     "why": "No hay zumo: соку немає."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш заплатити в кафе.",
+     "right": "La cuenta, por favor.",
+     "wrong": [
+      "La carta, por favor.",
+      "Un café, por favor."
+     ],
+     "why": "Заплатити: la cuenta."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Para llevar» можна сказати в кафе.",
+     "answer": true,
+     "why": "Para llevar: з собою. Це звичайне слово в кафе."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціантці.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Con leche?"
+      ]
+     ],
+     "right": "Sí, con leche, gracias.",
+     "wrong": [
+      "Sí, la cuenta, por favor.",
+      "Hasta mañana, Marta."
+     ],
+     "why": "Марта питає про молоко. Відповідаємо: Sí, con leche."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Con leche",
+       "з молоком"
+      ],
+      [
+       "Sin azúcar",
+       "без цукру"
+      ],
+      [
+       "La cuenta",
+       "рахунок"
+      ],
+      [
+       "La carta",
+       "меню"
+      ]
+     ],
+     "why": "Слова з розмови в кафе."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «з собою». Слово починається на l.",
+     "sentence": "Para ___.",
+     "answers": [
+      "llevar"
+     ],
+     "hint": "Шість літер.",
+     "why": "Llevar: брати з собою."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Каву з молоком і печиво, будь ласка». Почни зі слова «Un».",
+     "sentence": "Un café con leche y una galleta, por favor.",
+     "why": "Спершу кава з молоком, потім y й печиво, а в кінці por favor."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Un café [con|hola|adiós] leche.",
+     "why": "Un café con leche: кава з молоком."
+    }
+   ]
+  },
+  {
+   "title": "Усе в кафе",
+   "goal": "Закріпити слова й фрази для кафе.",
+   "repeat": [
+    "Café",
+    "Té",
+    "Zumo",
+    "Tostada",
+    "Bocadillo",
+    "Galleta",
+    "Quiero",
+    "Por favor",
+    "Está frío",
+    "Qué rico",
+    "La cuenta"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Qué rico» кажуть, коли напій холодний.",
+     "answer": false,
+     "why": "Qué rico: як смачно. Холодний: está frío."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Прошу чи кажу про смак?",
+     "groups": {
+      "Прошу": [
+       "Un café, por favor.",
+       "La cuenta, por favor.",
+       "Para llevar, por favor."
+      ],
+      "Кажу про смак": [
+       "Qué rico.",
+       "Está muy rico.",
+       "Está frío."
+      ]
+     },
+     "why": "З por favor просимо. Rico й frío: говоримо про смак."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "{Quiero} un café con leche.",
+      "La {cuenta}, por favor.",
+      "Está muy {rico}."
+     ],
+     "extra": [
+      "Adiós"
+     ],
+     "why": "Quiero, cuenta, rico. Adiós тут не підходить."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти п’єш каву, а вона холодна.",
+     "right": "Perdone, está frío.",
+     "wrong": [
+      "Perdone, está muy rico.",
+      "Perdone, hasta mañana."
+     ],
+     "why": "Кава холодна: Está frío."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Як сказати «кава без цукру»?",
+     "right": "Un café sin azúcar",
+     "wrong": [
+      "Un café con azúcar",
+      "Un café con leche"
+     ],
+     "why": "Без цукру: sin azúcar."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай покупцеві.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Perdone, ¿tiene tostada?"
+      ]
+     ],
+     "right": "Sí, hay tostada.",
+     "wrong": [
+      "Quiero tostada, adiós.",
+      "Con tarjeta, gracias."
+     ],
+     "why": "Пабло питає, чи є тост. Відповідаємо: Sí, hay."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сік». Слово починається на z.",
+     "sentence": "Un ___ frío, por favor.",
+     "answers": [
+      "zumo"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Zumo: сік."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Zumo",
+       "сік"
+      ],
+      [
+       "Té",
+       "чай"
+      ],
+      [
+       "Bocadillo",
+       "бутерброд"
+      ],
+      [
+       "Galleta",
+       "печиво"
+      ]
+     ],
+     "why": "Чотири слова з кафе."
+    }
+   ]
+  }
+ ]
+}
