@@ -1,0 +1,1330 @@
+{
+ "id": "es-a1-u002",
+ "lessons": [
+  {
+   "title": "Тридцять і сорок",
+   "goal": "Назвати числа тридцять і сорок та сказати, скільки тобі років.",
+   "repeat": [
+    "Veinte",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Treinta",
+     "uk": "тридцять",
+     "say": "трейнта",
+     "exCs": "Treinta euros, gracias.",
+     "exUk": "Тридцять євро, дякую."
+    },
+    {
+     "cs": "Cuarenta",
+     "uk": "сорок",
+     "say": "куарента",
+     "exCs": "Cuarenta euros.",
+     "exUk": "Сорок євро."
+    },
+    {
+     "cs": "¿Cuántos años tienes?",
+     "uk": "скільки тобі років",
+     "say": "куантос аньйос тьєнес",
+     "exCs": "¿Cuántos años tienes, Pablo?",
+     "exUk": "Скільки тобі років, Павле?"
+    },
+    {
+     "cs": "Tengo treinta años",
+     "uk": "мені тридцять років",
+     "say": "тенго трейнта аньйос",
+     "exCs": "Tengo treinta años y trabajo aquí.",
+     "exUk": "Мені тридцять років, і я працюю тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тобі тридцять років.",
+     "right": "Tengo treinta años.",
+     "wrong": [
+      "Tengo treinta años la silla y la luz.",
+      "Tengo treinta años el pan y la cama."
+     ],
+     "why": "Тобі тридцять років: tengo treinta años."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Veinte",
+       "двадцять"
+      ],
+      [
+       "Treinta",
+       "тридцять"
+      ],
+      [
+       "Cuarenta",
+       "сорок"
+      ],
+      [
+       "¿Cuántos años tienes?",
+       "скільки тобі років"
+      ],
+      [
+       "Tengo treinta años",
+       "мені тридцять років"
+      ]
+     ],
+     "why": "Числа й фрази про вік."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш друга, скільки йому років.",
+     "right": "¿Cuántos años tienes?",
+     "wrong": [
+      "¿Cuántos años la silla y la luz?",
+      "¿Cuántos años el pan, gracias?"
+     ],
+     "why": "Скільки років: ¿cuántos años tienes?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Cuarenta» означає «сорок».",
+     "answer": true,
+     "why": "Cuarenta: сорок."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Colega",
+       "¿Cuántos años tienes?"
+      ]
+     ],
+     "right": "Tengo treinta años.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Колега питає про вік. Відповідаємо: tengo treinta años."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сорок». Слово починається на c.",
+     "sentence": "Cuesta ___ euros.",
+     "answers": [
+      "cuarenta"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Сорок: cuarenta."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Tengo treinta años|Gracias|Hola].",
+     "why": "Tengo treinta años: мені тридцять років."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери числа від двадцяти до сорока.",
+     "right": [
+      "Veinte",
+      "Treinta",
+      "Cuarenta"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Veinte, treinta, cuarenta: числа від двадцяти до сорока."
+    }
+   ]
+  },
+  {
+   "title": "П’ятдесят і шістдесят",
+   "goal": "Назвати числа п’ятдесят і шістдесят та сказати вік і ціну.",
+   "repeat": [
+    "Cuánto cuesta",
+    "Veinte",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Cincuenta",
+     "uk": "п’ятдесят",
+     "say": "сінкуента",
+     "exCs": "Cincuenta euros.",
+     "exUk": "П’ятдесят євро."
+    },
+    {
+     "cs": "Sesenta",
+     "uk": "шістдесят",
+     "say": "сесента",
+     "exCs": "Sesenta euros, gracias.",
+     "exUk": "Шістдесят євро, дякую."
+    },
+    {
+     "cs": "Tengo cuarenta años",
+     "uk": "мені сорок років",
+     "say": "тенго куарента аньйос",
+     "exCs": "Tengo cuarenta años y trabajo mucho.",
+     "exUk": "Мені сорок років, і я багато працюю."
+    },
+    {
+     "cs": "Cuesta cincuenta euros",
+     "uk": "коштує п’ятдесят євро",
+     "say": "куеста сінкуента ейрос",
+     "exCs": "Cuesta cincuenta euros, gracias.",
+     "exUk": "Коштує п’ятдесят євро, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Cincuenta",
+       "п’ятдесят"
+      ],
+      [
+       "Sesenta",
+       "шістдесят"
+      ],
+      [
+       "Tengo cuarenta años",
+       "мені сорок років"
+      ],
+      [
+       "Cuesta cincuenta euros",
+       "коштує п’ятдесят євро"
+      ],
+      [
+       "Veinte",
+       "двадцять"
+      ]
+     ],
+     "why": "Числа й фрази про вік та ціну."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тобі сорок років.",
+     "right": "Tengo cuarenta años.",
+     "wrong": [
+      "Tengo cuarenta años la silla y la luz.",
+      "Tengo cuarenta años el pan y la cama."
+     ],
+     "why": "Тобі сорок років: tengo cuarenta años."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що коштує п’ятдесят євро.",
+     "right": "Cuesta cincuenta euros.",
+     "wrong": [
+      "Cuesta cincuenta euros la silla, la luz.",
+      "Cuesta cincuenta euros el pan, gracias."
+     ],
+     "why": "Коштує п’ятдесят євро: cuesta cincuenta euros."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cuánto cuesta?"
+      ]
+     ],
+     "right": "Cuesta cincuenta euros.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає ціну. Відповідаємо: cuesta cincuenta euros."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Sesenta» означає «шістдесят».",
+     "answer": true,
+     "why": "Sesenta: шістдесят."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «п’ятдесят». Слово починається на c.",
+     "sentence": "Cuesta ___ euros, gracias.",
+     "answers": [
+      "cincuenta"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "П’ятдесят: cincuenta."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери числа від п’ятдесяти.",
+     "right": [
+      "Cincuenta",
+      "Sesenta",
+      "Cuesta cincuenta euros"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Cincuenta, sesenta, cuesta cincuenta euros: від п’ятдесяти."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Sesenta euros|Gracias|Hola].",
+     "why": "Sesenta euros: шістдесят євро."
+    }
+   ]
+  },
+  {
+   "title": "Числа й вік: практика",
+   "goal": "Закріпити числа від тридцяти до шістдесяти й фрази про вік.",
+   "repeat": [
+    "Treinta",
+    "Cuarenta",
+    "Cincuenta",
+    "Sesenta",
+    "¿Cuántos años tienes?",
+    "Tengo treinta años",
+    "Tengo cuarenta años",
+    "Cuesta cincuenta euros"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Treinta» означає «тридцять».",
+     "answer": true,
+     "why": "Treinta: тридцять."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Cuántos años tienes?",
+      "Pablo: Tengo cuarenta años.",
+      "Marta: ¿Y cuánto cuesta el billete?",
+      "Pablo: Cuesta cincuenta euros."
+     ],
+     "why": "Спершу питання про вік і відповідь, далі питання про ціну й відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Treinta",
+       "тридцять"
+      ],
+      [
+       "Cuarenta",
+       "сорок"
+      ],
+      [
+       "Cincuenta",
+       "п’ятдесят"
+      ],
+      [
+       "Sesenta",
+       "шістдесят"
+      ],
+      [
+       "Tengo treinta años",
+       "мені тридцять років"
+      ]
+     ],
+     "why": "Слова про числа й вік."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що коштує шістдесят євро.",
+     "right": "Cuesta sesenta euros.",
+     "wrong": [
+      "Cuesta sesenta euros la silla y la luz.",
+      "Cuesta sesenta euros el pan y la cama."
+     ],
+     "why": "Коштує шістдесят євро: cuesta sesenta euros."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «тридцять». Слово починається на t.",
+     "sentence": "Tengo ___ años.",
+     "answers": [
+      "treinta"
+     ],
+     "hint": "Сім літер.",
+     "why": "Тридцять: treinta."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[¿Cuántos años tienes?|Gracias|Hola]",
+     "why": "Cuántos años tienes: скільки тобі років."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що тобі сорок років.",
+     "right": "Tengo cuarenta años.",
+     "wrong": [
+      "Tengo cuarenta años la silla, la luz.",
+      "Tengo cuarenta años el pan, gracias."
+     ],
+     "why": "Тобі сорок років: tengo cuarenta años."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери числа від тридцяти до п’ятдесяти.",
+     "right": [
+      "Treinta",
+      "Cuarenta",
+      "Cincuenta"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Treinta, cuarenta, cincuenta: від тридцяти до п’ятдесяти."
+    }
+   ]
+  },
+  {
+   "title": "Сімдесят, вісімдесят, дев’яносто, сто",
+   "goal": "Назвати числа від сімдесяти до ста й сказати ціну.",
+   "repeat": [
+    "Muy caro",
+    "Cuesta",
+    "Perdone"
+   ],
+   "words": [
+    {
+     "cs": "Setenta",
+     "uk": "сімдесят",
+     "say": "сетента",
+     "exCs": "Setenta euros.",
+     "exUk": "Сімдесят євро."
+    },
+    {
+     "cs": "Ochenta",
+     "uk": "вісімдесят",
+     "say": "очента",
+     "exCs": "Ochenta euros, gracias.",
+     "exUk": "Вісімдесят євро, дякую."
+    },
+    {
+     "cs": "Noventa",
+     "uk": "дев’яносто",
+     "say": "новента",
+     "exCs": "Noventa euros.",
+     "exUk": "Дев’яносто євро."
+    },
+    {
+     "cs": "Cuesta cien euros",
+     "uk": "коштує сто євро",
+     "say": "куеста сьєн ейрос",
+     "exCs": "Cuesta cien euros, gracias.",
+     "exUk": "Коштує сто євро, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Muy caro» означає «дуже дорого».",
+     "answer": true,
+     "why": "Muy caro: дуже дорого."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що коштує вісімдесят євро.",
+     "right": "Cuesta ochenta euros.",
+     "wrong": [
+      "Cuesta ochenta euros la silla y la luz.",
+      "Cuesta ochenta euros el pan y la cama."
+     ],
+     "why": "Коштує вісімдесят євро: cuesta ochenta euros."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Setenta",
+       "сімдесят"
+      ],
+      [
+       "Ochenta",
+       "вісімдесят"
+      ],
+      [
+       "Noventa",
+       "дев’яносто"
+      ],
+      [
+       "Cuesta cien euros",
+       "коштує сто євро"
+      ]
+     ],
+     "why": "Числа від сімдесяти до ста."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що коштує сто євро.",
+     "right": "Cuesta cien euros.",
+     "wrong": [
+      "Cuesta cien euros la silla, la luz.",
+      "Cuesta cien euros el pan, gracias."
+     ],
+     "why": "Коштує сто євро: cuesta cien euros."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Colega",
+       "¿Cuánto cuesta?"
+      ]
+     ],
+     "right": "Cuesta setenta euros.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Колега питає ціну. Відповідаємо: cuesta setenta euros."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сто». Слово починається на c.",
+     "sentence": "Cuesta ___ euros.",
+     "answers": [
+      "cien"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Сто: cien."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери числа від сімдесяти.",
+     "right": [
+      "Setenta",
+      "Ochenta",
+      "Noventa"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Setenta, ochenta, noventa: числа від сімдесяти."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, [cuesta noventa euros|gracias|hola].",
+     "why": "Cuesta noventa euros: коштує дев’яносто євро."
+    }
+   ]
+  },
+  {
+   "title": "Знижка й розпродаж",
+   "goal": "Спитати про знижку й сказати, що трохи дорого.",
+   "repeat": [
+    "Cuánto cuesta",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Rebajas",
+     "uk": "розпродаж",
+     "say": "ребахас",
+     "exCs": "Hay rebajas en enero.",
+     "exUk": "У січні розпродаж."
+    },
+    {
+     "cs": "Descuento",
+     "uk": "знижка",
+     "say": "дескуенто",
+     "exCs": "Hay descuento, gracias.",
+     "exUk": "Є знижка, дякую."
+    },
+    {
+     "cs": "Un poco caro",
+     "uk": "трохи дорого",
+     "say": "ун поко каро",
+     "exCs": "Es un poco caro.",
+     "exUk": "Це трохи дорого."
+    },
+    {
+     "cs": "¿Hay descuento?",
+     "uk": "чи є знижка",
+     "say": "ай дескуенто",
+     "exCs": "¿Hay descuento hoy?",
+     "exUk": "Сьогодні є знижка?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що це трохи дорого.",
+     "right": "Es un poco caro.",
+     "wrong": [
+      "Es un poco caro la silla, la luz.",
+      "Es un poco caro el pan, gracias."
+     ],
+     "why": "Трохи дорого: es un poco caro."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що є знижка.",
+     "right": "Hay descuento.",
+     "wrong": [
+      "Hay descuento la silla y la luz.",
+      "Hay descuento el pan y la cama."
+     ],
+     "why": "Є знижка: hay descuento."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Rebajas",
+       "розпродаж"
+      ],
+      [
+       "Descuento",
+       "знижка"
+      ],
+      [
+       "Un poco caro",
+       "трохи дорого"
+      ],
+      [
+       "¿Hay descuento?",
+       "чи є знижка"
+      ]
+     ],
+     "why": "Чотири слова про знижки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Rebajas» означає «розпродаж».",
+     "answer": true,
+     "why": "Rebajas: розпродаж."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cuánto cuesta?"
+      ]
+     ],
+     "right": "Es un poco caro.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про ціну. Відповідаємо: es un poco caro."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Rebajas|Gracias|Hola] en enero.",
+     "why": "Rebajas: розпродаж."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «знижка». Слово починається на d.",
+     "sentence": "Hay ___ en la tienda.",
+     "answers": [
+      "descuento"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Знижка: descuento."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про знижки.",
+     "right": [
+      "Rebajas",
+      "Descuento",
+      "¿Hay descuento?"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Rebajas, descuento, ¿hay descuento?: слова про знижки."
+    }
+   ]
+  },
+  {
+   "title": "Числа до ста й знижки: практика",
+   "goal": "Закріпити числа від сімдесяти до ста й слова про знижки.",
+   "repeat": [
+    "Setenta",
+    "Ochenta",
+    "Noventa",
+    "Cuesta cien euros",
+    "Rebajas",
+    "Descuento",
+    "Un poco caro",
+    "¿Hay descuento?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Setenta",
+       "сімдесят"
+      ],
+      [
+       "Ochenta",
+       "вісімдесят"
+      ],
+      [
+       "Noventa",
+       "дев’яносто"
+      ],
+      [
+       "Rebajas",
+       "розпродаж"
+      ],
+      [
+       "Descuento",
+       "знижка"
+      ]
+     ],
+     "why": "Слова про числа й знижки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: ¿Cuánto cuesta?",
+      "Marta: Cuesta cien euros.",
+      "Pablo: ¿Hay descuento?",
+      "Marta: Sí, hay descuento."
+     ],
+     "why": "Спершу питання про ціну й відповідь, далі питання про знижку й відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Un poco caro» означає «трохи дорого».",
+     "answer": true,
+     "why": "Un poco caro: трохи дорого."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що коштує сто євро.",
+     "right": "Cuesta cien euros.",
+     "wrong": [
+      "Cuesta cien euros la silla y la luz.",
+      "Cuesta cien euros el pan y la cama."
+     ],
+     "why": "Коштує сто євро: cuesta cien euros."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вісімдесят». Слово починається на o.",
+     "sentence": "Cuesta ___ euros.",
+     "answers": [
+      "ochenta"
+     ],
+     "hint": "Сім літер.",
+     "why": "Вісімдесят: ochenta."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[¿Hay descuento?|Gracias|Hola]",
+     "why": "¿Hay descuento?: чи є знижка."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про знижки.",
+     "right": [
+      "Rebajas",
+      "Descuento",
+      "¿Hay descuento?"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Rebajas, descuento, ¿hay descuento?: слова про знижки."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, чи є знижка.",
+     "right": "¿Hay descuento?",
+     "wrong": [
+      "¿Hay descuento la silla y la luz?",
+      "¿Hay descuento el pan, gracias?"
+     ],
+     "why": "Чи є знижка: ¿hay descuento?"
+    }
+   ]
+  },
+  {
+   "title": "Числа з одиницями",
+   "goal": "Назвати числа на кшталт тридцять один, сорок п’ять і сказати суму.",
+   "repeat": [
+    "Cuánto cuesta",
+    "Gracias",
+    "Perdone"
+   ],
+   "words": [
+    {
+     "cs": "Treinta y uno",
+     "uk": "тридцять один",
+     "say": "трейнта і уно",
+     "exCs": "Treinta y uno, gracias.",
+     "exUk": "Тридцять один, дякую."
+    },
+    {
+     "cs": "Cuarenta y cinco",
+     "uk": "сорок п’ять",
+     "say": "куарента і сінко",
+     "exCs": "Cuarenta y cinco euros.",
+     "exUk": "Сорок п’ять євро."
+    },
+    {
+     "cs": "Cincuenta y cinco euros",
+     "uk": "п’ятдесят п’ять євро",
+     "say": "сінкуента і сінко ейрос",
+     "exCs": "Son cincuenta y cinco euros.",
+     "exUk": "Це п’ятдесят п’ять євро."
+    },
+    {
+     "cs": "Son sesenta y ocho euros",
+     "uk": "шістдесят вісім євро",
+     "say": "сон сесента і очо ейрос",
+     "exCs": "Son sesenta y ocho euros, gracias.",
+     "exUk": "Шістдесят вісім євро, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cuánto cuesta?"
+      ]
+     ],
+     "right": "Son sesenta y ocho euros.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає ціну. Відповідаємо: son sesenta y ocho euros."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Treinta y uno",
+       "тридцять один"
+      ],
+      [
+       "Cuarenta y cinco",
+       "сорок п’ять"
+      ],
+      [
+       "Cincuenta y cinco euros",
+       "п’ятдесят п’ять євро"
+      ],
+      [
+       "Son sesenta y ocho euros",
+       "шістдесят вісім євро"
+      ]
+     ],
+     "why": "Числа з одиницями."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що коштує п’ятдесят п’ять євро.",
+     "right": "Cincuenta y cinco euros.",
+     "wrong": [
+      "Cincuenta y cinco euros la silla y la luz.",
+      "Cincuenta y cinco euros el pan y la cama."
+     ],
+     "why": "П’ятдесят п’ять євро: cincuenta y cinco euros."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Treinta y uno» означає «тридцять один».",
+     "answer": true,
+     "why": "Treinta y uno: тридцять один."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що це шістдесят вісім євро.",
+     "right": "Son sesenta y ocho euros.",
+     "wrong": [
+      "Son sesenta y ocho euros la silla, la luz.",
+      "Son sesenta y ocho euros el pan, gracias."
+     ],
+     "why": "Шістдесят вісім євро: son sesenta y ocho euros."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «п’ять». Слово починається на c.",
+     "sentence": "Cuarenta y ___ euros.",
+     "answers": [
+      "cinco"
+     ],
+     "hint": "П’ять літер.",
+     "why": "П’ять: cinco."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери числа з «y».",
+     "right": [
+      "Treinta y uno",
+      "Cuarenta y cinco",
+      "Cincuenta y cinco euros"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Treinta y uno, cuarenta y cinco, cincuenta y cinco euros: числа з «y»."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, [cuarenta y cinco|gracias|hola].",
+     "why": "Cuarenta y cinco: сорок п’ять."
+    }
+   ]
+  },
+  {
+   "title": "Сума разом",
+   "goal": "Спитати суму й сказати, скільки разом.",
+   "repeat": [
+    "Cuánto cuesta",
+    "Treinta",
+    "Cuarenta"
+   ],
+   "words": [
+    {
+     "cs": "El total",
+     "uk": "сума",
+     "say": "ель тотал",
+     "exCs": "El total son cuarenta euros.",
+     "exUk": "Сума сорок євро."
+    },
+    {
+     "cs": "En total",
+     "uk": "разом",
+     "say": "ен тотал",
+     "exCs": "En total son treinta euros.",
+     "exUk": "Разом тридцять євро."
+    },
+    {
+     "cs": "¿Cuánto es en total?",
+     "uk": "скільки разом",
+     "say": "куанто ес ен тотал",
+     "exCs": "¿Cuánto es en total, por favor?",
+     "exUk": "Скільки разом, будь ласка?"
+    },
+    {
+     "cs": "Son veinte euros en total",
+     "uk": "разом двадцять євро",
+     "say": "сон веінте ейрос ен тотал",
+     "exCs": "Son veinte euros en total, gracias.",
+     "exUk": "Разом двадцять євро, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що разом двадцять євро.",
+     "right": "Son veinte euros en total.",
+     "wrong": [
+      "Son veinte euros en total la silla y la luz.",
+      "Son veinte euros en total el pan y la cama."
+     ],
+     "why": "Разом двадцять євро: son veinte euros en total."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, скільки разом.",
+     "right": "¿Cuánto es en total?",
+     "wrong": [
+      "¿Cuánto es en total la silla y la luz?",
+      "¿Cuánto es en total el pan, gracias?"
+     ],
+     "why": "Скільки разом: ¿cuánto es en total?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El total",
+       "сума"
+      ],
+      [
+       "En total",
+       "разом"
+      ],
+      [
+       "¿Cuánto es en total?",
+       "скільки разом"
+      ],
+      [
+       "Son veinte euros en total",
+       "разом двадцять євро"
+      ]
+     ],
+     "why": "Чотири фрази про суму."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El total» означає «сума».",
+     "answer": true,
+     "why": "El total: сума."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Colega",
+       "¿Cuánto es en total?"
+      ]
+     ],
+     "right": "Cuesta treinta euros.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Колега питає суму. Відповідаємо: cuesta treinta euros."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «разом». Слово починається на t.",
+     "sentence": "En ___ son veinte euros.",
+     "answers": [
+      "total"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Разом: en total."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El total|Gracias|Hola] son cuarenta euros.",
+     "why": "El total: сума."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про суму.",
+     "right": [
+      "El total",
+      "En total",
+      "¿Cuánto es en total?"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El total, en total, ¿cuánto es en total?: фрази про суму."
+    }
+   ]
+  },
+  {
+   "title": "Ціни й вік: повідомлення",
+   "goal": "Прочитати повідомлення про ціни, суму й вік.",
+   "repeat": [
+    "Treinta y uno",
+    "Cuarenta y cinco",
+    "Son sesenta y ocho euros",
+    "Cincuenta y cinco euros",
+    "El total",
+    "En total",
+    "¿Cuánto es en total?",
+    "Son veinte euros en total"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Tienda",
+     "body": "Buenos días. El total son cincuenta y cinco euros. Hay descuento.",
+     "question": "Скільки разом?",
+     "right": "П’ятдесят п’ять євро",
+     "wrong": [
+      "Шістдесят вісім євро",
+      "Тридцять один євро разом"
+     ],
+     "why": "El total son cincuenta y cinco euros: сума п’ятдесят п’ять євро."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Treinta y uno",
+       "тридцять один"
+      ],
+      [
+       "Cuarenta y cinco",
+       "сорок п’ять"
+      ],
+      [
+       "En total",
+       "разом"
+      ],
+      [
+       "¿Cuánto es en total?",
+       "скільки разом"
+      ],
+      [
+       "Son veinte euros en total",
+       "разом двадцять євро"
+      ]
+     ],
+     "why": "Слова про числа й суму."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Son sesenta y ocho euros. Yo tengo cuarenta y cinco. ¿Y tú?",
+     "question": "Скільки коштує покупка?",
+     "right": "Шістдесят вісім євро",
+     "wrong": [
+      "Сорок п’ять євро й знижка",
+      "Тридцять один євро разом"
+     ],
+     "why": "Son sesenta y ocho euros: покупка коштує шістдесят вісім євро."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«En total» означає «разом».",
+     "answer": true,
+     "why": "En total: разом."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cuánto es en total?"
+      ]
+     ],
+     "right": "Son veinte euros en total.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає суму. Відповідаємо: son veinte euros en total."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тут сорок п’ять євро.",
+     "right": "Son cuarenta y cinco euros.",
+     "wrong": [
+      "Son cuarenta y cinco euros la silla y la luz.",
+      "Son cuarenta y cinco euros el pan y la cama."
+     ],
+     "why": "Сорок п’ять євро: son cuarenta y cinco euros."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Мені тридцять років». Почни зі слова «Tengo».",
+     "sentence": "Tengo treinta años",
+     "why": "Спершу tengo, потім treinta, потім años."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Son sesenta y ocho euros|Gracias|Hola].",
+     "why": "Son sesenta y ocho euros: шістдесят вісім євро."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про числа й суму.",
+     "right": [
+      "Treinta y uno",
+      "Cuarenta y cinco",
+      "En total"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Treinta y uno, cuarenta y cinco, en total: слова про числа й суму."
+    }
+   ]
+  },
+  {
+   "title": "Числа й ціни: практика",
+   "goal": "Закріпити числа до ста, вік, знижки й суму.",
+   "repeat": [
+    "Setenta",
+    "Cuesta cien euros",
+    "Cuarenta y cinco",
+    "Treinta y uno",
+    "¿Hay descuento?",
+    "Un poco caro",
+    "Tengo cuarenta años",
+    "Rebajas"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Cien» означає «сто».",
+     "answer": true,
+     "why": "Cien: сто."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "До п’ятдесяти чи після?",
+     "groups": {
+      "До п’ятдесяти": [
+       "Treinta",
+       "Cuarenta",
+       "Cuarenta y cinco"
+      ],
+      "Після п’ятдесяти": [
+       "Setenta",
+       "Ochenta",
+       "Noventa"
+      ]
+     },
+     "why": "Treinta, cuarenta, cuarenta y cinco: до п’ятдесяти. Setenta, ochenta, noventa: після."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Hay {descuento} en la tienda.",
+      "Es un {poco} caro, gracias.",
+      "¿Cuántos {años} tienes?"
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Descuento, poco, años. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Treinta y uno",
+       "тридцять один"
+      ],
+      [
+       "Cuarenta y cinco",
+       "сорок п’ять"
+      ],
+      [
+       "Setenta",
+       "сімдесят"
+      ],
+      [
+       "Cuesta cien euros",
+       "коштує сто євро"
+      ],
+      [
+       "Tengo cuarenta años",
+       "мені сорок років"
+      ]
+     ],
+     "why": "Числа й ціни."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що це трохи дорого.",
+     "right": "Es un poco caro.",
+     "wrong": [
+      "Es un poco caro la silla y la luz.",
+      "Es un poco caro el pan y la cama."
+     ],
+     "why": "Трохи дорого: es un poco caro."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дев’яносто». Слово починається на n.",
+     "sentence": "Cuesta ___ euros, gracias.",
+     "answers": [
+      "noventa"
+     ],
+     "hint": "Сім літер.",
+     "why": "Дев’яносто: noventa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Hay descuento?"
+      ]
+     ],
+     "right": "Sí, hay descuento.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про знижку. Відповідаємо: sí, hay descuento."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про ціну.",
+     "right": [
+      "Rebajas",
+      "Un poco caro",
+      "Descuento"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Rebajas, un poco caro, descuento: слова про ціну."
+    }
+   ]
+  }
+ ]
+}
