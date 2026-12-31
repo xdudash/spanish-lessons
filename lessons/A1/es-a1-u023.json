@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u023",
+ "lessons": [
+  {
+   "title": "Шльопанці, пара, шнурок",
+   "goal": "Назвати шльопанці, пару й шнурок та спитати розмір взуття.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Las chanclas",
+     "uk": "шльопанці",
+     "say": "лас чанклас",
+     "exCs": "Las chanclas están aquí.",
+     "exUk": "Шльопанці тут."
+    },
+    {
+     "cs": "El par",
+     "uk": "пара",
+     "say": "ель пар",
+     "exCs": "El par está aquí.",
+     "exUk": "Пара тут."
+    },
+    {
+     "cs": "El cordón",
+     "uk": "шнурок",
+     "say": "ель кордон",
+     "exCs": "El cordón está aquí.",
+     "exUk": "Шнурок тут."
+    },
+    {
+     "cs": "¿Qué número?",
+     "uk": "який розмір взуття?",
+     "say": "ке номеро",
+     "exCs": "¿Qué número, señor?",
+     "exUk": "Який розмір взуття, пане?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що шльопанці тут.",
+     "right": "Las chanclas están aquí.",
+     "wrong": [
+      "Las chanclas están aquí la silla y la luz.",
+      "Las chanclas están aquí el pan y la cama."
+     ],
+     "why": "Шльопанці тут: las chanclas están aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Las chanclas",
+       "шльопанці"
+      ],
+      [
+       "El par",
+       "пара"
+      ],
+      [
+       "El cordón",
+       "шнурок"
+      ],
+      [
+       "¿Qué número?",
+       "який розмір взуття?"
+      ]
+     ],
+     "why": "Шльопанці, пара, шнурок і питання «який розмір взуття?»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що шнурок на стільці.",
+     "right": "El cordón está en la silla.",
+     "wrong": [
+      "El cordón está en la silla la silla, la luz.",
+      "El cordón está en la silla el pan, gracias."
+     ],
+     "why": "Шнурок на стільці: el cordón está en la silla."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El par» означає «пара».",
+     "answer": true,
+     "why": "El par: пара."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Me gustan estas chanclas."
+      ]
+     ],
+     "right": "¿Qué número?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Шльопанці подобаються. Питаємо розмір взуття: ¿qué número?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «шльопанці». Слово починається на ch.",
+     "sentence": "En verano llevo ___.",
+     "answers": [
+      "chanclas"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Шльопанці: chanclas, їх носять улітку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Voy a la playa con [las chanclas|gracias|hola].",
+     "why": "Voy a la playa con las chanclas: іду на пляж у шльопанцях."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про взуття.",
+     "right": [
+      "Las chanclas",
+      "El par",
+      "El cordón"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Las chanclas, el par, el cordón: шльопанці, пара, шнурок."
+    }
+   ]
+  },
+  {
+   "title": "Годинник, браслет, намисто",
+   "goal": "Назвати годинник, браслет і намисто та сказати «вони тиснуть».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El reloj",
+     "uk": "годинник",
+     "say": "ель релох",
+     "exCs": "El reloj está aquí.",
+     "exUk": "Годинник тут."
+    },
+    {
+     "cs": "La pulsera",
+     "uk": "браслет",
+     "say": "ла пульсера",
+     "exCs": "La pulsera está aquí.",
+     "exUk": "Браслет тут."
+    },
+    {
+     "cs": "El collar",
+     "uk": "намисто",
+     "say": "ель кольяр",
+     "exCs": "El collar está aquí.",
+     "exUk": "Намисто тут."
+    },
+    {
+     "cs": "Me aprietan",
+     "uk": "вони тиснуть",
+     "say": "ме апрієтан",
+     "exCs": "Me aprietan, gracias.",
+     "exUk": "Вони тиснуть, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El reloj",
+       "годинник"
+      ],
+      [
+       "La pulsera",
+       "браслет"
+      ],
+      [
+       "El collar",
+       "намисто"
+      ],
+      [
+       "Me aprietan",
+       "вони тиснуть"
+      ]
+     ],
+     "why": "Годинник, браслет, намисто і фраза «вони тиснуть»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що годинник тут.",
+     "right": "El reloj está aquí.",
+     "wrong": [
+      "El reloj está aquí la silla y la luz.",
+      "El reloj está aquí el pan y la cama."
+     ],
+     "why": "Годинник тут: el reloj está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що браслет на столі.",
+     "right": "La pulsera está en la mesa.",
+     "wrong": [
+      "La pulsera está en la mesa la silla, la luz.",
+      "La pulsera está en la mesa el pan, gracias."
+     ],
+     "why": "Браслет на столі: la pulsera está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo están los zapatos?"
+      ]
+     ],
+     "right": "Me aprietan.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про нові туфлі. Вони тиснуть: me aprietan."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El collar» означає «намисто».",
+     "answer": true,
+     "why": "El collar: намисто."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «годинник». Слово починається на r.",
+     "sentence": "El ___ marca las tres.",
+     "answers": [
+      "reloj"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Годинник: reloj, він показує час."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про аксесуари.",
+     "right": [
+      "El reloj",
+      "La pulsera",
+      "El collar"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El reloj, la pulsera, el collar: годинник, браслет, намисто."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Miro la hora en [el reloj|gracias|hola].",
+     "why": "Miro la hora en el reloj: дивлюся час на годиннику."
+    }
+   ]
+  },
+  {
+   "title": "Взуття й годинник: практика",
+   "goal": "Закріпити шльопанці, пару, шнурок, годинник, браслет і намисто.",
+   "repeat": [
+    "Las chanclas",
+    "El par",
+    "El cordón",
+    "¿Qué número?",
+    "El reloj",
+    "La pulsera",
+    "El collar",
+    "Me aprietan"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Me aprietan» означає «вони тиснуть».",
+     "answer": true,
+     "why": "Me aprietan: вони тиснуть."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Hola. Busco las chanclas.",
+      "Vendedora: Claro. ¿Qué número?",
+      "Marta: El cuarenta, por favor.",
+      "Vendedora: Aquí tiene el par."
+     ],
+     "why": "Спершу вітання й прохання, далі питання про розмір, відповідь і пара."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El par",
+       "пара"
+      ],
+      [
+       "El cordón",
+       "шнурок"
+      ],
+      [
+       "El reloj",
+       "годинник"
+      ],
+      [
+       "La pulsera",
+       "браслет"
+      ],
+      [
+       "El collar",
+       "намисто"
+      ]
+     ],
+     "why": "Пара, шнурок, годинник, браслет, намисто."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що намисто тут.",
+     "right": "El collar está aquí.",
+     "wrong": [
+      "El collar está aquí la silla y la luz.",
+      "El collar está aquí el pan y la cama."
+     ],
+     "why": "Намисто тут: el collar está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «шнурок». Слово починається на c.",
+     "sentence": "El ___ está en el zapato.",
+     "answers": [
+      "cordon"
+     ],
+     "hint": "Шість літер.",
+     "why": "Шнурок: cordón, ним зав’язують взуття."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta pregunta por el número: [¿Qué número?|Adiós|Buenos días].",
+     "why": "Марта питає розмір взуття: ¿qué número?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що годинник на ліжку.",
+     "right": "El reloj está en la cama.",
+     "wrong": [
+      "El reloj está en la cama la silla, la luz.",
+      "El reloj está en la cama el pan, gracias."
+     ],
+     "why": "Годинник на ліжку: el reloj está en la cama."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про аксесуари.",
+     "right": [
+      "El reloj",
+      "La pulsera",
+      "El collar"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El reloj, la pulsera, el collar: годинник, браслет, намисто."
+    }
+   ]
+  },
+  {
+   "title": "Каблучка, сережки, хустинка",
+   "goal": "Назвати каблучку, сережки й хустинку та сказати «вони зручні».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El anillo",
+     "uk": "каблучка",
+     "say": "ель анійо",
+     "exCs": "El anillo está aquí.",
+     "exUk": "Каблучка тут."
+    },
+    {
+     "cs": "Los pendientes",
+     "uk": "сережки",
+     "say": "лос пендієнтес",
+     "exCs": "Los pendientes están aquí.",
+     "exUk": "Сережки тут."
+    },
+    {
+     "cs": "El pañuelo",
+     "uk": "хустинка",
+     "say": "ель паньуело",
+     "exCs": "El pañuelo está aquí.",
+     "exUk": "Хустинка тут."
+    },
+    {
+     "cs": "Son cómodos",
+     "uk": "вони зручні",
+     "say": "сон комодос",
+     "exCs": "Son cómodos, gracias.",
+     "exUk": "Вони зручні, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Los pendientes» означає «сережки».",
+     "answer": true,
+     "why": "Los pendientes: сережки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що каблучка тут.",
+     "right": "El anillo está aquí.",
+     "wrong": [
+      "El anillo está aquí la silla y la luz.",
+      "El anillo está aquí el pan y la cama."
+     ],
+     "why": "Каблучка тут: el anillo está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El anillo",
+       "каблучка"
+      ],
+      [
+       "Los pendientes",
+       "сережки"
+      ],
+      [
+       "El pañuelo",
+       "хустинка"
+      ],
+      [
+       "Son cómodos",
+       "вони зручні"
+      ]
+     ],
+     "why": "Каблучка, сережки, хустинка і фраза «вони зручні»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хустинка в кишені.",
+     "right": "El pañuelo está en el bolsillo.",
+     "wrong": [
+      "El pañuelo está en el bolsillo la silla, la luz.",
+      "El pañuelo está en el bolsillo el pan, gracias."
+     ],
+     "why": "Хустинка в кишені: el pañuelo está en el bolsillo."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo son los zapatos?"
+      ]
+     ],
+     "right": "Son cómodos.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про туфлі. Вони зручні: son cómodos."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «каблучка». Слово починається на a.",
+     "sentence": "Llevo un ___ en el dedo.",
+     "answers": [
+      "anillo"
+     ],
+     "hint": "Шість літер.",
+     "why": "Каблучка: anillo, її носять на пальці."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про аксесуари.",
+     "right": [
+      "El anillo",
+      "Los pendientes",
+      "El pañuelo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El anillo, los pendientes, el pañuelo: каблучка, сережки, хустинка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta lleva [los pendientes|gracias|hola].",
+     "why": "Marta lleva los pendientes: Марта в сережках."
+    }
+   ]
+  },
+  {
+   "title": "Гаманець, монетниця, брелок",
+   "goal": "Назвати гаманець, монетницю й брелок та спитати про інший колір.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La cartera",
+     "uk": "гаманець",
+     "say": "ла картера",
+     "exCs": "La cartera está aquí.",
+     "exUk": "Гаманець тут."
+    },
+    {
+     "cs": "El monedero",
+     "uk": "монетниця",
+     "say": "ель монедеро",
+     "exCs": "El monedero está aquí.",
+     "exUk": "Монетниця тут."
+    },
+    {
+     "cs": "El llavero",
+     "uk": "брелок",
+     "say": "ель яверо",
+     "exCs": "El llavero está aquí.",
+     "exUk": "Брелок тут."
+    },
+    {
+     "cs": "¿Tiene otro color?",
+     "uk": "є інший колір?",
+     "say": "тьєне отро колор",
+     "exCs": "¿Tiene otro color, señora?",
+     "exUk": "Є інший колір, пані?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що монетниця в сумці.",
+     "right": "El monedero está en el bolso.",
+     "wrong": [
+      "El monedero está en el bolso la silla, la luz.",
+      "El monedero está en el bolso el pan, gracias."
+     ],
+     "why": "Монетниця в сумці: el monedero está en el bolso."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що гаманець тут.",
+     "right": "La cartera está aquí.",
+     "wrong": [
+      "La cartera está aquí la silla y la luz.",
+      "La cartera está aquí el pan y la cama."
+     ],
+     "why": "Гаманець тут: la cartera está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La cartera",
+       "гаманець"
+      ],
+      [
+       "El monedero",
+       "монетниця"
+      ],
+      [
+       "El llavero",
+       "брелок"
+      ],
+      [
+       "¿Tiene otro color?",
+       "є інший колір?"
+      ]
+     ],
+     "why": "Гаманець, монетниця, брелок і питання «є інший колір?»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El llavero» означає «брелок».",
+     "answer": true,
+     "why": "El llavero: брелок."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавчині.",
+     "dialogue": [
+      [
+       "Vendedora",
+       "Esta cartera es negra."
+      ]
+     ],
+     "right": "¿Tiene otro color?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Гаманець чорний. Питаємо про інший колір: ¿tiene otro color?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «гаманець». Слово починається на c.",
+     "sentence": "El dinero está en la ___.",
+     "answers": [
+      "cartera"
+     ],
+     "hint": "Сім літер.",
+     "why": "Гаманець: cartera, в ньому гроші."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Las llaves están en [el llavero|gracias|hola].",
+     "why": "Las llaves están en el llavero: ключі на брелоку."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про аксесуари.",
+     "right": [
+      "La cartera",
+      "El monedero",
+      "El llavero"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La cartera, el monedero, el llavero: гаманець, монетниця, брелок."
+    }
+   ]
+  },
+  {
+   "title": "Каблучка й гаманець: практика",
+   "goal": "Закріпити каблучку, сережки, хустинку, гаманець, монетницю й брелок.",
+   "repeat": [
+    "El anillo",
+    "Los pendientes",
+    "El pañuelo",
+    "Son cómodos",
+    "La cartera",
+    "El monedero",
+    "El llavero",
+    "¿Tiene otro color?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El anillo",
+       "каблучка"
+      ],
+      [
+       "Los pendientes",
+       "сережки"
+      ],
+      [
+       "El pañuelo",
+       "хустинка"
+      ],
+      [
+       "La cartera",
+       "гаманець"
+      ],
+      [
+       "El monedero",
+       "монетниця"
+      ]
+     ],
+     "why": "Каблучка, сережки, хустинка, гаманець, монетниця."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Hola. ¿Tiene una cartera?",
+      "Vendedora: Sí, esta cartera es roja.",
+      "Marta: ¿Tiene otro color?",
+      "Vendedora: Sí, también negra."
+     ],
+     "why": "Спершу вітання й питання, далі відповідь, нове питання й відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Son cómodos» означає «вони зручні».",
+     "answer": true,
+     "why": "Son cómodos: вони зручні."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що брелок тут.",
+     "right": "El llavero está aquí.",
+     "wrong": [
+      "El llavero está aquí la silla y la luz.",
+      "El llavero está aquí el pan y la cama."
+     ],
+     "why": "Брелок тут: el llavero está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «хустинка». Слово починається на p.",
+     "sentence": "El ___ está en el bolsillo.",
+     "answers": [
+      "panuelo"
+     ],
+     "hint": "Сім літер.",
+     "why": "Хустинка: pañuelo, нею витирають ніс."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta pregunta por el color: [¿Tiene otro color?|Adiós|Buenos días].",
+     "why": "Марта питає про інший колір: ¿tiene otro color?"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про аксесуари.",
+     "right": [
+      "El monedero",
+      "El llavero",
+      "El pañuelo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El monedero, el llavero, el pañuelo: монетниця, брелок, хустинка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що каблучка на стільці.",
+     "right": "El anillo está en la silla.",
+     "wrong": [
+      "El anillo está en la silla la silla, la luz.",
+      "El anillo está en la silla el pan, gracias."
+     ],
+     "why": "Каблучка на стільці: el anillo está en la silla."
+    }
+   ]
+  },
+  {
+   "title": "Валіза, кепка, устілка",
+   "goal": "Назвати валізу, кепку й устілку та спитати про інший розмір.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La maleta",
+     "uk": "валіза",
+     "say": "ла малета",
+     "exCs": "La maleta está aquí.",
+     "exUk": "Валіза тут."
+    },
+    {
+     "cs": "La gorra",
+     "uk": "кепка",
+     "say": "ла горра",
+     "exCs": "La gorra está aquí.",
+     "exUk": "Кепка тут."
+    },
+    {
+     "cs": "La plantilla",
+     "uk": "устілка",
+     "say": "ла плантійя",
+     "exCs": "La plantilla está aquí.",
+     "exUk": "Устілка тут."
+    },
+    {
+     "cs": "¿Tiene otro número?",
+     "uk": "є інший розмір?",
+     "say": "тьєне отро номеро",
+     "exCs": "¿Tiene otro número, señora?",
+     "exUk": "Є інший розмір, пані?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавчині.",
+     "dialogue": [
+      [
+       "Vendedora",
+       "Estos zapatos son pequeños."
+      ]
+     ],
+     "right": "¿Tiene otro número?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Туфлі малі. Питаємо про інший розмір: ¿tiene otro número?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La maleta",
+       "валіза"
+      ],
+      [
+       "La gorra",
+       "кепка"
+      ],
+      [
+       "La plantilla",
+       "устілка"
+      ],
+      [
+       "¿Tiene otro número?",
+       "є інший розмір?"
+      ]
+     ],
+     "why": "Валіза, кепка, устілка і питання «є інший розмір?»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що валіза тут.",
+     "right": "La maleta está aquí.",
+     "wrong": [
+      "La maleta está aquí la silla y la luz.",
+      "La maleta está aquí el pan y la cama."
+     ],
+     "why": "Валіза тут: la maleta está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La plantilla» означає «устілка».",
+     "answer": true,
+     "why": "La plantilla: устілка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кепка на стільці.",
+     "right": "La gorra está en la silla.",
+     "wrong": [
+      "La gorra está en la silla la silla, la luz.",
+      "La gorra está en la silla el pan, gracias."
+     ],
+     "why": "Кепка на стільці: la gorra está en la silla."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «валіза». Слово починається на m.",
+     "sentence": "Voy de viaje con la ___.",
+     "answers": [
+      "maleta"
+     ],
+     "hint": "Шість літер.",
+     "why": "Валіза: maleta, з нею їдуть у подорож."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про речі.",
+     "right": [
+      "La maleta",
+      "La gorra",
+      "La plantilla"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La maleta, la gorra, la plantilla: валіза, кепка, устілка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pongo la ropa en [la maleta|gracias|hola].",
+     "why": "Pongo la ropa en la maleta: кладу одяг у валізу."
+    }
+   ]
+  },
+  {
+   "title": "Взуття, гуталін, підошва",
+   "goal": "Назвати взуття, гуталін і підошву та сказати «мені підходять».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El calzado",
+     "uk": "взуття",
+     "say": "ель кальсадо",
+     "exCs": "El calzado está aquí.",
+     "exUk": "Взуття тут."
+    },
+    {
+     "cs": "El betún",
+     "uk": "гуталін",
+     "say": "ель бетун",
+     "exCs": "El betún está aquí.",
+     "exUk": "Гуталін тут."
+    },
+    {
+     "cs": "La suela",
+     "uk": "підошва",
+     "say": "ла суела",
+     "exCs": "La suela está aquí.",
+     "exUk": "Підошва тут."
+    },
+    {
+     "cs": "Me van bien",
+     "uk": "мені підходять",
+     "say": "ме ван б’єн",
+     "exCs": "Me van bien, gracias.",
+     "exUk": "Мені підходять, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що взуття тут.",
+     "right": "El calzado está aquí.",
+     "wrong": [
+      "El calzado está aquí la silla y la luz.",
+      "El calzado está aquí el pan y la cama."
+     ],
+     "why": "Взуття тут: el calzado está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що гуталін на столі.",
+     "right": "El betún está en la mesa.",
+     "wrong": [
+      "El betún está en la mesa la silla, la luz.",
+      "El betún está en la mesa el pan, gracias."
+     ],
+     "why": "Гуталін на столі: el betún está en la mesa."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El calzado",
+       "взуття"
+      ],
+      [
+       "El betún",
+       "гуталін"
+      ],
+      [
+       "La suela",
+       "підошва"
+      ],
+      [
+       "Me van bien",
+       "мені підходять"
+      ]
+     ],
+     "why": "Взуття, гуталін, підошва і фраза «мені підходять»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La suela» означає «підошва».",
+     "answer": true,
+     "why": "La suela: підошва."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué tal los zapatos nuevos?"
+      ]
+     ],
+     "right": "Me van bien.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про нові туфлі. Вони підходять: me van bien."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «гуталін». Слово починається на b.",
+     "sentence": "Limpio los zapatos con ___.",
+     "answers": [
+      "betun"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Гуталін: betún, ним чистять взуття."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En la tienda de [calzado|gracias|hola] hay zapatos.",
+     "why": "En la tienda de calzado hay zapatos: у магазині взуття є туфлі."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про взуття.",
+     "right": [
+      "El calzado",
+      "El betún",
+      "La suela"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El calzado, el betún, la suela: взуття, гуталін, підошва."
+    }
+   ]
+  },
+  {
+   "title": "Взуття: повідомлення",
+   "goal": "Прочитати повідомлення про купівлю взуття.",
+   "repeat": [
+    "La maleta",
+    "La gorra",
+    "La plantilla",
+    "¿Tiene otro número?",
+    "El calzado",
+    "El betún",
+    "La suela",
+    "Me van bien"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Estoy en la tienda de calzado. Busco unos zapatos para el trabajo. ¿Tiene otro número? Estos me aprietan.",
+     "question": "Що не так із туфлями?",
+     "right": "Вони тиснуть",
+     "wrong": [
+      "Вони завеликі",
+      "Вони брудні"
+     ],
+     "why": "Me aprietan: вони тиснуть."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La maleta",
+       "валіза"
+      ],
+      [
+       "La gorra",
+       "кепка"
+      ],
+      [
+       "La plantilla",
+       "устілка"
+      ],
+      [
+       "El calzado",
+       "взуття"
+      ],
+      [
+       "La suela",
+       "підошва"
+      ]
+     ],
+     "why": "Валіза, кепка, устілка, взуття, підошва."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Ya tengo los zapatos nuevos. Me van bien. La gorra y la maleta están en casa. Compro el betún.",
+     "question": "Що купує Пабло?",
+     "right": "Гуталін",
+     "wrong": [
+      "Валізу",
+      "Кепку"
+     ],
+     "why": "Compro el betún: Пабло купує гуталін."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El betún» означає «гуталін».",
+     "answer": true,
+     "why": "El betún: гуталін."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавчині.",
+     "dialogue": [
+      [
+       "Vendedora",
+       "Estos zapatos son del treinta y ocho."
+      ]
+     ],
+     "right": "¿Tiene otro número?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Туфлі замалі. Питаємо про інший розмір: ¿tiene otro número?"
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що підошва тут.",
+     "right": "La suela está aquí.",
+     "wrong": [
+      "La suela está aquí la silla y la luz.",
+      "La suela está aquí el pan y la cama."
+     ],
+     "why": "Підошва тут: la suela está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Мені підходять». Почни зі слова «Me».",
+     "sentence": "Me van bien",
+     "why": "Фраза: me van bien."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [betún|gracias|hola] está en el cajón.",
+     "why": "El betún está en el cajón: гуталін у шухляді."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про речі.",
+     "right": [
+      "La gorra",
+      "La suela",
+      "El calzado"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La gorra, la suela, el calzado: кепка, підошва, взуття."
+    }
+   ]
+  },
+  {
+   "title": "Взуття й аксесуари: повторення",
+   "goal": "Закріпити взуття, прикраси й дрібні речі.",
+   "repeat": [
+    "La cartera",
+    "El reloj",
+    "El collar",
+    "Las chanclas",
+    "El anillo",
+    "La maleta",
+    "El calzado",
+    "Los pendientes"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«¿Tiene otro número?» означає «є інший розмір?».",
+     "answer": true,
+     "why": "¿Tiene otro número?: є інший розмір?"
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Аксесуар чи взуття?",
+     "groups": {
+      "Аксесуар": [
+       "El reloj",
+       "El collar",
+       "El anillo"
+      ],
+      "Взуття": [
+       "Las chanclas",
+       "Las botas",
+       "Las sandalias"
+      ]
+     },
+     "why": "El reloj, el collar, el anillo: аксесуари. Las chanclas, las botas, las sandalias: взуття."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Miro la hora en el {reloj}.",
+      "Pongo la ropa en la {maleta}.",
+      "Llevo la {gorra} en la cabeza."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Reloj, maleta, gorra. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El calzado",
+       "взуття"
+      ],
+      [
+       "La maleta",
+       "валіза"
+      ],
+      [
+       "La cartera",
+       "гаманець"
+      ],
+      [
+       "Los pendientes",
+       "сережки"
+      ],
+      [
+       "El monedero",
+       "монетниця"
+      ]
+     ],
+     "why": "Взуття, валіза, гаманець, сережки, монетниця."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що хустинка тут.",
+     "right": "El pañuelo está aquí.",
+     "wrong": [
+      "El pañuelo está aquí la silla y la luz.",
+      "El pañuelo está aquí el pan y la cama."
+     ],
+     "why": "Хустинка тут: el pañuelo está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «намисто». Слово починається на c.",
+     "sentence": "Llevo un ___ en el cuello.",
+     "answers": [
+      "collar"
+     ],
+     "hint": "Шість літер.",
+     "why": "Намисто: collar, його носять на шиї."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué tal tus zapatos?"
+      ]
+     ],
+     "right": "Me van bien.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про твої туфлі. Вони підходять: me van bien."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про речі.",
+     "right": [
+      "La gorra",
+      "El llavero",
+      "El cordón"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La gorra, el llavero, el cordón: кепка, брелок, шнурок."
+    }
+   ]
+  }
+ ]
+}
