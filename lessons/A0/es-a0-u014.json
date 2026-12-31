@@ -1,0 +1,1348 @@
+{
+ "id": "es-a0-u014",
+ "lessons": [
+  {
+   "title": "М’ясо, риба, яйця",
+   "goal": "Попросити м’ясо, рибу чи яйця в магазині.",
+   "repeat": [
+    "Quiero",
+    "Por favor",
+    "Un kilo",
+    "Algo más"
+   ],
+   "words": [
+    {
+     "cs": "La carne",
+     "uk": "м’ясо",
+     "say": "ла карне",
+     "exCs": "Quiero carne, por favor.",
+     "exUk": "Хочу м’ясо, будь ласка."
+    },
+    {
+     "cs": "El pollo",
+     "uk": "курка",
+     "say": "ель пойо",
+     "exCs": "Un kilo de pollo.",
+     "exUk": "Кілограм курки."
+    },
+    {
+     "cs": "El pescado",
+     "uk": "риба",
+     "say": "ель пескадо",
+     "exCs": "El pescado está fresco.",
+     "exUk": "Риба свіжа."
+    },
+    {
+     "cs": "Los huevos",
+     "uk": "яйця",
+     "say": "лос уебос",
+     "exCs": "Quiero los huevos.",
+     "exUk": "Хочу яйця."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти в магазині й просиш курку.",
+     "right": "Quiero pollo, por favor.",
+     "wrong": [
+      "Quiero billete, por favor.",
+      "Quiero hora, por favor."
+     ],
+     "why": "Просимо курку: Quiero pollo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La carne",
+       "м’ясо"
+      ],
+      [
+       "El pollo",
+       "курка"
+      ],
+      [
+       "El pescado",
+       "риба"
+      ],
+      [
+       "Los huevos",
+       "яйця"
+      ]
+     ],
+     "why": "Чотири продукти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти не їси м’яса, але їси рибу. Що візьмеш?",
+     "right": "El pescado",
+     "wrong": [
+      "La carne",
+      "El pollo"
+     ],
+     "why": "Риба: el pescado."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Los huevos» означає «яйця».",
+     "answer": true,
+     "why": "Los huevos: яйця."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Qué desea? ¿Algo más?"
+      ]
+     ],
+     "right": "Un kilo de pollo, por favor.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta mañana."
+     ],
+     "why": "Продавець питає, що потрібно. Відповідаємо: Un kilo de pollo, por favor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «курка». Слово починається на p.",
+     "sentence": "Quiero ___, por favor.",
+     "answers": [
+      "pollo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Pollo: курка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero [pescado|gracias|hola], por favor.",
+     "why": "El pescado: риба."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери продукти.",
+     "right": [
+      "La carne",
+      "El pollo",
+      "El pescado"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Carne, pollo, pescado: продукти."
+    }
+   ]
+  },
+  {
+   "title": "Фрукти",
+   "goal": "Попросити яблука, банани чи апельсини.",
+   "repeat": [
+    "Medio kilo",
+    "Un kilo",
+    "Por favor",
+    "Perdone"
+   ],
+   "words": [
+    {
+     "cs": "La fruta",
+     "uk": "фрукти",
+     "say": "ла фрута",
+     "exCs": "Quiero fruta, por favor.",
+     "exUk": "Хочу фрукти, будь ласка."
+    },
+    {
+     "cs": "La manzana",
+     "uk": "яблуко",
+     "say": "ла мансана",
+     "exCs": "Una manzana, por favor.",
+     "exUk": "Яблуко, будь ласка."
+    },
+    {
+     "cs": "El plátano",
+     "uk": "банан",
+     "say": "ель платано",
+     "exCs": "Un plátano, por favor.",
+     "exUk": "Банан, будь ласка."
+    },
+    {
+     "cs": "La naranja",
+     "uk": "апельсин",
+     "say": "ла наранха",
+     "exCs": "Medio kilo de naranjas.",
+     "exUk": "Пів кілограма апельсинів."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La fruta",
+       "фрукти"
+      ],
+      [
+       "La manzana",
+       "яблуко"
+      ],
+      [
+       "El plátano",
+       "банан"
+      ],
+      [
+       "La naranja",
+       "апельсин"
+      ]
+     ],
+     "why": "Чотири слова про фрукти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш яблуко. Що скажеш?",
+     "right": "Una manzana, por favor.",
+     "wrong": [
+      "Una bolsa, por favor.",
+      "Una parada, por favor."
+     ],
+     "why": "Яблуко: una manzana."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, де фрукти. Ви на «ви».",
+     "right": "Perdone, ¿dónde está la fruta?",
+     "wrong": [
+      "Perdone, ¿dónde está la hora?",
+      "Perdone, ¿cuánto es la fruta hora?"
+     ],
+     "why": "Де фрукти: ¿Dónde está la fruta?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El plátano» означає «апельсин».",
+     "answer": false,
+     "why": "El plátano: банан. Апельсин: la naranja."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Quiere fruta?"
+      ]
+     ],
+     "right": "Sí, medio kilo de naranjas.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Продавець питає про фрукти. Відповідаємо: Sí, medio kilo de naranjas."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «фрукти». Слово починається на f.",
+     "sentence": "Quiero ___, por favor.",
+     "answers": [
+      "fruta"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Fruta: фрукти."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрукти.",
+     "right": [
+      "La manzana",
+      "El plátano",
+      "La naranja"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Manzana, plátano, naranja: фрукти."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Un kilo de [manzanas|gracias|hola], por favor.",
+     "why": "La manzana: яблуко."
+    }
+   ]
+  },
+  {
+   "title": "М’ясо й фрукти: практика",
+   "goal": "Купити м’ясо, рибу й фрукти.",
+   "repeat": [
+    "La carne",
+    "El pollo",
+    "El pescado",
+    "Los huevos",
+    "La fruta",
+    "La manzana",
+    "El plátano",
+    "La naranja"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Vendedor: ¿Qué desea?",
+      "Pablo: Un kilo de manzanas, por favor.",
+      "Vendedor: ¿Algo más?",
+      "Pablo: No, nada más."
+     ],
+     "why": "Спершу питання продавця, потім прохання, а далі питання й відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La carne",
+       "м’ясо"
+      ],
+      [
+       "El pollo",
+       "курка"
+      ],
+      [
+       "El pescado",
+       "риба"
+      ],
+      [
+       "La manzana",
+       "яблуко"
+      ],
+      [
+       "La naranja",
+       "апельсин"
+      ]
+     ],
+     "why": "Слова про м’ясо, рибу й фрукти."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш кілограм яблук.",
+     "right": "Un kilo de manzanas, por favor.",
+     "wrong": [
+      "Un kilo de billetes, por favor.",
+      "Un kilo de paradas, por favor."
+     ],
+     "why": "Кілограм яблук: un kilo de manzanas."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La fruta» означає «фрукти».",
+     "answer": true,
+     "why": "La fruta: фрукти."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «риба». Слово починається на p.",
+     "sentence": "El ___ está fresco.",
+     "answers": [
+      "pescado"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Pescado: риба."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [pollo|gracias|hola] está aquí.",
+     "why": "El pollo: курка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Тобі потрібен банан. Що скажеш?",
+     "right": "Un plátano, por favor.",
+     "wrong": [
+      "Una llave, por favor.",
+      "Una ducha, por favor."
+     ],
+     "why": "Банан: un plátano."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери продукти.",
+     "right": [
+      "El pollo",
+      "El plátano",
+      "Los huevos"
+     ],
+     "wrong": [
+      "La puerta",
+      "El portal"
+     ],
+     "why": "Pollo, plátano, huevos: продукти."
+    }
+   ]
+  },
+  {
+   "title": "Овочі",
+   "goal": "Попросити овочі: помідори, картоплю, цибулю.",
+   "repeat": [
+    "Medio kilo",
+    "Un kilo",
+    "Quiero",
+    "Por favor"
+   ],
+   "words": [
+    {
+     "cs": "La verdura",
+     "uk": "овочі",
+     "say": "ла бердура",
+     "exCs": "Quiero verdura.",
+     "exUk": "Хочу овочі."
+    },
+    {
+     "cs": "El tomate",
+     "uk": "помідор",
+     "say": "ель томате",
+     "exCs": "Medio kilo de tomates.",
+     "exUk": "Пів кілограма помідорів."
+    },
+    {
+     "cs": "La patata",
+     "uk": "картопля",
+     "say": "ла патата",
+     "exCs": "Un kilo de patatas.",
+     "exUk": "Кілограм картоплі."
+    },
+    {
+     "cs": "La cebolla",
+     "uk": "цибуля",
+     "say": "ла себойя",
+     "exCs": "Una cebolla, por favor.",
+     "exUk": "Одну цибулину, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш картоплі. Що скажеш?",
+     "right": "Un kilo de patatas.",
+     "wrong": [
+      "Un kilo de puertas.",
+      "Un kilo de llaves."
+     ],
+     "why": "Картопля: patatas."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La verdura",
+       "овочі"
+      ],
+      [
+       "El tomate",
+       "помідор"
+      ],
+      [
+       "La patata",
+       "картопля"
+      ],
+      [
+       "La cebolla",
+       "цибуля"
+      ]
+     ],
+     "why": "Чотири слова про овочі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш помідори.",
+     "right": "Quiero tomates, por favor.",
+     "wrong": [
+      "Quiero llaves, por favor.",
+      "Quiero camas, por favor."
+     ],
+     "why": "Помідори: tomates."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La cebolla» означає «цибуля».",
+     "answer": true,
+     "why": "La cebolla: цибуля."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «помідор». Слово починається на t.",
+     "sentence": "Un ___, por favor.",
+     "answers": [
+      "tomate"
+     ],
+     "hint": "Шість літер.",
+     "why": "Tomate: помідор."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Quiere verdura?"
+      ]
+     ],
+     "right": "Sí, tomates y cebollas.",
+     "wrong": [
+      "Son las diez.",
+      "Hasta mañana."
+     ],
+     "why": "Продавець питає про овочі. Відповідаємо: Sí, tomates y cebollas."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Medio kilo de [cebollas|gracias|hola].",
+     "why": "La cebolla: цибуля."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери овочі.",
+     "right": [
+      "El tomate",
+      "La patata",
+      "La cebolla"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Tomate, patata, cebolla: овочі."
+    }
+   ]
+  },
+  {
+   "title": "Рис, сир, шинка, суп",
+   "goal": "Замовити рис, сир, шинку чи суп.",
+   "repeat": [
+    "Bocadillo",
+    "Por favor",
+    "Hasta el lunes",
+    "Son las cuatro"
+   ],
+   "words": [
+    {
+     "cs": "El arroz",
+     "uk": "рис",
+     "say": "ель аррос",
+     "exCs": "Arroz con pollo.",
+     "exUk": "Рис з куркою."
+    },
+    {
+     "cs": "El queso",
+     "uk": "сир",
+     "say": "ель кесо",
+     "exCs": "Un bocadillo de queso.",
+     "exUk": "Бутерброд із сиром."
+    },
+    {
+     "cs": "El jamón",
+     "uk": "шинка",
+     "say": "ель хамон",
+     "exCs": "Un bocadillo de jamón.",
+     "exUk": "Бутерброд із шинкою."
+    },
+    {
+     "cs": "La sopa",
+     "uk": "суп",
+     "say": "ла сопа",
+     "exCs": "La sopa está caliente.",
+     "exUk": "Суп гарячий."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціантці.",
+     "dialogue": [
+      [
+       "Camarera",
+       "¿Qué desea de primero?"
+      ]
+     ],
+     "right": "La sopa, por favor.",
+     "wrong": [
+      "Son las cuatro.",
+      "Hasta el lunes."
+     ],
+     "why": "Офіціантка питає про перше. Відповідаємо: La sopa, por favor."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El arroz",
+       "рис"
+      ],
+      [
+       "El queso",
+       "сир"
+      ],
+      [
+       "El jamón",
+       "шинка"
+      ],
+      [
+       "La sopa",
+       "суп"
+      ]
+     ],
+     "why": "Чотири слова про їжу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш суп на обід.",
+     "right": "Una sopa, por favor.",
+     "wrong": [
+      "Una silla, por favor.",
+      "Una ventana, por favor."
+     ],
+     "why": "Суп: una sopa."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти не їси м’яса. Що візьмеш?",
+     "right": "Queso y arroz.",
+     "wrong": [
+      "Jamón y pollo.",
+      "Carne y jamón."
+     ],
+     "why": "Без м’яса: queso y arroz."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El jamón» означає «сир».",
+     "answer": false,
+     "why": "El jamón: шинка. Сир: el queso."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сир». Слово починається на q.",
+     "sentence": "Un poco de ___, por favor.",
+     "answers": [
+      "queso"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Queso: сир."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Un bocadillo de [jamón|gracias|hola], por favor.",
+     "why": "El jamón: шинка."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери їжу.",
+     "right": [
+      "El arroz",
+      "El queso",
+      "La sopa"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Arroz, queso, sopa: їжа."
+    }
+   ]
+  },
+  {
+   "title": "Овочі й обід: практика",
+   "goal": "Замовити обід і купити овочі.",
+   "repeat": [
+    "La verdura",
+    "El tomate",
+    "La patata",
+    "La cebolla",
+    "El arroz",
+    "El queso",
+    "El jamón",
+    "La sopa"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш обід без м’яса. Що замовиш?",
+     "right": "La sopa y el arroz.",
+     "wrong": [
+      "El pollo y el jamón.",
+      "La carne y el pescado."
+     ],
+     "why": "Без м’яса: sopa y arroz."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Camarera: ¿Qué desea?",
+      "Pablo: La sopa, por favor.",
+      "Camarera: ¿Y de segundo?",
+      "Pablo: El pescado, por favor."
+     ],
+     "why": "Спершу питання, потім перше, далі питання про друге й відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La verdura",
+       "овочі"
+      ],
+      [
+       "El tomate",
+       "помідор"
+      ],
+      [
+       "La patata",
+       "картопля"
+      ],
+      [
+       "El queso",
+       "сир"
+      ],
+      [
+       "El jamón",
+       "шинка"
+      ]
+     ],
+     "why": "Слова про овочі, сир і шинку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La cebolla» і «el tomate» — овочі.",
+     "answer": true,
+     "why": "Cebolla й tomate: овочі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш кілограм картоплі.",
+     "right": "Un kilo de patatas, por favor.",
+     "wrong": [
+      "Un kilo de llaves, por favor.",
+      "Un kilo de ventanas, por favor."
+     ],
+     "why": "Картопля: patatas."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La [sopa|gracias|hola] está caliente.",
+     "why": "La sopa: суп."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «рис». Слово починається на a.",
+     "sentence": "El ___ con pollo.",
+     "answers": [
+      "arroz"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Arroz: рис."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери овочі.",
+     "right": [
+      "El tomate",
+      "La patata",
+      "La cebolla"
+     ],
+     "wrong": [
+      "El queso",
+      "El jamón"
+     ],
+     "why": "Tomate, patata, cebolla: овочі."
+    }
+   ]
+  },
+  {
+   "title": "Голодний, хочу пити, подобається",
+   "goal": "Сказати, що ти голодний, і що тобі подобається.",
+   "repeat": [
+    "Gracias",
+    "Hasta mañana",
+    "Un billete",
+    "La parada"
+   ],
+   "words": [
+    {
+     "cs": "Tengo hambre",
+     "uk": "я голодний",
+     "say": "тенго амбре",
+     "exCs": "Tengo hambre, ¿y tú?",
+     "exUk": "Я голодний, а ти?"
+    },
+    {
+     "cs": "Tengo sed",
+     "uk": "я хочу пити",
+     "say": "тенго сед",
+     "exCs": "Tengo sed, agua por favor.",
+     "exUk": "Хочу пити, води будь ласка."
+    },
+    {
+     "cs": "Me gusta",
+     "uk": "мені подобається",
+     "say": "ме густа",
+     "exCs": "Me gusta el queso.",
+     "exUk": "Мені подобається сир."
+    },
+    {
+     "cs": "No me gusta",
+     "uk": "мені не подобається",
+     "say": "но ме густа",
+     "exCs": "No me gusta la cebolla.",
+     "exUk": "Мені не подобається цибуля."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Tengo hambre",
+       "я голодний"
+      ],
+      [
+       "Tengo sed",
+       "я хочу пити"
+      ],
+      [
+       "Me gusta",
+       "мені подобається"
+      ],
+      [
+       "No me gusta",
+       "мені не подобається"
+      ]
+     ],
+     "why": "Чотири фрази про смак."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш їсти. Скажи другу: я голодний.",
+     "right": "Tengo hambre.",
+     "wrong": [
+      "Tengo hora.",
+      "Tengo billete."
+     ],
+     "why": "Голодний: Tengo hambre."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«No me gusta» означає «мені подобається».",
+     "answer": false,
+     "why": "No me gusta: мені не подобається."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш пити. Що скажеш?",
+     "right": "Tengo sed.",
+     "wrong": [
+      "Tengo hambre.",
+      "Tengo prisa."
+     ],
+     "why": "Пити: Tengo sed."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Te gusta el pescado?"
+      ]
+     ],
+     "right": "Sí, me gusta.",
+     "wrong": [
+      "Son las ocho.",
+      "Hasta mañana."
+     ],
+     "why": "Марта питає про рибу. Відповідаємо: Sí, me gusta."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «пити». Слово починається на s.",
+     "sentence": "Tengo ___.",
+     "answers": [
+      "sed"
+     ],
+     "hint": "Три літери.",
+     "why": "Sed: бажання пити."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Tengo|Gracias|Hola] hambre.",
+     "why": "Tengo hambre: я голодний."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про їжу.",
+     "right": [
+      "Tengo hambre",
+      "Tengo sed",
+      "Me gusta"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Hambre, sed, me gusta: про їжу."
+    }
+   ]
+  },
+  {
+   "title": "На ринку: свіже й стигле",
+   "goal": "Спитати, чи свіжий продукт, і сказати, скільки досить.",
+   "repeat": [
+    "Perdone",
+    "Hasta el lunes",
+    "Son las tres",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Está fresco",
+     "uk": "свіжий",
+     "say": "ест фреско",
+     "exCs": "El pescado está fresco.",
+     "exUk": "Риба свіжа."
+    },
+    {
+     "cs": "Está maduro",
+     "uk": "стиглий",
+     "say": "ест мадуро",
+     "exCs": "El plátano está maduro.",
+     "exUk": "Банан стиглий."
+    },
+    {
+     "cs": "Un poco más",
+     "uk": "трохи більше",
+     "say": "ун поко мас",
+     "exCs": "Un poco más, por favor.",
+     "exUk": "Трохи більше, будь ласка."
+    },
+    {
+     "cs": "Así está bien",
+     "uk": "так добре",
+     "say": "асі ест бьєн",
+     "exCs": "Así está bien, gracias.",
+     "exUk": "Так добре, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, чи свіжа риба. Ви на «ви».",
+     "right": "Perdone, ¿está fresco el pescado?",
+     "wrong": [
+      "Perdone, ¿está fresco el billete?",
+      "Perdone, ¿está fresco el horario?"
+     ],
+     "why": "Свіжа чи ні: ¿Está fresco?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Продавець наливає, а ти хочеш, щоб було трохи більше. Що скажеш?",
+     "right": "Un poco más, por favor.",
+     "wrong": [
+      "Un poco caro, por favor.",
+      "Un poco lejos, por favor."
+     ],
+     "why": "Трохи більше: un poco más."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Está fresco",
+       "свіжий"
+      ],
+      [
+       "Está maduro",
+       "стиглий"
+      ],
+      [
+       "Un poco más",
+       "трохи більше"
+      ],
+      [
+       "Así está bien",
+       "так добре"
+      ]
+     ],
+     "why": "Чотири фрази на ринку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Está maduro» кажуть про стиглий фрукт.",
+     "answer": true,
+     "why": "Está maduro: стиглий."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Así está bien?"
+      ]
+     ],
+     "right": "Sí, así está bien. Gracias.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Продавець питає, чи так добре. Відповідаємо: Sí, así está bien."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «свіжий». Слово починається на f.",
+     "sentence": "Está ___ el pescado.",
+     "answers": [
+      "fresco"
+     ],
+     "hint": "Шість літер.",
+     "why": "Fresco: свіжий."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази на ринку.",
+     "right": [
+      "Está fresco",
+      "Está maduro",
+      "Un poco más"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Fresco, maduro, un poco más: на ринку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Está [maduro|gracias|hola] el plátano.",
+     "why": "Está maduro: стиглий."
+    }
+   ]
+  },
+  {
+   "title": "Меню й повідомлення",
+   "goal": "Прочитати меню й повідомлення про обід.",
+   "repeat": [
+    "La carne",
+    "El pollo",
+    "La fruta",
+    "La verdura",
+    "Tengo hambre",
+    "Tengo sed",
+    "Me gusta",
+    "Está fresco"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_menu",
+     "instruction": "Подивись на меню й дай відповіді.",
+     "items": [
+      [
+       "Sopas",
+       "sopa",
+       "3 €"
+      ],
+      [
+       "Carnes",
+       "pollo",
+       "8 €"
+      ],
+      [
+       "Pescados",
+       "pescado",
+       "9 €"
+      ],
+      [
+       "Postres",
+       "fruta",
+       "2 €"
+      ]
+     ],
+     "questions": [
+      {
+       "q": "Ти хочеш курку. Скільки вона коштує?",
+       "right": "8 €",
+       "wrong": [
+        "9 €",
+        "3 €"
+       ]
+      },
+      {
+       "q": "Скільки коштують суп і фрукти разом?",
+       "right": "5 €",
+       "wrong": [
+        "4 €",
+        "6 €"
+       ]
+      }
+     ],
+     "why": "Pollo: 8 €. Sopa 3 € і fruta 2 € разом: 5 €."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Tengo hambre. ¿Comemos en el mercado? Hay fruta y verdura. Hasta ahora.",
+     "question": "Куди кличе Марта?",
+     "right": "На ринок",
+     "wrong": [
+      "На пошту",
+      "На станцію"
+     ],
+     "why": "Comemos en el mercado: їсти на ринку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, чи стиглі яблука. Ви на «ви».",
+     "right": "Perdone, ¿están maduras las manzanas?",
+     "wrong": [
+      "Perdone, ¿están maduras las llaves?",
+      "Perdone, ¿están maduras las paradas?"
+     ],
+     "why": "Стиглі чи ні: ¿Están maduras?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Tengo sed» означає «я хочу пити».",
+     "answer": true,
+     "why": "Tengo sed: я хочу пити."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El arroz",
+       "рис"
+      ],
+      [
+       "El queso",
+       "сир"
+      ],
+      [
+       "La sopa",
+       "суп"
+      ],
+      [
+       "La cebolla",
+       "цибуля"
+      ]
+     ],
+     "why": "Слова про рис, сир і суп."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Te gusta la sopa?"
+      ]
+     ],
+     "right": "Sí, me gusta mucho.",
+     "wrong": [
+      "Son las dos.",
+      "Dos billetes, por favor."
+     ],
+     "why": "Марта питає про суп. Відповідаємо: Sí, me gusta mucho."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Мені подобається сир». Почни зі слова «Me».",
+     "sentence": "Me gusta el queso",
+     "why": "Спершу me gusta, потім el queso."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Un kilo de [patatas|gracias|hola], por favor.",
+     "why": "La patata: картопля."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про смак.",
+     "right": [
+      "Me gusta",
+      "No me gusta",
+      "Tengo hambre"
+     ],
+     "wrong": [
+      "La parada",
+      "Un billete"
+     ],
+     "why": "Me gusta, no me gusta, tengo hambre: про смак."
+    }
+   ]
+  },
+  {
+   "title": "Їжа: практика",
+   "goal": "Закріпити слова про їжу, смак і ринок.",
+   "repeat": [
+    "La carne",
+    "El pollo",
+    "El pescado",
+    "La patata",
+    "El queso",
+    "Tengo sed",
+    "Me gusta",
+    "Está maduro"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Tengo hambre» і «tengo sed» — фрази про їжу й питво.",
+     "answer": true,
+     "why": "Hambre й sed: про їжу й питво."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "М’ясо чи овочі?",
+     "groups": {
+      "М’ясо": [
+       "El pollo",
+       "El jamón",
+       "La carne"
+      ],
+      "Овочі": [
+       "El tomate",
+       "La patata",
+       "La cebolla"
+      ]
+     },
+     "why": "Pollo, jamón, carne: м’ясо. Tomate, patata, cebolla: овочі."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Quiero {pescado}, por favor.",
+      "Me {gusta} el queso.",
+      "Está {fresco}."
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Pescado, gusta, fresco. Gracias тут не підходить."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тобі не подобається цибуля.",
+     "right": "No me gusta la cebolla.",
+     "wrong": [
+      "No me gusta la parada.",
+      "No me gusta la hora."
+     ],
+     "why": "Не подобається: No me gusta."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш хліб із сиром. Що скажеш?",
+     "right": "Un bocadillo de queso.",
+     "wrong": [
+      "Un bocadillo de llave.",
+      "Un bocadillo de luz."
+     ],
+     "why": "Бутерброд із сиром: un bocadillo de queso."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Algo más?"
+      ]
+     ],
+     "right": "No, nada más. Gracias.",
+     "wrong": [
+      "Son las dos.",
+      "Hoy es lunes."
+     ],
+     "why": "Продавець питає, чи щось ще. Відповідаємо: No, nada más. Gracias."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «яйця». Слово починається на h.",
+     "sentence": "Los ___ están aquí.",
+     "answers": [
+      "huevos"
+     ],
+     "hint": "Шість літер.",
+     "why": "Huevos: яйця."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La fruta",
+       "фрукти"
+      ],
+      [
+       "La naranja",
+       "апельсин"
+      ],
+      [
+       "Tengo hambre",
+       "я голодний"
+      ],
+      [
+       "Un poco más",
+       "трохи більше"
+      ]
+     ],
+     "why": "Слова про їжу."
+    }
+   ]
+  }
+ ]
+}
