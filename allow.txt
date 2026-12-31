@@ -104,3 +104,5 @@ jardin
 pequeno
 sotano
 cesped
+frigorifico
+router

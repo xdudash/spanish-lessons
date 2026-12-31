@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u040",
+ "lessons": [
+  {
+   "title": "Техніка на кухні",
+   "goal": "Назвати холодильник, плиту, витяжку й посудомийку.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El frigorífico",
+     "uk": "холодильник",
+     "say": "ель фрігорифіко",
+     "exCs": "El frigorífico está aquí.",
+     "exUk": "Холодильник тут."
+    },
+    {
+     "cs": "La vitrocerámica",
+     "uk": "скловарильна плита",
+     "say": "ла вітросераміка",
+     "exCs": "La vitrocerámica está aquí.",
+     "exUk": "Скловарильна плита тут."
+    },
+    {
+     "cs": "La campana extractora",
+     "uk": "витяжка",
+     "say": "ла кампана екстрактора",
+     "exCs": "La campana extractora está aquí.",
+     "exUk": "Витяжка тут."
+    },
+    {
+     "cs": "El lavavajillas",
+     "uk": "посудомийка",
+     "say": "ель лавабахійяс",
+     "exCs": "El lavavajillas está aquí.",
+     "exUk": "Посудомийка тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що холодильник тут.",
+     "right": "El frigorífico está aquí.",
+     "wrong": [
+      "El frigorífico está aquí la silla y la luz.",
+      "El frigorífico está aquí el pan y la cama."
+     ],
+     "why": "Холодильник тут: el frigorífico está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El frigorífico",
+       "холодильник"
+      ],
+      [
+       "La vitrocerámica",
+       "скловарильна плита"
+      ],
+      [
+       "La campana extractora",
+       "витяжка"
+      ],
+      [
+       "El lavavajillas",
+       "посудомийка"
+      ]
+     ],
+     "why": "Холодильник, скловарильна плита, витяжка й посудомийка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що посудомийка на кухні.",
+     "right": "El lavavajillas está en la cocina.",
+     "wrong": [
+      "El lavavajillas está en la cocina la silla, la luz.",
+      "El lavavajillas está en la cocina el pan, gracias."
+     ],
+     "why": "Посудомийка на кухні: el lavavajillas está en la cocina."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La campana extractora» означає «витяжка».",
+     "answer": true,
+     "why": "La campana extractora: витяжка над плитою."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué se estropea?"
+      ]
+     ],
+     "right": "El lavavajillas.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що зламалося. Посудомийка: el lavavajillas."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «холодильник». Слово починається на f.",
+     "sentence": "Pongo la leche en el ___.",
+     "answers": [
+      "frigorifico"
+     ],
+     "hint": "Одинадцять літер.",
+     "why": "Холодильник: frigorífico."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Cocino en [la vitrocerámica|gracias|hola].",
+     "why": "Cocino en la vitrocerámica: готую на скловарильній плиті."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери побутову техніку.",
+     "right": [
+      "El frigorífico",
+      "La vitrocerámica",
+      "El lavavajillas"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El frigorífico, la vitrocerámica, el lavavajillas: холодильник, плита, посудомийка."
+    }
+   ]
+  },
+  {
+   "title": "Фен, кондиціонер, опалення",
+   "goal": "Назвати фен, вентилятор, кондиціонер й опалення.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El secador de pelo",
+     "uk": "фен",
+     "say": "ель секадор де пело",
+     "exCs": "El secador de pelo está aquí.",
+     "exUk": "Фен тут."
+    },
+    {
+     "cs": "El ventilador",
+     "uk": "вентилятор",
+     "say": "ель вентілядор",
+     "exCs": "El ventilador está aquí.",
+     "exUk": "Вентилятор тут."
+    },
+    {
+     "cs": "El aire acondicionado",
+     "uk": "кондиціонер",
+     "say": "ель айре акондісіонадо",
+     "exCs": "El aire acondicionado está aquí.",
+     "exUk": "Кондиціонер тут."
+    },
+    {
+     "cs": "La calefacción",
+     "uk": "опалення",
+     "say": "ла калефакс'йон",
+     "exCs": "La calefacción está aquí.",
+     "exUk": "Опалення тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El secador de pelo",
+       "фен"
+      ],
+      [
+       "El ventilador",
+       "вентилятор"
+      ],
+      [
+       "El aire acondicionado",
+       "кондиціонер"
+      ],
+      [
+       "La calefacción",
+       "опалення"
+      ]
+     ],
+     "why": "Фен, вентилятор, кондиціонер й опалення."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що вентилятор тут.",
+     "right": "El ventilador está aquí.",
+     "wrong": [
+      "El ventilador está aquí la silla y la luz.",
+      "El ventilador está aquí el pan y la cama."
+     ],
+     "why": "Вентилятор тут: el ventilador está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що фен у ванній.",
+     "right": "El secador de pelo está en el baño.",
+     "wrong": [
+      "El secador de pelo está en el baño la silla, la luz.",
+      "El secador de pelo está en el baño el pan, gracias."
+     ],
+     "why": "Фен у ванній: el secador de pelo está en el baño."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué enciendo?"
+      ]
+     ],
+     "right": "El aire acondicionado.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що ввімкнути. Кондиціонер: el aire acondicionado."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La calefacción» означає «опалення».",
+     "answer": true,
+     "why": "La calefacción: опалення, воно гріє дім узимку."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вентилятор». Слово починається на v.",
+     "sentence": "En verano uso el ___.",
+     "answers": [
+      "ventilador"
+     ],
+     "hint": "Десять літер.",
+     "why": "Вентилятор: ventilador."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери техніку для тепла й прохолоди.",
+     "right": [
+      "El ventilador",
+      "El aire acondicionado",
+      "La calefacción"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El ventilador, el aire acondicionado, la calefacción: вентилятор, кондиціонер, опалення."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hace calor: enciendo [el aire acondicionado|gracias|hola].",
+     "why": "Hace calor: enciendo el aire acondicionado: спекотно, вмикаю кондиціонер."
+    }
+   ]
+  },
+  {
+   "title": "Техніка: практика",
+   "goal": "Закріпити назви побутової техніки.",
+   "repeat": [
+    "El frigorífico",
+    "La vitrocerámica",
+    "La campana extractora",
+    "El lavavajillas",
+    "El secador de pelo",
+    "El ventilador",
+    "El aire acondicionado",
+    "La calefacción"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El lavavajillas» означає «посудомийна машина».",
+     "answer": true,
+     "why": "El lavavajillas: посудомийна машина, вона миє тарілки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, hace mucho calor.",
+      "Marta: Enciende el ventilador, Pablo.",
+      "Pablo: Vale, gracias. ¿Y el aire acondicionado?",
+      "Marta: No funciona bien."
+     ],
+     "why": "Пабло скаржиться на спеку, Марта радить вентилятор, він питає про кондиціонер, відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El frigorífico",
+       "холодильник"
+      ],
+      [
+       "La vitrocerámica",
+       "скловарильна плита"
+      ],
+      [
+       "El secador de pelo",
+       "фен"
+      ],
+      [
+       "El ventilador",
+       "вентилятор"
+      ],
+      [
+       "La calefacción",
+       "опалення"
+      ]
+     ],
+     "why": "Холодильник, плита, фен, вентилятор й опалення."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що витяжка тут.",
+     "right": "La campana extractora está aquí.",
+     "wrong": [
+      "La campana extractora está aquí la silla y la luz.",
+      "La campana extractora está aquí el pan y la cama."
+     ],
+     "why": "Витяжка тут: la campana extractora está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «фен». Слово починається на s.",
+     "sentence": "Me seco el pelo con el ___ de pelo.",
+     "answers": [
+      "secador"
+     ],
+     "hint": "Сім літер.",
+     "why": "Фен: secador de pelo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En invierno enciendo [la calefacción|gracias|hola].",
+     "why": "En invierno enciendo la calefacción: узимку вмикаю опалення."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кондиціонер у залі.",
+     "right": "El aire acondicionado está en el salón.",
+     "wrong": [
+      "El aire acondicionado está en el salón la silla, la luz.",
+      "El aire acondicionado está en el salón el pan, gracias."
+     ],
+     "why": "Кондиціонер у залі: el aire acondicionado está en el salón."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери техніку.",
+     "right": [
+      "El frigorífico",
+      "El ventilador",
+      "El secador de pelo"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El frigorífico, el ventilador, el secador de pelo: холодильник, вентилятор, фен."
+    }
+   ]
+  },
+  {
+   "title": "Радіатор, бойлер, телевізор",
+   "goal": "Назвати радіатор, бойлер, телевізор і пульт.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El radiador",
+     "uk": "радіатор",
+     "say": "ель радіадор",
+     "exCs": "El radiador está aquí.",
+     "exUk": "Радіатор тут."
+    },
+    {
+     "cs": "El calentador",
+     "uk": "бойлер",
+     "say": "ель калентадор",
+     "exCs": "El calentador está aquí.",
+     "exUk": "Бойлер тут."
+    },
+    {
+     "cs": "El televisor",
+     "uk": "телевізор",
+     "say": "ель телевісор",
+     "exCs": "El televisor está aquí.",
+     "exUk": "Телевізор тут."
+    },
+    {
+     "cs": "El mando a distancia",
+     "uk": "пульт",
+     "say": "ель мандо а дістанс'я",
+     "exCs": "El mando a distancia está aquí.",
+     "exUk": "Пульт тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El mando a distancia» означає «пульт».",
+     "answer": true,
+     "why": "El mando a distancia: пульт від телевізора."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що радіатор тут.",
+     "right": "El radiador está aquí.",
+     "wrong": [
+      "El radiador está aquí la silla y la luz.",
+      "El radiador está aquí el pan y la cama."
+     ],
+     "why": "Радіатор тут: el radiador está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El radiador",
+       "радіатор"
+      ],
+      [
+       "El calentador",
+       "бойлер"
+      ],
+      [
+       "El televisor",
+       "телевізор"
+      ],
+      [
+       "El mando a distancia",
+       "пульт"
+      ]
+     ],
+     "why": "Радіатор, бойлер, телевізор і пульт."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що пульт на дивані.",
+     "right": "El mando a distancia está en el sofá.",
+     "wrong": [
+      "El mando a distancia está en el sofá la silla, la luz.",
+      "El mando a distancia está en el sofá el pan, gracias."
+     ],
+     "why": "Пульт на дивані: el mando a distancia está en el sofá."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué buscas?"
+      ]
+     ],
+     "right": "El mando a distancia.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що ти шукаєш. Пульт: el mando a distancia."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «телевізор». Слово починається на t.",
+     "sentence": "Veo la tele en el ___.",
+     "answers": [
+      "televisor"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Телевізор: televisor."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери речі вдома.",
+     "right": [
+      "El radiador",
+      "El calentador",
+      "El televisor"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El radiador, el calentador, el televisor: радіатор, бойлер, телевізор."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "No hay agua caliente: el [calentador|gracias|hola] no funciona.",
+     "why": "No hay agua caliente: el calentador no funciona: гарячої води нема, бойлер не працює."
+    }
+   ]
+  },
+  {
+   "title": "Вмикаємо й вимикаємо",
+   "goal": "Сказати «вмикати», «вимикати», «вмикати в розетку» й «вимкнути праску з розетки».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Encender",
+     "uk": "вмикати",
+     "say": "енсендер",
+     "exCs": "Voy a encender el televisor.",
+     "exUk": "Увімкну телевізор."
+    },
+    {
+     "cs": "Apagar",
+     "uk": "вимикати",
+     "say": "апагар",
+     "exCs": "Voy a apagar la luz.",
+     "exUk": "Вимкну світло."
+    },
+    {
+     "cs": "Enchufar",
+     "uk": "вмикати в розетку",
+     "say": "енчуфар",
+     "exCs": "Voy a enchufar el cargador.",
+     "exUk": "Увімкну зарядку в розетку."
+    },
+    {
+     "cs": "Desenchufar la plancha",
+     "uk": "вимкнути праску з розетки",
+     "say": "десенчуфар ла планча",
+     "exCs": "Voy a desenchufar la plancha.",
+     "exUk": "Вимкну праску з розетки."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що вимкнеш світло.",
+     "right": "Voy a apagar la luz.",
+     "wrong": [
+      "Voy a apagar la luz la silla, la luz.",
+      "Voy a apagar la luz el pan, gracias."
+     ],
+     "why": "Вимкну світло: voy a apagar la luz."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ввімкнеш телевізор.",
+     "right": "Voy a encender el televisor.",
+     "wrong": [
+      "Voy a encender el televisor la silla y la luz.",
+      "Voy a encender el televisor el pan y la cama."
+     ],
+     "why": "Увімкну телевізор: voy a encender el televisor."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Encender",
+       "вмикати"
+      ],
+      [
+       "Apagar",
+       "вимикати"
+      ],
+      [
+       "Enchufar",
+       "вмикати в розетку"
+      ],
+      [
+       "Desenchufar la plancha",
+       "вимкнути праску з розетки"
+      ]
+     ],
+     "why": "Вмикати, вимикати, вмикати в розетку й вимкнути праску з розетки."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Apagar» означає «вимикати».",
+     "answer": true,
+     "why": "Apagar: вимикати світло чи прилад."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué hago?"
+      ]
+     ],
+     "right": "Apaga la tele.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що робити. Вимкни телевізор: apaga la tele."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вмикати». Слово починається на e.",
+     "sentence": "Voy a ___ el ventilador.",
+     "answers": [
+      "encender"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Вмикати: encender."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Antes de salir voy a [desenchufar la plancha|gracias|hola].",
+     "why": "Antes de salir voy a desenchufar la plancha: перед виходом вимкну праску з розетки."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери дії з приладами.",
+     "right": [
+      "Encender",
+      "Apagar",
+      "Enchufar"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Encender, apagar, enchufar: вмикати, вимикати, вмикати в розетку."
+    }
+   ]
+  },
+  {
+   "title": "Прилади: практика",
+   "goal": "Закріпити техніку й дії з приладами.",
+   "repeat": [
+    "El radiador",
+    "El calentador",
+    "El televisor",
+    "El mando a distancia",
+    "Encender",
+    "Apagar",
+    "Enchufar",
+    "Desenchufar la plancha"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El radiador",
+       "радіатор"
+      ],
+      [
+       "El calentador",
+       "бойлер"
+      ],
+      [
+       "El televisor",
+       "телевізор"
+      ],
+      [
+       "El mando a distancia",
+       "пульт"
+      ],
+      [
+       "Desenchufar la plancha",
+       "вимкнути праску з розетки"
+      ]
+     ],
+     "why": "Радіатор, бойлер, телевізор, пульт і вимкнути праску з розетки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, ¿dónde está el mando a distancia?",
+      "Marta: En el sofá. Enciende el televisor.",
+      "Pablo: Vale. ¿Apago la luz?",
+      "Marta: Sí, y desenchufa la plancha."
+     ],
+     "why": "Пабло питає про пульт, Марта відповідає й радить увімкнути телевізор, він питає про світло, фінал."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Enchufar» означає «вмикати в розетку».",
+     "answer": true,
+     "why": "Enchufar: вставити вилку в розетку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що вимкнеш телевізор.",
+     "right": "Voy a apagar el televisor.",
+     "wrong": [
+      "Voy a apagar el televisor la silla y la luz.",
+      "Voy a apagar el televisor el pan y la cama."
+     ],
+     "why": "Вимкну телевізор: voy a apagar el televisor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вимикати». Слово починається на a.",
+     "sentence": "Voy a ___ la luz.",
+     "answers": [
+      "apagar"
+     ],
+     "hint": "Шість літер.",
+     "why": "Вимикати: apagar."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para ver la tele busco [el mando a distancia|gracias|hola].",
+     "why": "Para ver la tele busco el mando a distancia: щоб дивитись телевізор, шукаю пульт."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери дії з приладами.",
+     "right": [
+      "Encender",
+      "Apagar",
+      "Desenchufar la plancha"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Encender, apagar, desenchufar la plancha: вмикати, вимикати, вимкнути праску з розетки."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що увімкнеш опалення.",
+     "right": "Voy a encender la calefacción.",
+     "wrong": [
+      "Voy a encender la calefacción la silla, la luz.",
+      "Voy a encender la calefacción el pan, gracias."
+     ],
+     "why": "Увімкну опалення: voy a encender la calefacción."
+    }
+   ]
+  },
+  {
+   "title": "Вимикач і запобіжник",
+   "goal": "Сказати «вимикач», «запобіжник», «зникає світло» й «зіпсований».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El interruptor",
+     "uk": "вимикач",
+     "say": "ель інтерруптор",
+     "exCs": "El interruptor está aquí.",
+     "exUk": "Вимикач тут."
+    },
+    {
+     "cs": "El fusible",
+     "uk": "запобіжник",
+     "say": "ель фусібле",
+     "exCs": "El fusible está aquí.",
+     "exUk": "Запобіжник тут."
+    },
+    {
+     "cs": "Se va la luz",
+     "uk": "зникає світло",
+     "say": "се ва ла лус",
+     "exCs": "Se va la luz.",
+     "exUk": "Зникає світло."
+    },
+    {
+     "cs": "Estropeado",
+     "uk": "зіпсований",
+     "say": "естропеадо",
+     "exCs": "El horno está estropeado.",
+     "exUk": "Духовка зіпсована."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué pasa?"
+      ]
+     ],
+     "right": "Se va la luz.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що сталося. Зникає світло: se va la luz."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El interruptor",
+       "вимикач"
+      ],
+      [
+       "El fusible",
+       "запобіжник"
+      ],
+      [
+       "Se va la luz",
+       "зникає світло"
+      ],
+      [
+       "Estropeado",
+       "зіпсований"
+      ]
+     ],
+     "why": "Вимикач, запобіжник, зникає світло й зіпсований."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що вимикач тут.",
+     "right": "El interruptor está aquí.",
+     "wrong": [
+      "El interruptor está aquí la silla y la luz.",
+      "El interruptor está aquí el pan y la cama."
+     ],
+     "why": "Вимикач тут: el interruptor está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Estropeado» означає «зіпсований».",
+     "answer": true,
+     "why": "Estropeado: зіпсований, не працює як треба."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що запобіжник у коробці.",
+     "right": "El fusible está en la caja.",
+     "wrong": [
+      "El fusible está en la caja la silla, la luz.",
+      "El fusible está en la caja el pan, gracias."
+     ],
+     "why": "Запобіжник у коробці: el fusible está en la caja."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вимикач». Слово починається на i.",
+     "sentence": "Pulso el ___ de la luz.",
+     "answers": [
+      "interruptor"
+     ],
+     "hint": "Одинадцять літер.",
+     "why": "Вимикач: interruptor."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про електрику.",
+     "right": [
+      "El interruptor",
+      "El fusible",
+      "Se va la luz"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El interruptor, el fusible, se va la luz: вимикач, запобіжник, зникає світло."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El televisor está [estropeado|gracias|hola].",
+     "why": "El televisor está estropeado: телевізор зіпсований."
+    }
+   ]
+  },
+  {
+   "title": "Роутер і лічильник",
+   "goal": "Сказати «працює», «роутер», «лічильник світла» й «викликати майстра».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Funciona",
+     "uk": "працює",
+     "say": "функціона",
+     "exCs": "El router funciona.",
+     "exUk": "Роутер працює."
+    },
+    {
+     "cs": "El router",
+     "uk": "роутер",
+     "say": "ель рутер",
+     "exCs": "El router está aquí.",
+     "exUk": "Роутер тут."
+    },
+    {
+     "cs": "El contador de la luz",
+     "uk": "лічильник світла",
+     "say": "ель контадор де ла лус",
+     "exCs": "El contador de la luz está aquí.",
+     "exUk": "Лічильник світла тут."
+    },
+    {
+     "cs": "Llamar al técnico",
+     "uk": "викликати майстра",
+     "say": "йямар аль текніко",
+     "exCs": "Voy a llamar al técnico.",
+     "exUk": "Викличу майстра."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що роутер тут.",
+     "right": "El router está aquí.",
+     "wrong": [
+      "El router está aquí la silla y la luz.",
+      "El router está aquí el pan y la cama."
+     ],
+     "why": "Роутер тут: el router está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що лічильник світла в під’їзді.",
+     "right": "El contador de la luz está en el portal.",
+     "wrong": [
+      "El contador de la luz está en el portal la silla, la luz.",
+      "El contador de la luz está en el portal el pan, gracias."
+     ],
+     "why": "Лічильник світла в під’їзді: el contador de la luz está en el portal."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Funciona",
+       "працює"
+      ],
+      [
+       "El router",
+       "роутер"
+      ],
+      [
+       "El contador de la luz",
+       "лічильник світла"
+      ],
+      [
+       "Llamar al técnico",
+       "викликати майстра"
+      ]
+     ],
+     "why": "Працює, роутер, лічильник світла й викликати майстра."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Funciona» означає «працює».",
+     "answer": true,
+     "why": "Funciona: працює, усе добре."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué hacemos?"
+      ]
+     ],
+     "right": "Llamar al técnico.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що робимо. Викликаємо майстра: llamar al técnico."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «працює». Слово починається на f.",
+     "sentence": "El router ___ bien.",
+     "answers": [
+      "funciona"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Працює: funciona."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Si no funciona, voy a [llamar al técnico|gracias|hola].",
+     "why": "Si no funciona, voy a llamar al técnico: якщо не працює, викличу майстра."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про техніку вдома.",
+     "right": [
+      "Funciona",
+      "El router",
+      "El contador de la luz"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Funciona, el router, el contador de la luz: працює, роутер, лічильник світла."
+    }
+   ]
+  },
+  {
+   "title": "Техніка: повідомлення",
+   "goal": "Прочитати повідомлення про світло й техніку.",
+   "repeat": [
+    "El interruptor",
+    "El fusible",
+    "Estropeado",
+    "Funciona",
+    "El router",
+    "El contador de la luz",
+    "Llamar al técnico",
+    "Se va la luz"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Se va la luz otra vez. Creo que el fusible está estropeado. ¿Puedes mirar el contador de la luz?",
+     "question": "Що, на думку Марти, зіпсоване?",
+     "right": "Запобіжник",
+     "wrong": [
+      "Телевізор",
+      "Холодильник"
+     ],
+     "why": "El fusible está estropeado: запобіжник зіпсований."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El interruptor",
+       "вимикач"
+      ],
+      [
+       "El fusible",
+       "запобіжник"
+      ],
+      [
+       "Estropeado",
+       "зіпсований"
+      ],
+      [
+       "Funciona",
+       "працює"
+      ],
+      [
+       "El router",
+       "роутер"
+      ]
+     ],
+     "why": "Вимикач, запобіжник, зіпсований, працює й роутер."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Voy ahora. Antes apago el televisor y desenchufo la plancha. Si no funciona, llamo al técnico.",
+     "question": "Що Пабло зробить, якщо не запрацює?",
+     "right": "Викличе майстра",
+     "wrong": [
+      "Купити новий телевізор",
+      "Увімкне кондиціонер"
+     ],
+     "why": "Llamo al técnico: викличу майстра."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El contador de la luz» означає «лічильник світла».",
+     "answer": true,
+     "why": "El contador de la luz: лічильник світла."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué miras?"
+      ]
+     ],
+     "right": "El fusible.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що ти дивишся. Запобіжник: el fusible."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що світло зникає.",
+     "right": "Se va la luz.",
+     "wrong": [
+      "Se va la luz la silla y la luz.",
+      "Se va la luz el pan y la cama."
+     ],
+     "why": "Світло зникає: se va la luz."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Роутер працює». Почни зі слова «El».",
+     "sentence": "El router funciona",
+     "why": "Фраза: el router funciona."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para ver la tele uso [el mando a distancia|gracias|hola].",
+     "why": "Para ver la tele uso el mando a distancia: щоб дивитись телевізор, беру пульт."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про світло.",
+     "right": [
+      "El interruptor",
+      "El fusible",
+      "El contador de la luz"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El interruptor, el fusible, el contador de la luz: вимикач, запобіжник, лічильник світла."
+    }
+   ]
+  },
+  {
+   "title": "Техніка: повторення",
+   "goal": "Закріпити техніку, дії з приладами й проблеми зі світлом.",
+   "repeat": [
+    "El frigorífico",
+    "El televisor",
+    "El mando a distancia",
+    "El fusible",
+    "Llamar al técnico",
+    "El radiador",
+    "Apagar",
+    "El router"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El calentador» означає «бойлер».",
+     "answer": true,
+     "why": "El calentador: бойлер, він гріє воду."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Кухня чи тепло й холод?",
+     "groups": {
+      "Кухня": [
+       "La vitrocerámica",
+       "La campana extractora",
+       "El lavavajillas"
+      ],
+      "Тепло й холод": [
+       "El ventilador",
+       "El aire acondicionado",
+       "La calefacción"
+      ]
+     },
+     "why": "Плита, витяжка, посудомийка: кухня. Вентилятор, кондиціонер, опалення: тепло й холод."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "El {router} funciona bien.",
+      "Busco el {mando} a distancia.",
+      "Voy a {apagar} la luz."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Router, mando, apagar. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El frigorífico",
+       "холодильник"
+      ],
+      [
+       "El televisor",
+       "телевізор"
+      ],
+      [
+       "El mando a distancia",
+       "пульт"
+      ],
+      [
+       "El fusible",
+       "запобіжник"
+      ],
+      [
+       "Llamar al técnico",
+       "викликати майстра"
+      ]
+     ],
+     "why": "Холодильник, телевізор, пульт, запобіжник і викликати майстра."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що бойлер не працює.",
+     "right": "El calentador no funciona.",
+     "wrong": [
+      "El calentador no funciona la silla y la luz.",
+      "El calentador no funciona el pan y la cama."
+     ],
+     "why": "Бойлер не працює: el calentador no funciona."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «радіатор». Слово починається на r.",
+     "sentence": "El ___ está caliente.",
+     "answers": [
+      "radiador"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Радіатор: radiador."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Marta",
+       "Nos vamos. ¿Qué hago?"
+      ]
+     ],
+     "right": "Apaga todo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Ви виходите з дому. Вимкни все: apaga todo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про техніку.",
+     "right": [
+      "El interruptor",
+      "El radiador",
+      "El televisor"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El interruptor, el radiador, el televisor: вимикач, радіатор, телевізор."
+    }
+   ]
+  }
+ ]
+}
