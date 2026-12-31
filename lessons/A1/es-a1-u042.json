@@ -1,0 +1,1321 @@
+{
+ "id": "es-a1-u042",
+ "lessons": [
+  {
+   "title": "Види квитків",
+   "goal": "Назвати квиток в один бік, туди й назад, на десять поїздок і місячний проїзний.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El billete sencillo",
+     "uk": "квиток в один бік",
+     "say": "ель бійєте сенсійо",
+     "exCs": "El billete sencillo está aquí.",
+     "exUk": "Квиток в один бік тут."
+    },
+    {
+     "cs": "El billete de ida y vuelta",
+     "uk": "квиток туди й назад",
+     "say": "ель бійєте де іда і буельта",
+     "exCs": "El billete de ida y vuelta está aquí.",
+     "exUk": "Квиток туди й назад тут."
+    },
+    {
+     "cs": "El billete de diez viajes",
+     "uk": "квиток на десять поїздок",
+     "say": "ель бійєте де дієс бьяхес",
+     "exCs": "El billete de diez viajes está aquí.",
+     "exUk": "Квиток на десять поїздок тут."
+    },
+    {
+     "cs": "El abono mensual",
+     "uk": "місячний проїзний",
+     "say": "ель абоно менсуаль",
+     "exCs": "El abono mensual está aquí.",
+     "exUk": "Місячний проїзний тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що місячний проїзний тут.",
+     "right": "El abono mensual está aquí.",
+     "wrong": [
+      "El abono mensual está aquí la silla y la luz.",
+      "El abono mensual está aquí el pan y la cama."
+     ],
+     "why": "Місячний проїзний тут: el abono mensual está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El billete sencillo",
+       "квиток в один бік"
+      ],
+      [
+       "El billete de ida y vuelta",
+       "квиток туди й назад"
+      ],
+      [
+       "El billete de diez viajes",
+       "квиток на десять поїздок"
+      ],
+      [
+       "El abono mensual",
+       "місячний проїзний"
+      ]
+     ],
+     "why": "Квиток в один бік, туди й назад, на десять поїздок і місячний проїзний."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що квиток в один бік у автоматі.",
+     "right": "El billete sencillo está en la máquina.",
+     "wrong": [
+      "El billete sencillo está en la máquina la silla, la luz.",
+      "El billete sencillo está en la máquina el pan, gracias."
+     ],
+     "why": "Квиток в один бік в автоматі: el billete sencillo está en la máquina."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El billete de diez viajes» означає «квиток на десять поїздок».",
+     "answer": true,
+     "why": "El billete de diez viajes: квиток, у якому десять поїздок."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай касиру.",
+     "dialogue": [
+      [
+       "Касир",
+       "¿Qué billete quiere?"
+      ]
+     ],
+     "right": "Uno sencillo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Касир питає, який квиток. В один бік: uno sencillo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «в один бік». Слово починається на s.",
+     "sentence": "Quiero un billete ___.",
+     "answers": [
+      "sencillo"
+     ],
+     "hint": "Вісім літер.",
+     "why": "В один бік: sencillo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para ir y volver compro [un billete de ida y vuelta|gracias|hola].",
+     "why": "Para ir y volver compro un billete de ida y vuelta: щоб їхати туди й назад, беру квиток в обидва боки."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери види квитків.",
+     "right": [
+      "El billete sencillo",
+      "El billete de ida y vuelta",
+      "El abono mensual"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El billete sencillo, el billete de ida y vuelta, el abono mensual: в один бік, туди й назад, місячний проїзний."
+    }
+   ]
+  },
+  {
+   "title": "Каса й тариф",
+   "goal": "Назвати касу, тариф і молодіжну картку та сказати «купити квиток».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La taquilla",
+     "uk": "каса",
+     "say": "ла такійя",
+     "exCs": "La taquilla está aquí.",
+     "exUk": "Каса тут."
+    },
+    {
+     "cs": "Comprar un billete",
+     "uk": "купити квиток",
+     "say": "компрар ун бійєте",
+     "exCs": "Voy a comprar un billete.",
+     "exUk": "Куплю квиток."
+    },
+    {
+     "cs": "La tarifa",
+     "uk": "тариф",
+     "say": "ла тарифа",
+     "exCs": "La tarifa está aquí.",
+     "exUk": "Тариф тут."
+    },
+    {
+     "cs": "El carné joven",
+     "uk": "молодіжна картка",
+     "say": "ель карне ховен",
+     "exCs": "El carné joven está aquí.",
+     "exUk": "Молодіжна картка тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La taquilla",
+       "каса"
+      ],
+      [
+       "Comprar un billete",
+       "купити квиток"
+      ],
+      [
+       "La tarifa",
+       "тариф"
+      ],
+      [
+       "El carné joven",
+       "молодіжна картка"
+      ]
+     ],
+     "why": "Каса, купити квиток, тариф і молодіжна картка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що каса тут.",
+     "right": "La taquilla está aquí.",
+     "wrong": [
+      "La taquilla está aquí la silla y la luz.",
+      "La taquilla está aquí el pan y la cama."
+     ],
+     "why": "Каса тут: la taquilla está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що купиш квиток у касі.",
+     "right": "Voy a comprar un billete en la taquilla.",
+     "wrong": [
+      "Voy a comprar un billete en la taquilla la silla, la luz.",
+      "Voy a comprar un billete en la taquilla el pan, gracias."
+     ],
+     "why": "Куплю квиток у касі: voy a comprar un billete en la taquilla."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай касиру.",
+     "dialogue": [
+      [
+       "Касир",
+       "¿Tiene el carné joven?"
+      ]
+     ],
+     "right": "Sí, aquí está.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Касир питає про молодіжну картку. Так, ось вона: sí, aquí está."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La tarifa» означає «тариф».",
+     "answer": true,
+     "why": "La tarifa: тариф, ціна проїзду."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «тариф». Слово починається на t.",
+     "sentence": "Miro la ___ en la taquilla.",
+     "answers": [
+      "tarifa"
+     ],
+     "hint": "Шість літер.",
+     "why": "Тариф: tarifa."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про купівлю квитка.",
+     "right": [
+      "La taquilla",
+      "La tarifa",
+      "Comprar un billete"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "La taquilla, la tarifa, comprar un billete: каса, тариф, купити квиток."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para ir al centro voy a [comprar un billete|gracias|hola].",
+     "why": "Para ir al centro voy a comprar un billete: щоб поїхати в центр, куплю квиток."
+    }
+   ]
+  },
+  {
+   "title": "Квитки: практика",
+   "goal": "Закріпити види квитків, касу й тарифи.",
+   "repeat": [
+    "El billete sencillo",
+    "El billete de ida y vuelta",
+    "El billete de diez viajes",
+    "El abono mensual",
+    "La taquilla",
+    "Comprar un billete",
+    "La tarifa",
+    "El carné joven"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El carné joven» означає «молодіжна картка».",
+     "answer": true,
+     "why": "El carné joven: картка зі знижкою для молоді."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, ¿qué billete compro?",
+      "Marta: Un billete sencillo.",
+      "Pablo: ¿Y si vuelvo hoy?",
+      "Marta: Entonces ida y vuelta."
+     ],
+     "why": "Пабло питає про квиток, Марта радить, він питає про повернення, фінал."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El billete sencillo",
+       "квиток в один бік"
+      ],
+      [
+       "El billete de ida y vuelta",
+       "квиток туди й назад"
+      ],
+      [
+       "El billete de diez viajes",
+       "квиток на десять поїздок"
+      ],
+      [
+       "La taquilla",
+       "каса"
+      ],
+      [
+       "La tarifa",
+       "тариф"
+      ]
+     ],
+     "why": "Квиток в один бік, туди й назад, на десять поїздок, каса й тариф."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що куплю квиток.",
+     "right": "Voy a comprar un billete.",
+     "wrong": [
+      "Voy a comprar un billete la silla y la luz.",
+      "Voy a comprar un billete el pan y la cama."
+     ],
+     "why": "Куплю квиток: voy a comprar un billete."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «каса». Слово починається на t.",
+     "sentence": "Compro el billete en la ___.",
+     "answers": [
+      "taquilla"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Каса: taquilla."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Tengo el [carné joven|gracias|hola] y pago menos.",
+     "why": "Tengo el carné joven y pago menos: маю молодіжну картку й плачу менше."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що місячний проїзний вдома.",
+     "right": "El abono mensual está en casa.",
+     "wrong": [
+      "El abono mensual está en casa la silla, la luz.",
+      "El abono mensual está en casa el pan, gracias."
+     ],
+     "why": "Місячний проїзний вдома: el abono mensual está en casa."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про проїзд.",
+     "right": [
+      "El carné joven",
+      "El billete sencillo",
+      "La taquilla"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El carné joven, el billete sencillo, la taquilla: молодіжна картка, квиток в один бік, каса."
+    }
+   ]
+  },
+  {
+   "title": "Оплата квитка",
+   "goal": "Сказати «платити карткою», «платити готівкою», «чек» й «електронний квиток».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Pagar con tarjeta",
+     "uk": "платити карткою",
+     "say": "пагар кон тархета",
+     "exCs": "Voy a pagar con tarjeta.",
+     "exUk": "Заплачу карткою."
+    },
+    {
+     "cs": "Pagar en efectivo",
+     "uk": "платити готівкою",
+     "say": "пагар ен ефектібо",
+     "exCs": "Voy a pagar en efectivo.",
+     "exUk": "Заплачу готівкою."
+    },
+    {
+     "cs": "El recibo",
+     "uk": "чек",
+     "say": "ель ресібо",
+     "exCs": "El recibo está aquí.",
+     "exUk": "Чек тут."
+    },
+    {
+     "cs": "El billete electrónico",
+     "uk": "електронний квиток",
+     "say": "ель бійєте електроніко",
+     "exCs": "El billete electrónico está en el móvil.",
+     "exUk": "Електронний квиток у телефоні."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El billete electrónico» означає «електронний квиток».",
+     "answer": true,
+     "why": "El billete electrónico: квиток у телефоні."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що чек тут.",
+     "right": "El recibo está aquí.",
+     "wrong": [
+      "El recibo está aquí la silla y la luz.",
+      "El recibo está aquí el pan y la cama."
+     ],
+     "why": "Чек тут: el recibo está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Pagar con tarjeta",
+       "платити карткою"
+      ],
+      [
+       "Pagar en efectivo",
+       "платити готівкою"
+      ],
+      [
+       "El recibo",
+       "чек"
+      ],
+      [
+       "El billete electrónico",
+       "електронний квиток"
+      ]
+     ],
+     "why": "Платити карткою, платити готівкою, чек і електронний квиток."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що заплатиш готівкою.",
+     "right": "Voy a pagar en efectivo.",
+     "wrong": [
+      "Voy a pagar en efectivo la silla, la luz.",
+      "Voy a pagar en efectivo el pan, gracias."
+     ],
+     "why": "Заплачу готівкою: voy a pagar en efectivo."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай касиру.",
+     "dialogue": [
+      [
+       "Касир",
+       "¿Cómo paga?"
+      ]
+     ],
+     "right": "Con tarjeta.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Касир питає, як ви платите. Карткою: con tarjeta."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «чек». Слово починається на r.",
+     "sentence": "Quiero el ___, por favor.",
+     "answers": [
+      "recibo"
+     ],
+     "hint": "Шість літер.",
+     "why": "Чек: recibo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про оплату.",
+     "right": [
+      "Pagar con tarjeta",
+      "Pagar en efectivo",
+      "El recibo"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Pagar con tarjeta, pagar en efectivo, el recibo: платити карткою, готівкою, чек."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En la máquina puedo [pagar con tarjeta|gracias|hola].",
+     "why": "En la máquina puedo pagar con tarjeta: в автоматі можна платити карткою."
+    }
+   ]
+  },
+  {
+   "title": "Зони й термін",
+   "goal": "Сказати «одна зона», «дві зони», «дійсний» й «прострочений».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Una zona",
+     "uk": "одна зона",
+     "say": "уна сона",
+     "exCs": "Un billete para una zona.",
+     "exUk": "Квиток на одну зону."
+    },
+    {
+     "cs": "Dos zonas",
+     "uk": "дві зони",
+     "say": "дос сонас",
+     "exCs": "Un billete para dos zonas.",
+     "exUk": "Квиток на дві зони."
+    },
+    {
+     "cs": "Válido",
+     "uk": "дійсний",
+     "say": "балідо",
+     "exCs": "El billete es válido.",
+     "exUk": "Квиток дійсний."
+    },
+    {
+     "cs": "Caducado",
+     "uk": "прострочений",
+     "say": "кадукадо",
+     "exCs": "El billete está caducado.",
+     "exUk": "Квиток прострочений."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш квиток на дві зони.",
+     "right": "Quiero un billete para dos zonas.",
+     "wrong": [
+      "Quiero un billete para dos zonas la silla, la luz.",
+      "Quiero un billete para dos zonas el pan, gracias."
+     ],
+     "why": "Хочу квиток на дві зони: quiero un billete para dos zonas."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що квиток на одну зону.",
+     "right": "El billete es para una zona.",
+     "wrong": [
+      "El billete es para una zona la silla y la luz.",
+      "El billete es para una zona el pan y la cama."
+     ],
+     "why": "Квиток на одну зону: el billete es para una zona."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Una zona",
+       "одна зона"
+      ],
+      [
+       "Dos zonas",
+       "дві зони"
+      ],
+      [
+       "Válido",
+       "дійсний"
+      ],
+      [
+       "Caducado",
+       "прострочений"
+      ]
+     ],
+     "why": "Одна зона, дві зони, дійсний і прострочений."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Caducado» означає «прострочений».",
+     "answer": true,
+     "why": "Caducado: прострочений, більше не діє."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай касиру.",
+     "dialogue": [
+      [
+       "Касир",
+       "¿Qué zona?"
+      ]
+     ],
+     "right": "Una zona.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Касир питає, яка зона. Одна: una zona."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «прострочений». Слово починається на c.",
+     "sentence": "El billete está ___.",
+     "answers": [
+      "caducado"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Прострочений: caducado."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El billete es [válido|gracias|hola] todo el día.",
+     "why": "El billete es válido todo el día: квиток дійсний цілий день."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дію квитка.",
+     "right": [
+      "Una zona",
+      "Dos zonas",
+      "Válido"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Una zona, dos zonas, válido: одна зона, дві зони, дійсний."
+    }
+   ]
+  },
+  {
+   "title": "Оплата й зони: практика",
+   "goal": "Закріпити оплату, зони й термін дії квитка.",
+   "repeat": [
+    "Pagar con tarjeta",
+    "Pagar en efectivo",
+    "El recibo",
+    "El billete electrónico",
+    "Una zona",
+    "Dos zonas",
+    "Válido",
+    "Caducado"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Pagar con tarjeta",
+       "платити карткою"
+      ],
+      [
+       "El recibo",
+       "чек"
+      ],
+      [
+       "El billete electrónico",
+       "електронний квиток"
+      ],
+      [
+       "Una zona",
+       "одна зона"
+      ],
+      [
+       "Válido",
+       "дійсний"
+      ]
+     ],
+     "why": "Платити карткою, чек, електронний квиток, одна зона й дійсний."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: ¿Puedo pagar con tarjeta?",
+      "Marta: Sí, y te dan el recibo.",
+      "Pablo: ¿Es válido para dos zonas?",
+      "Marta: No, solo para una."
+     ],
+     "why": "Пабло питає про оплату, Марта відповідає, він питає про зони, фінал."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Dos zonas» означає «дві зони».",
+     "answer": true,
+     "why": "Dos zonas: дві тарифні зони."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що заплатиш готівкою.",
+     "right": "Voy a pagar en efectivo ahora.",
+     "wrong": [
+      "Voy a pagar en efectivo ahora la silla y la luz.",
+      "Voy a pagar en efectivo ahora el pan y la cama."
+     ],
+     "why": "Плачу готівкою: voy a pagar en efectivo ahora."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «зона». Слово починається на z.",
+     "sentence": "Un billete para una ___.",
+     "answers": [
+      "zona"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Зона: zona."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para ir lejos compro un billete para [dos zonas|gracias|hola].",
+     "why": "Para ir lejos compro un billete para dos zonas: щоб їхати далеко, беру на дві зони."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про зони й термін.",
+     "right": [
+      "Dos zonas",
+      "Válido",
+      "Caducado"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Dos zonas, válido, caducado: дві зони, дійсний, прострочений."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що квиток дійсний.",
+     "right": "El billete es válido hoy.",
+     "wrong": [
+      "El billete es válido hoy la silla, la luz.",
+      "El billete es válido hoy el pan, gracias."
+     ],
+     "why": "Квиток дійсний: el billete es válido hoy."
+    }
+   ]
+  },
+  {
+   "title": "Контролер і штраф",
+   "goal": "Сказати «штраф», «контролер», «перевіряти квитки» й «загубити квиток».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La multa",
+     "uk": "штраф",
+     "say": "ла мульта",
+     "exCs": "La multa es cara.",
+     "exUk": "Штраф дорогий."
+    },
+    {
+     "cs": "El revisor",
+     "uk": "контролер",
+     "say": "ель ревісор",
+     "exCs": "El revisor está aquí.",
+     "exUk": "Контролер тут."
+    },
+    {
+     "cs": "Controlar los billetes",
+     "uk": "перевіряти квитки",
+     "say": "контролар лос бійєтес",
+     "exCs": "El revisor va a controlar los billetes.",
+     "exUk": "Контролер перевірить квитки."
+    },
+    {
+     "cs": "Perder el billete",
+     "uk": "загубити квиток",
+     "say": "пердер ель бійєте",
+     "exCs": "No quiero perder el billete.",
+     "exUk": "Не хочу загубити квиток."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай контролерові.",
+     "dialogue": [
+      [
+       "Контролер",
+       "¿Qué pasa con su billete?"
+      ]
+     ],
+     "right": "Perdí el billete.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Контролер питає про квиток. Ви його загубили: perdí el billete."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La multa",
+       "штраф"
+      ],
+      [
+       "El revisor",
+       "контролер"
+      ],
+      [
+       "Controlar los billetes",
+       "перевіряти квитки"
+      ],
+      [
+       "Perder el billete",
+       "загубити квиток"
+      ]
+     ],
+     "why": "Штраф, контролер, перевіряти квитки й загубити квиток."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що контролер тут.",
+     "right": "El revisor está aquí.",
+     "wrong": [
+      "El revisor está aquí la silla y la luz.",
+      "El revisor está aquí el pan y la cama."
+     ],
+     "why": "Контролер тут: el revisor está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La multa» означає «штраф».",
+     "answer": true,
+     "why": "La multa: штраф за проїзд без квитка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що контролер перевірить квитки.",
+     "right": "El revisor va a controlar los billetes.",
+     "wrong": [
+      "El revisor va a controlar los billetes la silla, la luz.",
+      "El revisor va a controlar los billetes el pan, gracias."
+     ],
+     "why": "Контролер перевіряє квитки: el revisor va a controlar los billetes."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «штраф». Слово починається на m.",
+     "sentence": "Sin billete hay una ___.",
+     "answers": [
+      "multa"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Штраф: multa."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про перевірку.",
+     "right": [
+      "La multa",
+      "El revisor",
+      "Perder el billete"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "La multa, el revisor, perder el billete: штраф, контролер, загубити квиток."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El revisor va a [controlar los billetes|gracias|hola].",
+     "why": "El revisor va a controlar los billetes: контролер перевірить квитки."
+    }
+   ]
+  },
+  {
+   "title": "Застосунок і QR-код",
+   "goal": "Сказати «погасити квиток», «QR-код», «застосунок» й «стояти в черзі».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Sellar el billete",
+     "uk": "погасити квиток",
+     "say": "сійяр ель бійєте",
+     "exCs": "Voy a sellar el billete.",
+     "exUk": "Погашу квиток."
+    },
+    {
+     "cs": "El código QR",
+     "uk": "QR-код",
+     "say": "ель кодіго ку ерре",
+     "exCs": "El código QR está en el móvil.",
+     "exUk": "QR-код у телефоні."
+    },
+    {
+     "cs": "La app",
+     "uk": "застосунок",
+     "say": "ла ап",
+     "exCs": "La app está en el móvil.",
+     "exUk": "Застосунок у телефоні."
+    },
+    {
+     "cs": "Hacer cola",
+     "uk": "стояти в черзі",
+     "say": "асер кола",
+     "exCs": "Voy a hacer cola.",
+     "exUk": "Стоятиму в черзі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що застосунок тут.",
+     "right": "La app está aquí.",
+     "wrong": [
+      "La app está aquí la silla y la luz.",
+      "La app está aquí el pan y la cama."
+     ],
+     "why": "Застосунок тут: la app está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що погасиш квиток.",
+     "right": "Voy a sellar el billete.",
+     "wrong": [
+      "Voy a sellar el billete la silla, la luz.",
+      "Voy a sellar el billete el pan, gracias."
+     ],
+     "why": "Гашу квиток: voy a sellar el billete."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Sellar el billete",
+       "погасити квиток"
+      ],
+      [
+       "El código QR",
+       "QR-код"
+      ],
+      [
+       "La app",
+       "застосунок"
+      ],
+      [
+       "Hacer cola",
+       "стояти в черзі"
+      ]
+     ],
+     "why": "Погасити квиток, QR-код, застосунок і стояти в черзі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El código QR» означає «QR-код».",
+     "answer": true,
+     "why": "El código QR: квадратний код для сканера."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué haces?"
+      ]
+     ],
+     "right": "Hago cola.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що ти робиш. Стоїш у черзі: hago cola."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «черга». Слово починається на c.",
+     "sentence": "Hay mucha ___ en la taquilla.",
+     "answers": [
+      "cola"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Черга: cola."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para entrar uso [el código QR|gracias|hola].",
+     "why": "Para entrar uso el código QR: щоб увійти, використовую QR-код."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про квиток у телефоні.",
+     "right": [
+      "Sellar el billete",
+      "La app",
+      "Hacer cola"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Sellar el billete, la app, hacer cola: погасити квиток, застосунок, стояти в черзі."
+    }
+   ]
+  },
+  {
+   "title": "Квитки: повідомлення",
+   "goal": "Прочитати повідомлення про контролера й застосунок.",
+   "repeat": [
+    "La multa",
+    "El revisor",
+    "Controlar los billetes",
+    "Perder el billete",
+    "Sellar el billete",
+    "El código QR",
+    "La app",
+    "Hacer cola"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Hoy hay un revisor en el tranvía. Tengo el billete en la app y el código QR. ¡Qué miedo la multa!",
+     "question": "Де в Марти квиток?",
+     "right": "У застосунку",
+     "wrong": [
+      "У кишені",
+      "На касі"
+     ],
+     "why": "El billete en la app: квиток у застосунку."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La multa",
+       "штраф"
+      ],
+      [
+       "El revisor",
+       "контролер"
+      ],
+      [
+       "Sellar el billete",
+       "погасити квиток"
+      ],
+      [
+       "El código QR",
+       "QR-код"
+      ],
+      [
+       "La app",
+       "застосунок"
+      ]
+     ],
+     "why": "Штраф, контролер, погасити квиток, QR-код і застосунок."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Yo voy a hacer cola en la taquilla. Quiero sellar el billete y no perder el billete otra vez.",
+     "question": "Що Пабло не хоче зробити знову?",
+     "right": "Загубити квиток",
+     "wrong": [
+      "Заплатити готівкою",
+      "Поїхати на трамваї"
+     ],
+     "why": "No perder el billete: не загубити квиток."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Controlar los billetes» означає «перевіряти квитки».",
+     "answer": true,
+     "why": "Controlar los billetes: перевіряти квитки."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай контролерові.",
+     "dialogue": [
+      [
+       "Контролер",
+       "¿Dónde está su billete?"
+      ]
+     ],
+     "right": "En la app.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Контролер питає про квиток. У застосунку: en la app."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що будеш стояти в черзі.",
+     "right": "Voy a hacer cola.",
+     "wrong": [
+      "Voy a hacer cola la silla y la luz.",
+      "Voy a hacer cola el pan y la cama."
+     ],
+     "why": "Стоятиму в черзі: voy a hacer cola."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Квиток у застосунку». Почни зі слова «El».",
+     "sentence": "El billete está en la app",
+     "why": "Фраза: el billete está en la app."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Si pierdo el billete, hay [multa|gracias|hola].",
+     "why": "Si pierdo el billete, hay multa: якщо загублю квиток, буде штраф."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про квиток.",
+     "right": [
+      "Perder el billete",
+      "El código QR",
+      "La app"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Perder el billete, el código QR, la app: загубити квиток, QR-код, застосунок."
+    }
+   ]
+  },
+  {
+   "title": "Квитки: повторення",
+   "goal": "Закріпити квитки, оплату й перевірку.",
+   "repeat": [
+    "El billete de ida y vuelta",
+    "El abono mensual",
+    "Comprar un billete",
+    "Pagar con tarjeta",
+    "El recibo",
+    "Dos zonas",
+    "El revisor",
+    "Sellar el billete"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El abono mensual» означає «місячний проїзний».",
+     "answer": true,
+     "why": "El abono mensual: проїзний на цілий місяць."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Оплата чи квиток?",
+     "groups": {
+      "Оплата": [
+       "Pagar con tarjeta",
+       "Pagar en efectivo"
+      ],
+      "Види квитків": [
+       "El billete sencillo",
+       "El billete electrónico",
+       "El abono mensual"
+      ]
+     },
+     "why": "Картка й готівка: оплата. Квиток в один бік, електронний, проїзний: види квитків."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Quiero un billete de {ida} y vuelta.",
+      "El {revisor} controla los billetes.",
+      "Voy a {sellar} el billete."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Ida, revisor, sellar. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Comprar un billete",
+       "купити квиток"
+      ],
+      [
+       "Dos zonas",
+       "дві зони"
+      ],
+      [
+       "El revisor",
+       "контролер"
+      ],
+      [
+       "Sellar el billete",
+       "погасити квиток"
+      ],
+      [
+       "El recibo",
+       "чек"
+      ]
+     ],
+     "why": "Купити квиток, дві зони, контролер, погасити квиток і чек."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що заплатиш карткою.",
+     "right": "Voy a pagar con tarjeta.",
+     "wrong": [
+      "Voy a pagar con tarjeta la silla y la luz.",
+      "Voy a pagar con tarjeta el pan y la cama."
+     ],
+     "why": "Плачу карткою: voy a pagar con tarjeta."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «чек». Слово починається на r.",
+     "sentence": "Guardo el ___ del billete.",
+     "answers": [
+      "recibo"
+     ],
+     "hint": "Шість літер.",
+     "why": "Чек: recibo."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай касиру.",
+     "dialogue": [
+      [
+       "Касир",
+       "¿Qué quiere?"
+      ]
+     ],
+     "right": "Un billete, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Касир питає, що вам. Квиток: un billete, gracias."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери види квитків.",
+     "right": [
+      "El billete de ida y vuelta",
+      "El abono mensual",
+      "El billete electrónico"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El billete de ida y vuelta, el abono mensual, el billete electrónico: туди й назад, місячний, електронний."
+    }
+   ]
+  }
+ ]
+}
