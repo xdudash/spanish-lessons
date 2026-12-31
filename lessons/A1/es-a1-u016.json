@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u016",
+ "lessons": [
+  {
+   "title": "Гумка, лінійка, ножиці",
+   "goal": "Назвати гумку, лінійку й ножиці та попросити позичити ручку.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La goma",
+     "uk": "гумка",
+     "say": "ла гома",
+     "exCs": "La goma está aquí.",
+     "exUk": "Гумка тут."
+    },
+    {
+     "cs": "La regla",
+     "uk": "лінійка",
+     "say": "ла регла",
+     "exCs": "La regla está aquí.",
+     "exUk": "Лінійка тут."
+    },
+    {
+     "cs": "Las tijeras",
+     "uk": "ножиці",
+     "say": "лас тіхерас",
+     "exCs": "Las tijeras están aquí.",
+     "exUk": "Ножиці тут."
+    },
+    {
+     "cs": "¿Me prestas un bolígrafo?",
+     "uk": "позичиш ручку?",
+     "say": "ме престас ун боліграфо",
+     "exCs": "¿Me prestas un bolígrafo, Marta?",
+     "exUk": "Позичиш ручку, Марто?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що гумка тут.",
+     "right": "La goma está aquí.",
+     "wrong": [
+      "La goma está aquí la silla y la luz.",
+      "La goma está aquí el pan y la cama."
+     ],
+     "why": "Гумка тут: la goma está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La goma",
+       "гумка"
+      ],
+      [
+       "La regla",
+       "лінійка"
+      ],
+      [
+       "Las tijeras",
+       "ножиці"
+      ],
+      [
+       "¿Me prestas un bolígrafo?",
+       "позичиш ручку?"
+      ]
+     ],
+     "why": "Гумка, лінійка, ножиці і прохання про ручку."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ножиці на столі.",
+     "right": "Las tijeras están en la mesa.",
+     "wrong": [
+      "Las tijeras están en la mesa la silla, la luz.",
+      "Las tijeras están en la mesa el pan, gracias."
+     ],
+     "why": "Ножиці на столі: las tijeras están en la mesa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La regla» означає «лінійка».",
+     "answer": true,
+     "why": "La regla: лінійка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Me prestas un bolígrafo?"
+      ]
+     ],
+     "right": "Sí, toma.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта просить ручку. Відповідаємо: sí, toma."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «гумка». Слово починається на g.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "goma"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Гумка: goma, нею стирають."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para medir uso [la regla|gracias|hola].",
+     "why": "Para medir uso la regla: щоб міряти, беру лінійку."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про приладдя.",
+     "right": [
+      "La goma",
+      "La regla",
+      "Las tijeras"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La goma, la regla, las tijeras: гумка, лінійка, ножиці."
+    }
+   ]
+  },
+  {
+   "title": "Клей, маркер, пенал",
+   "goal": "Назвати клей, маркер і пенал та сказати, що тобі потрібен аркуш.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El pegamento",
+     "uk": "клей",
+     "say": "ель пегаменто",
+     "exCs": "El pegamento está aquí.",
+     "exUk": "Клей тут."
+    },
+    {
+     "cs": "El rotulador",
+     "uk": "маркер",
+     "say": "ель ротулідор",
+     "exCs": "El rotulador está aquí.",
+     "exUk": "Маркер тут."
+    },
+    {
+     "cs": "El estuche",
+     "uk": "пенал",
+     "say": "ель естуче",
+     "exCs": "El estuche está aquí.",
+     "exUk": "Пенал тут."
+    },
+    {
+     "cs": "Necesito una hoja",
+     "uk": "мені потрібен аркуш",
+     "say": "несесіто уна оха",
+     "exCs": "Necesito una hoja, Marta.",
+     "exUk": "Мені потрібен аркуш, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El pegamento",
+       "клей"
+      ],
+      [
+       "El rotulador",
+       "маркер"
+      ],
+      [
+       "El estuche",
+       "пенал"
+      ],
+      [
+       "Necesito una hoja",
+       "мені потрібен аркуш"
+      ]
+     ],
+     "why": "Клей, маркер, пенал і фраза про аркуш."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що пенал тут.",
+     "right": "El estuche está aquí.",
+     "wrong": [
+      "El estuche está aquí la silla y la luz.",
+      "El estuche está aquí el pan y la cama."
+     ],
+     "why": "Пенал тут: el estuche está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що клей на столі.",
+     "right": "El pegamento está en la mesa.",
+     "wrong": [
+      "El pegamento está en la mesa la silla, la luz.",
+      "El pegamento está en la mesa el pan, gracias."
+     ],
+     "why": "Клей на столі: el pegamento está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué necesitas?"
+      ]
+     ],
+     "right": "Necesito una hoja.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що тобі треба. Відповідаємо: necesito una hoja."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El rotulador» означає «маркер».",
+     "answer": true,
+     "why": "El rotulador: маркер."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «пенал». Слово починається на e.",
+     "sentence": "Mi ___ es azul.",
+     "answers": [
+      "estuche"
+     ],
+     "hint": "Сім літер.",
+     "why": "Пенал: estuche, де лежать ручки."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про приладдя.",
+     "right": [
+      "El pegamento",
+      "El rotulador",
+      "El estuche"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El pegamento, el rotulador, el estuche: клей, маркер, пенал."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Escribo con [el rotulador|gracias|hola].",
+     "why": "Escribo con el rotulador: пишу маркером."
+    }
+   ]
+  },
+  {
+   "title": "Приладдя: практика",
+   "goal": "Закріпити гумку, лінійку, ножиці, клей, маркер і пенал.",
+   "repeat": [
+    "La goma",
+    "La regla",
+    "Las tijeras",
+    "¿Me prestas un bolígrafo?",
+    "El pegamento",
+    "El rotulador",
+    "El estuche",
+    "Necesito una hoja"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El estuche» означає «пенал».",
+     "answer": true,
+     "why": "El estuche: пенал."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Hola, Pablo. ¿Qué necesitas?",
+      "Pablo: Necesito una hoja. ¿Me prestas un bolígrafo?",
+      "Marta: Sí, toma.",
+      "Pablo: Gracias, Marta."
+     ],
+     "why": "Спершу вітання й питання, далі прохання, згода й подяка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La goma",
+       "гумка"
+      ],
+      [
+       "La regla",
+       "лінійка"
+      ],
+      [
+       "Las tijeras",
+       "ножиці"
+      ],
+      [
+       "El pegamento",
+       "клей"
+      ],
+      [
+       "El rotulador",
+       "маркер"
+      ]
+     ],
+     "why": "Гумка, лінійка, ножиці, клей, маркер."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що лінійка тут.",
+     "right": "La regla está aquí.",
+     "wrong": [
+      "La regla está aquí la silla y la luz.",
+      "La regla está aquí el pan y la cama."
+     ],
+     "why": "Лінійка тут: la regla está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ножиці». Слово починається на t.",
+     "sentence": "Las ___ están aquí.",
+     "answers": [
+      "tijeras"
+     ],
+     "hint": "Сім літер.",
+     "why": "Ножиці: tijeras, ними ріжуть папір."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [estuche|gracias|hola] está en la mochila.",
+     "why": "El estuche está en la mochila: пенал у рюкзаку."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що маркер у пеналі.",
+     "right": "El rotulador está en el estuche.",
+     "wrong": [
+      "El rotulador está en el estuche la silla, la luz.",
+      "El rotulador está en el estuche el pan, gracias."
+     ],
+     "why": "Маркер у пеналі: el rotulador está en el estuche."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про приладдя.",
+     "right": [
+      "La goma",
+      "El pegamento",
+      "El estuche"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La goma, el pegamento, el estuche: гумка, клей, пенал."
+    }
+   ]
+  },
+  {
+   "title": "Папка, аркуш, мапа",
+   "goal": "Назвати папку, аркуш і мапу та подати щось словами «ось, тримай».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La carpeta",
+     "uk": "папка",
+     "say": "ла карпета",
+     "exCs": "La carpeta está aquí.",
+     "exUk": "Папка тут."
+    },
+    {
+     "cs": "La hoja",
+     "uk": "аркуш",
+     "say": "ла оха",
+     "exCs": "La hoja está aquí.",
+     "exUk": "Аркуш тут."
+    },
+    {
+     "cs": "El mapa",
+     "uk": "мапа",
+     "say": "ель мапа",
+     "exCs": "El mapa está aquí.",
+     "exUk": "Мапа тут."
+    },
+    {
+     "cs": "Aquí tienes",
+     "uk": "тримай",
+     "say": "акі тьєнес",
+     "exCs": "Aquí tienes, Marta.",
+     "exUk": "Тримай, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La hoja» означає «аркуш».",
+     "answer": true,
+     "why": "La hoja: аркуш."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що папка тут.",
+     "right": "La carpeta está aquí.",
+     "wrong": [
+      "La carpeta está aquí la silla y la luz.",
+      "La carpeta está aquí el pan y la cama."
+     ],
+     "why": "Папка тут: la carpeta está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La carpeta",
+       "папка"
+      ],
+      [
+       "La hoja",
+       "аркуш"
+      ],
+      [
+       "El mapa",
+       "мапа"
+      ],
+      [
+       "Aquí tienes",
+       "тримай"
+      ]
+     ],
+     "why": "Папка, аркуш, мапа і слова, коли щось подаєш."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що мапа на стіні.",
+     "right": "El mapa está en la pared.",
+     "wrong": [
+      "El mapa está en la pared la silla, la luz.",
+      "El mapa está en la pared el pan, gracias."
+     ],
+     "why": "Мапа на стіні: el mapa está en la pared."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Me prestas una hoja?"
+      ]
+     ],
+     "right": "Aquí tienes.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта просить аркуш. Подаємо й кажемо: aquí tienes."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «мапа». Слово починається на m.",
+     "sentence": "El ___ está en la pared.",
+     "answers": [
+      "mapa"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Мапа: mapa, на ній видно країни."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про приладдя.",
+     "right": [
+      "La carpeta",
+      "La hoja",
+      "El mapa"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La carpeta, la hoja, el mapa: папка, аркуш, мапа."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La [hoja|gracias|hola] está en la carpeta.",
+     "why": "La hoja está en la carpeta: аркуш у папці."
+    }
+   ]
+  },
+  {
+   "title": "Калькулятор, комп’ютер, словник",
+   "goal": "Назвати калькулятор, комп’ютер і словник та сказати «я забув».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La calculadora",
+     "uk": "калькулятор",
+     "say": "ла калкуладора",
+     "exCs": "La calculadora está aquí.",
+     "exUk": "Калькулятор тут."
+    },
+    {
+     "cs": "El ordenador",
+     "uk": "комп’ютер",
+     "say": "ель орденадор",
+     "exCs": "El ordenador está aquí.",
+     "exUk": "Комп’ютер тут."
+    },
+    {
+     "cs": "El diccionario",
+     "uk": "словник",
+     "say": "ель діксьонаріо",
+     "exCs": "El diccionario está aquí.",
+     "exUk": "Словник тут."
+    },
+    {
+     "cs": "Se me ha olvidado",
+     "uk": "я забув",
+     "say": "се ме а ольвідадо",
+     "exCs": "Se me ha olvidado, Marta.",
+     "exUk": "Я забув, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що калькулятор у рюкзаку.",
+     "right": "La calculadora está en la mochila.",
+     "wrong": [
+      "La calculadora está en la mochila la silla, la luz.",
+      "La calculadora está en la mochila el pan, gracias."
+     ],
+     "why": "Калькулятор у рюкзаку: la calculadora está en la mochila."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що комп’ютер тут.",
+     "right": "El ordenador está aquí.",
+     "wrong": [
+      "El ordenador está aquí la silla y la luz.",
+      "El ordenador está aquí el pan y la cama."
+     ],
+     "why": "Комп’ютер тут: el ordenador está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La calculadora",
+       "калькулятор"
+      ],
+      [
+       "El ordenador",
+       "комп’ютер"
+      ],
+      [
+       "El diccionario",
+       "словник"
+      ],
+      [
+       "Se me ha olvidado",
+       "я забув"
+      ]
+     ],
+     "why": "Калькулятор, комп’ютер, словник і слова «я забув»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El diccionario» означає «словник».",
+     "answer": true,
+     "why": "El diccionario: словник."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde está el cuaderno?"
+      ]
+     ],
+     "right": "Se me ha olvidado.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про зошит. Відповідаємо: se me ha olvidado."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Busco la palabra en [el diccionario|gracias|hola].",
+     "why": "Busco la palabra en el diccionario: шукаю слово у словнику."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «калькулятор». Слово починається на c.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "calculadora"
+     ],
+     "hint": "Одинадцять літер.",
+     "why": "Калькулятор: calculadora, вона рахує."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про приладдя.",
+     "right": [
+      "La calculadora",
+      "El ordenador",
+      "El diccionario"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La calculadora, el ordenador, el diccionario: калькулятор, комп’ютер, словник."
+    }
+   ]
+  },
+  {
+   "title": "Папка й комп’ютер: практика",
+   "goal": "Закріпити папку, аркуш, мапу, калькулятор, комп’ютер і словник.",
+   "repeat": [
+    "La carpeta",
+    "La hoja",
+    "El mapa",
+    "Aquí tienes",
+    "La calculadora",
+    "El ordenador",
+    "El diccionario",
+    "Se me ha olvidado"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La carpeta",
+       "папка"
+      ],
+      [
+       "La hoja",
+       "аркуш"
+      ],
+      [
+       "El mapa",
+       "мапа"
+      ],
+      [
+       "La calculadora",
+       "калькулятор"
+      ],
+      [
+       "El ordenador",
+       "комп’ютер"
+      ]
+     ],
+     "why": "Папка, аркуш, мапа, калькулятор, комп’ютер."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Dónde está tu mapa?",
+      "Pablo: Se me ha olvidado.",
+      "Marta: No pasa nada. Aquí tienes el mío.",
+      "Pablo: Gracias, Marta."
+     ],
+     "why": "Спершу питання про мапу, відповідь, пропозиція мапи й подяка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Aquí tienes» означає «ось, тримай».",
+     "answer": true,
+     "why": "Aquí tienes: ось, тримай."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що словник тут.",
+     "right": "El diccionario está aquí.",
+     "wrong": [
+      "El diccionario está aquí la silla y la luz.",
+      "El diccionario está aquí el pan y la cama."
+     ],
+     "why": "Словник тут: el diccionario está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «аркуш». Слово починається на h.",
+     "sentence": "La ___ está en la carpeta.",
+     "answers": [
+      "hoja"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Аркуш: hoja, папір для письма."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo no tiene la calculadora. [Se me ha olvidado|Gracias|Hola].",
+     "why": "Павло не має калькулятора: se me ha olvidado."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про приладдя.",
+     "right": [
+      "El mapa",
+      "El ordenador",
+      "El diccionario"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El mapa, el ordenador, el diccionario: мапа, комп’ютер, словник."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що аркуш у папці.",
+     "right": "La hoja está en la carpeta.",
+     "wrong": [
+      "La hoja está en la carpeta la silla, la luz.",
+      "La hoja está en la carpeta el pan, gracias."
+     ],
+     "why": "Аркуш у папці: la hoja está en la carpeta."
+    }
+   ]
+  },
+  {
+   "title": "Степлер, крейда, конверт",
+   "goal": "Назвати степлер, крейду й конверт та сказати «вибач».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La grapadora",
+     "uk": "степлер",
+     "say": "ла грападора",
+     "exCs": "La grapadora está aquí.",
+     "exUk": "Степлер тут."
+    },
+    {
+     "cs": "La tiza",
+     "uk": "крейда",
+     "say": "ла тіса",
+     "exCs": "La tiza está aquí.",
+     "exUk": "Крейда тут."
+    },
+    {
+     "cs": "El sobre",
+     "uk": "конверт",
+     "say": "ель собре",
+     "exCs": "El sobre está aquí.",
+     "exUk": "Конверт тут."
+    },
+    {
+     "cs": "Perdona",
+     "uk": "вибач",
+     "say": "пердона",
+     "exCs": "Perdona, Marta.",
+     "exUk": "Вибач, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Perdona, se me ha caído el lápiz."
+      ]
+     ],
+     "right": "No pasa nada.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта перепрошує. Відповідаємо: no pasa nada."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La grapadora",
+       "степлер"
+      ],
+      [
+       "La tiza",
+       "крейда"
+      ],
+      [
+       "El sobre",
+       "конверт"
+      ],
+      [
+       "Perdona",
+       "вибач"
+      ]
+     ],
+     "why": "Степлер, крейда, конверт і слово «вибач»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тут сумка.",
+     "right": "La mochila está aquí.",
+     "wrong": [
+      "La mochila está aquí la silla y la luz.",
+      "La mochila está aquí el pan y la cama."
+     ],
+     "why": "Сумка тут: la mochila está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El sobre» означає «конверт».",
+     "answer": true,
+     "why": "El sobre: конверт."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що крейда біля дошки.",
+     "right": "La tiza está en la pizarra.",
+     "wrong": [
+      "La tiza está en la pizarra la silla, la luz.",
+      "La tiza está en la pizarra el pan, gracias."
+     ],
+     "why": "Крейда біля дошки: la tiza está en la pizarra."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «крейда». Слово починається на t.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "tiza"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Крейда: tiza, нею пишуть на дошці."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про приладдя.",
+     "right": [
+      "La grapadora",
+      "La tiza",
+      "El sobre"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La grapadora, la tiza, el sobre: степлер, крейда, конверт."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pongo la carta en [el sobre|gracias|hola].",
+     "why": "Pongo la carta en el sobre: кладу листа в конверт."
+    }
+   ]
+  },
+  {
+   "title": "Календар, щоденник, плакат",
+   "goal": "Назвати календар, щоденник і плакат та погодитися словами «без проблем».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El calendario",
+     "uk": "календар",
+     "say": "ель календаріо",
+     "exCs": "El calendario está aquí.",
+     "exUk": "Календар тут."
+    },
+    {
+     "cs": "La agenda",
+     "uk": "щоденник",
+     "say": "ла ахенда",
+     "exCs": "La agenda está aquí.",
+     "exUk": "Щоденник тут."
+    },
+    {
+     "cs": "El cartel",
+     "uk": "плакат",
+     "say": "ель картель",
+     "exCs": "El cartel está aquí.",
+     "exUk": "Плакат тут."
+    },
+    {
+     "cs": "Sin problema",
+     "uk": "без проблем",
+     "say": "сін проблема",
+     "exCs": "Sin problema, Marta.",
+     "exUk": "Без проблем, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що календар на стіні.",
+     "right": "El calendario está en la pared.",
+     "wrong": [
+      "El calendario está en la pared la silla y la luz.",
+      "El calendario está en la pared el pan y la cama."
+     ],
+     "why": "Календар на стіні: el calendario está en la pared."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що щоденник у рюкзаку.",
+     "right": "La agenda está en la mochila.",
+     "wrong": [
+      "La agenda está en la mochila la silla, la luz.",
+      "La agenda está en la mochila el pan, gracias."
+     ],
+     "why": "Щоденник у рюкзаку: la agenda está en la mochila."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El calendario",
+       "календар"
+      ],
+      [
+       "La agenda",
+       "щоденник"
+      ],
+      [
+       "El cartel",
+       "плакат"
+      ],
+      [
+       "Sin problema",
+       "без проблем"
+      ]
+     ],
+     "why": "Календар, щоденник, плакат і слова «без проблем»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El cartel» означає «плакат».",
+     "answer": true,
+     "why": "El cartel: плакат."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Me prestas la goma?"
+      ]
+     ],
+     "right": "Sin problema.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта просить гумку. Відповідаємо: sin problema."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «щоденник». Слово починається на a.",
+     "sentence": "La ___ está en la mochila.",
+     "answers": [
+      "agenda"
+     ],
+     "hint": "Шість літер.",
+     "why": "Щоденник: agenda, куди записують справи."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Miro la fecha en [el calendario|gracias|hola].",
+     "why": "Miro la fecha en el calendario: дивлюся дату в календарі."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про приладдя.",
+     "right": [
+      "El calendario",
+      "La agenda",
+      "El cartel"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El calendario, la agenda, el cartel: календар, щоденник, плакат."
+    }
+   ]
+  },
+  {
+   "title": "Приладдя: повідомлення",
+   "goal": "Прочитати повідомлення про позичену ручку й аркуш.",
+   "repeat": [
+    "La goma",
+    "El pegamento",
+    "El mapa",
+    "La grapadora",
+    "La agenda",
+    "Necesito una hoja",
+    "Aquí tienes",
+    "Sin problema"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Mañana tengo examen. Necesito una hoja y un bolígrafo. ¿Me prestas un bolígrafo? Se me ha olvidado el estuche.",
+     "question": "Що просить Марта?",
+     "right": "Позичити ручку",
+     "wrong": [
+      "Позичити мапу",
+      "Позичити словник"
+     ],
+     "why": "¿Me prestas un bolígrafo?: Марта просить ручку."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La goma",
+       "гумка"
+      ],
+      [
+       "El pegamento",
+       "клей"
+      ],
+      [
+       "El mapa",
+       "мапа"
+      ],
+      [
+       "La grapadora",
+       "степлер"
+      ],
+      [
+       "La agenda",
+       "щоденник"
+      ]
+     ],
+     "why": "Гумка, клей, мапа, степлер, щоденник."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Sin problema. Aquí tienes el bolígrafo y una hoja. La regla está en la carpeta. No pasa nada.",
+     "question": "Де лінійка?",
+     "right": "У папці",
+     "wrong": [
+      "У пеналі",
+      "У рюкзаку"
+     ],
+     "why": "La regla está en la carpeta: лінійка в папці."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«No pasa nada» означає «нічого страшного».",
+     "answer": true,
+     "why": "No pasa nada: нічого страшного."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Tienes una hoja?"
+      ]
+     ],
+     "right": "Aquí tienes.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта просить аркуш. Подаємо: aquí tienes."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що мапа тут.",
+     "right": "El mapa está aquí.",
+     "wrong": [
+      "El mapa está aquí la silla y la luz.",
+      "El mapa está aquí el pan y la cama."
+     ],
+     "why": "Мапа тут: el mapa está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Мені потрібен аркуш». Почни зі слова «Necesito».",
+     "sentence": "Necesito una hoja",
+     "why": "Спершу necesito, потім una hoja."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La [tiza|gracias|hola] está en la pizarra.",
+     "why": "La tiza está en la pizarra: крейда біля дошки."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про приладдя.",
+     "right": [
+      "El estuche",
+      "El calendario",
+      "El sobre"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El estuche, el calendario, el sobre: пенал, календар, конверт."
+    }
+   ]
+  },
+  {
+   "title": "Приладдя: повторення",
+   "goal": "Закріпити шкільне приладдя й ввічливі фрази.",
+   "repeat": [
+    "La goma",
+    "El estuche",
+    "La calculadora",
+    "El diccionario",
+    "Las tijeras",
+    "El cartel",
+    "El calendario",
+    "La hoja"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Se me ha olvidado» означає «я забув».",
+     "answer": true,
+     "why": "Se me ha olvidado: я забув."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Приладдя чи папір?",
+     "groups": {
+      "Приладдя": [
+       "La tiza",
+       "La regla",
+       "El rotulador"
+      ],
+      "Папір": [
+       "La hoja",
+       "El sobre",
+       "El papel"
+      ]
+     },
+     "why": "La tiza, la regla, el rotulador: приладдя. La hoja, el sobre, el papel: папір."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Con la {goma} borro el error.",
+      "Mi {estuche} es azul.",
+      "Uso la {calculadora} para sumar."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Goma, estuche, calculadora. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El diccionario",
+       "словник"
+      ],
+      [
+       "Las tijeras",
+       "ножиці"
+      ],
+      [
+       "El cartel",
+       "плакат"
+      ],
+      [
+       "El calendario",
+       "календар"
+      ],
+      [
+       "La hoja",
+       "аркуш"
+      ]
+     ],
+     "why": "Словник, ножиці, плакат, календар, аркуш."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що степлер на столі.",
+     "right": "La grapadora está en la mesa.",
+     "wrong": [
+      "La grapadora está en la mesa la silla y la luz.",
+      "La grapadora está en la mesa el pan y la cama."
+     ],
+     "why": "Степлер на столі: la grapadora está en la mesa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «конверт». Слово починається на s.",
+     "sentence": "Pongo la carta en el ___.",
+     "answers": [
+      "sobre"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Конверт: sobre, куди кладуть листа."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Perdona, no tengo goma."
+      ]
+     ],
+     "right": "No pasa nada.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта перепрошує. Відповідаємо: no pasa nada."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про приладдя.",
+     "right": [
+      "El rotulador",
+      "La regla",
+      "Las tijeras"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El rotulador, la regla, las tijeras: маркер, лінійка, ножиці."
+    }
+   ]
+  }
+ ]
+}
