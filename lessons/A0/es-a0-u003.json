@@ -1,0 +1,1311 @@
+{
+ "id": "es-a0-u003",
+ "lessons": [
+  {
+   "title": "Знайомство у дворі",
+   "goal": "Назвати своє ім’я й спитати ім’я в сусіда.",
+   "repeat": [
+    "Hola",
+    "Buenos días",
+    "Qué tal",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Me llamo",
+     "uk": "мене звати",
+     "say": "ме ямо",
+     "exCs": "Me llamo Marta.",
+     "exUk": "Мене звати Марта."
+    },
+    {
+     "cs": "Cómo te llamas",
+     "uk": "як тебе звати",
+     "say": "комо те ямас",
+     "exCs": "¿Cómo te llamas?",
+     "exUk": "Як тебе звати?"
+    },
+    {
+     "cs": "Soy",
+     "uk": "я",
+     "say": "сой",
+     "exCs": "Soy Pablo.",
+     "exUk": "Я Пабло."
+    },
+    {
+     "cs": "Mucho gusto",
+     "uk": "дуже приємно",
+     "say": "мучо густо",
+     "exCs": "Mucho gusto, Marta.",
+     "exUk": "Дуже приємно, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Новий сусід у дворі усміхається тобі. Ти хочеш сказати, що тебе звати Марта.",
+     "right": "Hola, me llamo Marta.",
+     "wrong": [
+      "Hola, ¿cómo te llamas?",
+      "Hola, ¿qué tal?"
+     ],
+     "why": "Назвати себе: Me llamo Marta."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Me llamo",
+       "мене звати"
+      ],
+      [
+       "Cómo te llamas",
+       "як тебе звати"
+      ],
+      [
+       "Soy",
+       "я"
+      ],
+      [
+       "Mucho gusto",
+       "дуже приємно"
+      ]
+     ],
+     "why": "Чотири фрази для знайомства."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідові.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Buenos días. ¿Cómo te llamas?"
+      ]
+     ],
+     "right": "Me llamo Marta. ¿Y tú?",
+     "wrong": [
+      "Muy bien, gracias.",
+      "Hasta luego, Pablo."
+     ],
+     "why": "Пабло питає ім’я. Назви себе й спитай у відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Mucho gusto» кажуть, коли знайомишся.",
+     "answer": true,
+     "why": "Mucho gusto: дуже приємно. Так закінчують знайомство."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿Cómo [te llamas|gracias|luego]?",
+     "why": "Cómo te llamas: як тебе звати."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «мене звати». Слово починається на l.",
+     "sentence": "Me ___ Marta.",
+     "answers": [
+      "llamo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Me llamo: мене звати."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази, якими можна назвати себе.",
+     "right": [
+      "Me llamo Pablo.",
+      "Soy Pablo."
+     ],
+     "wrong": [
+      "Mucho gusto.",
+      "Hasta luego."
+     ],
+     "why": "Me llamo Pablo й Soy Pablo: обидві називають ім’я."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Привіт, мене звати Пабло». Почни зі слова «Hola».",
+     "sentence": "Hola, me llamo Pablo.",
+     "why": "Спершу Hola, потім me llamo й ім’я."
+    }
+   ]
+  },
+  {
+   "title": "Новий начальник",
+   "goal": "Ввічливо спитати ім’я й відповісти «приємно».",
+   "tip": {
+    "title": "Encantado чи Encantada",
+    "text": "Чоловік каже Encantado, а жінка Encantada. Остання літера показує, хто говорить.",
+    "examples": [
+     {
+      "cs": "Encantado.",
+      "uk": "Приємно (каже чоловік)."
+     },
+     {
+      "cs": "Encantada.",
+      "uk": "Приємно (каже жінка)."
+     }
+    ],
+    "rule": "Чоловік: Encantado. Жінка: Encantada."
+   },
+   "repeat": [
+    "Mucho gusto",
+    "Me llamo",
+    "Cómo te llamas",
+    "Perdone"
+   ],
+   "words": [
+    {
+     "cs": "Cómo se llama",
+     "uk": "як вас звати",
+     "say": "комо се яма",
+     "exCs": "Perdone, ¿cómo se llama?",
+     "exUk": "Вибачте, як вас звати?"
+    },
+    {
+     "cs": "Encantado",
+     "uk": "приємно каже чоловік",
+     "say": "енкантадо",
+     "exCs": "Encantado, señor López.",
+     "exUk": "Приємно, пане Лопес."
+    },
+    {
+     "cs": "Encantada",
+     "uk": "приємно каже жінка",
+     "say": "енкантада",
+     "exCs": "Encantada, señora.",
+     "exUk": "Приємно, пані."
+    },
+    {
+     "cs": "Mi nombre es",
+     "uk": "моє ім’я",
+     "say": "мі номбре ес",
+     "exCs": "Mi nombre es Antonio.",
+     "exUk": "Моє ім’я Антоніо."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Начальник — незнайомий чоловік. Ти ввічливо хочеш спитати, як його звати.",
+     "right": "Perdone, ¿cómo se llama?",
+     "wrong": [
+      "Perdone, ¿cómo te llamas?",
+      "Perdone, me llamo."
+     ],
+     "why": "Начальника питаємо ввічливо: Cómo se llama."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Cómo se llama",
+       "як вас звати"
+      ],
+      [
+       "Encantado",
+       "приємно каже чоловік"
+      ],
+      [
+       "Encantada",
+       "приємно каже жінка"
+      ],
+      [
+       "Mi nombre es",
+       "моє ім’я"
+      ]
+     ],
+     "why": "Чотири слова для першого дня на роботі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти чоловік. Начальник каже «Mucho gusto». Що скажеш?",
+     "right": "Encantado.",
+     "wrong": [
+      "Encantada.",
+      "De nada."
+     ],
+     "why": "Чоловік каже Encantado."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Encantada» каже жінка, а «Encantado» чоловік.",
+     "answer": true,
+     "why": "Остання літера показує, хто говорить."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти жінка. Начальник каже «Mucho gusto». Що скажеш?",
+     "right": "Encantada.",
+     "wrong": [
+      "Encantado.",
+      "Hasta mañana."
+     ],
+     "why": "Жінка каже Encantada."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай начальникові. Ти жінка, тебе звати Марта.",
+     "dialogue": [
+      [
+       "Señor López",
+       "Buenos días. Me llamo Antonio López."
+      ]
+     ],
+     "right": "Buenos días. Mi nombre es Marta. Encantada.",
+     "wrong": [
+      "Hola, ¿cómo te llamas? Encantado.",
+      "Perdone, no sé. Hasta luego."
+     ],
+     "why": "Привітайся, назви ім’я й скажи Encantada."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «як вас звати». Слово починається на l.",
+     "sentence": "¿Cómo se ___?",
+     "answers": [
+      "llama"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Cómo se llama: як вас звати."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi [nombre|hasta|aquí] es Pablo.",
+     "why": "Mi nombre es: моє ім’я."
+    }
+   ]
+  },
+  {
+   "title": "Хто ти?",
+   "goal": "Назвати себе й познайомитися з другом і начальником.",
+   "repeat": [
+    "Me llamo",
+    "Cómo te llamas",
+    "Soy",
+    "Mucho gusto",
+    "Cómo se llama",
+    "Encantado",
+    "Encantada",
+    "Mi nombre es"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Hola. ¿Cómo te llamas?",
+      "Marta: Me llamo Marta. ¿Y tú?",
+      "Pablo: Soy Pablo. Mucho gusto.",
+      "Marta: Igualmente."
+     ],
+     "why": "Спершу питання, потім імена, а в кінці «приємно»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "На першому занятті сусідка питає «¿Cómo te llamas?». Тебе звати Пабло.",
+     "right": "Me llamo Pablo.",
+     "wrong": [
+      "Mucho gusto, adiós.",
+      "Con permiso."
+     ],
+     "why": "Питають ім’я: Me llamo Pablo."
+    },
+    {
+     "type": "matching",
+     "instruction": "Питання й відповідь.",
+     "pairs": [
+      [
+       "¿Cómo te llamas?",
+       "Me llamo Pablo."
+      ],
+      [
+       "¿Cómo se llama?",
+       "Mi nombre es Antonio."
+      ],
+      [
+       "Mucho gusto.",
+       "Igualmente."
+      ],
+      [
+       "Hola, soy Marta.",
+       "Hola, Marta."
+      ]
+     ],
+     "why": "Кожному питанню підходить своя відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "Начальникові ввічливо кажуть «¿Cómo te llamas?».",
+     "answer": false,
+     "why": "Начальникові ввічливо: ¿Cómo se llama?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти жінка. Тобі кажуть «Mucho gusto». Що скажеш?",
+     "right": "Encantada.",
+     "wrong": [
+      "Encantado.",
+      "Perdón."
+     ],
+     "why": "Жінка каже Encantada."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дуже приємно». Слово починається на g.",
+     "sentence": "Mucho ___.",
+     "answers": [
+      "gusto"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Mucho gusto: дуже приємно."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Мене звати Марта, дуже приємно». Почни зі слова «Me».",
+     "sentence": "Me llamo Marta, mucho gusto.",
+     "why": "Спершу me llamo Marta, потім mucho gusto."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Кому що скажеш?",
+     "groups": {
+      "Другові": [
+       "¿Cómo te llamas?",
+       "¿Y tú?",
+       "Hola, ¿cómo te llamas?"
+      ],
+      "Начальникові": [
+       "¿Cómo se llama?",
+       "¿Y usted?",
+       "Perdone, ¿cómo se llama?"
+      ]
+     },
+     "why": "Другові кажемо tú, начальникові usted."
+    }
+   ]
+  },
+  {
+   "title": "Звідки ти?",
+   "goal": "Спитати, звідки людина, і сказати, звідки ти.",
+   "repeat": [
+    "Mucho gusto",
+    "Hola",
+    "Y tú"
+   ],
+   "words": [
+    {
+     "cs": "De dónde eres",
+     "uk": "звідки ти",
+     "say": "де донде ерес",
+     "exCs": "¿De dónde eres?",
+     "exUk": "Звідки ти?"
+    },
+    {
+     "cs": "Soy de",
+     "uk": "я з",
+     "say": "сой де",
+     "exCs": "Soy de Ucrania.",
+     "exUk": "Я з України."
+    },
+    {
+     "cs": "Ucrania",
+     "uk": "Україна",
+     "say": "укранія",
+     "exCs": "Soy de Ucrania.",
+     "exUk": "Я з України."
+    },
+    {
+     "cs": "Marruecos",
+     "uk": "Марокко",
+     "say": "марруекос",
+     "exCs": "Soy de Marruecos.",
+     "exUk": "Я з Марокко."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Новий колега питає «¿De dónde eres?». Ти з України.",
+     "right": "Soy de Ucrania.",
+     "wrong": [
+      "Me llamo Ucrania.",
+      "Soy Marruecos."
+     ],
+     "why": "Звідки ти: Soy de Ucrania."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "De dónde eres",
+       "звідки ти"
+      ],
+      [
+       "Soy de",
+       "я з"
+      ],
+      [
+       "Ucrania",
+       "Україна"
+      ],
+      [
+       "Marruecos",
+       "Марокко"
+      ]
+     ],
+     "why": "Чотири слова для розмови про країну."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай. Ти з Марокко.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Hola, soy Pablo. ¿De dónde eres?"
+      ]
+     ],
+     "right": "Soy de Marruecos. ¿Y tú?",
+     "wrong": [
+      "Me llamo Marruecos.",
+      "Muy bien, Pablo."
+     ],
+     "why": "Пабло питає, звідки ти. Відповідай і питай у відповідь."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Soy [de|en|por] Ucrania.",
+     "why": "Soy de Ucrania: я з України."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Soy de Ucrania» означає «Я з України».",
+     "answer": true,
+     "why": "Soy de: я з. Далі йде країна."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази, якими кажуть, звідки ти.",
+     "right": [
+      "Soy de Ucrania.",
+      "Soy de Marruecos."
+     ],
+     "wrong": [
+      "Me llamo Ucrania.",
+      "Mucho gusto.",
+      "Hasta luego."
+     ],
+     "why": "Soy de й країна: так кажуть, звідки ти."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «звідки». Слово починається на d.",
+     "sentence": "¿De ___ eres?",
+     "answers": [
+      "donde"
+     ],
+     "hint": "П’ять літер.",
+     "why": "De dónde eres: звідки ти."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Я з України, Пабло». Почни зі слова «Soy».",
+     "sentence": "Soy de Ucrania, Pablo.",
+     "why": "Спершу Soy de Ucrania, потім ім’я."
+    }
+   ]
+  },
+  {
+   "title": "Де ти живеш?",
+   "goal": "Спитати, де людина живе, і сказати, де живеш ти.",
+   "repeat": [
+    "Soy de",
+    "De dónde eres",
+    "Ucrania",
+    "Y tú"
+   ],
+   "words": [
+    {
+     "cs": "Dónde vives",
+     "uk": "де ти живеш",
+     "say": "донде бібес",
+     "exCs": "¿Dónde vives?",
+     "exUk": "Де ти живеш?"
+    },
+    {
+     "cs": "Vivo en",
+     "uk": "я живу в",
+     "say": "бібо ен",
+     "exCs": "Vivo en Madrid.",
+     "exUk": "Я живу в Мадриді."
+    },
+    {
+     "cs": "Aquí",
+     "uk": "тут",
+     "say": "акі",
+     "exCs": "Vivo aquí.",
+     "exUk": "Я живу тут."
+    },
+    {
+     "cs": "Ahora",
+     "uk": "зараз",
+     "say": "аора",
+     "exCs": "Vivo aquí ahora.",
+     "exUk": "Зараз я живу тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Сусід питає, де ти живеш. Ти живеш у Мадриді.",
+     "right": "Vivo en Madrid.",
+     "wrong": [
+      "Soy de Ucrania.",
+      "Me llamo Madrid."
+     ],
+     "why": "Де живеш: Vivo en Madrid."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Dónde vives",
+       "де ти живеш"
+      ],
+      [
+       "Vivo en",
+       "я живу в"
+      ],
+      [
+       "Aquí",
+       "тут"
+      ],
+      [
+       "Ahora",
+       "зараз"
+      ]
+     ],
+     "why": "Чотири слова про місце, де ти живеш."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde vives ahora?"
+      ]
+     ],
+     "right": "Vivo aquí, en Madrid. ¿Y tú?",
+     "wrong": [
+      "Soy de Ucrania.",
+      "Me llamo Pablo."
+     ],
+     "why": "Марта питає, де ти живеш зараз."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Aquí» означає «зараз».",
+     "answer": false,
+     "why": "Aquí: тут. Зараз: ahora."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Vivo [en|de|por] Madrid.",
+     "why": "Vivo en Madrid: я живу в Мадриді."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «тут». Слово починається на a.",
+     "sentence": "Vivo ___.",
+     "answers": [
+      "aqui"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Aquí: тут."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Як спитаєш друга, де він живе?",
+     "right": "¿Dónde vives?",
+     "wrong": [
+      "¿De dónde eres?",
+      "¿Cómo te llamas?"
+     ],
+     "why": "Де живеш: Dónde vives. Звідки ти: De dónde eres."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Звідки чи де?",
+     "groups": {
+      "Звідки ти": [
+       "Soy de Ucrania.",
+       "Soy de Marruecos.",
+       "Soy de Colombia."
+      ],
+      "Де живеш": [
+       "Vivo en Madrid.",
+       "Vivo aquí.",
+       "Vivo ahora en Madrid."
+      ]
+     },
+     "why": "Soy de: звідки ти. Vivo: де ти живеш."
+    }
+   ]
+  },
+  {
+   "title": "Нова сусідка",
+   "goal": "Розповісти про себе: ім’я, країна, місто.",
+   "repeat": [
+    "Dónde vives",
+    "Vivo en",
+    "Aquí",
+    "De dónde eres",
+    "Soy de",
+    "Ucrania",
+    "Me llamo",
+    "Cómo te llamas"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Hola. ¿Cómo te llamas?",
+      "Pablo: Me llamo Pablo. ¿Y tú?",
+      "Marta: Soy Marta. ¿De dónde eres?",
+      "Pablo: Soy de Ucrania. Vivo aquí ahora."
+     ],
+     "why": "Спершу ім’я, потім країна, а в кінці місто."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Хтось питає, звідки ти. Ти з Марокко.",
+     "right": "Soy de Marruecos.",
+     "wrong": [
+      "Vivo aquí, gracias.",
+      "Me llamo Marruecos."
+     ],
+     "why": "Звідки ти: Soy de Marruecos."
+    },
+    {
+     "type": "matching",
+     "instruction": "Питання й відповідь.",
+     "pairs": [
+      [
+       "¿Cómo te llamas?",
+       "Me llamo Marta."
+      ],
+      [
+       "¿De dónde eres?",
+       "Soy de Ucrania."
+      ],
+      [
+       "¿Dónde vives?",
+       "Vivo en Madrid."
+      ],
+      [
+       "Mucho gusto.",
+       "Igualmente."
+      ]
+     ],
+     "why": "Кожному питанню підходить своя відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Vivo en» означає «я з».",
+     "answer": false,
+     "why": "Vivo en: я живу в. Я з: Soy de."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Тебе питають «¿De dónde eres?». Про що питання?",
+     "right": "Звідки ти",
+     "wrong": [
+      "Де ти живеш",
+      "Як тебе звати"
+     ],
+     "why": "De dónde eres: звідки ти."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «я живу». Слово починається на V.",
+     "sentence": "___ en Madrid.",
+     "answers": [
+      "Vivo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Vivo en: я живу в."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слова.",
+     "sentence": "Soy [de|en|por] Ucrania. Vivo [en|de|con] Madrid.",
+     "why": "Soy de: звідки ти. Vivo en: де ти живеш."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери питання для знайомства.",
+     "right": [
+      "¿Cómo te llamas?",
+      "¿De dónde eres?",
+      "¿Dónde vives?"
+     ],
+     "wrong": [
+      "Hasta luego.",
+      "De nada."
+     ],
+     "why": "Три питання, якими знайомляться."
+    }
+   ]
+  },
+  {
+   "title": "Як це пишеться?",
+   "goal": "Спитати, як пишеться ім’я, і назвати прізвище.",
+   "repeat": [
+    "Cómo se llama",
+    "Perdone",
+    "Gracias",
+    "Me llamo"
+   ],
+   "words": [
+    {
+     "cs": "Cómo se escribe",
+     "uk": "як це пишеться",
+     "say": "комо се ескрібе",
+     "exCs": "¿Cómo se escribe?",
+     "exUk": "Як це пишеться?"
+    },
+    {
+     "cs": "Se escribe",
+     "uk": "пишеться",
+     "say": "се ескрібе",
+     "exCs": "Se escribe Ruiz.",
+     "exUk": "Пишеться Ruiz."
+    },
+    {
+     "cs": "Apellido",
+     "uk": "прізвище",
+     "say": "апельідо",
+     "exCs": "Mi apellido es Ruiz.",
+     "exUk": "Моє прізвище Ruiz."
+    },
+    {
+     "cs": "Nombre",
+     "uk": "ім’я",
+     "say": "номбре",
+     "exCs": "Mi nombre es Marta.",
+     "exUk": "Моє ім’я Марта."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти не знаєш, як пишеться ім’я колеги, і хочеш спитати ввічливо.",
+     "right": "Perdone, ¿cómo se escribe?",
+     "wrong": [
+      "Perdone, ¿cómo se llama?",
+      "Perdone, ¿cómo estás?"
+     ],
+     "why": "Як пишеться: Cómo se escribe. Perdone робить це ввічливим."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Cómo se escribe",
+       "як це пишеться"
+      ],
+      [
+       "Se escribe",
+       "пишеться"
+      ],
+      [
+       "Apellido",
+       "прізвище"
+      ],
+      [
+       "Nombre",
+       "ім’я"
+      ]
+     ],
+     "why": "Чотири слова для анкети й розмови про ім’я."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У формі є поле «Apellido». Що туди писати?",
+     "right": "прізвище",
+     "wrong": [
+      "ім’я",
+      "місто"
+     ],
+     "why": "Apellido: прізвище."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Nombre» означає «прізвище».",
+     "answer": false,
+     "why": "Nombre: ім’я. Прізвище: apellido."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Marta",
+       "Me llamo Marta. ¿Cómo se escribe tu apellido?"
+      ]
+     ],
+     "right": "Se escribe Ruiz.",
+     "wrong": [
+      "Gracias, adiós.",
+      "Vivo en Madrid."
+     ],
+     "why": "Марта питає, як пишеться прізвище. Відповідаємо Se escribe."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ім’я». Слово починається на n.",
+     "sentence": "Mi ___ es Pablo.",
+     "answers": [
+      "nombre"
+     ],
+     "hint": "Шість літер.",
+     "why": "Mi nombre es: моє ім’я."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi [apellido|ahora|gracias] es Ruiz.",
+     "why": "Mi apellido es: моє прізвище."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Спитай: «Як це пишеться?». Почни зі слова «¿Cómo».",
+     "sentence": "¿Cómo se escribe?",
+     "why": "Спершу Cómo, потім se escribe."
+    }
+   ]
+  },
+  {
+   "title": "Це мій друг",
+   "goal": "Познайомити двох людей між собою.",
+   "repeat": [
+    "Mucho gusto",
+    "Hola",
+    "Me llamo",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Te presento a",
+     "uk": "знайомся це",
+     "say": "те пресенто а",
+     "exCs": "Marta, te presento a Pablo.",
+     "exUk": "Марто, знайомся: це Пабло."
+    },
+    {
+     "cs": "Es mi amigo",
+     "uk": "це мій друг",
+     "say": "ес мі аміґо",
+     "exCs": "Es mi amigo Pablo.",
+     "exUk": "Це мій друг Пабло."
+    },
+    {
+     "cs": "Es mi amiga",
+     "uk": "це моя подруга",
+     "say": "ес мі аміґа",
+     "exCs": "Es mi amiga Marta.",
+     "exUk": "Це моя подруга Марта."
+    },
+    {
+     "cs": "Qué bien",
+     "uk": "як добре",
+     "say": "ке бієн",
+     "exCs": "¡Qué bien, Pablo!",
+     "exUk": "Як добре, Пабло!"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти знайомиш свого друга Пабло з сусідкою Мартою.",
+     "right": "Hola, Marta, te presento a Pablo.",
+     "wrong": [
+      "Marta, me llamo Pablo.",
+      "Pablo, hasta luego."
+     ],
+     "why": "Знайомимо двох людей: Te presento a."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Te presento a",
+       "знайомся це"
+      ],
+      [
+       "Es mi amigo",
+       "це мій друг"
+      ],
+      [
+       "Es mi amiga",
+       "це моя подруга"
+      ],
+      [
+       "Qué bien",
+       "як добре"
+      ]
+     ],
+     "why": "Чотири фрази для знайомства друзів."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай Марті.",
+     "dialogue": [
+      [
+       "Marta",
+       "Te presento a Pablo. Es mi amigo."
+      ]
+     ],
+     "right": "¡Qué bien! Mucho gusto, Pablo.",
+     "wrong": [
+      "Hasta mañana, Pablo.",
+      "Gracias, Pablo."
+     ],
+     "why": "Тебе знайомлять. Скажи Mucho gusto."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Es mi amiga» кажуть про подругу.",
+     "answer": true,
+     "why": "Amiga: подруга. Amigo: друг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш сказати про друга-чоловіка.",
+     "right": "Es mi amigo.",
+     "wrong": [
+      "Es mi amiga.",
+      "Es mi nombre."
+     ],
+     "why": "Про друга-чоловіка: Es mi amigo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «це моя подруга». Слово починається на a.",
+     "sentence": "Es mi ___.",
+     "answers": [
+      "amiga"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Es mi amiga: це моя подруга."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери фразу.",
+     "sentence": "Marta, [te presento|me llamo|hasta luego] a Pablo.",
+     "why": "Te presento a: знайомся, це."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Це мій друг Пабло». Почни зі слова «Es».",
+     "sentence": "Es mi amigo Pablo.",
+     "why": "Спершу Es mi amigo, потім ім’я."
+    }
+   ]
+  },
+  {
+   "title": "Анкета й повідомлення",
+   "goal": "Прочитати анкету й коротке повідомлення про людину.",
+   "repeat": [
+    "Nombre",
+    "Apellido",
+    "Vivo en",
+    "Soy de",
+    "Aquí",
+    "Mucho gusto",
+    "Encantada",
+    "Mi nombre es"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай анкету.",
+     "title": "Ficha de alta",
+     "fields": [
+      [
+       "Nombre",
+       "Marta"
+      ],
+      [
+       "Apellido",
+       "Ruiz"
+      ],
+      [
+       "País",
+       "Ucrania"
+      ],
+      [
+       "Ciudad",
+       "Madrid"
+      ]
+     ],
+     "question": "Яке прізвище в Марти?",
+     "right": "Ruiz",
+     "wrong": [
+      "Marta",
+      "Madrid"
+     ],
+     "why": "Apellido: прізвище. Тут це Ruiz."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Soy Pablo, un amigo de Antonio. Vivo en Madrid, pero soy de Ucrania. Mucho gusto.",
+     "question": "Звідки Пабло?",
+     "right": "з України",
+     "wrong": [
+      "з Мадрида",
+      "з Марокко"
+     ],
+     "why": "Soy de Ucrania: він з України. Живе в Мадриді."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Пабло пише тобі «Mucho gusto». Ти жінка.",
+     "right": "Encantada.",
+     "wrong": [
+      "Encantado.",
+      "De nada."
+     ],
+     "why": "Жінка каже Encantada."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Vivo en Madrid» означає, що людина живе в Мадриді.",
+     "answer": true,
+     "why": "Vivo en: я живу в."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Doña Rosa",
+       "Perdone, ¿cómo se llama usted?"
+      ]
+     ],
+     "right": "Me llamo Pablo. ¿Y usted?",
+     "wrong": [
+      "Hola, ¿cómo te llamas?",
+      "Vivo en Madrid, adiós."
+     ],
+     "why": "Сусідка питає ввічливо, і ти відповідаєш ввічливо."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Nombre",
+       "ім’я"
+      ],
+      [
+       "Apellido",
+       "прізвище"
+      ],
+      [
+       "Vivo en",
+       "я живу в"
+      ],
+      [
+       "Soy de",
+       "я з"
+      ]
+     ],
+     "why": "Слова, які бачиш в анкеті."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «я з». Слово починається на d.",
+     "sentence": "Soy ___ Ucrania.",
+     "answers": [
+      "de"
+     ],
+     "hint": "Дві літери.",
+     "why": "Soy de: я з."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Мене звати Марта, я з України». Почни зі слова «Me».",
+     "sentence": "Me llamo Marta, soy de Ucrania.",
+     "why": "Спершу ім’я, потім країна."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Vivo [aquí|Ucrania|Marta] ahora.",
+     "why": "Vivo aquí ahora: я живу тут зараз."
+    }
+   ]
+  },
+  {
+   "title": "Знайомство разом",
+   "goal": "Закріпити знайомство: імена, країни, друзі.",
+   "repeat": [
+    "Encantada",
+    "Encantado",
+    "Te presento a",
+    "Es mi amigo",
+    "Es mi amiga",
+    "Cómo se escribe",
+    "Apellido",
+    "Vivo en"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, te presento a Antonio. Es mi amigo.",
+      "Marta: Hola, Antonio. Me llamo Marta.",
+      "Antonio: Mucho gusto, Marta.",
+      "Marta: Encantada."
+     ],
+     "why": "Спершу знайомлять, потім називають імена, а в кінці «приємно»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Encantado» може сказати і чоловік, і жінка.",
+     "answer": false,
+     "why": "Чоловік каже Encantado, а жінка Encantada."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Ім’я чи місце?",
+     "groups": {
+      "Ім’я": [
+       "Me llamo Marta.",
+       "Soy Pablo.",
+       "Mi nombre es Antonio."
+      ],
+      "Місце": [
+       "Vivo en Madrid.",
+       "Soy de Ucrania.",
+       "Vivo aquí."
+      ]
+     },
+     "why": "Me llamo, Soy й Mi nombre es: ім’я. Решта: місце."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти чоловік. Тобі кажуть «Mucho gusto». Що скажеш?",
+     "right": "Encantado.",
+     "wrong": [
+      "Encantada.",
+      "Es mi amiga."
+     ],
+     "why": "Чоловік каже Encantado."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "{Me} llamo Marta.",
+      "¿{Cómo} te llamas?",
+      "Vivo {en} Madrid."
+     ],
+     "extra": [
+      "Adiós"
+     ],
+     "why": "Me llamo, Cómo te llamas, Vivo en. Adiós тут не підходить."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти знайомиш свою подругу Лусію з другом.",
+     "right": "Te presento a Lucía. Es mi amiga.",
+     "wrong": [
+      "Me llamo Lucía. Es mi amigo.",
+      "Mucho gusto, Lucía. Es mi amigo."
+     ],
+     "why": "Знайомимо: Te presento a. Подруга: Es mi amiga."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «приємно» (говорить жінка). Слово починається на E.",
+     "sentence": "___, Pablo.",
+     "answers": [
+      "Encantada"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Жінка каже Encantada."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай Антоніо.",
+     "dialogue": [
+      [
+       "Antonio",
+       "Hola, ¿de dónde eres?"
+      ]
+     ],
+     "right": "Soy de Ucrania. Vivo aquí ahora.",
+     "wrong": [
+      "Me llamo Ucrania.",
+      "Es mi amigo."
+     ],
+     "why": "Антоніо питає, звідки ти. Відповідай про країну."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Es mi [amiga|amigo|apellido] Lucía.",
+     "why": "Про жінку: Es mi amiga."
+    }
+   ]
+  }
+ ]
+}

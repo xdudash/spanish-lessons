@@ -23,7 +23,7 @@ UI_KEYS = ["Почати урок →", "Далі →", "Нові слова й 
 _UI = json.loads((Path(__file__).parent / "ui.json").read_text("utf-8"))
 UI = {k: {lang: v[i] for lang, v in _UI.items()} for i, k in enumerate(UI_KEYS[:-1])}
 COUNT = {lang: v[-1] for lang, v in _UI.items()}
-_UKR = r"Ukrain|ukrain|Ucrani|ucrani|украин|українськ|أوكران|یوکراین|यूक्रेन|ยูเครน|乌克兰|युक्रेन|ইউক্রেন|ယူကရိန်း|යුක්රේන"
+_UKR = r"Ukrainian|ukrainien|ucraniano|ucraniana|украинск|українськ|الأوكرانية|اللغة الأوكرانية|یوکراینی|यूक्रेनी|乌克兰语|ইউক্রেনীয়|ยูเครน|ukraynaca|ucraniana"
 FOREIGN = {"ru": r"(как|звук\w*|букв\w*)\s+(в\s+)?украинск", "en": r"(like|as) (the |in )?Ukrainian|Ukrainian (letter|sound)",
            "vi": r"(như|giống)[^.]{0,20}tiếng Ukrain"}  # остальные языки: любое упоминание украинского
 
