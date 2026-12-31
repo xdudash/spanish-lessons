@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u039",
+ "lessons": [
+  {
+   "title": "Молоток і ключі",
+   "goal": "Назвати молоток, цвях, пасатижі й розвідний ключ.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El martillo",
+     "uk": "молоток",
+     "say": "ель мартійо",
+     "exCs": "El martillo está aquí.",
+     "exUk": "Молоток тут."
+    },
+    {
+     "cs": "El clavo",
+     "uk": "цвях",
+     "say": "ель кляво",
+     "exCs": "El clavo está aquí.",
+     "exUk": "Цвях тут."
+    },
+    {
+     "cs": "Los alicates",
+     "uk": "пасатижі",
+     "say": "лос лікатес",
+     "exCs": "Los alicates están aquí.",
+     "exUk": "Пасатижі тут."
+    },
+    {
+     "cs": "La llave inglesa",
+     "uk": "розвідний ключ",
+     "say": "ла йяве інглеса",
+     "exCs": "La llave inglesa está aquí.",
+     "exUk": "Розвідний ключ тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що молоток тут.",
+     "right": "El martillo está aquí.",
+     "wrong": [
+      "El martillo está aquí la silla y la luz.",
+      "El martillo está aquí el pan y la cama."
+     ],
+     "why": "Молоток тут: el martillo está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El martillo",
+       "молоток"
+      ],
+      [
+       "El clavo",
+       "цвях"
+      ],
+      [
+       "Los alicates",
+       "пасатижі"
+      ],
+      [
+       "La llave inglesa",
+       "розвідний ключ"
+      ]
+     ],
+     "why": "Молоток, цвях, пасатижі й розвідний ключ."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що цвях у ящику.",
+     "right": "El clavo está en la caja.",
+     "wrong": [
+      "El clavo está en la caja la silla, la luz.",
+      "El clavo está en la caja el pan, gracias."
+     ],
+     "why": "Цвях у ящику: el clavo está en la caja."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Los alicates» означає «пасатижі».",
+     "answer": true,
+     "why": "Los alicates: пасатижі, ними тримають і гнуть дріт."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусіду.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿Qué necesitas?"
+      ]
+     ],
+     "right": "Un martillo, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Пабло питає, що потрібно. Потрібен молоток: un martillo, gracias."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «молоток». Слово починається на m.",
+     "sentence": "Necesito un ___ y clavos.",
+     "answers": [
+      "martillo"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Молоток: martillo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para el clavo uso [el martillo|gracias|hola].",
+     "why": "Para el clavo uso el martillo: цвях забиваю молотком."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери інструменти.",
+     "right": [
+      "El martillo",
+      "Los alicates",
+      "La llave inglesa"
+     ],
+     "wrong": [
+      "El pan",
+      "La luz"
+     ],
+     "why": "El martillo, los alicates, la llave inglesa: молоток, пасатижі, розвідний ключ."
+    }
+   ]
+  },
+  {
+   "title": "Пилка й дриль",
+   "goal": "Назвати пилку, дриль, рулетку й рівень.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La sierra",
+     "uk": "пилка",
+     "say": "ла сьєрра",
+     "exCs": "La sierra está aquí.",
+     "exUk": "Пилка тут."
+    },
+    {
+     "cs": "El taladro",
+     "uk": "дриль",
+     "say": "ель таладро",
+     "exCs": "El taladro está aquí.",
+     "exUk": "Дриль тут."
+    },
+    {
+     "cs": "La cinta métrica",
+     "uk": "рулетка",
+     "say": "ла сінта метріка",
+     "exCs": "La cinta métrica está aquí.",
+     "exUk": "Рулетка тут."
+    },
+    {
+     "cs": "El nivel",
+     "uk": "рівень",
+     "say": "ель нівель",
+     "exCs": "El nivel está aquí.",
+     "exUk": "Рівень тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La sierra",
+       "пилка"
+      ],
+      [
+       "El taladro",
+       "дриль"
+      ],
+      [
+       "La cinta métrica",
+       "рулетка"
+      ],
+      [
+       "El nivel",
+       "рівень"
+      ]
+     ],
+     "why": "Пилка, дриль, рулетка й рівень."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що пилка тут.",
+     "right": "La sierra está aquí.",
+     "wrong": [
+      "La sierra está aquí la silla y la luz.",
+      "La sierra está aquí el pan y la cama."
+     ],
+     "why": "Пилка тут: la sierra está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що дриль у гаражі.",
+     "right": "El taladro está en el garaje.",
+     "wrong": [
+      "El taladro está en el garaje la silla, la luz.",
+      "El taladro está en el garaje el pan, gracias."
+     ],
+     "why": "Дриль у гаражі: el taladro está en el garaje."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусіду.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿Qué traigo?"
+      ]
+     ],
+     "right": "El taladro, por favor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Пабло питає, що принести. Дриль: el taladro, por favor."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El nivel» означає «рівень» для стін і полиць.",
+     "answer": true,
+     "why": "El nivel: рівень, він показує, чи полиця пряма."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «пилка». Слово починається на s.",
+     "sentence": "Corto la madera con la ___.",
+     "answers": [
+      "sierra"
+     ],
+     "hint": "Шість літер.",
+     "why": "Пилка: sierra."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери інструменти.",
+     "right": [
+      "La sierra",
+      "El taladro",
+      "El nivel"
+     ],
+     "wrong": [
+      "El pan",
+      "La luz"
+     ],
+     "why": "La sierra, el taladro, el nivel: пилка, дриль, рівень."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mido la pared con [la cinta métrica|gracias|hola].",
+     "why": "Mido la pared con la cinta métrica: стіну міряю рулеткою."
+    }
+   ]
+  },
+  {
+   "title": "Інструменти: практика",
+   "goal": "Закріпити назви основних інструментів.",
+   "repeat": [
+    "El martillo",
+    "El clavo",
+    "Los alicates",
+    "La llave inglesa",
+    "La sierra",
+    "El taladro",
+    "La cinta métrica",
+    "El nivel"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La cinta métrica» означає «рулетка».",
+     "answer": true,
+     "why": "La cinta métrica: рулетка для вимірювання."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, ¿tienes un martillo?",
+      "Marta: Sí, está en el garaje.",
+      "Pablo: ¿Y los alicates?",
+      "Marta: También. Todo está en la caja."
+     ],
+     "why": "Спершу питання про молоток, далі відповідь, питання про пасатижі й фінал."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El martillo",
+       "молоток"
+      ],
+      [
+       "El clavo",
+       "цвях"
+      ],
+      [
+       "La llave inglesa",
+       "розвідний ключ"
+      ],
+      [
+       "La sierra",
+       "пилка"
+      ],
+      [
+       "El taladro",
+       "дриль"
+      ]
+     ],
+     "why": "Молоток, цвях, розвідний ключ, пилка й дриль."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що рівень тут.",
+     "right": "El nivel está aquí.",
+     "wrong": [
+      "El nivel está aquí la silla y la luz.",
+      "El nivel está aquí el pan y la cama."
+     ],
+     "why": "Рівень тут: el nivel está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дриль». Слово починається на t.",
+     "sentence": "Hago un agujero con el ___.",
+     "answers": [
+      "taladro"
+     ],
+     "hint": "Сім літер.",
+     "why": "Дриль: taladro."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Corto la tabla con [la sierra|gracias|hola].",
+     "why": "Corto la tabla con la sierra: дошку ріжу пилкою."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що пасатижі на столі.",
+     "right": "Los alicates están en la mesa.",
+     "wrong": [
+      "Los alicates están en la mesa la silla, la luz.",
+      "Los alicates están en la mesa el pan, gracias."
+     ],
+     "why": "Пасатижі на столі: los alicates están en la mesa."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери інструменти.",
+     "right": [
+      "El martillo",
+      "La sierra",
+      "Los alicates"
+     ],
+     "wrong": [
+      "El pan",
+      "La luz"
+     ],
+     "why": "El martillo, la sierra, los alicates: молоток, пилка, пасатижі."
+    }
+   ]
+  },
+  {
+   "title": "Ящик з інструментами",
+   "goal": "Назвати ящик з інструментами, свердло, наждачний папір і скотч.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La caja de herramientas",
+     "uk": "ящик з інструментами",
+     "say": "ла каха де ерраміентас",
+     "exCs": "La caja de herramientas está aquí.",
+     "exUk": "Ящик з інструментами тут."
+    },
+    {
+     "cs": "La broca",
+     "uk": "свердло",
+     "say": "ла брока",
+     "exCs": "La broca está aquí.",
+     "exUk": "Свердло тут."
+    },
+    {
+     "cs": "La lija",
+     "uk": "наждачний папір",
+     "say": "ла ліха",
+     "exCs": "La lija está aquí.",
+     "exUk": "Наждачний папір тут."
+    },
+    {
+     "cs": "La cinta adhesiva",
+     "uk": "скотч",
+     "say": "ла сінта адесіва",
+     "exCs": "La cinta adhesiva está aquí.",
+     "exUk": "Скотч тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La lija» означає «наждачний папір».",
+     "answer": true,
+     "why": "La lija: наждачний папір, ним шліфують дерево."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ящик з інструментами тут.",
+     "right": "La caja de herramientas está aquí.",
+     "wrong": [
+      "La caja de herramientas está aquí la silla y la luz.",
+      "La caja de herramientas está aquí el pan y la cama."
+     ],
+     "why": "Ящик з інструментами тут: la caja de herramientas está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La caja de herramientas",
+       "ящик з інструментами"
+      ],
+      [
+       "La broca",
+       "свердло"
+      ],
+      [
+       "La lija",
+       "наждачний папір"
+      ],
+      [
+       "La cinta adhesiva",
+       "скотч"
+      ]
+     ],
+     "why": "Ящик з інструментами, свердло, наждачний папір і скотч."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що свердло в ящику.",
+     "right": "La broca está en la caja.",
+     "wrong": [
+      "La broca está en la caja la silla, la luz.",
+      "La broca está en la caja el pan, gracias."
+     ],
+     "why": "Свердло в ящику: la broca está en la caja."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусіду.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿Qué más necesitas?"
+      ]
+     ],
+     "right": "Cinta adhesiva.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Пабло питає, що ще потрібно. Скотч: cinta adhesiva."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «наждачний папір». Слово починається на l.",
+     "sentence": "Para la madera uso ___ fina.",
+     "answers": [
+      "lija"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Наждачний папір: lija."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери речі з ящика з інструментами.",
+     "right": [
+      "La broca",
+      "La lija",
+      "La cinta adhesiva"
+     ],
+     "wrong": [
+      "El pan",
+      "La luz"
+     ],
+     "why": "La broca, la lija, la cinta adhesiva: свердло, наждачний папір, скотч."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pongo el martillo en [la caja de herramientas|gracias|hola].",
+     "why": "Pongo el martillo en la caja de herramientas: молоток кладу в ящик з інструментами."
+    }
+   ]
+  },
+  {
+   "title": "Забиваємо й свердлимо",
+   "goal": "Сказати «забивати», «закручувати», «свердлити» і «пиляти пилкою».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Clavar",
+     "uk": "забивати",
+     "say": "клавар",
+     "exCs": "Voy a clavar un clavo.",
+     "exUk": "Піду забивати цвях."
+    },
+    {
+     "cs": "Atornillar",
+     "uk": "закручувати",
+     "say": "аторнійяр",
+     "exCs": "Voy a atornillar el tornillo.",
+     "exUk": "Піду закручувати гвинт."
+    },
+    {
+     "cs": "Taladrar",
+     "uk": "свердлити",
+     "say": "таладрар",
+     "exCs": "Voy a taladrar la pared.",
+     "exUk": "Піду свердлити стіну."
+    },
+    {
+     "cs": "Cortar con la sierra",
+     "uk": "пиляти пилкою",
+     "say": "кортар кон ла сьєрра",
+     "exCs": "Voy a cortar con la sierra.",
+     "exUk": "Піду пиляти пилкою."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що підеш свердлити стіну.",
+     "right": "Voy a taladrar la pared.",
+     "wrong": [
+      "Voy a taladrar la pared la silla, la luz.",
+      "Voy a taladrar la pared el pan, gracias."
+     ],
+     "why": "Піду свердлити стіну: voy a taladrar la pared."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що підеш забивати цвях.",
+     "right": "Voy a clavar un clavo.",
+     "wrong": [
+      "Voy a clavar un clavo la silla y la luz.",
+      "Voy a clavar un clavo el pan y la cama."
+     ],
+     "why": "Піду забивати цвях: voy a clavar un clavo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Clavar",
+       "забивати"
+      ],
+      [
+       "Atornillar",
+       "закручувати"
+      ],
+      [
+       "Taladrar",
+       "свердлити"
+      ],
+      [
+       "Cortar con la sierra",
+       "пиляти пилкою"
+      ]
+     ],
+     "why": "Забивати, закручувати, свердлити й пиляти пилкою."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Atornillar» означає «закручувати».",
+     "answer": true,
+     "why": "Atornillar: закручувати гвинти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусіду.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿Qué haces ahora?"
+      ]
+     ],
+     "right": "Voy a atornillar.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Пабло питає, що ти робиш зараз. Закручуєш гвинти: voy a atornillar."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «забивати». Слово починається на c.",
+     "sentence": "Voy a ___ el clavo.",
+     "answers": [
+      "clavar"
+     ],
+     "hint": "Шість літер.",
+     "why": "Забивати: clavar."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Con el martillo voy a [clavar|gracias|hola] un clavo.",
+     "why": "Con el martillo voy a clavar un clavo: молотком забиваю цвях."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери роботи з інструментами.",
+     "right": [
+      "Clavar",
+      "Taladrar",
+      "Cortar con la sierra"
+     ],
+     "wrong": [
+      "El pan",
+      "La luz"
+     ],
+     "why": "Clavar, taladrar, cortar con la sierra: забивати, свердлити, пиляти пилкою."
+    }
+   ]
+  },
+  {
+   "title": "Робота: практика",
+   "goal": "Закріпити інструменти й дії з ними.",
+   "repeat": [
+    "La caja de herramientas",
+    "La broca",
+    "La lija",
+    "La cinta adhesiva",
+    "Clavar",
+    "Atornillar",
+    "Taladrar",
+    "Cortar con la sierra"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La caja de herramientas",
+       "ящик з інструментами"
+      ],
+      [
+       "La broca",
+       "свердло"
+      ],
+      [
+       "La lija",
+       "наждачний папір"
+      ],
+      [
+       "Clavar",
+       "забивати"
+      ],
+      [
+       "Cortar con la sierra",
+       "пиляти пилкою"
+      ]
+     ],
+     "why": "Ящик з інструментами, свердло, наждачний папір, забивати й пиляти пилкою."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, voy a taladrar la pared.",
+      "Marta: ¿Tienes la broca?",
+      "Pablo: Sí, está en la caja.",
+      "Marta: Vale. Luego atornillo yo."
+     ],
+     "why": "Пабло каже про стіну, Марта питає про свердло, він відповідає, фінал."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La broca» означає «свердло».",
+     "answer": true,
+     "why": "La broca: свердло для дрилі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що скотч у ящику.",
+     "right": "La cinta adhesiva está en la caja.",
+     "wrong": [
+      "La cinta adhesiva está en la caja la silla y la luz.",
+      "La cinta adhesiva está en la caja el pan y la cama."
+     ],
+     "why": "Скотч у ящику: la cinta adhesiva está en la caja."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «закручувати». Слово починається на a.",
+     "sentence": "Voy a ___ el tornillo.",
+     "answers": [
+      "atornillar"
+     ],
+     "hint": "Десять літер.",
+     "why": "Закручувати: atornillar."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para hacer un agujero uso [el taladro|gracias|hola].",
+     "why": "Para hacer un agujero uso el taladro: дірку роблю дрилем."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери роботи з інструментами.",
+     "right": [
+      "Taladrar",
+      "Clavar",
+      "Cortar con la sierra"
+     ],
+     "wrong": [
+      "El pan",
+      "La luz"
+     ],
+     "why": "Taladrar, clavar, cortar con la sierra: свердлити, забивати, пиляти пилкою."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що підеш свердлити.",
+     "right": "Voy a taladrar ahora.",
+     "wrong": [
+      "Voy a taladrar ahora la silla, la luz.",
+      "Voy a taladrar ahora el pan, gracias."
+     ],
+     "why": "Піду свердлити: voy a taladrar ahora."
+    }
+   ]
+  },
+  {
+   "title": "Міряємо й вішаємо",
+   "goal": "Сказати «вішати картину», «затягувати», «послабляти» й «міряти».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Colgar un cuadro",
+     "uk": "вішати картину",
+     "say": "колгар ун куадро",
+     "exCs": "Voy a colgar un cuadro.",
+     "exUk": "Піду вішати картину."
+    },
+    {
+     "cs": "Apretar",
+     "uk": "затягувати",
+     "say": "апретар",
+     "exCs": "Voy a apretar el tornillo.",
+     "exUk": "Піду затягувати гвинт."
+    },
+    {
+     "cs": "Aflojar",
+     "uk": "послабляти",
+     "say": "афлохар",
+     "exCs": "Voy a aflojar el tornillo.",
+     "exUk": "Піду послабляти гвинт."
+    },
+    {
+     "cs": "Medir",
+     "uk": "міряти",
+     "say": "медір",
+     "exCs": "Voy a medir la pared.",
+     "exUk": "Піду міряти стіну."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусіду.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿Qué hago con el tornillo?"
+      ]
+     ],
+     "right": "Apriétalo un poco.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Пабло питає про гвинт. Затягни трохи: apriétalo un poco."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Colgar un cuadro",
+       "вішати картину"
+      ],
+      [
+       "Apretar",
+       "затягувати"
+      ],
+      [
+       "Aflojar",
+       "послабляти"
+      ],
+      [
+       "Medir",
+       "міряти"
+      ]
+     ],
+     "why": "Вішати картину, затягувати, послабляти й міряти."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що підеш вішати картину.",
+     "right": "Voy a colgar un cuadro.",
+     "wrong": [
+      "Voy a colgar un cuadro la silla y la luz.",
+      "Voy a colgar un cuadro el pan y la cama."
+     ],
+     "why": "Піду вішати картину: voy a colgar un cuadro."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Aflojar» означає «послабляти».",
+     "answer": true,
+     "why": "Aflojar: послабляти, щоб гвинт пішов вільно."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що підеш міряти стіну.",
+     "right": "Voy a medir la pared.",
+     "wrong": [
+      "Voy a medir la pared la silla, la luz.",
+      "Voy a medir la pared el pan, gracias."
+     ],
+     "why": "Піду міряти стіну: voy a medir la pared."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «міряти». Слово починається на m.",
+     "sentence": "Primero voy a ___ la pared.",
+     "answers": [
+      "medir"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Міряти: medir."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери дії.",
+     "right": [
+      "Colgar un cuadro",
+      "Apretar",
+      "Aflojar"
+     ],
+     "wrong": [
+      "El pan",
+      "La luz"
+     ],
+     "why": "Colgar un cuadro, apretar, aflojar: вішати картину, затягувати, послабляти."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El tornillo está flojo: voy a [apretar|gracias|hola].",
+     "why": "El tornillo está flojo: voy a apretar: гвинт хитається, затягну."
+    }
+   ]
+  },
+  {
+   "title": "Світло й розетка",
+   "goal": "Назвати ліхтарик, батарейки, розетку й сказати «міняти лампочку».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La linterna",
+     "uk": "ліхтарик",
+     "say": "ла лінтерна",
+     "exCs": "La linterna está aquí.",
+     "exUk": "Ліхтарик тут."
+    },
+    {
+     "cs": "Las pilas",
+     "uk": "батарейки",
+     "say": "лас пілас",
+     "exCs": "Las pilas están aquí.",
+     "exUk": "Батарейки тут."
+    },
+    {
+     "cs": "El enchufe",
+     "uk": "розетка",
+     "say": "ель енчуфе",
+     "exCs": "El enchufe está aquí.",
+     "exUk": "Розетка тут."
+    },
+    {
+     "cs": "Cambiar la bombilla",
+     "uk": "міняти лампочку",
+     "say": "камб'яр ла бомбійя",
+     "exCs": "Voy a cambiar la bombilla.",
+     "exUk": "Піду міняти лампочку."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ліхтарик тут.",
+     "right": "La linterna está aquí.",
+     "wrong": [
+      "La linterna está aquí la silla y la luz.",
+      "La linterna está aquí el pan y la cama."
+     ],
+     "why": "Ліхтарик тут: la linterna está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що батарейки в шухляді.",
+     "right": "Las pilas están en el cajón.",
+     "wrong": [
+      "Las pilas están en el cajón la silla, la luz.",
+      "Las pilas están en el cajón el pan, gracias."
+     ],
+     "why": "Батарейки в шухляді: las pilas están en el cajón."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La linterna",
+       "ліхтарик"
+      ],
+      [
+       "Las pilas",
+       "батарейки"
+      ],
+      [
+       "El enchufe",
+       "розетка"
+      ],
+      [
+       "Cambiar la bombilla",
+       "міняти лампочку"
+      ]
+     ],
+     "why": "Ліхтарик, батарейки, розетка й міняти лампочку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El enchufe» означає «розетка».",
+     "answer": true,
+     "why": "El enchufe: розетка, у яку вмикають вилку."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусіду.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿Qué pasa con la luz?"
+      ]
+     ],
+     "right": "Voy a cambiar la bombilla.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Пабло питає про світло. Міняєш лампочку: voy a cambiar la bombilla."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «розетка». Слово починається на e.",
+     "sentence": "El móvil está en el ___.",
+     "answers": [
+      "enchufe"
+     ],
+     "hint": "Сім літер.",
+     "why": "Розетка: enchufe."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La luz no funciona: voy a [cambiar la bombilla|gracias|hola].",
+     "why": "La luz no funciona: voy a cambiar la bombilla: світла нема, поміняю лампочку."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери речі для світла й струму.",
+     "right": [
+      "La linterna",
+      "Las pilas",
+      "El enchufe"
+     ],
+     "wrong": [
+      "El pan",
+      "La luz"
+     ],
+     "why": "La linterna, las pilas, el enchufe: ліхтарик, батарейки, розетка."
+    }
+   ]
+  },
+  {
+   "title": "Інструменти: повідомлення",
+   "goal": "Прочитати повідомлення про картину й інструменти.",
+   "repeat": [
+    "El nivel",
+    "Medir",
+    "Apretar",
+    "Aflojar",
+    "La linterna",
+    "Las pilas",
+    "El enchufe",
+    "Cambiar la bombilla"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Voy a colgar un cuadro. ¿Me dejas el taladro y la cinta métrica? Las pilas del nivel están en tu cajón.",
+     "question": "Що Пабло хоче взяти у Марти?",
+     "right": "Дриль і рулетку",
+     "wrong": [
+      "Молоток і цвяхи",
+      "Пилку і наждачний папір"
+     ],
+     "why": "El taladro y la cinta métrica: дриль і рулетка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El nivel",
+       "рівень"
+      ],
+      [
+       "Medir",
+       "міряти"
+      ],
+      [
+       "Apretar",
+       "затягувати"
+      ],
+      [
+       "Aflojar",
+       "послабляти"
+      ],
+      [
+       "El enchufe",
+       "розетка"
+      ]
+     ],
+     "why": "Рівень, міряти, затягувати, послабляти й розетка."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Claro. El taladro está en la caja de herramientas, en el garaje. La linterna también, por si no hay luz.",
+     "question": "Де лежить дриль?",
+     "right": "У ящику з інструментами",
+     "wrong": [
+      "На кухні",
+      "У шухляді"
+     ],
+     "why": "En la caja de herramientas: в ящику з інструментами."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Cambiar la bombilla» означає «міняти лампочку».",
+     "answer": true,
+     "why": "Cambiar la bombilla: міняти лампочку."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусіду.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿Qué llevo?"
+      ]
+     ],
+     "right": "La caja y la escalera.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Пабло питає, що нести. Ящик і драбину: la caja y la escalera."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що підеш міряти стіну.",
+     "right": "Voy a medir la pared.",
+     "wrong": [
+      "Voy a medir la pared la silla y la luz.",
+      "Voy a medir la pared el pan y la cama."
+     ],
+     "why": "Піду міряти стіну: voy a medir la pared."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Піду вішати картину». Почни зі слова «Voy».",
+     "sentence": "Voy a colgar un cuadro",
+     "why": "Фраза: voy a colgar un cuadro."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para colgar el cuadro uso [el taladro|gracias|hola].",
+     "why": "Para colgar el cuadro uso el taladro: щоб повісити картину, беру дриль."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери речі для ремонту.",
+     "right": [
+      "El nivel",
+      "La linterna",
+      "Las pilas"
+     ],
+     "wrong": [
+      "El pan",
+      "La luz"
+     ],
+     "why": "El nivel, la linterna, las pilas: рівень, ліхтарик, батарейки."
+    }
+   ]
+  },
+  {
+   "title": "Інструменти: повторення",
+   "goal": "Закріпити інструменти, дії й світло вдома.",
+   "repeat": [
+    "El martillo",
+    "La sierra",
+    "El nivel",
+    "La lija",
+    "Las pilas",
+    "Clavar",
+    "Medir",
+    "Atornillar"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Las pilas» означає «батарейки».",
+     "answer": true,
+     "why": "Las pilas: батарейки для ліхтарика."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Інструмент чи дія?",
+     "groups": {
+      "Інструменти": [
+       "El martillo",
+       "La sierra",
+       "El taladro"
+      ],
+      "Дії": [
+       "Clavar",
+       "Medir",
+       "Atornillar"
+      ]
+     },
+     "why": "Молоток, пилка, дриль: інструменти. Забивати, міряти, закручувати: дії."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Voy a {clavar} un clavo.",
+      "Mido la pared con la {cinta} métrica.",
+      "Las {pilas} están en la linterna."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Clavar, cinta, pilas. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El martillo",
+       "молоток"
+      ],
+      [
+       "La sierra",
+       "пилка"
+      ],
+      [
+       "El nivel",
+       "рівень"
+      ],
+      [
+       "La lija",
+       "наждачний папір"
+      ],
+      [
+       "Las pilas",
+       "батарейки"
+      ]
+     ],
+     "why": "Молоток, пилка, рівень, наждачний папір і батарейки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ящик з інструментами в гаражі.",
+     "right": "La caja de herramientas está en el garaje.",
+     "wrong": [
+      "La caja de herramientas está en el garaje la silla y la luz.",
+      "La caja de herramientas está en el garaje el pan y la cama."
+     ],
+     "why": "Ящик з інструментами в гаражі: la caja de herramientas está en el garaje."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «цвях». Слово починається на c.",
+     "sentence": "Necesito un ___ más largo.",
+     "answers": [
+      "clavo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Цвях: clavo."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусіду.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿Dónde está la escalera?"
+      ]
+     ],
+     "right": "En el garaje.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Пабло питає, де драбина. У гаражі: en el garaje."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери інструменти.",
+     "right": [
+      "La broca",
+      "Los alicates",
+      "La llave inglesa"
+     ],
+     "wrong": [
+      "El pan",
+      "La luz"
+     ],
+     "why": "La broca, los alicates, la llave inglesa: свердло, пасатижі, розвідний ключ."
+    }
+   ]
+  }
+ ]
+}
