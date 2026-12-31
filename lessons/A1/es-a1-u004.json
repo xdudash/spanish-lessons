@@ -1,0 +1,1330 @@
+{
+ "id": "es-a1-u004",
+ "lessons": [
+  {
+   "title": "Рука, нога, ступня",
+   "goal": "Назвати кисть, руку, ногу й сказати, що болить ступня.",
+   "repeat": [
+    "La cabeza",
+    "Me duele",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "La mano",
+     "uk": "кисть",
+     "say": "ла мано",
+     "exCs": "Me duele la mano.",
+     "exUk": "Болить кисть."
+    },
+    {
+     "cs": "El brazo",
+     "uk": "рука",
+     "say": "ель брасо",
+     "exCs": "Me duele el brazo.",
+     "exUk": "Болить рука."
+    },
+    {
+     "cs": "La pierna",
+     "uk": "нога",
+     "say": "ла п’єрна",
+     "exCs": "Me duele la pierna.",
+     "exUk": "Болить нога."
+    },
+    {
+     "cs": "Me duele el pie",
+     "uk": "болить ступня",
+     "say": "ме дуеле ель п’є",
+     "exCs": "Me duele el pie, gracias.",
+     "exUk": "Болить ступня, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що болить ступня.",
+     "right": "Me duele el pie.",
+     "wrong": [
+      "Me duele el pie la silla y la luz.",
+      "Me duele el pie el pan y la cama."
+     ],
+     "why": "Болить ступня: me duele el pie."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La mano",
+       "кисть"
+      ],
+      [
+       "El brazo",
+       "рука"
+      ],
+      [
+       "La pierna",
+       "нога"
+      ],
+      [
+       "Me duele el pie",
+       "болить ступня"
+      ],
+      [
+       "La cabeza",
+       "голова"
+      ]
+     ],
+     "why": "Частини тіла."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що болить нога.",
+     "right": "Me duele la pierna.",
+     "wrong": [
+      "Me duele la pierna la silla, la luz.",
+      "Me duele la pierna el pan, gracias."
+     ],
+     "why": "Болить нога: me duele la pierna."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El brazo» означає «рука».",
+     "answer": true,
+     "why": "El brazo: рука."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай лікарці.",
+     "dialogue": [
+      [
+       "Médica",
+       "¿Qué le duele?"
+      ]
+     ],
+     "right": "Me duele el brazo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Лікарка питає, що болить. Відповідаємо: me duele el brazo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «рука». Слово починається на b.",
+     "sentence": "Me duele el ___.",
+     "answers": [
+      "brazo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Рука: brazo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Me duele [la mano|gracias|hola].",
+     "why": "Me duele la mano: болить кисть."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери частини тіла.",
+     "right": [
+      "La mano",
+      "El brazo",
+      "La pierna"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La mano, el brazo, la pierna: кисть, рука, нога."
+    }
+   ]
+  },
+  {
+   "title": "Очі, волосся, рот",
+   "goal": "Назвати очі, волосся, рот і сказати, яке в тебе волосся.",
+   "repeat": [
+    "Negro",
+    "Hola",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Los ojos",
+     "uk": "очі",
+     "say": "лос охос",
+     "exCs": "Tengo los ojos azules.",
+     "exUk": "У мене сині очі."
+    },
+    {
+     "cs": "El pelo",
+     "uk": "волосся",
+     "say": "ель пело",
+     "exCs": "Tengo el pelo negro.",
+     "exUk": "У мене чорне волосся."
+    },
+    {
+     "cs": "La boca",
+     "uk": "рот",
+     "say": "ла бока",
+     "exCs": "Me duele la boca.",
+     "exUk": "Болить рот."
+    },
+    {
+     "cs": "Tengo el pelo negro",
+     "uk": "у мене чорне волосся",
+     "say": "тенго ель пело негро",
+     "exCs": "Tengo el pelo negro, gracias.",
+     "exUk": "У мене чорне волосся, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Los ojos",
+       "очі"
+      ],
+      [
+       "El pelo",
+       "волосся"
+      ],
+      [
+       "La boca",
+       "рот"
+      ],
+      [
+       "Tengo el pelo negro",
+       "у мене чорне волосся"
+      ],
+      [
+       "Negro",
+       "чорний"
+      ]
+     ],
+     "why": "Очі, волосся, рот."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що в тебе чорне волосся.",
+     "right": "Tengo el pelo negro.",
+     "wrong": [
+      "Tengo el pelo negro la silla y la luz.",
+      "Tengo el pelo negro el pan y la cama."
+     ],
+     "why": "У тебе чорне волосся: tengo el pelo negro."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в тебе сині очі.",
+     "right": "Tengo los ojos azules.",
+     "wrong": [
+      "Tengo los ojos azules la silla, la luz.",
+      "Tengo los ojos azules el pan, gracias."
+     ],
+     "why": "У тебе сині очі: tengo los ojos azules."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo es tu pelo?"
+      ]
+     ],
+     "right": "Tengo el pelo negro.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про твоє волосся. Відповідаємо: tengo el pelo negro."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La boca» означає «рот».",
+     "answer": true,
+     "why": "La boca: рот."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «рот». Слово починається на b.",
+     "sentence": "Me duele la ___.",
+     "answers": [
+      "boca"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Рот: boca."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про голову.",
+     "right": [
+      "Los ojos",
+      "El pelo",
+      "La boca"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Los ojos, el pelo, la boca: очі, волосся, рот."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Tengo [el pelo|gracias|hola] negro.",
+     "why": "Tengo el pelo negro: у мене чорне волосся."
+    }
+   ]
+  },
+  {
+   "title": "Частини тіла: практика",
+   "goal": "Закріпити руку, ногу, очі, волосся й фрази про біль.",
+   "repeat": [
+    "La mano",
+    "El brazo",
+    "La pierna",
+    "Me duele el pie",
+    "Los ojos",
+    "El pelo",
+    "La boca",
+    "Tengo el pelo negro"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El pelo» означає «волосся».",
+     "answer": true,
+     "why": "El pelo: волосся."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Médico: ¿Qué le duele?",
+      "Pablo: Me duele el pie.",
+      "Médico: ¿Y la pierna?",
+      "Pablo: La pierna no me duele."
+     ],
+     "why": "Спершу питання, що болить, і відповідь, далі питання про ногу й відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La mano",
+       "кисть"
+      ],
+      [
+       "El brazo",
+       "рука"
+      ],
+      [
+       "La pierna",
+       "нога"
+      ],
+      [
+       "Los ojos",
+       "очі"
+      ],
+      [
+       "La boca",
+       "рот"
+      ]
+     ],
+     "why": "Частини тіла."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що болить рука.",
+     "right": "Me duele el brazo.",
+     "wrong": [
+      "Me duele el brazo la silla y la luz.",
+      "Me duele el brazo el pan y la cama."
+     ],
+     "why": "Болить рука: me duele el brazo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «очі». Слово починається на o.",
+     "sentence": "Tengo los ___ azules.",
+     "answers": [
+      "ojos"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Очі: ojos."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Tengo el pelo negro|Gracias|Hola].",
+     "why": "Tengo el pelo negro: у мене чорне волосся."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що болить ступня.",
+     "right": "Me duele el pie.",
+     "wrong": [
+      "Me duele el pie la silla, la luz.",
+      "Me duele el pie el pan, gracias."
+     ],
+     "why": "Болить ступня: me duele el pie."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери частини тіла.",
+     "right": [
+      "La mano",
+      "La boca",
+      "El pelo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La mano, la boca, el pelo: кисть, рот, волосся."
+    }
+   ]
+  },
+  {
+   "title": "Ніс, вуха, обличчя",
+   "goal": "Назвати ніс, вуха, обличчя й сказати, який колір очей.",
+   "repeat": [
+    "Los ojos",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La nariz",
+     "uk": "ніс",
+     "say": "ла нарис",
+     "exCs": "Me duele la nariz.",
+     "exUk": "Болить ніс."
+    },
+    {
+     "cs": "Las orejas",
+     "uk": "вуха",
+     "say": "лас орехас",
+     "exCs": "Las orejas son grandes.",
+     "exUk": "Вуха великі."
+    },
+    {
+     "cs": "La cara",
+     "uk": "обличчя",
+     "say": "ла кара",
+     "exCs": "Me duele la cara.",
+     "exUk": "Болить обличчя."
+    },
+    {
+     "cs": "Tengo los ojos marrones",
+     "uk": "у мене карі очі",
+     "say": "тенго лос охос маронес",
+     "exCs": "Tengo los ojos marrones, gracias.",
+     "exUk": "У мене карі очі, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Las orejas» означає «вуха».",
+     "answer": true,
+     "why": "Las orejas: вуха."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що в тебе карі очі.",
+     "right": "Tengo los ojos marrones.",
+     "wrong": [
+      "Tengo los ojos marrones la silla y la luz.",
+      "Tengo los ojos marrones el pan y la cama."
+     ],
+     "why": "У тебе карі очі: tengo los ojos marrones."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La nariz",
+       "ніс"
+      ],
+      [
+       "Las orejas",
+       "вуха"
+      ],
+      [
+       "La cara",
+       "обличчя"
+      ],
+      [
+       "Tengo los ojos marrones",
+       "у мене карі очі"
+      ]
+     ],
+     "why": "Ніс, вуха, обличчя."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в тебе чорне волосся й карі очі.",
+     "right": "Tengo el pelo negro y los ojos marrones.",
+     "wrong": [
+      "Tengo el pelo negro y los ojos marrones la silla, la luz.",
+      "Tengo el pelo negro y los ojos marrones el pan, gracias."
+     ],
+     "why": "Волосся й очі: tengo el pelo negro y los ojos marrones."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿De qué color tienes los ojos?"
+      ]
+     ],
+     "right": "Tengo los ojos marrones.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про колір очей. Відповідаємо: tengo los ojos marrones."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ніс». Слово починається на n.",
+     "sentence": "Me duele la ___.",
+     "answers": [
+      "nariz"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Ніс: nariz."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери частини обличчя.",
+     "right": [
+      "La nariz",
+      "Las orejas",
+      "La cara"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La nariz, las orejas, la cara: ніс, вуха, обличчя."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Me duele [la cara|gracias|hola].",
+     "why": "Me duele la cara: болить обличчя."
+    }
+   ]
+  },
+  {
+   "title": "Палець, коліно, зуби",
+   "goal": "Назвати палець, коліно, зуби й сказати, що болить.",
+   "repeat": [
+    "Me duele",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El dedo",
+     "uk": "палець",
+     "say": "ель дедо",
+     "exCs": "Me duele el dedo.",
+     "exUk": "Болить палець."
+    },
+    {
+     "cs": "La rodilla",
+     "uk": "коліно",
+     "say": "ла родійя",
+     "exCs": "Me duele la rodilla.",
+     "exUk": "Болить коліно."
+    },
+    {
+     "cs": "Los dientes",
+     "uk": "зуби",
+     "say": "лос д’єнтес",
+     "exCs": "Me duelen los dientes.",
+     "exUk": "Болять зуби."
+    },
+    {
+     "cs": "Me duele la rodilla",
+     "uk": "болить коліно",
+     "say": "ме дуеле ла родійя",
+     "exCs": "Me duele la rodilla, gracias.",
+     "exUk": "Болить коліно, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що болить палець.",
+     "right": "Me duele el dedo.",
+     "wrong": [
+      "Me duele el dedo la silla, la luz.",
+      "Me duele el dedo el pan, gracias."
+     ],
+     "why": "Болить палець: me duele el dedo."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що болить коліно.",
+     "right": "Me duele la rodilla.",
+     "wrong": [
+      "Me duele la rodilla la silla y la luz.",
+      "Me duele la rodilla el pan y la cama."
+     ],
+     "why": "Болить коліно: me duele la rodilla."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El dedo",
+       "палець"
+      ],
+      [
+       "La rodilla",
+       "коліно"
+      ],
+      [
+       "Los dientes",
+       "зуби"
+      ],
+      [
+       "Me duele la rodilla",
+       "болить коліно"
+      ]
+     ],
+     "why": "Палець, коліно, зуби."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Los dientes» означає «зуби».",
+     "answer": true,
+     "why": "Los dientes: зуби."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай лікарю.",
+     "dialogue": [
+      [
+       "Médico",
+       "¿Qué le duele?"
+      ]
+     ],
+     "right": "Me duele la rodilla.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Лікар питає, що болить. Відповідаємо: me duele la rodilla."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Me duele [el dedo|gracias|hola].",
+     "why": "Me duele el dedo: болить палець."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «зуби». Слово починається на d.",
+     "sentence": "Los ___ y la boca.",
+     "answers": [
+      "dientes"
+     ],
+     "hint": "Сім літер.",
+     "why": "Зуби: dientes."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери частини тіла.",
+     "right": [
+      "El dedo",
+      "La rodilla",
+      "Los dientes"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El dedo, la rodilla, los dientes: палець, коліно, зуби."
+    }
+   ]
+  },
+  {
+   "title": "Обличчя й суглоби: практика",
+   "goal": "Закріпити ніс, вуха, обличчя, палець, коліно й зуби.",
+   "repeat": [
+    "La nariz",
+    "Las orejas",
+    "La cara",
+    "Tengo los ojos marrones",
+    "El dedo",
+    "La rodilla",
+    "Los dientes",
+    "Me duele la rodilla"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La nariz",
+       "ніс"
+      ],
+      [
+       "Las orejas",
+       "вуха"
+      ],
+      [
+       "La cara",
+       "обличчя"
+      ],
+      [
+       "El dedo",
+       "палець"
+      ],
+      [
+       "Los dientes",
+       "зуби"
+      ]
+     ],
+     "why": "Частини тіла."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Qué te duele?",
+      "Pablo: Me duele la rodilla.",
+      "Marta: ¿Y el dedo?",
+      "Pablo: El dedo no."
+     ],
+     "why": "Спершу питання, що болить, і відповідь, далі питання про палець і відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La rodilla» означає «коліно».",
+     "answer": true,
+     "why": "La rodilla: коліно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що болить палець.",
+     "right": "Me duele el dedo.",
+     "wrong": [
+      "Me duele el dedo la silla y la luz.",
+      "Me duele el dedo el pan y la cama."
+     ],
+     "why": "Болить палець: me duele el dedo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вуха». Слово починається на o.",
+     "sentence": "Las ___ son grandes.",
+     "answers": [
+      "orejas"
+     ],
+     "hint": "Шість літер.",
+     "why": "Вуха: orejas."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Me duele [la nariz|gracias|hola].",
+     "why": "Me duele la nariz: болить ніс."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери частини тіла.",
+     "right": [
+      "El dedo",
+      "La rodilla",
+      "Los dientes"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El dedo, la rodilla, los dientes: палець, коліно, зуби."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в тебе карі очі.",
+     "right": "Tengo los ojos marrones.",
+     "wrong": [
+      "Tengo los ojos marrones la silla, la luz.",
+      "Tengo los ojos marrones el pan, gracias."
+     ],
+     "why": "У тебе карі очі: tengo los ojos marrones."
+    }
+   ]
+  },
+  {
+   "title": "Високий, низький, молодий, літній",
+   "goal": "Сказати, високий чи низький, молодий чи літній чоловік.",
+   "repeat": [
+    "El pelo",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Es alto",
+     "uk": "високий",
+     "say": "ес альто",
+     "exCs": "Mi vecino es alto.",
+     "exUk": "Мій сусід високий."
+    },
+    {
+     "cs": "Es bajo",
+     "uk": "низький",
+     "say": "ес бахо",
+     "exCs": "Mi vecino es bajo.",
+     "exUk": "Мій сусід низький."
+    },
+    {
+     "cs": "Es joven",
+     "uk": "молодий",
+     "say": "ес ховен",
+     "exCs": "Mi vecino es joven.",
+     "exUk": "Мій сусід молодий."
+    },
+    {
+     "cs": "Es mayor",
+     "uk": "літній",
+     "say": "ес майор",
+     "exCs": "Mi vecino es mayor.",
+     "exUk": "Мій сусід літній."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Colega",
+       "¿Cómo es tu jefe?"
+      ]
+     ],
+     "right": "Es joven y tiene el pelo negro.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Колега питає про шефа. Відповідаємо: es joven y tiene el pelo negro."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Es alto",
+       "високий"
+      ],
+      [
+       "Es bajo",
+       "низький"
+      ],
+      [
+       "Es joven",
+       "молодий"
+      ],
+      [
+       "Es mayor",
+       "літній"
+      ]
+     ],
+     "why": "Високий, низький, молодий, літній."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що сусід високий.",
+     "right": "Mi vecino es alto.",
+     "wrong": [
+      "Mi vecino es alto la silla y la luz.",
+      "Mi vecino es alto el pan y la cama."
+     ],
+     "why": "Сусід високий: mi vecino es alto."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Es mayor» означає «літній».",
+     "answer": true,
+     "why": "Es mayor: літній."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сусід низький.",
+     "right": "Mi vecino es bajo.",
+     "wrong": [
+      "Mi vecino es bajo la silla, la luz.",
+      "Mi vecino es bajo el pan, gracias."
+     ],
+     "why": "Сусід низький: mi vecino es bajo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «молодий». Слово починається на j.",
+     "sentence": "Mi vecino es ___.",
+     "answers": [
+      "joven"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Молодий: joven."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про людину.",
+     "right": [
+      "Es alto",
+      "Es joven",
+      "Es mayor"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Es alto, es joven, es mayor: високий, молодий, літній."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi vecino [es alto|gracias|hola].",
+     "why": "Mi vecino es alto: сусід високий."
+    }
+   ]
+  },
+  {
+   "title": "Окуляри, борода, довге волосся",
+   "goal": "Описати чоловіка: окуляри, борода, довге чи коротке волосся.",
+   "repeat": [
+    "Es alto",
+    "Es joven",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Lleva gafas",
+     "uk": "він в окулярах",
+     "say": "йєва гафас",
+     "exCs": "Mi vecino lleva gafas.",
+     "exUk": "Мій сусід в окулярах."
+    },
+    {
+     "cs": "Lleva barba",
+     "uk": "у нього борода",
+     "say": "йєва барба",
+     "exCs": "Mi vecino lleva barba.",
+     "exUk": "У мого сусіда борода."
+    },
+    {
+     "cs": "Tiene el pelo largo",
+     "uk": "у нього довге волосся",
+     "say": "т’єне ель пело ларго",
+     "exCs": "Mi vecino tiene el pelo largo.",
+     "exUk": "У мого сусіда довге волосся."
+    },
+    {
+     "cs": "Tiene el pelo corto",
+     "uk": "у нього коротке волосся",
+     "say": "т’єне ель пело корто",
+     "exCs": "Mi vecino tiene el pelo corto.",
+     "exUk": "У мого сусіда коротке волосся."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що сусід в окулярах.",
+     "right": "Mi vecino lleva gafas.",
+     "wrong": [
+      "Mi vecino lleva gafas la silla y la luz.",
+      "Mi vecino lleva gafas el pan y la cama."
+     ],
+     "why": "Сусід в окулярах: mi vecino lleva gafas."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в сусіда борода.",
+     "right": "Mi vecino lleva barba.",
+     "wrong": [
+      "Mi vecino lleva barba la silla, la luz.",
+      "Mi vecino lleva barba el pan, gracias."
+     ],
+     "why": "У сусіда борода: mi vecino lleva barba."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Lleva gafas",
+       "він в окулярах"
+      ],
+      [
+       "Lleva barba",
+       "у нього борода"
+      ],
+      [
+       "Tiene el pelo largo",
+       "у нього довге волосся"
+      ],
+      [
+       "Tiene el pelo corto",
+       "у нього коротке волосся"
+      ],
+      [
+       "Es joven",
+       "молодий"
+      ]
+     ],
+     "why": "Окуляри, борода, волосся."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Tiene el pelo corto» означає «у нього коротке волосся».",
+     "answer": true,
+     "why": "Tiene el pelo corto: у нього коротке волосся."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo es tu vecino?"
+      ]
+     ],
+     "right": "Es alto y lleva gafas.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про сусіда. Відповідаємо: es alto y lleva gafas."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «борода». Слово починається на b.",
+     "sentence": "Mi vecino lleva ___.",
+     "answers": [
+      "barba"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Борода: barba."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi vecino [tiene el pelo largo|gracias|hola].",
+     "why": "Tiene el pelo largo: у нього довге волосся."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про вигляд.",
+     "right": [
+      "Lleva gafas",
+      "Lleva barba",
+      "Tiene el pelo corto"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Lleva gafas, lleva barba, tiene el pelo corto: про вигляд."
+    }
+   ]
+  },
+  {
+   "title": "Люди й здоров’я: повідомлення",
+   "goal": "Прочитати повідомлення про вигляд людини й біль.",
+   "repeat": [
+    "Es alto",
+    "Es joven",
+    "Lleva barba",
+    "Lleva gafas",
+    "Tiene el pelo corto",
+    "Me duele el pie",
+    "Los dientes",
+    "Tiene el pelo largo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Mi vecino es alto y es joven. Lleva gafas. Lleva barba. Tiene el pelo corto. ¿Y tu jefe?",
+     "question": "Який сусід Марти?",
+     "right": "Високий і молодий",
+     "wrong": [
+      "Низький і літній, без окулярів",
+      "Високий, але літній, без бороди"
+     ],
+     "why": "Es alto y es joven: сусід високий і молодий."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Tiene el pelo largo",
+       "у нього довге волосся"
+      ],
+      [
+       "Es mayor",
+       "літній"
+      ],
+      [
+       "Es bajo",
+       "низький"
+      ],
+      [
+       "La rodilla",
+       "коліно"
+      ],
+      [
+       "El dedo",
+       "палець"
+      ]
+     ],
+     "why": "Слова про людину й тіло."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Jefe",
+     "body": "Buenos días. Me duele el pie. Los dientes bien, gracias. Mañana no trabajo.",
+     "question": "Що болить у шефа?",
+     "right": "Ступня",
+     "wrong": [
+      "Зуби й спина разом",
+      "Коліно і палець разом"
+     ],
+     "why": "Me duele el pie: болить ступня."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Lleva gafas» означає «він в окулярах».",
+     "answer": true,
+     "why": "Lleva gafas: він в окулярах."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай лікарю.",
+     "dialogue": [
+      [
+       "Médico",
+       "¿Qué le duele?"
+      ]
+     ],
+     "right": "Me duele la cabeza.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Лікар питає, що болить. Відповідаємо: me duele la cabeza."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що болить кисть.",
+     "right": "Me duele la mano.",
+     "wrong": [
+      "Me duele la mano la silla y la luz.",
+      "Me duele la mano el pan y la cama."
+     ],
+     "why": "Болить кисть: me duele la mano."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Мій сусід високий». Почни зі слова «Mi».",
+     "sentence": "Mi vecino es alto",
+     "why": "Спершу mi vecino, потім es, потім alto."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi vecino [lleva barba|gracias|hola].",
+     "why": "Lleva barba: у нього борода."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про вигляд.",
+     "right": [
+      "Es alto",
+      "Es joven",
+      "Lleva barba"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Es alto, es joven, lleva barba: про вигляд."
+    }
+   ]
+  },
+  {
+   "title": "Тіло й людина: повторення",
+   "goal": "Закріпити частини тіла, вигляд людини й фрази про біль.",
+   "repeat": [
+    "La mano",
+    "El brazo",
+    "Es bajo",
+    "Es mayor",
+    "Lleva barba",
+    "Tengo el pelo negro",
+    "Los ojos",
+    "Me duele la rodilla"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La pierna» означає «нога».",
+     "answer": true,
+     "why": "La pierna: нога."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Голова чи тіло?",
+     "groups": {
+      "Голова": [
+       "Los ojos",
+       "La boca",
+       "La nariz"
+      ],
+      "Тіло": [
+       "La mano",
+       "El brazo",
+       "El dedo"
+      ]
+     },
+     "why": "Los ojos, la boca, la nariz: голова. La mano, el brazo, el dedo: тіло."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Me duele la {rodilla}.",
+      "Mi vecino es {mayor}.",
+      "Tengo los {ojos} marrones."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Rodilla, mayor, ojos. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Es bajo",
+       "низький"
+      ],
+      [
+       "Es mayor",
+       "літній"
+      ],
+      [
+       "Lleva barba",
+       "у нього борода"
+      ],
+      [
+       "La mano",
+       "кисть"
+      ],
+      [
+       "El brazo",
+       "рука"
+      ]
+     ],
+     "why": "Люди й тіло."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що сусід низький.",
+     "right": "Mi vecino es bajo.",
+     "wrong": [
+      "Mi vecino es bajo la silla y la luz.",
+      "Mi vecino es bajo el pan y la cama."
+     ],
+     "why": "Сусід низький: mi vecino es bajo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кисть». Слово починається на m.",
+     "sentence": "Me duele la ___.",
+     "answers": [
+      "mano"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Кисть: mano."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Colega",
+       "¿Qué te duele?"
+      ]
+     ],
+     "right": "Me duele la rodilla.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Колега питає, що болить. Відповідаємо: me duele la rodilla."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в тебе чорне волосся.",
+     "right": "Tengo el pelo negro.",
+     "wrong": [
+      "Tengo el pelo negro la silla, la luz.",
+      "Tengo el pelo negro el pan, gracias."
+     ],
+     "why": "У тебе чорне волосся: tengo el pelo negro."
+    }
+   ]
+  }
+ ]
+}
