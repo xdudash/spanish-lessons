@@ -32,3 +32,5 @@ montana
 invitacion
 alegria
 tio
+lapiz
+leccion

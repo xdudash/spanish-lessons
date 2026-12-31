@@ -1,0 +1,1324 @@
+{
+ "id": "es-a1-u015",
+ "lessons": [
+  {
+   "title": "Школа, клас, вчитель",
+   "goal": "Назвати школу, клас і вчителя та спитати, де клас.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El colegio",
+     "uk": "школа",
+     "say": "ель колехьо",
+     "exCs": "El colegio está aquí.",
+     "exUk": "Школа тут."
+    },
+    {
+     "cs": "La clase",
+     "uk": "клас",
+     "say": "ла класе",
+     "exCs": "La clase está aquí.",
+     "exUk": "Клас тут."
+    },
+    {
+     "cs": "El profesor",
+     "uk": "вчитель",
+     "say": "ель професор",
+     "exCs": "El profesor está aquí.",
+     "exUk": "Вчитель тут."
+    },
+    {
+     "cs": "¿Dónde está la clase?",
+     "uk": "де клас?",
+     "say": "дондо еста ла класе",
+     "exCs": "¿Dónde está la clase, Marta?",
+     "exUk": "Де клас, Марто?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що школа тут.",
+     "right": "El colegio está aquí.",
+     "wrong": [
+      "El colegio está aquí la silla y la luz.",
+      "El colegio está aquí el pan y la cama."
+     ],
+     "why": "Школа тут: el colegio está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El colegio",
+       "школа"
+      ],
+      [
+       "La clase",
+       "клас"
+      ],
+      [
+       "El profesor",
+       "вчитель"
+      ],
+      [
+       "¿Dónde está la clase?",
+       "де клас?"
+      ]
+     ],
+     "why": "Школа, клас, вчитель і питання про клас."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що вчитель у класі.",
+     "right": "El profesor está en la clase.",
+     "wrong": [
+      "El profesor está en la clase la silla, la luz.",
+      "El profesor está en la clase el pan, gracias."
+     ],
+     "why": "Вчитель у класі: el profesor está en la clase."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El profesor» означає «вчитель».",
+     "answer": true,
+     "why": "El profesor: вчитель."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde está la clase?"
+      ]
+     ],
+     "right": "La clase está aquí.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де клас. Відповідаємо: la clase está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «клас». Слово починається на c.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "clase"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Клас: clase, кімната для уроку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [profesor|gracias|hola] está en clase.",
+     "why": "El profesor está en clase: вчитель у класі."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про школу.",
+     "right": [
+      "El colegio",
+      "La clase",
+      "El profesor"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El colegio, la clase, el profesor: школа, клас, вчитель."
+    }
+   ]
+  },
+  {
+   "title": "Учень, учениця, дошка",
+   "goal": "Назвати учня, ученицю й дошку та сказати «у мене є питання».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El alumno",
+     "uk": "учень",
+     "say": "ель алумно",
+     "exCs": "El alumno está aquí.",
+     "exUk": "Учень тут."
+    },
+    {
+     "cs": "La alumna",
+     "uk": "учениця",
+     "say": "ла алумна",
+     "exCs": "La alumna está aquí.",
+     "exUk": "Учениця тут."
+    },
+    {
+     "cs": "La pizarra",
+     "uk": "дошка",
+     "say": "ла пісарра",
+     "exCs": "La pizarra está aquí.",
+     "exUk": "Дошка тут."
+    },
+    {
+     "cs": "Tengo una pregunta",
+     "uk": "у мене є питання",
+     "say": "тенго уна прегунта",
+     "exCs": "Tengo una pregunta, profesor.",
+     "exUk": "У мене є питання, вчителю."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El alumno",
+       "учень"
+      ],
+      [
+       "La alumna",
+       "учениця"
+      ],
+      [
+       "La pizarra",
+       "дошка"
+      ],
+      [
+       "Tengo una pregunta",
+       "у мене є питання"
+      ]
+     ],
+     "why": "Учень, учениця, дошка і фраза про питання."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що дошка тут.",
+     "right": "La pizarra está aquí.",
+     "wrong": [
+      "La pizarra está aquí la silla y la luz.",
+      "La pizarra está aquí el pan y la cama."
+     ],
+     "why": "Дошка тут: la pizarra está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що учень у класі.",
+     "right": "El alumno está en clase.",
+     "wrong": [
+      "El alumno está en clase la silla, la luz.",
+      "El alumno está en clase el pan, gracias."
+     ],
+     "why": "Учень у класі: el alumno está en clase."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай вчителеві.",
+     "dialogue": [
+      [
+       "Profesor",
+       "¿Qué pasa?"
+      ]
+     ],
+     "right": "Tengo una pregunta.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Вчитель питає, що сталося. Відповідаємо: tengo una pregunta."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La alumna» означає «учениця».",
+     "answer": true,
+     "why": "La alumna: учениця."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дошка». Слово починається на p.",
+     "sentence": "La ___ es grande.",
+     "answers": [
+      "pizarra"
+     ],
+     "hint": "Сім літер.",
+     "why": "Дошка: pizarra, на ній пишуть."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про школу.",
+     "right": [
+      "El alumno",
+      "La alumna",
+      "La pizarra"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El alumno, la alumna, la pizarra: учень, учениця, дошка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La [alumna|gracias|hola] está en clase.",
+     "why": "La alumna está en clase: учениця у класі."
+    }
+   ]
+  },
+  {
+   "title": "Школа: практика",
+   "goal": "Закріпити школу, клас, вчителя, учнів і дошку.",
+   "repeat": [
+    "El colegio",
+    "La clase",
+    "El profesor",
+    "¿Dónde está la clase?",
+    "El alumno",
+    "La alumna",
+    "La pizarra",
+    "Tengo una pregunta"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La pizarra» означає «дошка».",
+     "answer": true,
+     "why": "La pizarra: дошка."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Hola, profesor.",
+      "Profesor: Hola, Marta.",
+      "Marta: Tengo una pregunta. ¿Dónde está la clase?",
+      "Profesor: La clase está aquí."
+     ],
+     "why": "Спершу вітання, далі питання про клас і відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El colegio",
+       "школа"
+      ],
+      [
+       "La clase",
+       "клас"
+      ],
+      [
+       "El profesor",
+       "вчитель"
+      ],
+      [
+       "El alumno",
+       "учень"
+      ],
+      [
+       "La alumna",
+       "учениця"
+      ]
+     ],
+     "why": "Школа, клас, вчитель, учень, учениця."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що учениця тут.",
+     "right": "La alumna está aquí.",
+     "wrong": [
+      "La alumna está aquí la silla y la luz.",
+      "La alumna está aquí el pan y la cama."
+     ],
+     "why": "Учениця тут: la alumna está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вчитель». Слово починається на p.",
+     "sentence": "El ___ está en clase.",
+     "answers": [
+      "profesor"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Вчитель: profesor, той, хто навчає."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En la [pizarra|gracias|hola] hay una palabra.",
+     "why": "En la pizarra hay una palabra: на дошці є слово."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що учень у школі.",
+     "right": "El alumno está en el colegio.",
+     "wrong": [
+      "El alumno está en el colegio la silla, la luz.",
+      "El alumno está en el colegio el pan, gracias."
+     ],
+     "why": "Учень у школі: el alumno está en el colegio."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про школу.",
+     "right": [
+      "El colegio",
+      "La pizarra",
+      "El alumno"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El colegio, la pizarra, el alumno: школа, дошка, учень."
+    }
+   ]
+  },
+  {
+   "title": "Книга, зошит, олівець",
+   "goal": "Назвати книгу, зошит і олівець та спитати «як це сказати».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El libro",
+     "uk": "книга",
+     "say": "ель лібро",
+     "exCs": "El libro está aquí.",
+     "exUk": "Книга тут."
+    },
+    {
+     "cs": "El cuaderno",
+     "uk": "зошит",
+     "say": "ель куадерно",
+     "exCs": "El cuaderno está aquí.",
+     "exUk": "Зошит тут."
+    },
+    {
+     "cs": "El lápiz",
+     "uk": "олівець",
+     "say": "ель лапіс",
+     "exCs": "El lápiz está aquí.",
+     "exUk": "Олівець тут."
+    },
+    {
+     "cs": "¿Cómo se dice?",
+     "uk": "як це сказати?",
+     "say": "комо се дісе",
+     "exCs": "¿Cómo se dice, Marta?",
+     "exUk": "Як це сказати, Марто?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El lápiz» означає «олівець».",
+     "answer": true,
+     "why": "El lápiz: олівець."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що книга тут.",
+     "right": "El libro está aquí.",
+     "wrong": [
+      "El libro está aquí la silla y la luz.",
+      "El libro está aquí el pan y la cama."
+     ],
+     "why": "Книга тут: el libro está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El libro",
+       "книга"
+      ],
+      [
+       "El cuaderno",
+       "зошит"
+      ],
+      [
+       "El lápiz",
+       "олівець"
+      ],
+      [
+       "¿Cómo se dice?",
+       "як це сказати?"
+      ]
+     ],
+     "why": "Книга, зошит, олівець і питання про слово."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що зошит на столі.",
+     "right": "El cuaderno está en la mesa.",
+     "wrong": [
+      "El cuaderno está en la mesa la silla, la luz.",
+      "El cuaderno está en la mesa el pan, gracias."
+     ],
+     "why": "Зошит на столі: el cuaderno está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué es?"
+      ]
+     ],
+     "right": "Es un libro.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що це. Відповідаємо: es un libro."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «зошит». Слово починається на c.",
+     "sentence": "El ___ está aquí.",
+     "answers": [
+      "cuaderno"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Зошит: cuaderno, у ньому пишуть."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про школу.",
+     "right": [
+      "El libro",
+      "El cuaderno",
+      "El lápiz"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El libro, el cuaderno, el lápiz: книга, зошит, олівець."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo señala un libro y pregunta: [¿Cómo se dice?|gracias|hola]",
+     "why": "Павло показує на книгу й питає: ¿cómo se dice?"
+    }
+   ]
+  },
+  {
+   "title": "Ручка, питання, відповідь",
+   "goal": "Назвати ручку, питання й відповідь та спитати, що слово означає.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El bolígrafo",
+     "uk": "ручка",
+     "say": "ель боліграфо",
+     "exCs": "El bolígrafo está aquí.",
+     "exUk": "Ручка тут."
+    },
+    {
+     "cs": "La pregunta",
+     "uk": "питання",
+     "say": "ла прегунта",
+     "exCs": "La pregunta está aquí.",
+     "exUk": "Питання тут."
+    },
+    {
+     "cs": "La respuesta",
+     "uk": "відповідь",
+     "say": "ла респуеста",
+     "exCs": "La respuesta está aquí.",
+     "exUk": "Відповідь тут."
+    },
+    {
+     "cs": "¿Qué significa?",
+     "uk": "що це означає?",
+     "say": "ке сігніфіка",
+     "exCs": "¿Qué significa, Marta?",
+     "exUk": "Що це означає, Марто?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ручка на столі.",
+     "right": "El bolígrafo está en la mesa.",
+     "wrong": [
+      "El bolígrafo está en la mesa la silla, la luz.",
+      "El bolígrafo está en la mesa el pan, gracias."
+     ],
+     "why": "Ручка на столі: el bolígrafo está en la mesa."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що відповідь тут.",
+     "right": "La respuesta está aquí.",
+     "wrong": [
+      "La respuesta está aquí la silla y la luz.",
+      "La respuesta está aquí el pan y la cama."
+     ],
+     "why": "Відповідь тут: la respuesta está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El bolígrafo",
+       "ручка"
+      ],
+      [
+       "La pregunta",
+       "питання"
+      ],
+      [
+       "La respuesta",
+       "відповідь"
+      ],
+      [
+       "¿Qué significa?",
+       "що це означає?"
+      ]
+     ],
+     "why": "Ручка, питання, відповідь і питання про значення."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La pregunta» означає «питання».",
+     "answer": true,
+     "why": "La pregunta: питання."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Mira esta palabra."
+      ]
+     ],
+     "right": "¿Qué significa?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта показує слово. Питаємо: ¿qué significa?"
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "No entiendo la palabra. Pregunto: [¿Qué significa?|gracias|hola]",
+     "why": "Я не розумію слова й питаю: ¿qué significa?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «питання». Слово починається на p.",
+     "sentence": "Tengo una ___.",
+     "answers": [
+      "pregunta"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Питання: pregunta, коли хочеш щось дізнатися."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про школу.",
+     "right": [
+      "El bolígrafo",
+      "La pregunta",
+      "La respuesta"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El bolígrafo, la pregunta, la respuesta: ручка, питання, відповідь."
+    }
+   ]
+  },
+  {
+   "title": "Книги й питання: практика",
+   "goal": "Закріпити книгу, зошит, олівець, ручку, питання й відповідь.",
+   "repeat": [
+    "El libro",
+    "El cuaderno",
+    "El lápiz",
+    "¿Cómo se dice?",
+    "El bolígrafo",
+    "La pregunta",
+    "La respuesta",
+    "¿Qué significa?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "¿Qué significa?",
+       "що це означає?"
+      ],
+      [
+       "El bolígrafo",
+       "ручка"
+      ],
+      [
+       "La pregunta",
+       "питання"
+      ],
+      [
+       "La respuesta",
+       "відповідь"
+      ],
+      [
+       "El lápiz",
+       "олівець"
+      ]
+     ],
+     "why": "Що це означає, ручка, питання, відповідь, олівець."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, una pregunta.",
+      "Marta: Dime.",
+      "Pablo: ¿Cómo se dice?",
+      "Marta: Se dice cuaderno."
+     ],
+     "why": "Спершу прохання, дозвіл, питання про слово і відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El libro» означає «книга».",
+     "answer": true,
+     "why": "El libro: книга."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що питання тут.",
+     "right": "La pregunta está aquí.",
+     "wrong": [
+      "La pregunta está aquí la silla y la luz.",
+      "La pregunta está aquí el pan y la cama."
+     ],
+     "why": "Питання тут: la pregunta está aquí."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué es?"
+      ]
+     ],
+     "right": "Es un cuaderno.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що це. Відповідаємо: es un cuaderno."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «олівець». Слово починається на l.",
+     "sentence": "El ___ está aquí.",
+     "answers": [
+      "lapiz"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Олівець: lápiz, ним малюють і пишуть."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що відповідь у книзі.",
+     "right": "La respuesta está en el libro.",
+     "wrong": [
+      "La respuesta está en el libro la silla, la luz.",
+      "La respuesta está en el libro el pan, gracias."
+     ],
+     "why": "Відповідь у книзі: la respuesta está en el libro."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Tengo una [pregunta|gracias|hola] para ti.",
+     "why": "Tengo una pregunta para ti: у мене є питання до тебе."
+    }
+   ]
+  },
+  {
+   "title": "Іспит, завдання, оцінка",
+   "goal": "Назвати іспит, завдання й оцінку та ввічливо попросити повторити.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El examen",
+     "uk": "іспит",
+     "say": "ель екзамен",
+     "exCs": "El examen está aquí.",
+     "exUk": "Іспит тут."
+    },
+    {
+     "cs": "La tarea",
+     "uk": "домашнє завдання",
+     "say": "ла тарея",
+     "exCs": "La tarea está aquí.",
+     "exUk": "Домашнє завдання тут."
+    },
+    {
+     "cs": "La nota",
+     "uk": "оцінка",
+     "say": "ла нота",
+     "exCs": "La nota está aquí.",
+     "exUk": "Оцінка тут."
+    },
+    {
+     "cs": "¿Puede repetir?",
+     "uk": "ви можете повторити?",
+     "say": "пуеде репетір",
+     "exCs": "¿Puede repetir, profesor?",
+     "exUk": "Ви можете повторити, вчителю?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай вчителеві.",
+     "dialogue": [
+      [
+       "Profesor",
+       "El examen es mañana."
+      ]
+     ],
+     "right": "¿Puede repetir?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Ти не почув. Ввічливо просимо: ¿puede repetir?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El examen",
+       "іспит"
+      ],
+      [
+       "La tarea",
+       "домашнє завдання"
+      ],
+      [
+       "La nota",
+       "оцінка"
+      ],
+      [
+       "¿Puede repetir?",
+       "ви можете повторити?"
+      ]
+     ],
+     "why": "Іспит, завдання, оцінка і ввічливе прохання повторити."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що іспит завтра.",
+     "right": "El examen es mañana.",
+     "wrong": [
+      "El examen es mañana la silla y la luz.",
+      "El examen es mañana el pan y la cama."
+     ],
+     "why": "Іспит завтра: el examen es mañana."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La nota» означає «оцінка».",
+     "answer": true,
+     "why": "La nota: оцінка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що завдання в зошиті.",
+     "right": "La tarea está en el cuaderno.",
+     "wrong": [
+      "La tarea está en el cuaderno la silla, la luz.",
+      "La tarea está en el cuaderno el pan, gracias."
+     ],
+     "why": "Завдання в зошиті: la tarea está en el cuaderno."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «домашнє завдання». Слово починається на t.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "tarea"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Завдання: tarea, що задали вдома."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про навчання.",
+     "right": [
+      "El examen",
+      "La tarea",
+      "La nota"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El examen, la tarea, la nota: іспит, завдання, оцінка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta pregunta por el examen. El profesor dice: la [nota|gracias|hola] es buena.",
+     "why": "Учитель каже, що la nota es buena: оцінка хороша."
+    }
+   ]
+  },
+  {
+   "title": "Розклад, урок, перерва",
+   "goal": "Назвати розклад, урок і перерву та сказати, що завтра іспит.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El horario",
+     "uk": "розклад",
+     "say": "ель орарьо",
+     "exCs": "El horario está aquí.",
+     "exUk": "Розклад тут."
+    },
+    {
+     "cs": "La lección",
+     "uk": "урок",
+     "say": "ла лексьон",
+     "exCs": "La lección está aquí.",
+     "exUk": "Урок тут."
+    },
+    {
+     "cs": "El recreo",
+     "uk": "перерва",
+     "say": "ель рекрео",
+     "exCs": "El recreo es a las once.",
+     "exUk": "Перерва об одинадцятій."
+    },
+    {
+     "cs": "Tengo examen mañana",
+     "uk": "завтра в мене іспит",
+     "say": "тенго екзамен маньяна",
+     "exCs": "Tengo examen mañana, Marta.",
+     "exUk": "Завтра в мене іспит, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що розклад тут.",
+     "right": "El horario está aquí.",
+     "wrong": [
+      "El horario está aquí la silla y la luz.",
+      "El horario está aquí el pan y la cama."
+     ],
+     "why": "Розклад тут: el horario está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що урок у класі.",
+     "right": "La lección es en clase.",
+     "wrong": [
+      "La lección es en clase la silla, la luz.",
+      "La lección es en clase el pan, gracias."
+     ],
+     "why": "Урок у класі: la lección es en clase."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El horario",
+       "розклад"
+      ],
+      [
+       "La lección",
+       "урок"
+      ],
+      [
+       "El recreo",
+       "перерва"
+      ],
+      [
+       "Tengo examen mañana",
+       "завтра в мене іспит"
+      ]
+     ],
+     "why": "Розклад, урок, перерва і фраза про іспит."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El recreo» означає «перерва».",
+     "answer": true,
+     "why": "El recreo: перерва."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cuándo es el recreo?"
+      ]
+     ],
+     "right": "Es a las once.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про перерву. Відповідаємо: es a las once."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «урок». Слово починається на l.",
+     "sentence": "La ___ es hoy.",
+     "answers": [
+      "leccion"
+     ],
+     "hint": "Сім літер.",
+     "why": "Урок: lección, заняття в школі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta: ¿Por qué estás nervioso? Pablo: [Tengo examen mañana|Gracias|Hola].",
+     "why": "Марта питає, чому ти нервуєш: tengo examen mañana."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про навчання.",
+     "right": [
+      "El horario",
+      "La lección",
+      "El recreo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El horario, la lección, el recreo: розклад, урок, перерва."
+    }
+   ]
+  },
+  {
+   "title": "Школа: повідомлення",
+   "goal": "Прочитати повідомлення до вчителя й від вчителя.",
+   "repeat": [
+    "El colegio",
+    "El libro",
+    "La respuesta",
+    "La nota",
+    "El recreo",
+    "Tengo una pregunta",
+    "¿Puede repetir?",
+    "¿Cómo se dice?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, profesor. Tengo una pregunta. ¿Cómo se dice? ¿Puede repetir? No entiendo la respuesta.",
+     "question": "Що просить Марта?",
+     "right": "Повторити пояснення",
+     "wrong": [
+      "Змінити розклад",
+      "Дати нову ручку"
+     ],
+     "why": "¿Puede repetir?: Марта просить повторити."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El colegio",
+       "школа"
+      ],
+      [
+       "El libro",
+       "книга"
+      ],
+      [
+       "La respuesta",
+       "відповідь"
+      ],
+      [
+       "La nota",
+       "оцінка"
+      ],
+      [
+       "El recreo",
+       "перерва"
+      ]
+     ],
+     "why": "Школа, книга, відповідь, оцінка, перерва."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Profesor",
+     "body": "Hola, Marta. La nota es buena. La tarea está en el cuaderno. El examen es mañana a las diez.",
+     "question": "Коли іспит?",
+     "right": "Завтра о десятій",
+     "wrong": [
+      "У п’ятницю вранці",
+      "Сьогодні ввечері"
+     ],
+     "why": "El examen es mañana a las diez: іспит завтра о десятій."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La tarea» означає «домашнє завдання».",
+     "answer": true,
+     "why": "La tarea: домашнє завдання."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Quién es el señor?"
+      ]
+     ],
+     "right": "Es el profesor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про чоловіка. Відповідаємо: es el profesor."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що учень тут.",
+     "right": "El alumno está aquí.",
+     "wrong": [
+      "El alumno está aquí la silla y la luz.",
+      "El alumno está aquí el pan y la cama."
+     ],
+     "why": "Учень тут: el alumno está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «У мене є питання». Почни зі слова «Tengo».",
+     "sentence": "Tengo una pregunta",
+     "why": "Спершу tengo, потім una pregunta."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La [clase|gracias|hola] es a las diez.",
+     "why": "La clase es a las diez: клас о десятій."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про навчання.",
+     "right": [
+      "La pregunta",
+      "El examen",
+      "El horario"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La pregunta, el examen, el horario: питання, іспит, розклад."
+    }
+   ]
+  },
+  {
+   "title": "Школа: повторення",
+   "goal": "Закріпити слова про школу, уроки й іспит.",
+   "repeat": [
+    "El profesor",
+    "La alumna",
+    "La pizarra",
+    "El cuaderno",
+    "El lápiz",
+    "La tarea",
+    "La lección",
+    "El horario"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Tengo examen mañana» означає «завтра в мене іспит».",
+     "answer": true,
+     "why": "Tengo examen mañana: завтра в мене іспит."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Річ чи людина?",
+     "groups": {
+      "Речі": [
+       "El lápiz",
+       "El bolígrafo",
+       "El cuaderno"
+      ],
+      "Люди": [
+       "El profesor",
+       "El alumno",
+       "La alumna"
+      ]
+     },
+     "why": "El lápiz, el bolígrafo, el cuaderno: речі. El profesor, el alumno, la alumna: люди."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Escribo con el {bolígrafo}.",
+      "El {profesor} está en la clase.",
+      "Mañana tengo {examen}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Bolígrafo, profesor, examen. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La pizarra",
+       "дошка"
+      ],
+      [
+       "La tarea",
+       "домашнє завдання"
+      ],
+      [
+       "La lección",
+       "урок"
+      ],
+      [
+       "El horario",
+       "розклад"
+      ],
+      [
+       "El lápiz",
+       "олівець"
+      ]
+     ],
+     "why": "Дошка, завдання, урок, розклад, олівець."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що оцінка хороша.",
+     "right": "La nota es buena.",
+     "wrong": [
+      "La nota es buena la silla y la luz.",
+      "La nota es buena el pan y la cama."
+     ],
+     "why": "Оцінка хороша: la nota es buena."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «іспит». Слово починається на e.",
+     "sentence": "El ___ es mañana.",
+     "answers": [
+      "examen"
+     ],
+     "hint": "Шість літер.",
+     "why": "Іспит: examen, перевірка знань."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde está el cuaderno?"
+      ]
+     ],
+     "right": "Está aquí.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про зошит. Відповідаємо: está aquí."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про школу.",
+     "right": [
+      "El profesor",
+      "La alumna",
+      "La pizarra"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El profesor, la alumna, la pizarra: вчитель, учениця, дошка."
+    }
+   ]
+  }
+ ]
+}
