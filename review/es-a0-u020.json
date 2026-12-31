@@ -1,0 +1,94 @@
+{
+ "03": {
+  "digest": "e723b64ed1cd",
+  "answers": {
+   "ex01": true,
+   "ex02": [
+    "l1",
+    "l2",
+    "l3",
+    "l4"
+   ],
+   "ex03": {
+    "Ayúdeme": "допоможіть мені",
+    "Socorro": "рятуйте",
+    "Fuego": "пожежа",
+    "Peligro": "небезпека",
+    "Hablo poco español": "мало говорю іспанською"
+   },
+   "ex04": "Perdone, hablo poco español.",
+   "ex05": "Socorro",
+   "ex06": [
+    "ayúdeme"
+   ],
+   "ex07": "Escriba aquí, por favor.",
+   "ex08": [
+    "Peligro",
+    "Socorro",
+    "Fuego"
+   ]
+  },
+  "doubts": {}
+ },
+ "06": {
+  "digest": "4818a4464d44",
+  "answers": {
+   "ex01": {
+    "Estoy perdido": "я заблукав",
+    "Estoy perdida": "я заблукала",
+    "Me han robado": "мене обікрали",
+    "El ladrón": "злодій",
+    "La policía": "поліція"
+   },
+   "ex02": [
+    "l1",
+    "l2",
+    "l3",
+    "l4"
+   ],
+   "ex03": true,
+   "ex04": "Llame a la policía.",
+   "ex05": "bolso",
+   "ex06": [
+    "El bolso"
+   ],
+   "ex07": [
+    "Me han robado",
+    "La policía",
+    "El ladrón"
+   ],
+   "ex08": "Estoy perdido."
+  },
+  "doubts": {}
+ },
+ "10": {
+  "digest": "26d2c1bf1578",
+  "answers": {
+   "ex01": true,
+   "ex02": {
+    "Todo está bien": "Спокій",
+    "Me han robado": "Біда",
+    "Estoy bien": "Спокій",
+    "Socorro": "Біда",
+    "Espere aquí": "Спокій",
+    "Fuego": "Біда"
+   },
+   "ex03": [
+    "puede",
+    "policía",
+    "perdida"
+   ],
+   "ex04": {
+    "¿Puede ayudarme?": "ви можете мені допомогти",
+    "Una emergencia": "екстрений випадок",
+    "La policía": "поліція",
+    "Estoy perdida": "я заблукала"
+   },
+   "ex05": "¡Socorro!",
+   "ex06": "perdida",
+   "ex07": "Me han robado.",
+   "ex08": "Estoy bien."
+  },
+  "doubts": {}
+ }
+}

@@ -1,0 +1,1317 @@
+{
+ "id": "es-a0-u020",
+ "lessons": [
+  {
+   "title": "Прошу допомоги",
+   "goal": "Попросити допомоги й сказати, що мало говориш іспанською.",
+   "repeat": [
+    "Perdone",
+    "No entiendo",
+    "Más despacio"
+   ],
+   "words": [
+    {
+     "cs": "¿Puede ayudarme?",
+     "uk": "ви можете мені допомогти",
+     "say": "пуеде аюдарме",
+     "exCs": "Perdone, ¿puede ayudarme?",
+     "exUk": "Вибачте, чи можете ви мені допомогти?"
+    },
+    {
+     "cs": "Ayúdeme",
+     "uk": "допоможіть мені",
+     "say": "аюдеме",
+     "exCs": "Ayúdeme, por favor.",
+     "exUk": "Допоможіть мені, будь ласка."
+    },
+    {
+     "cs": "Hablo poco español",
+     "uk": "я мало говорю іспанською",
+     "say": "абло поко еспаньоль",
+     "exCs": "Hablo poco español.",
+     "exUk": "Я мало говорю іспанською."
+    },
+    {
+     "cs": "Escriba aquí",
+     "uk": "напишіть тут",
+     "say": "ескріба акі",
+     "exCs": "Escriba aquí, por favor.",
+     "exUk": "Напишіть тут, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти не розумієш, що кажуть, і просиш допомоги. Ви на «ви».",
+     "right": "Perdone, ¿puede ayudarme?",
+     "wrong": [
+      "Perdone, es una llave de casa.",
+      "Perdone, es una cama pequeña."
+     ],
+     "why": "Просимо допомоги: ¿Puede ayudarme?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "¿Puede ayudarme?",
+       "ви можете мені допомогти"
+      ],
+      [
+       "Ayúdeme",
+       "допоможіть мені"
+      ],
+      [
+       "Hablo poco español",
+       "я мало говорю іспанською"
+      ],
+      [
+       "Escriba aquí",
+       "напишіть тут"
+      ]
+     ],
+     "why": "Чотири фрази, коли потрібна допомога."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що мало говориш іспанською.",
+     "right": "Hablo poco español.",
+     "wrong": [
+      "Hablo poco la nevera.",
+      "Hablo poco la parada."
+     ],
+     "why": "Мало іспанською: Hablo poco español."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Ayúdeme» означає «допоможіть мені».",
+     "answer": true,
+     "why": "Ayúdeme: допоможіть мені."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "Perdone, ¿necesita ayuda?"
+      ]
+     ],
+     "right": "Sí, ayúdeme, por favor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусідка питає про допомогу. Відповідаємо: Sí, ayúdeme."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «тут». Слово починається на a.",
+     "sentence": "Escriba ___.",
+     "answers": [
+      "aqui"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Тут: aquí."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, no entiendo. [Más despacio|gracias|hola], por favor.",
+     "why": "Más despacio: повільніше."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про допомогу.",
+     "right": [
+      "Ayúdeme",
+      "Hablo poco español",
+      "Escriba aquí"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Ayúdeme, hablo poco, escriba aquí: про допомогу."
+    }
+   ]
+  },
+  {
+   "title": "Біда: рятуйте!",
+   "goal": "Крикнути про пожежу, небезпеку й екстрений випадок.",
+   "repeat": [
+    "Cuidado",
+    "Necesito ayuda",
+    "Es urgente"
+   ],
+   "words": [
+    {
+     "cs": "Socorro",
+     "uk": "рятуйте",
+     "say": "сокорро",
+     "exCs": "¡Socorro!",
+     "exUk": "Рятуйте!"
+    },
+    {
+     "cs": "Fuego",
+     "uk": "пожежа",
+     "say": "фуего",
+     "exCs": "¡Fuego! ¡Fuego!",
+     "exUk": "Пожежа! Пожежа!"
+    },
+    {
+     "cs": "Peligro",
+     "uk": "небезпека",
+     "say": "пелігро",
+     "exCs": "Peligro: no pase.",
+     "exUk": "Небезпека: не проходьте."
+    },
+    {
+     "cs": "Una emergencia",
+     "uk": "екстрений випадок",
+     "say": "уна емерхенсія",
+     "exCs": "Es una emergencia.",
+     "exUk": "Це екстрений випадок."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Socorro",
+       "рятуйте"
+      ],
+      [
+       "Fuego",
+       "пожежа"
+      ],
+      [
+       "Peligro",
+       "небезпека"
+      ],
+      [
+       "Una emergencia",
+       "екстрений випадок"
+      ]
+     ],
+     "why": "Чотири слова про біду."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Горить. Ти кричиш.",
+     "right": "¡Fuego!",
+     "wrong": [
+      "¡Cama grande!",
+      "¡Nevera rota!"
+     ],
+     "why": "Пожежа: Fuego."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що це екстрений випадок.",
+     "right": "Es una emergencia.",
+     "wrong": [
+      "Es una llave grande.",
+      "Es una cama vieja."
+     ],
+     "why": "Екстрений випадок: Es una emergencia."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Peligro» означає «небезпека».",
+     "answer": true,
+     "why": "Peligro: небезпека."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусіду.",
+     "dialogue": [
+      [
+       "Vecino",
+       "¡Cuidado! ¿Qué pasa?"
+      ]
+     ],
+     "right": "¡Fuego! Necesito ayuda.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусід питає, що сталося. Відповідаємо: ¡Fuego! Necesito ayuda."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «небезпека». Слово починається на p.",
+     "sentence": "¡Cuidado! ¡___!",
+     "answers": [
+      "peligro"
+     ],
+     "hint": "Сім літер.",
+     "why": "Небезпека: peligro."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про біду.",
+     "right": [
+      "Socorro",
+      "Fuego",
+      "Peligro"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Socorro, fuego, peligro: про біду."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¡[Socorro|Gracias|Hola]! Es urgente.",
+     "why": "Socorro: рятуйте."
+    }
+   ]
+  },
+  {
+   "title": "Допомога: практика",
+   "goal": "Попросити допомоги й крикнути про біду.",
+   "repeat": [
+    "¿Puede ayudarme?",
+    "Ayúdeme",
+    "Hablo poco español",
+    "Escriba aquí",
+    "Socorro",
+    "Fuego",
+    "Peligro",
+    "Una emergencia"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Escriba aquí» означає «напишіть тут».",
+     "answer": true,
+     "why": "Escriba aquí: напишіть тут."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Perdone, ¿puede ayudarme?",
+      "Vecina: Sí. ¿Qué pasa?",
+      "Pablo: ¡Fuego! Es una emergencia.",
+      "Vecina: ¡Socorro!"
+     ],
+     "why": "Спершу прохання про допомогу, питання, потім відповідь і крик."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Ayúdeme",
+       "допоможіть мені"
+      ],
+      [
+       "Socorro",
+       "рятуйте"
+      ],
+      [
+       "Fuego",
+       "пожежа"
+      ],
+      [
+       "Peligro",
+       "небезпека"
+      ],
+      [
+       "Hablo poco español",
+       "мало говорю іспанською"
+      ]
+     ],
+     "why": "Слова про допомогу й біду."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що мало говориш іспанською. Ви на «ви».",
+     "right": "Perdone, hablo poco español.",
+     "wrong": [
+      "Perdone, hablo poco la nevera.",
+      "Perdone, hablo poco la silla."
+     ],
+     "why": "Мало іспанською: Hablo poco español."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «рятуйте». Слово починається на s.",
+     "sentence": "¡___! ¡Ayúdeme!",
+     "answers": [
+      "socorro"
+     ],
+     "hint": "Сім літер.",
+     "why": "Рятуйте: socorro."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, [ayúdeme|gracias|hola], por favor.",
+     "why": "Ayúdeme: допоможіть мені."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш людину написати. Що скажеш?",
+     "right": "Escriba aquí, por favor.",
+     "wrong": [
+      "Escriba la silla, por favor.",
+      "Escriba la luz, por favor."
+     ],
+     "why": "Просимо написати: Escriba aquí."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про біду.",
+     "right": [
+      "Socorro",
+      "Fuego",
+      "Peligro"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Socorro, fuego, peligro: про біду."
+    }
+   ]
+  },
+  {
+   "title": "Заблукав, загубив сумку",
+   "goal": "Сказати, що заблукав або загубив сумку.",
+   "repeat": [
+    "Perdone",
+    "El pasaporte",
+    "Un momento"
+   ],
+   "words": [
+    {
+     "cs": "Estoy perdido",
+     "uk": "я заблукав",
+     "say": "естой пердідо",
+     "exCs": "Perdone, estoy perdido.",
+     "exUk": "Вибачте, я заблукав."
+    },
+    {
+     "cs": "Estoy perdida",
+     "uk": "я заблукала",
+     "say": "естой пердіда",
+     "exCs": "Estoy perdida en la ciudad.",
+     "exUk": "Я заблукала в місті."
+    },
+    {
+     "cs": "El bolso",
+     "uk": "сумка",
+     "say": "ель больсо",
+     "exCs": "El bolso está aquí.",
+     "exUk": "Сумка тут."
+    },
+    {
+     "cs": "He perdido mi bolso",
+     "uk": "моя сумка загубилась",
+     "say": "е пердідо мі больсо",
+     "exCs": "He perdido mi bolso en el tren.",
+     "exUk": "Моя сумка загубилась у потязі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El pasaporte» — це документ, а «El bolso» — це сумка.",
+     "answer": true,
+     "why": "El pasaporte: паспорт. El bolso: сумка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти заблукав і просиш допомоги. Ви на «ви».",
+     "right": "Perdone, estoy perdido.",
+     "wrong": [
+      "Perdone, estoy en la nevera.",
+      "Perdone, estoy en la silla."
+     ],
+     "why": "Заблукав: Estoy perdido."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Estoy perdido",
+       "я заблукав"
+      ],
+      [
+       "Estoy perdida",
+       "я заблукала"
+      ],
+      [
+       "El bolso",
+       "сумка"
+      ],
+      [
+       "He perdido mi bolso",
+       "моя сумка загубилась"
+      ]
+     ],
+     "why": "Чотири фрази, коли щось загубив."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Марта заблукала. Що скаже Марта?",
+     "right": "Estoy perdida.",
+     "wrong": [
+      "Estoy en la parada.",
+      "Estoy en la puerta."
+     ],
+     "why": "Марта заблукала: Estoy perdida."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай поліцейському.",
+     "dialogue": [
+      [
+       "Policía",
+       "Un momento. ¿Qué ha pasado?"
+      ]
+     ],
+     "right": "He perdido mi bolso.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Поліцейський питає, що сталося. Відповідаємо: He perdido mi bolso."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сумка». Слово починається на b.",
+     "sentence": "Mi ___ está aquí.",
+     "answers": [
+      "bolso"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Сумка: bolso."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази, коли щось сталося.",
+     "right": [
+      "Estoy perdida",
+      "El bolso",
+      "Estoy perdido"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Perdida, bolso, perdido: про біду в місті."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, [estoy perdido|gracias|hola].",
+     "why": "Estoy perdido: я заблукав."
+    }
+   ]
+  },
+  {
+   "title": "Крадіжка й поліція",
+   "goal": "Сказати, що тебе обікрали, і попросити викликати поліцію.",
+   "repeat": [
+    "Necesito ayuda",
+    "El móvil",
+    "Es urgente",
+    "Perdone"
+   ],
+   "words": [
+    {
+     "cs": "Me han robado",
+     "uk": "мене обікрали",
+     "say": "ме ан робадо",
+     "exCs": "Me han robado el móvil.",
+     "exUk": "У мене вкрали телефон."
+    },
+    {
+     "cs": "El ladrón",
+     "uk": "злодій",
+     "say": "ель ладрон",
+     "exCs": "El ladrón está allí.",
+     "exUk": "Злодій там."
+    },
+    {
+     "cs": "La policía",
+     "uk": "поліція",
+     "say": "ла полісія",
+     "exCs": "La policía está aquí.",
+     "exUk": "Поліція тут."
+    },
+    {
+     "cs": "Llame a la policía",
+     "uk": "викличте поліцію",
+     "say": "йяме а ла полісія",
+     "exCs": "Llame a la policía, por favor.",
+     "exUk": "Викличте поліцію, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "У тебе вкрали телефон. Ти кажеш про це.",
+     "right": "Me han robado el móvil.",
+     "wrong": [
+      "Me han comprado el móvil.",
+      "Me han abierto el móvil."
+     ],
+     "why": "Вкрали телефон: Me han robado el móvil."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Me han robado",
+       "мене обікрали"
+      ],
+      [
+       "El ladrón",
+       "злодій"
+      ],
+      [
+       "La policía",
+       "поліція"
+      ],
+      [
+       "Llame a la policía",
+       "викличте поліцію"
+      ]
+     ],
+     "why": "Чотири слова про крадіжку."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш викликати поліцію. Ви на «ви».",
+     "right": "Llame a la policía, por favor.",
+     "wrong": [
+      "Llame a la nevera, por favor.",
+      "Llame a la silla, por favor."
+     ],
+     "why": "Просимо викликати поліцію: Llame a la policía."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай поліцейському.",
+     "dialogue": [
+      [
+       "Policía",
+       "¿Necesita ayuda?"
+      ]
+     ],
+     "right": "Sí, necesito ayuda.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Поліцейський питає про допомогу. Відповідаємо: Sí, necesito ayuda."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La policía» означає «поліція».",
+     "answer": true,
+     "why": "La policía: поліція."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «злодій». Слово починається на l.",
+     "sentence": "El ___ está allí.",
+     "answers": [
+      "ladron"
+     ],
+     "hint": "Шість літер.",
+     "why": "Злодій: ladrón."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про крадіжку.",
+     "right": [
+      "Me han robado",
+      "El ladrón",
+      "La policía"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Robado, ladrón, policía: про крадіжку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, es urgente. [Llame a la policía|Gracias|Hola].",
+     "why": "Llame a la policía: викличте поліцію."
+    }
+   ]
+  },
+  {
+   "title": "Біда в місті: практика",
+   "goal": "Розповісти про загублену сумку й крадіжку.",
+   "repeat": [
+    "Estoy perdido",
+    "Estoy perdida",
+    "El bolso",
+    "He perdido mi bolso",
+    "Me han robado",
+    "El ladrón",
+    "La policía",
+    "Llame a la policía"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Estoy perdido",
+       "я заблукав"
+      ],
+      [
+       "Estoy perdida",
+       "я заблукала"
+      ],
+      [
+       "Me han robado",
+       "мене обікрали"
+      ],
+      [
+       "El ladrón",
+       "злодій"
+      ],
+      [
+       "La policía",
+       "поліція"
+      ]
+     ],
+     "why": "Слова про біду в місті."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Perdone, estoy perdido.",
+      "Policía: ¿Necesita ayuda?",
+      "Pablo: Sí. Me han robado el bolso.",
+      "Policía: Un momento, por favor."
+     ],
+     "why": "Спершу Пабло каже, що заблукав, поліцейський питає, далі відповідь і прохання зачекати."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«He perdido mi bolso» — так кажуть, коли загубив сумку.",
+     "answer": true,
+     "why": "He perdido mi bolso: моя сумка загубилась."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Хтось украв сумку. Ти просиш: викличте поліцію.",
+     "right": "Llame a la policía.",
+     "wrong": [
+      "Llame a la nevera.",
+      "Llame a la silla."
+     ],
+     "why": "Викличте поліцію: Llame a la policía."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сумка». Слово починається на b.",
+     "sentence": "He perdido mi ___.",
+     "answers": [
+      "bolso"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Сумка: bolso."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El bolso|Gracias|Hola] está aquí.",
+     "why": "El bolso: сумка."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про крадіжку.",
+     "right": [
+      "Me han robado",
+      "El ladrón",
+      "La policía"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Robado, ladrón, policía: про крадіжку."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що заблукав. Що скажеш?",
+     "right": "Estoy perdido.",
+     "wrong": [
+      "Estoy en la parada.",
+      "Estoy en la puerta."
+     ],
+     "why": "Заблукав: Estoy perdido."
+    }
+   ]
+  },
+  {
+   "title": "Усе гаразд?",
+   "goal": "Сказати, що ти в порядку, попросити почекати й спитати, що сталося.",
+   "repeat": [
+    "Perdone",
+    "Un momento",
+    "La policía",
+    "Es urgente"
+   ],
+   "words": [
+    {
+     "cs": "Estoy bien",
+     "uk": "я в порядку",
+     "say": "естой б’єн",
+     "exCs": "No, gracias. Estoy bien.",
+     "exUk": "Ні, дякую. Я в порядку."
+    },
+    {
+     "cs": "Todo está bien",
+     "uk": "усе гаразд",
+     "say": "тодо еста б’єн",
+     "exCs": "Sí, todo está bien.",
+     "exUk": "Так, усе гаразд."
+    },
+    {
+     "cs": "Espere aquí",
+     "uk": "почекайте тут",
+     "say": "еспере акі",
+     "exCs": "Espere aquí, por favor.",
+     "exUk": "Почекайте тут, будь ласка."
+    },
+    {
+     "cs": "¿Qué ha pasado?",
+     "uk": "що сталося",
+     "say": "ке а пасадо",
+     "exCs": "¿Qué ha pasado aquí?",
+     "exUk": "Що тут сталося?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш людину почекати тут. Ви на «ви».",
+     "right": "Espere aquí, por favor.",
+     "wrong": [
+      "Espere la silla, por favor.",
+      "Espere la luz, por favor."
+     ],
+     "why": "Просимо почекати: Espere aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Estoy bien",
+       "я в порядку"
+      ],
+      [
+       "Todo está bien",
+       "усе гаразд"
+      ],
+      [
+       "Espere aquí",
+       "почекайте тут"
+      ],
+      [
+       "¿Qué ha pasado?",
+       "що сталося"
+      ]
+     ],
+     "why": "Чотири фрази, коли щось сталося."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти впав, але нічого страшного. Тебе питають, як ти.",
+     "right": "Estoy bien.",
+     "wrong": [
+      "Estoy una llave.",
+      "Estoy una cama."
+     ],
+     "why": "Усе добре: Estoy bien."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Todo está bien» означає «усе гаразд».",
+     "answer": true,
+     "why": "Todo está bien: усе гаразд."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай поліцейському.",
+     "dialogue": [
+      [
+       "Policía",
+       "La policía está aquí. ¿Qué ha pasado?"
+      ]
+     ],
+     "right": "Un momento. Estoy bien.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Поліцейський питає, що сталося. Відповідаємо: Un momento. Estoy bien."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «тут». Слово починається на a.",
+     "sentence": "Espere ___, por favor.",
+     "answers": [
+      "aqui"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Тут: aquí."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази, коли щось сталося.",
+     "right": [
+      "Estoy bien",
+      "Todo está bien",
+      "Espere aquí"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Estoy bien, todo está bien, espere aquí: після події."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, es urgente. [¿Qué ha pasado?|Gracias|Hola]",
+     "why": "Qué ha pasado: що сталося."
+    }
+   ]
+  },
+  {
+   "title": "Хто допоможе?",
+   "goal": "Назвати людей, які можуть допомогти: друга, сусідку, поліцейського, начальника.",
+   "repeat": [
+    "El vecino",
+    "Perdone",
+    "Necesito ayuda",
+    "La policía"
+   ],
+   "words": [
+    {
+     "cs": "Un amigo",
+     "uk": "друг",
+     "say": "ун аміго",
+     "exCs": "Un amigo me ayuda.",
+     "exUk": "Друг мені допомагає."
+    },
+    {
+     "cs": "La vecina",
+     "uk": "сусідка",
+     "say": "ла бесіна",
+     "exCs": "La vecina vive aquí.",
+     "exUk": "Сусідка живе тут."
+    },
+    {
+     "cs": "El policía",
+     "uk": "поліцейський",
+     "say": "ель полісія",
+     "exCs": "El policía está allí.",
+     "exUk": "Поліцейський там."
+    },
+    {
+     "cs": "Mi jefe",
+     "uk": "мій начальник",
+     "say": "мі хефе",
+     "exCs": "Mi jefe trabaja hoy.",
+     "exUk": "Мій начальник сьогодні працює."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Un amigo",
+       "друг"
+      ],
+      [
+       "La vecina",
+       "сусідка"
+      ],
+      [
+       "El policía",
+       "поліцейський"
+      ],
+      [
+       "Mi jefe",
+       "мій начальник"
+      ]
+     ],
+     "why": "Чотири слова про людей, які допоможуть."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти показуєш свою сусідку й кажеш: це моя сусідка.",
+     "right": "Es mi vecina.",
+     "wrong": [
+      "Es mi llave.",
+      "Es mi cama."
+     ],
+     "why": "Це сусідка: Es mi vecina."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, де поліцейський. Ви на «ви».",
+     "right": "Perdone, ¿dónde está el policía?",
+     "wrong": [
+      "Perdone, ¿dónde está la nevera?",
+      "Perdone, ¿dónde está la hora?"
+     ],
+     "why": "Де поліцейський: ¿Dónde está el policía?"
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай другові.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Necesitas ayuda?"
+      ]
+     ],
+     "right": "Necesito ayuda, amigo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи потрібна допомога. Відповідаємо: Necesito ayuda."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La policía» — це поліція, а «El policía» — поліцейський.",
+     "answer": true,
+     "why": "La policía: поліція. El policía: поліцейський."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «друг». Слово починається на a.",
+     "sentence": "Mi ___ vive aquí.",
+     "answers": [
+      "amigo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Друг: amigo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про людей.",
+     "right": [
+      "Un amigo",
+      "La vecina",
+      "Mi jefe"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Amigo, vecina, jefe: про людей."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El vecino|Gracias|Hola] y la vecina viven aquí.",
+     "why": "El vecino: сусід."
+    }
+   ]
+  },
+  {
+   "title": "Біда: повідомлення",
+   "goal": "Прочитати повідомлення про те, що сталося.",
+   "repeat": [
+    "Estoy bien",
+    "Todo está bien",
+    "Espere aquí",
+    "¿Qué ha pasado?",
+    "Un amigo",
+    "La vecina",
+    "El policía",
+    "Mi jefe"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola. Estoy en el parque. Estoy bien. Un momento, por favor.",
+     "question": "Що пише Марта?",
+     "right": "Вона в парку й у неї все гаразд",
+     "wrong": [
+      "Вона загубила сумку й чекає поліцію",
+      "Вона вдома й їй потрібна швидка допомога"
+     ],
+     "why": "Estoy en el parque. Estoy bien: я в парку, я в порядку."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Estoy bien",
+       "я в порядку"
+      ],
+      [
+       "Todo está bien",
+       "усе гаразд"
+      ],
+      [
+       "Espere aquí",
+       "почекайте тут"
+      ],
+      [
+       "¿Qué ha pasado?",
+       "що сталося"
+      ],
+      [
+       "Un amigo",
+       "друг"
+      ]
+     ],
+     "why": "Слова про те, що сталося."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El policía» означає «поліцейський».",
+     "answer": true,
+     "why": "El policía: поліцейський."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Jefe",
+     "body": "Hola. Hoy no hay trabajo. Estoy bien. Hasta el lunes.",
+     "question": "Коли знову на роботу?",
+     "right": "У понеділок",
+     "wrong": [
+      "У п’ятницю після обіду",
+      "У середу після роботи"
+     ],
+     "why": "Hasta el lunes: до понеділка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай поліцейському.",
+     "dialogue": [
+      [
+       "Policía",
+       "La vecina está aquí. ¿Todo está bien?"
+      ]
+     ],
+     "right": "Sí, estoy bien.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Поліцейський питає, чи все гаразд. Відповідаємо: Sí, estoy bien."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Почекайте тут, будь ласка». Почни зі слова «Espere».",
+     "sentence": "Espere aquí por favor",
+     "why": "Спершу espere aquí, потім por favor."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти показуєш начальника й кажеш: це мій начальник.",
+     "right": "Es mi jefe.",
+     "wrong": [
+      "Es mi llave.",
+      "Es mi cama."
+     ],
+     "why": "Це начальник: Es mi jefe."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, [¿qué ha pasado?|gracias|hola]",
+     "why": "Qué ha pasado: що сталося."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про людей.",
+     "right": [
+      "Un amigo",
+      "La vecina",
+      "Mi jefe"
+     ],
+     "wrong": [
+      "La parada",
+      "Un billete"
+     ],
+     "why": "Amigo, vecina, jefe: про людей."
+    }
+   ]
+  },
+  {
+   "title": "Допоможіть: практика",
+   "goal": "Закріпити слова про допомогу й біду.",
+   "repeat": [
+    "¿Puede ayudarme?",
+    "Socorro",
+    "Una emergencia",
+    "Estoy perdida",
+    "Me han robado",
+    "La policía",
+    "Estoy bien",
+    "Espere aquí"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Socorro» означає «рятуйте».",
+     "answer": true,
+     "why": "Socorro: рятуйте."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Біда чи спокій?",
+     "groups": {
+      "Біда": [
+       "Socorro",
+       "Fuego",
+       "Me han robado"
+      ],
+      "Спокій": [
+       "Estoy bien",
+       "Todo está bien",
+       "Espere aquí"
+      ]
+     },
+     "why": "Socorro, fuego, me han robado: біда. Estoy bien, todo está bien, espere aquí: спокій."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Perdone, ¿{puede} ayudarme?",
+      "Llame a la {policía}.",
+      "Estoy {perdida}."
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Puede, policía, perdida. Gracias тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "¿Puede ayudarme?",
+       "ви можете мені допомогти"
+      ],
+      [
+       "Una emergencia",
+       "екстрений випадок"
+      ],
+      [
+       "La policía",
+       "поліція"
+      ],
+      [
+       "Estoy perdida",
+       "я заблукала"
+      ]
+     ],
+     "why": "Слова про допомогу й біду."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Горить. Ти кричиш: рятуйте.",
+     "right": "¡Socorro!",
+     "wrong": [
+      "¡Silla!",
+      "¡Nevera!"
+     ],
+     "why": "Рятуйте: Socorro."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «заблукала». Слово починається на p.",
+     "sentence": "Estoy ___.",
+     "answers": [
+      "perdida"
+     ],
+     "hint": "Сім літер.",
+     "why": "Заблукала: perdida."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай поліцейському.",
+     "dialogue": [
+      [
+       "Policía",
+       "¿Qué ha pasado?"
+      ]
+     ],
+     "right": "Me han robado.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Поліцейський питає, що сталося. Відповідаємо: Me han robado."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в тебе все гаразд.",
+     "right": "Estoy bien.",
+     "wrong": [
+      "Estoy en la nevera.",
+      "Estoy en la silla."
+     ],
+     "why": "Усе гаразд: Estoy bien."
+    }
+   ]
+  }
+ ]
+}
