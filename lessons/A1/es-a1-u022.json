@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u022",
+ "lessons": [
+  {
+   "title": "Сорочка, спідниця, сукня",
+   "goal": "Назвати сорочку, спідницю й сукню та спитати про розмір.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La camisa",
+     "uk": "сорочка",
+     "say": "ла каміса",
+     "exCs": "La camisa está aquí.",
+     "exUk": "Сорочка тут."
+    },
+    {
+     "cs": "La falda",
+     "uk": "спідниця",
+     "say": "ла фальда",
+     "exCs": "La falda está aquí.",
+     "exUk": "Спідниця тут."
+    },
+    {
+     "cs": "El vestido",
+     "uk": "сукня",
+     "say": "ель вестідо",
+     "exCs": "El vestido está aquí.",
+     "exUk": "Сукня тут."
+    },
+    {
+     "cs": "¿Qué talla?",
+     "uk": "який розмір?",
+     "say": "ке тайя",
+     "exCs": "¿Qué talla, señor?",
+     "exUk": "Який розмір, пане?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що сорочка тут.",
+     "right": "La camisa está aquí.",
+     "wrong": [
+      "La camisa está aquí la silla y la luz.",
+      "La camisa está aquí el pan y la cama."
+     ],
+     "why": "Сорочка тут: la camisa está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La camisa",
+       "сорочка"
+      ],
+      [
+       "La falda",
+       "спідниця"
+      ],
+      [
+       "El vestido",
+       "сукня"
+      ],
+      [
+       "¿Qué talla?",
+       "який розмір?"
+      ]
+     ],
+     "why": "Сорочка, спідниця, сукня і питання «який розмір?»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що спідниця на столі.",
+     "right": "La falda está en la mesa.",
+     "wrong": [
+      "La falda está en la mesa la silla, la luz.",
+      "La falda está en la mesa el pan, gracias."
+     ],
+     "why": "Спідниця на столі: la falda está en la mesa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El vestido» означає «сукня».",
+     "answer": true,
+     "why": "El vestido: сукня."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "El vestido es muy bonito."
+      ]
+     ],
+     "right": "¿Qué talla?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сукня гарна. Питаємо про розмір: ¿qué talla?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сукня». Слово починається на v.",
+     "sentence": "El ___ es muy bonito.",
+     "answers": [
+      "vestido"
+     ],
+     "hint": "Сім літер.",
+     "why": "Сукня: vestido, її носять жінки."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Me pongo [la camisa|gracias|hola].",
+     "why": "Me pongo la camisa: одягаю сорочку."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про одяг.",
+     "right": [
+      "La camisa",
+      "La falda",
+      "El vestido"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La camisa, la falda, el vestido: сорочка, спідниця, сукня."
+    }
+   ]
+  },
+  {
+   "title": "Джинси, светр, шкарпетки",
+   "goal": "Назвати джинси, светр і шкарпетки та сказати «мені завеликий».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Los vaqueros",
+     "uk": "джинси",
+     "say": "лос вакерос",
+     "exCs": "Los vaqueros están aquí.",
+     "exUk": "Джинси тут."
+    },
+    {
+     "cs": "El jersey",
+     "uk": "светр",
+     "say": "ель херсей",
+     "exCs": "El jersey está aquí.",
+     "exUk": "Светр тут."
+    },
+    {
+     "cs": "Los calcetines",
+     "uk": "шкарпетки",
+     "say": "лос кальсетінес",
+     "exCs": "Los calcetines están aquí.",
+     "exUk": "Шкарпетки тут."
+    },
+    {
+     "cs": "Me queda grande",
+     "uk": "мені завеликий",
+     "say": "ме кеда гранде",
+     "exCs": "Me queda grande, gracias.",
+     "exUk": "Мені завеликий, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Los vaqueros",
+       "джинси"
+      ],
+      [
+       "El jersey",
+       "светр"
+      ],
+      [
+       "Los calcetines",
+       "шкарпетки"
+      ],
+      [
+       "Me queda grande",
+       "мені завеликий"
+      ]
+     ],
+     "why": "Джинси, светр, шкарпетки і фраза «мені завеликий»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що джинси тут.",
+     "right": "Los vaqueros están aquí.",
+     "wrong": [
+      "Los vaqueros están aquí la silla y la luz.",
+      "Los vaqueros están aquí el pan y la cama."
+     ],
+     "why": "Джинси тут: los vaqueros están aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що светр на стільці.",
+     "right": "El jersey está en la silla.",
+     "wrong": [
+      "El jersey está en la silla la silla, la luz.",
+      "El jersey está en la silla el pan, gracias."
+     ],
+     "why": "Светр на стільці: el jersey está en la silla."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo te queda el jersey?"
+      ]
+     ],
+     "right": "Me queda grande.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про светр. Він завеликий: me queda grande."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Los calcetines» означає «шкарпетки».",
+     "answer": true,
+     "why": "Los calcetines: шкарпетки."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «джинси». Слово починається на v.",
+     "sentence": "Los ___ son azules.",
+     "answers": [
+      "vaqueros"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Джинси: vaqueros, синя тканина."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про одяг.",
+     "right": [
+      "Los vaqueros",
+      "El jersey",
+      "Los calcetines"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Los vaqueros, el jersey, los calcetines: джинси, светр, шкарпетки."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Llevo [los vaqueros|gracias|hola].",
+     "why": "Llevo los vaqueros: ношу джинси."
+    }
+   ]
+  },
+  {
+   "title": "Одяг: практика",
+   "goal": "Закріпити сорочку, спідницю, сукню, джинси, светр і шкарпетки.",
+   "repeat": [
+    "La camisa",
+    "La falda",
+    "El vestido",
+    "¿Qué talla?",
+    "Los vaqueros",
+    "El jersey",
+    "Los calcetines",
+    "Me queda grande"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«¿Qué talla?» означає «який розмір?».",
+     "answer": true,
+     "why": "¿Qué talla?: який розмір?"
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Hola. Quiero una camisa.",
+      "Vendedora: Muy bien. ¿Qué talla?",
+      "Pablo: Me queda grande, gracias.",
+      "Vendedora: Entonces la otra."
+     ],
+     "why": "Спершу вітання й бажання, далі питання про розмір, відповідь і рішення."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La camisa",
+       "сорочка"
+      ],
+      [
+       "La falda",
+       "спідниця"
+      ],
+      [
+       "El vestido",
+       "сукня"
+      ],
+      [
+       "Los vaqueros",
+       "джинси"
+      ],
+      [
+       "El jersey",
+       "светр"
+      ]
+     ],
+     "why": "Сорочка, спідниця, сукня, джинси, светр."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що шкарпетки тут.",
+     "right": "Los calcetines están aquí.",
+     "wrong": [
+      "Los calcetines están aquí la silla y la luz.",
+      "Los calcetines están aquí el pan y la cama."
+     ],
+     "why": "Шкарпетки тут: los calcetines están aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «светр». Слово починається на j.",
+     "sentence": "En invierno llevo el ___.",
+     "answers": [
+      "jersey"
+     ],
+     "hint": "Шість літер.",
+     "why": "Светр: jersey, в ньому тепло."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta pregunta por el tamaño: [¿Qué talla?|Adiós|Buenos días].",
+     "why": "Марта питає про розмір: ¿qué talla?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що джинси на ліжку.",
+     "right": "Los vaqueros están en la cama.",
+     "wrong": [
+      "Los vaqueros están en la cama la silla, la luz.",
+      "Los vaqueros están en la cama el pan, gracias."
+     ],
+     "why": "Джинси на ліжку: los vaqueros están en la cama."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про одяг.",
+     "right": [
+      "El jersey",
+      "Los calcetines",
+      "La falda"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El jersey, los calcetines, la falda: светр, шкарпетки, спідниця."
+    }
+   ]
+  },
+  {
+   "title": "Шарф, шапка, пасок",
+   "goal": "Назвати шарф, шапку й пасок та сказати «мені замалий».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La bufanda",
+     "uk": "шарф",
+     "say": "ла буфанда",
+     "exCs": "La bufanda está aquí.",
+     "exUk": "Шарф тут."
+    },
+    {
+     "cs": "El gorro",
+     "uk": "шапка",
+     "say": "ель горро",
+     "exCs": "El gorro está aquí.",
+     "exUk": "Шапка тут."
+    },
+    {
+     "cs": "El cinturón",
+     "uk": "пасок",
+     "say": "ель сінтурон",
+     "exCs": "El cinturón está aquí.",
+     "exUk": "Пасок тут."
+    },
+    {
+     "cs": "Me queda pequeño",
+     "uk": "мені замалий",
+     "say": "ме кеда пекеньо",
+     "exCs": "Me queda pequeño, gracias.",
+     "exUk": "Мені замалий, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El cinturón» означає «пасок».",
+     "answer": true,
+     "why": "El cinturón: пасок."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що шарф тут.",
+     "right": "La bufanda está aquí.",
+     "wrong": [
+      "La bufanda está aquí la silla y la luz.",
+      "La bufanda está aquí el pan y la cama."
+     ],
+     "why": "Шарф тут: la bufanda está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La bufanda",
+       "шарф"
+      ],
+      [
+       "El gorro",
+       "шапка"
+      ],
+      [
+       "El cinturón",
+       "пасок"
+      ],
+      [
+       "Me queda pequeño",
+       "мені замалий"
+      ]
+     ],
+     "why": "Шарф, шапка, пасок і фраза «мені замалий»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що шапка на столі.",
+     "right": "El gorro está en la mesa.",
+     "wrong": [
+      "El gorro está en la mesa la silla, la luz.",
+      "El gorro está en la mesa el pan, gracias."
+     ],
+     "why": "Шапка на столі: el gorro está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Pablo prueba el gorro."
+      ]
+     ],
+     "right": "Me queda pequeño.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Пабло приміряє шапку. Вона замала: me queda pequeño."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «шарф». Слово починається на b.",
+     "sentence": "La ___ está en el cuello.",
+     "answers": [
+      "bufanda"
+     ],
+     "hint": "Сім літер.",
+     "why": "Шарф: bufanda, він гріє шию."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про одяг.",
+     "right": [
+      "La bufanda",
+      "El gorro",
+      "El cinturón"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La bufanda, el gorro, el cinturón: шарф, шапка, пасок."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En invierno llevo [el gorro|gracias|hola].",
+     "why": "En invierno llevo el gorro: взимку ношу шапку."
+    }
+   ]
+  },
+  {
+   "title": "Кеди, сандалі, піжама",
+   "goal": "Назвати кеди, сандалі й піжаму та знайти примірочну.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Las zapatillas",
+     "uk": "кеди",
+     "say": "лас сапатійяс",
+     "exCs": "Las zapatillas están aquí.",
+     "exUk": "Кеди тут."
+    },
+    {
+     "cs": "Las sandalias",
+     "uk": "сандалі",
+     "say": "лас сандаліяс",
+     "exCs": "Las sandalias están aquí.",
+     "exUk": "Сандалі тут."
+    },
+    {
+     "cs": "El pijama",
+     "uk": "піжама",
+     "say": "ель піхама",
+     "exCs": "El pijama está aquí.",
+     "exUk": "Піжама тут."
+    },
+    {
+     "cs": "El probador",
+     "uk": "примірочна",
+     "say": "ель пробадор",
+     "exCs": "El probador está aquí.",
+     "exUk": "Примірочна тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сандалі біля ліжка.",
+     "right": "Las sandalias están en la cama.",
+     "wrong": [
+      "Las sandalias están en la cama la silla, la luz.",
+      "Las sandalias están en la cama el pan, gracias."
+     ],
+     "why": "Сандалі біля ліжка: las sandalias están en la cama."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кеди тут.",
+     "right": "Las zapatillas están aquí.",
+     "wrong": [
+      "Las zapatillas están aquí la silla y la luz.",
+      "Las zapatillas están aquí el pan y la cama."
+     ],
+     "why": "Кеди тут: las zapatillas están aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Las zapatillas",
+       "кеди"
+      ],
+      [
+       "Las sandalias",
+       "сандалі"
+      ],
+      [
+       "El pijama",
+       "піжама"
+      ],
+      [
+       "El probador",
+       "примірочна"
+      ]
+     ],
+     "why": "Кеди, сандалі, піжама і примірочна."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El pijama» означає «піжама».",
+     "answer": true,
+     "why": "El pijama: піжама."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde pruebo la camisa?"
+      ]
+     ],
+     "right": "El probador.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де приміряти. Відповідаємо: el probador."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «піжама». Слово починається на p.",
+     "sentence": "Duermo con el ___.",
+     "answers": [
+      "pijama"
+     ],
+     "hint": "Шість літер.",
+     "why": "Піжама: pijama, в ній сплять."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo está en [el probador|gracias|hola].",
+     "why": "Pablo está en el probador: Пабло в примірочній."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про одяг.",
+     "right": [
+      "Las zapatillas",
+      "Las sandalias",
+      "El pijama"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Las zapatillas, las sandalias, el pijama: кеди, сандалі, піжама."
+    }
+   ]
+  },
+  {
+   "title": "Шапка й кеди: практика",
+   "goal": "Закріпити шарф, шапку, пасок, кеди, сандалі й піжаму.",
+   "repeat": [
+    "La bufanda",
+    "El gorro",
+    "El cinturón",
+    "Me queda pequeño",
+    "Las zapatillas",
+    "Las sandalias",
+    "El pijama",
+    "El probador"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La bufanda",
+       "шарф"
+      ],
+      [
+       "El gorro",
+       "шапка"
+      ],
+      [
+       "El cinturón",
+       "пасок"
+      ],
+      [
+       "Las sandalias",
+       "сандалі"
+      ],
+      [
+       "El pijama",
+       "піжама"
+      ]
+     ],
+     "why": "Шарф, шапка, пасок, сандалі, піжама."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Vendedora: Buenos días. ¿Qué busca?",
+      "Marta: Un gorro y una bufanda.",
+      "Vendedora: Aquí tiene. ¿Algo más?",
+      "Marta: Las zapatillas, gracias."
+     ],
+     "why": "Спершу вітання й питання, далі прохання, пропозиція й відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Me queda pequeño» означає «мені замалий».",
+     "answer": true,
+     "why": "Me queda pequeño: мені замалий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що шапка тут.",
+     "right": "El gorro está aquí.",
+     "wrong": [
+      "El gorro está aquí la silla y la luz.",
+      "El gorro está aquí el pan y la cama."
+     ],
+     "why": "Шапка тут: el gorro está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «пасок». Слово починається на c.",
+     "sentence": "El ___ está en los vaqueros.",
+     "answers": [
+      "cinturon"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Пасок: cinturón, ним затягують штани."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta busca la cabina: [¿Dónde está el probador?|Adiós|Buenos días].",
+     "why": "Марта шукає примірочну: ¿dónde está el probador?"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про одяг.",
+     "right": [
+      "El gorro",
+      "El pijama",
+      "El cinturón"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El gorro, el pijama, el cinturón: шапка, піжама, пасок."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що шарф на стільці.",
+     "right": "La bufanda está en la silla.",
+     "wrong": [
+      "La bufanda está en la silla la silla, la luz.",
+      "La bufanda está en la silla el pan, gracias."
+     ],
+     "why": "Шарф на стільці: la bufanda está en la silla."
+    }
+   ]
+  },
+  {
+   "title": "Костюм, краватка, капелюх",
+   "goal": "Назвати костюм, краватку й капелюх та спитати «можна приміряти?».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El traje",
+     "uk": "костюм",
+     "say": "ель трахе",
+     "exCs": "El traje está aquí.",
+     "exUk": "Костюм тут."
+    },
+    {
+     "cs": "La corbata",
+     "uk": "краватка",
+     "say": "ла корбата",
+     "exCs": "La corbata está aquí.",
+     "exUk": "Краватка тут."
+    },
+    {
+     "cs": "El sombrero",
+     "uk": "капелюх",
+     "say": "ель сомбреро",
+     "exCs": "El sombrero está aquí.",
+     "exUk": "Капелюх тут."
+    },
+    {
+     "cs": "¿Puedo probármelo?",
+     "uk": "можна приміряти?",
+     "say": "пуедо пробармело",
+     "exCs": "¿Puedo probármelo, señor?",
+     "exUk": "Можна приміряти, пане?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "Este traje es nuevo."
+      ]
+     ],
+     "right": "¿Puedo probármelo?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Костюм новий. Просимо приміряти: ¿puedo probármelo?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El traje",
+       "костюм"
+      ],
+      [
+       "La corbata",
+       "краватка"
+      ],
+      [
+       "El sombrero",
+       "капелюх"
+      ],
+      [
+       "¿Puedo probármelo?",
+       "можна приміряти?"
+      ]
+     ],
+     "why": "Костюм, краватка, капелюх і питання «можна приміряти?»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що костюм тут.",
+     "right": "El traje está aquí.",
+     "wrong": [
+      "El traje está aquí la silla y la luz.",
+      "El traje está aquí el pan y la cama."
+     ],
+     "why": "Костюм тут: el traje está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El sombrero» означає «капелюх».",
+     "answer": true,
+     "why": "El sombrero: капелюх."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що краватка на ліжку.",
+     "right": "La corbata está en la cama.",
+     "wrong": [
+      "La corbata está en la cama la silla, la luz.",
+      "La corbata está en la cama el pan, gracias."
+     ],
+     "why": "Краватка на ліжку: la corbata está en la cama."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «краватка». Слово починається на c.",
+     "sentence": "El señor lleva la ___.",
+     "answers": [
+      "corbata"
+     ],
+     "hint": "Сім літер.",
+     "why": "Краватка: corbata, її носять із костюмом."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про одяг.",
+     "right": [
+      "El traje",
+      "La corbata",
+      "El sombrero"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El traje, la corbata, el sombrero: костюм, краватка, капелюх."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El señor lleva [el traje|gracias|hola].",
+     "why": "El señor lleva el traje: пан у костюмі."
+    }
+   ]
+  },
+  {
+   "title": "Кишеня, ґудзик, блискавка",
+   "goal": "Назвати кишеню, ґудзик, блискавку й окуляри.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El bolsillo",
+     "uk": "кишеня",
+     "say": "ель больсійо",
+     "exCs": "El bolsillo está aquí.",
+     "exUk": "Кишеня тут."
+    },
+    {
+     "cs": "El botón",
+     "uk": "ґудзик",
+     "say": "ель ботон",
+     "exCs": "El botón está aquí.",
+     "exUk": "Ґудзик тут."
+    },
+    {
+     "cs": "La cremallera",
+     "uk": "блискавка",
+     "say": "ла кремайєра",
+     "exCs": "La cremallera está aquí.",
+     "exUk": "Блискавка тут."
+    },
+    {
+     "cs": "Las gafas",
+     "uk": "окуляри",
+     "say": "лас гафас",
+     "exCs": "Las gafas están aquí.",
+     "exUk": "Окуляри тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кишеня тут.",
+     "right": "El bolsillo está aquí.",
+     "wrong": [
+      "El bolsillo está aquí la silla y la luz.",
+      "El bolsillo está aquí el pan y la cama."
+     ],
+     "why": "Кишеня тут: el bolsillo está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ґудзик на столі.",
+     "right": "El botón está en la mesa.",
+     "wrong": [
+      "El botón está en la mesa la silla, la luz.",
+      "El botón está en la mesa el pan, gracias."
+     ],
+     "why": "Ґудзик на столі: el botón está en la mesa."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El bolsillo",
+       "кишеня"
+      ],
+      [
+       "El botón",
+       "ґудзик"
+      ],
+      [
+       "La cremallera",
+       "блискавка"
+      ],
+      [
+       "Las gafas",
+       "окуляри"
+      ]
+     ],
+     "why": "Кишеня, ґудзик, блискавка й окуляри."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La cremallera» означає «блискавка».",
+     "answer": true,
+     "why": "La cremallera: блискавка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué buscas?"
+      ]
+     ],
+     "right": "Las gafas.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що ти шукаєш. Окуляри: las gafas."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ґудзик». Слово починається на b.",
+     "sentence": "Falta un ___ en la camisa.",
+     "answers": [
+      "boton"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Ґудзик: botón, ним застібають сорочку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El móvil está en [el bolsillo|gracias|hola].",
+     "why": "El móvil está en el bolsillo: телефон у кишені."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про одяг.",
+     "right": [
+      "El bolsillo",
+      "El botón",
+      "La cremallera"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El bolsillo, el botón, la cremallera: кишеня, ґудзик, блискавка."
+    }
+   ]
+  },
+  {
+   "title": "Одяг: повідомлення",
+   "goal": "Прочитати повідомлення про покупку одягу.",
+   "repeat": [
+    "El traje",
+    "La corbata",
+    "El sombrero",
+    "¿Puedo probármelo?",
+    "El bolsillo",
+    "El botón",
+    "La cremallera",
+    "Las gafas"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Estoy en la tienda de ropa. Busco el traje y la corbata para la boda. ¿Puedo probármelo? Voy al probador.",
+     "question": "Що шукає Марта?",
+     "right": "Костюм і краватку",
+     "wrong": [
+      "Шапку й шарф",
+      "Кеди й піжаму"
+     ],
+     "why": "El traje y la corbata: костюм і краватка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El bolsillo",
+       "кишеня"
+      ],
+      [
+       "El botón",
+       "ґудзик"
+      ],
+      [
+       "La cremallera",
+       "блискавка"
+      ],
+      [
+       "Las gafas",
+       "окуляри"
+      ],
+      [
+       "El traje",
+       "костюм"
+      ]
+     ],
+     "why": "Кишеня, ґудзик, блискавка, окуляри, костюм."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Mira, el sombrero me queda bien. Pero falta un botón y no tiene bolsillo. ¿Dónde están las gafas?",
+     "question": "Що не так із капелюхом?",
+     "right": "Бракує ґудзика",
+     "wrong": [
+      "Він завеликий",
+      "Він брудний"
+     ],
+     "why": "Falta un botón: бракує ґудзика."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«¿Puedo probármelo?» означає «можна приміряти?».",
+     "answer": true,
+     "why": "¿Puedo probármelo?: можна приміряти?"
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "Es muy elegante."
+      ]
+     ],
+     "right": "¿Puedo probármelo?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Костюм елегантний. Просимо приміряти: ¿puedo probármelo?"
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що краватка тут.",
+     "right": "La corbata está aquí.",
+     "wrong": [
+      "La corbata está aquí la silla y la luz.",
+      "La corbata está aquí el pan y la cama."
+     ],
+     "why": "Краватка тут: la corbata está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Мені завеликий». Почни зі слова «Me».",
+     "sentence": "Me queda grande",
+     "why": "Фраза: me queda grande."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Los [calcetines|gracias|hola] están en el cajón.",
+     "why": "Los calcetines están en el cajón: шкарпетки в шухляді."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про одяг.",
+     "right": [
+      "El sombrero",
+      "La corbata",
+      "Las gafas"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El sombrero, la corbata, las gafas: капелюх, краватка, окуляри."
+    }
+   ]
+  },
+  {
+   "title": "Одяг: повторення",
+   "goal": "Закріпити одяг, взуття й дрібниці.",
+   "repeat": [
+    "El traje",
+    "La corbata",
+    "El sombrero",
+    "El bolsillo",
+    "La cremallera",
+    "Las gafas",
+    "Las zapatillas",
+    "La camisa"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El probador» означає «примірочна».",
+     "answer": true,
+     "why": "El probador: примірочна."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Одяг чи взуття?",
+     "groups": {
+      "Одяг": [
+       "La camisa",
+       "El vestido",
+       "La falda"
+      ],
+      "Взуття": [
+       "Las zapatillas",
+       "Las sandalias",
+       "Las botas"
+      ]
+     },
+     "why": "La camisa, el vestido, la falda: одяг. Las zapatillas, las sandalias, las botas: взуття."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Me pongo el {sombrero}.",
+      "Cierro la {cremallera}.",
+      "Llevo las {gafas}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Sombrero, cremallera, gafas. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El traje",
+       "костюм"
+      ],
+      [
+       "La corbata",
+       "краватка"
+      ],
+      [
+       "El bolsillo",
+       "кишеня"
+      ],
+      [
+       "Las gafas",
+       "окуляри"
+      ],
+      [
+       "Las zapatillas",
+       "кеди"
+      ]
+     ],
+     "why": "Костюм, краватка, кишеня, окуляри, кеди."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ґудзик тут.",
+     "right": "El botón está aquí.",
+     "wrong": [
+      "El botón está aquí la silla y la luz.",
+      "El botón está aquí el pan y la cama."
+     ],
+     "why": "Ґудзик тут: el botón está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «окуляри». Слово починається на g.",
+     "sentence": "Llevo las ___ en la nariz.",
+     "answers": [
+      "gafas"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Окуляри: gafas, їх носять на носі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué talla?"
+      ]
+     ],
+     "right": "Me queda grande.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про розмір. Відповідаємо: me queda grande."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про одяг.",
+     "right": [
+      "La cremallera",
+      "El sombrero",
+      "La corbata"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La cremallera, el sombrero, la corbata: блискавка, капелюх, краватка."
+    }
+   ]
+  }
+ ]
+}
