@@ -1,0 +1,1318 @@
+{
+ "id": "es-a0-u024",
+ "lessons": [
+  {
+   "title": "Добре й погано",
+   "goal": "Сказати, що добре, що погано і що нормально.",
+   "repeat": [
+    "Muy bien",
+    "Gracias",
+    "Perdone"
+   ],
+   "words": [
+    {
+     "cs": "Es bueno",
+     "uk": "це добре",
+     "say": "ес буено",
+     "exCs": "El café es bueno.",
+     "exUk": "Кава добра."
+    },
+    {
+     "cs": "Es malo",
+     "uk": "це погано",
+     "say": "ес мало",
+     "exCs": "El café es malo.",
+     "exUk": "Кава погана."
+    },
+    {
+     "cs": "Está bien",
+     "uk": "нормально",
+     "say": "еста б’єн",
+     "exCs": "Está bien, gracias.",
+     "exUk": "Нормально, дякую."
+    },
+    {
+     "cs": "Muy mal",
+     "uk": "дуже погано",
+     "say": "муй маль",
+     "exCs": "Muy mal, gracias.",
+     "exUk": "Дуже погано, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти пробуєш каву й кажеш, що вона добра.",
+     "right": "El café es bueno.",
+     "wrong": [
+      "El café es malo, gracias.",
+      "El café es la silla y la luz."
+     ],
+     "why": "Кава добра: el café es bueno."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Es bueno",
+       "це добре"
+      ],
+      [
+       "Es malo",
+       "це погано"
+      ],
+      [
+       "Está bien",
+       "нормально"
+      ],
+      [
+       "Muy mal",
+       "дуже погано"
+      ]
+     ],
+     "why": "Чотири фрази про те, що добре й що погано."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Тебе питають, як справи. Ти кажеш, що дуже погано.",
+     "right": "Muy mal, gracias.",
+     "wrong": [
+      "Muy bien, gracias, adiós.",
+      "Muy bueno, gracias, la silla."
+     ],
+     "why": "Дуже погано: muy mal."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Está bien» означає «дуже погано».",
+     "answer": false,
+     "why": "Está bien: нормально, а дуже погано: muy mal."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Hola, Pablo. ¿Cómo estás?"
+      ]
+     ],
+     "right": "Muy bien, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, як справи. Відповідаємо: Muy bien, gracias."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «погано». Слово починається на m.",
+     "sentence": "El café es ___.",
+     "answers": [
+      "malo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Погано: malo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, el pan [es bueno|gracias|hola].",
+     "why": "Es bueno: це добре."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про якість.",
+     "right": [
+      "Es bueno",
+      "Es malo",
+      "Está bien"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Es bueno, es malo, está bien: про якість."
+    }
+   ]
+  },
+  {
+   "title": "Нове й старе",
+   "goal": "Сказати, що нове, що старе, що повне й що порожнє.",
+   "repeat": [
+    "El móvil",
+    "El bolso",
+    "Es mío"
+   ],
+   "words": [
+    {
+     "cs": "Es nuevo",
+     "uk": "це нове",
+     "say": "ес нуево",
+     "exCs": "El móvil es nuevo.",
+     "exUk": "Телефон новий."
+    },
+    {
+     "cs": "Es viejo",
+     "uk": "це старе",
+     "say": "ес в’єхо",
+     "exCs": "El coche es viejo.",
+     "exUk": "Машина стара."
+    },
+    {
+     "cs": "Está lleno",
+     "uk": "повно",
+     "say": "еста йєно",
+     "exCs": "El bus está lleno.",
+     "exUk": "Автобус повний."
+    },
+    {
+     "cs": "Está vacío",
+     "uk": "порожньо",
+     "say": "еста васіо",
+     "exCs": "El bolso está vacío.",
+     "exUk": "Сумка порожня."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Es nuevo",
+       "це нове"
+      ],
+      [
+       "Es viejo",
+       "це старе"
+      ],
+      [
+       "Está lleno",
+       "повно"
+      ],
+      [
+       "Está vacío",
+       "порожньо"
+      ]
+     ],
+     "why": "Чотири фрази про речі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що телефон новий.",
+     "right": "El móvil es nuevo.",
+     "wrong": [
+      "El móvil es viejo, perdone.",
+      "El móvil es la silla y la luz."
+     ],
+     "why": "Телефон новий: el móvil es nuevo."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сумка порожня.",
+     "right": "El bolso está vacío.",
+     "wrong": [
+      "El bolso está lleno, gracias.",
+      "El bolso está nuevo, la silla."
+     ],
+     "why": "Сумка порожня: el bolso está vacío."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿De quién es el móvil?"
+      ]
+     ],
+     "right": "Es mío, es nuevo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про телефон. Відповідаємо: Es mío, es nuevo."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Está lleno» означає «порожньо».",
+     "answer": false,
+     "why": "Está lleno: повно, а порожньо: está vacío."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «старе». Слово починається на v.",
+     "sentence": "El coche es ___.",
+     "answers": [
+      "viejo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Старе: viejo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери, що ти кажеш про речі.",
+     "right": [
+      "Es nuevo",
+      "Es viejo",
+      "Está lleno"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Es nuevo, es viejo, está lleno: про речі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El coche [es viejo|gracias|hola].",
+     "why": "Es viejo: це старе."
+    }
+   ]
+  },
+  {
+   "title": "Добре, погано, нове, старе: практика",
+   "goal": "Закріпити слова про якість і речі.",
+   "repeat": [
+    "Es bueno",
+    "Es malo",
+    "Está bien",
+    "Muy mal",
+    "Es nuevo",
+    "Es viejo",
+    "Está lleno",
+    "Está vacío"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Es nuevo» означає «це нове».",
+     "answer": true,
+     "why": "Es nuevo: це нове."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Es nuevo el móvil?",
+      "Pablo: No, es viejo.",
+      "Marta: ¿Está bien?",
+      "Pablo: Está bien, gracias."
+     ],
+     "why": "Спершу питання про телефон і відповідь, далі питання, чи працює, і відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Es bueno",
+       "це добре"
+      ],
+      [
+       "Es malo",
+       "це погано"
+      ],
+      [
+       "Muy mal",
+       "дуже погано"
+      ],
+      [
+       "Está lleno",
+       "повно"
+      ],
+      [
+       "Está vacío",
+       "порожньо"
+      ]
+     ],
+     "why": "Слова про якість і речі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кава погана.",
+     "right": "El café es malo.",
+     "wrong": [
+      "El café es malo y la cama, gracias.",
+      "El café es bueno y nuevo, gracias."
+     ],
+     "why": "Кава погана: el café es malo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «добре». Слово починається на b.",
+     "sentence": "Está ___, gracias.",
+     "answers": [
+      "bien"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Нормально: está bien."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El pan [es bueno|gracias|hola].",
+     "why": "Es bueno: це добре."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сумка повна.",
+     "right": "El bolso está lleno.",
+     "wrong": [
+      "El bolso está vacío, gracias.",
+      "El bolso está nuevo, la silla."
+     ],
+     "why": "Сумка повна: el bolso está lleno."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про якість.",
+     "right": [
+      "Es nuevo",
+      "Es viejo",
+      "Muy mal"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Es nuevo, es viejo, muy mal: слова про якість."
+    }
+   ]
+  },
+  {
+   "title": "Гарний чи ні",
+   "goal": "Сказати, що гарне, що негарне, що брудне й що шумне.",
+   "repeat": [
+    "El piso",
+    "La casa",
+    "Limpio"
+   ],
+   "words": [
+    {
+     "cs": "Es bonito",
+     "uk": "це гарне",
+     "say": "ес боніто",
+     "exCs": "El barrio es bonito.",
+     "exUk": "Район гарний."
+    },
+    {
+     "cs": "Es feo",
+     "uk": "це негарне",
+     "say": "ес фео",
+     "exCs": "El coche es feo.",
+     "exUk": "Машина негарна."
+    },
+    {
+     "cs": "Está sucio",
+     "uk": "брудно",
+     "say": "еста сусіо",
+     "exCs": "El piso está sucio.",
+     "exUk": "Квартира брудна."
+    },
+    {
+     "cs": "Es ruidoso",
+     "uk": "це шумно",
+     "say": "ес руйдосо",
+     "exCs": "El barrio es ruidoso.",
+     "exUk": "Район шумний."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Es feo» означає «це гарне».",
+     "answer": false,
+     "why": "Es feo: це негарне, а гарне: es bonito."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що район гарний.",
+     "right": "El barrio es bonito.",
+     "wrong": [
+      "El barrio es feo, perdone.",
+      "El barrio es la silla y la luz."
+     ],
+     "why": "Район гарний: el barrio es bonito."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Es bonito",
+       "це гарне"
+      ],
+      [
+       "Es feo",
+       "це негарне"
+      ],
+      [
+       "Está sucio",
+       "брудно"
+      ],
+      [
+       "Es ruidoso",
+       "це шумно"
+      ]
+     ],
+     "why": "Чотири фрази про вигляд і шум."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що квартира брудна.",
+     "right": "El piso está sucio.",
+     "wrong": [
+      "El piso está bonito, gracias.",
+      "El piso está ruidoso, la silla."
+     ],
+     "why": "Квартира брудна: el piso está sucio."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "El piso está sucio. ¿Qué haces?"
+      ]
+     ],
+     "right": "Limpio la casa.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусідка питає, що ти робиш. Відповідаємо: Limpio la casa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «гарний». Слово починається на b.",
+     "sentence": "El barrio es ___.",
+     "answers": [
+      "bonito"
+     ],
+     "hint": "Шість літер.",
+     "why": "Гарний: bonito."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про вигляд і шум.",
+     "right": [
+      "Es bonito",
+      "Es feo",
+      "Es ruidoso"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Es bonito, es feo, es ruidoso: про вигляд і шум."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El coche [es feo|gracias|hola].",
+     "why": "Es feo: це негарне."
+    }
+   ]
+  },
+  {
+   "title": "Легко чи важко",
+   "goal": "Сказати, що легке, що важке, що швидке й що повільне.",
+   "repeat": [
+    "El formulario",
+    "El metro",
+    "El trabajo"
+   ],
+   "words": [
+    {
+     "cs": "Es fácil",
+     "uk": "це легко",
+     "say": "ес фасіль",
+     "exCs": "El formulario es fácil.",
+     "exUk": "Формуляр легкий."
+    },
+    {
+     "cs": "Es difícil",
+     "uk": "це важко",
+     "say": "ес діфісіль",
+     "exCs": "El trabajo es difícil.",
+     "exUk": "Робота важка."
+    },
+    {
+     "cs": "Es rápido",
+     "uk": "це швидко",
+     "say": "ес рапідо",
+     "exCs": "El metro es rápido.",
+     "exUk": "Метро швидке."
+    },
+    {
+     "cs": "Es lento",
+     "uk": "це повільно",
+     "say": "ес ленто",
+     "exCs": "El autobús es lento.",
+     "exUk": "Автобус повільний."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що метро швидке.",
+     "right": "El metro es rápido.",
+     "wrong": [
+      "El metro es lento, gracias.",
+      "El metro es la silla, la luz."
+     ],
+     "why": "Метро швидке: el metro es rápido."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що формуляр легкий.",
+     "right": "El formulario es fácil.",
+     "wrong": [
+      "El formulario es difícil, perdone.",
+      "El formulario es la silla y la luz."
+     ],
+     "why": "Формуляр легкий: el formulario es fácil."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Es fácil",
+       "це легко"
+      ],
+      [
+       "Es difícil",
+       "це важко"
+      ],
+      [
+       "Es rápido",
+       "це швидко"
+      ],
+      [
+       "Es lento",
+       "це повільно"
+      ]
+     ],
+     "why": "Чотири фрази про легке й важке, швидке й повільне."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Es difícil» означає «це важко».",
+     "answer": true,
+     "why": "Es difícil: це важко."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo es el trabajo?"
+      ]
+     ],
+     "right": "Es fácil, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про роботу. Відповідаємо: Es fácil, gracias."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El trabajo [es difícil|gracias|hola].",
+     "why": "Es difícil: це важко."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «повільно». Слово починається на l.",
+     "sentence": "El autobús es ___.",
+     "answers": [
+      "lento"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Повільно: lento."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про складність і швидкість.",
+     "right": [
+      "Es fácil",
+      "Es rápido",
+      "Es lento"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Es fácil, es rápido, es lento: про складність і швидкість."
+    }
+   ]
+  },
+  {
+   "title": "Який? Практика: вигляд і складність",
+   "goal": "Закріпити слова про вигляд, шум, складність і швидкість.",
+   "repeat": [
+    "Es bonito",
+    "Es feo",
+    "Está sucio",
+    "Es ruidoso",
+    "Es fácil",
+    "Es difícil",
+    "Es rápido",
+    "Es lento"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Es bonito",
+       "це гарне"
+      ],
+      [
+       "Es feo",
+       "це негарне"
+      ],
+      [
+       "Está sucio",
+       "брудно"
+      ],
+      [
+       "Es fácil",
+       "це легко"
+      ],
+      [
+       "Es lento",
+       "це повільно"
+      ]
+     ],
+     "why": "Слова про вигляд і складність."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: ¿Cómo es el barrio?",
+      "Marta: Es bonito y ruidoso.",
+      "Pablo: ¿Y el piso?",
+      "Marta: Es feo y está sucio."
+     ],
+     "why": "Спершу питання про район і відповідь, далі питання про квартиру і відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Es rápido» означає «це швидко».",
+     "answer": true,
+     "why": "Es rápido: це швидко."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що район шумний.",
+     "right": "El barrio es ruidoso.",
+     "wrong": [
+      "El barrio es ruidoso y la luz, gracias.",
+      "El barrio es bonito y la silla, gracias."
+     ],
+     "why": "Район шумний: el barrio es ruidoso."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «важко». Слово починається на d.",
+     "sentence": "El trabajo es ___.",
+     "answers": [
+      "dificil"
+     ],
+     "hint": "Сім літер.",
+     "why": "Важко: difícil."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El metro [es rápido|gracias|hola].",
+     "why": "Es rápido: це швидко."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про складність і швидкість.",
+     "right": [
+      "Es fácil",
+      "Es difícil",
+      "Es lento"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Es fácil, es difícil, es lento: про складність і швидкість."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що машина негарна.",
+     "right": "El coche es feo.",
+     "wrong": [
+      "El coche es bonito, gracias.",
+      "El coche es la silla, la luz."
+     ],
+     "why": "Машина негарна: el coche es feo."
+    }
+   ]
+  },
+  {
+   "title": "Настрій",
+   "goal": "Сказати, який у тебе настрій: задоволений, сумний, сердитий, спокійний.",
+   "repeat": [
+    "Estoy cansado",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Estoy contento",
+     "uk": "я задоволений",
+     "say": "естой контенто",
+     "exCs": "Hoy estoy contento.",
+     "exUk": "Сьогодні я задоволений."
+    },
+    {
+     "cs": "Estoy triste",
+     "uk": "мені сумно",
+     "say": "естой трісте",
+     "exCs": "Hoy estoy triste.",
+     "exUk": "Сьогодні мені сумно."
+    },
+    {
+     "cs": "Estoy enfadado",
+     "uk": "я сердитий",
+     "say": "естой енфададо",
+     "exCs": "Estoy enfadado.",
+     "exUk": "Я сердитий."
+    },
+    {
+     "cs": "Estoy tranquilo",
+     "uk": "я спокійний",
+     "say": "естой транкіло",
+     "exCs": "Estoy tranquilo, gracias.",
+     "exUk": "Я спокійний, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі. Ти чоловік.",
+     "dialogue": [
+      [
+       "Marta",
+       "Pablo, ¿cómo estás?"
+      ]
+     ],
+     "right": "Estoy cansado.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, як справи. Відповідаємо: Estoy cansado."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Estoy contento",
+       "я задоволений"
+      ],
+      [
+       "Estoy triste",
+       "мені сумно"
+      ],
+      [
+       "Estoy enfadado",
+       "я сердитий"
+      ],
+      [
+       "Estoy tranquilo",
+       "я спокійний"
+      ]
+     ],
+     "why": "Чотири фрази про настрій."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ти задоволений. Ти чоловік.",
+     "right": "Hoy estoy contento.",
+     "wrong": [
+      "Hoy estoy contento y la luz.",
+      "Hoy estoy la silla, gracias."
+     ],
+     "why": "Задоволений: estoy contento."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Estoy enfadado» означає «я сердитий».",
+     "answer": true,
+     "why": "Estoy enfadado: я сердитий."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що тобі сумно. Ти чоловік.",
+     "right": "Hoy estoy triste.",
+     "wrong": [
+      "Hoy estoy contento, gracias.",
+      "Hoy estoy tranquilo, la silla."
+     ],
+     "why": "Мені сумно: estoy triste."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «спокійний». Слово починається на t.",
+     "sentence": "Estoy ___, gracias.",
+     "answers": [
+      "tranquilo"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Спокійний: tranquilo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про настрій.",
+     "right": [
+      "Estoy contento",
+      "Estoy triste",
+      "Estoy enfadado"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Estoy contento, estoy triste, estoy enfadado: про настрій."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hoy [estoy contento|gracias|hola].",
+     "why": "Estoy contento: я задоволений."
+    }
+   ]
+  },
+  {
+   "title": "Дуже, трохи, теж",
+   "goal": "Сказати «дуже добре», «занадто», «досить» і «теж».",
+   "repeat": [
+    "Caro",
+    "Barato",
+    "Un poco"
+   ],
+   "words": [
+    {
+     "cs": "Muy bueno",
+     "uk": "дуже добре",
+     "say": "муй буено",
+     "exCs": "Es muy bueno.",
+     "exUk": "Це дуже добре."
+    },
+    {
+     "cs": "Demasiado",
+     "uk": "занадто",
+     "say": "демасіадо",
+     "exCs": "Es demasiado caro.",
+     "exUk": "Це занадто дорого."
+    },
+    {
+     "cs": "Bastante",
+     "uk": "досить",
+     "say": "бастанте",
+     "exCs": "Es bastante fácil.",
+     "exUk": "Це досить легко."
+    },
+    {
+     "cs": "También",
+     "uk": "теж",
+     "say": "тамб’єн",
+     "exCs": "Yo también.",
+     "exUk": "Я теж."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що це занадто дорого.",
+     "right": "Es demasiado caro.",
+     "wrong": [
+      "Es demasiado barato, gracias.",
+      "Es demasiado la silla."
+     ],
+     "why": "Занадто дорого: es demasiado caro."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що це дуже добре.",
+     "right": "Es muy bueno.",
+     "wrong": [
+      "Es muy malo, gracias.",
+      "Es muy la silla y la luz."
+     ],
+     "why": "Дуже добре: es muy bueno."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Muy bueno",
+       "дуже добре"
+      ],
+      [
+       "Demasiado",
+       "занадто"
+      ],
+      [
+       "Bastante",
+       "досить"
+      ],
+      [
+       "También",
+       "теж"
+      ]
+     ],
+     "why": "Чотири слова про міру."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Bastante» означає «досить».",
+     "answer": true,
+     "why": "Bastante: досить."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Estoy cansada."
+      ]
+     ],
+     "right": "Yo también.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта каже, що втомилась. Відповідаємо: Yo también."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дорого». Слово починається на c.",
+     "sentence": "Es un poco ___.",
+     "answers": [
+      "caro"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Дорого: caro."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El café es [muy bueno|gracias|hola].",
+     "why": "Muy bueno: дуже добре."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про міру.",
+     "right": [
+      "Muy bueno",
+      "Demasiado",
+      "Bastante"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Muy bueno, demasiado, bastante: про міру."
+    }
+   ]
+  },
+  {
+   "title": "Який? Повідомлення",
+   "goal": "Прочитати повідомлення про речі, квартиру й настрій.",
+   "repeat": [
+    "Es nuevo",
+    "Está lleno",
+    "Es bonito",
+    "Está sucio",
+    "Es fácil",
+    "Estoy contento",
+    "Muy bueno",
+    "También"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. El piso es nuevo y es bonito. Estoy contento. ¿Y tú?",
+     "question": "Що Марта каже про квартиру?",
+     "right": "Нова й гарна",
+     "wrong": [
+      "Стара, брудна й дуже шумна",
+      "Далека, дорога й зовсім порожня"
+     ],
+     "why": "El piso es nuevo y es bonito: квартира нова й гарна."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Es nuevo",
+       "це нове"
+      ],
+      [
+       "Está lleno",
+       "повно"
+      ],
+      [
+       "Es bonito",
+       "це гарне"
+      ],
+      [
+       "Estoy contento",
+       "я задоволений"
+      ],
+      [
+       "Es fácil",
+       "це легко"
+      ]
+     ],
+     "why": "Слова про речі й настрій."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Jefe",
+     "body": "Hola, Pablo. El coche está sucio y está lleno. Muy mal. Es fácil, limpio hoy. ¿Y tú también?",
+     "question": "Що не так з машиною?",
+     "right": "Брудна й повна",
+     "wrong": [
+      "Стара, шумна й дуже повільна",
+      "Нова, гарна й занадто дорога"
+     ],
+     "why": "El coche está sucio y está lleno: машина брудна й повна."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«También» означає «теж».",
+     "answer": true,
+     "why": "También: теж."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "El piso está sucio."
+      ]
+     ],
+     "right": "Limpio hoy, es fácil.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта каже, що квартира брудна. Відповідаємо: Limpio hoy, es fácil."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ти задоволений, бо завдання легке. Ти чоловік.",
+     "right": "Estoy contento, es fácil.",
+     "wrong": [
+      "Estoy contento, la silla y la luz.",
+      "Estoy triste, es difícil, gracias."
+     ],
+     "why": "Задоволений і легко: estoy contento, es fácil."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Сьогодні я задоволений». Почни зі слова «Hoy».",
+     "sentence": "Hoy estoy contento",
+     "why": "Спершу hoy, потім estoy, потім contento."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El piso [es nuevo|gracias|hola].",
+     "why": "Es nuevo: це нове."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про речі й настрій.",
+     "right": [
+      "Es bonito",
+      "Muy bueno",
+      "Estoy contento"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Es bonito, muy bueno, estoy contento: про речі й настрій."
+    }
+   ]
+  },
+  {
+   "title": "Який? Практика: настрій і міра",
+   "goal": "Закріпити слова про якість, настрій і міру.",
+   "repeat": [
+    "Es bueno",
+    "Es malo",
+    "Estoy triste",
+    "Estoy enfadado",
+    "Estoy tranquilo",
+    "Demasiado",
+    "Bastante",
+    "Está vacío"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Demasiado» означає «занадто».",
+     "answer": true,
+     "why": "Demasiado: занадто."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Добре чи погано?",
+     "groups": {
+      "Добре": [
+       "Es bueno",
+       "Estoy contento",
+       "Estoy tranquilo"
+      ],
+      "Погано": [
+       "Es malo",
+       "Estoy triste",
+       "Estoy enfadado"
+      ]
+     },
+     "why": "Es bueno, estoy contento, estoy tranquilo: добре. Es malo, estoy triste, estoy enfadado: погано."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "El café es {demasiado} caro, no compro.",
+      "Estoy {tranquilo}, gracias.",
+      "Yo {también}, gracias."
+     ],
+     "extra": [
+      "Perdone"
+     ],
+     "why": "Demasiado, tranquilo, también. Perdone тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Estoy triste",
+       "мені сумно"
+      ],
+      [
+       "Estoy enfadado",
+       "я сердитий"
+      ],
+      [
+       "Bastante",
+       "досить"
+      ],
+      [
+       "Está vacío",
+       "порожньо"
+      ]
+     ],
+     "why": "Слова про настрій і міру."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ти сердитий. Ти чоловік.",
+     "right": "Estoy enfadado.",
+     "wrong": [
+      "Estoy enfadado y la luz, gracias.",
+      "Estoy la parada y la silla, gracias."
+     ],
+     "why": "Я сердитий: estoy enfadado."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «погано». Слово починається на m.",
+     "sentence": "La sopa es ___, gracias.",
+     "answers": [
+      "malo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Погано: malo."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo está el café?"
+      ]
+     ],
+     "right": "Es bueno, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про каву. Відповідаємо: Es bueno, gracias."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про настрій.",
+     "right": [
+      "Estoy triste",
+      "Estoy enfadado",
+      "Estoy tranquilo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Estoy triste, estoy enfadado, estoy tranquilo: про настрій."
+    }
+   ]
+  }
+ ]
+}
