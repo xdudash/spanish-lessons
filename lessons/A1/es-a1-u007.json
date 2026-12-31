@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u007",
+ "lessons": [
+  {
+   "title": "Лампа, диван, стіл",
+   "goal": "Назвати лампу, диван і стіл та сказати, що лежить на столі.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La lámpara",
+     "uk": "лампа",
+     "say": "ла лампара",
+     "exCs": "La lámpara está aquí.",
+     "exUk": "Лампа тут."
+    },
+    {
+     "cs": "El sofá",
+     "uk": "диван",
+     "say": "ель софа",
+     "exCs": "El sofá está aquí.",
+     "exUk": "Диван тут."
+    },
+    {
+     "cs": "La mesa",
+     "uk": "стіл",
+     "say": "ла меса",
+     "exCs": "La mesa está aquí.",
+     "exUk": "Стіл тут."
+    },
+    {
+     "cs": "Está en la mesa",
+     "uk": "воно на столі",
+     "say": "еста ен ла меса",
+     "exCs": "Está en la mesa, gracias.",
+     "exUk": "Воно на столі, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що лампа на столі.",
+     "right": "La lámpara está en la mesa.",
+     "wrong": [
+      "La lámpara está en la mesa la silla y la luz.",
+      "La lámpara está en la mesa el pan y la cama."
+     ],
+     "why": "Лампа на столі: la lámpara está en la mesa."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La lámpara",
+       "лампа"
+      ],
+      [
+       "El sofá",
+       "диван"
+      ],
+      [
+       "La mesa",
+       "стіл"
+      ],
+      [
+       "Está en la mesa",
+       "воно на столі"
+      ]
+     ],
+     "why": "Лампа, диван, стіл і фраза про стіл."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що диван тут.",
+     "right": "El sofá está aquí.",
+     "wrong": [
+      "El sofá está aquí la silla, la luz.",
+      "El sofá está aquí el pan, gracias."
+     ],
+     "why": "Диван тут: el sofá está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La mesa» означає «стіл».",
+     "answer": true,
+     "why": "La mesa: стіл."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde está la lámpara?"
+      ]
+     ],
+     "right": "Está en la mesa.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де лампа. Відповідаємо: está en la mesa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «стіл». Слово починається на m.",
+     "sentence": "La lámpara está en la ___.",
+     "answers": [
+      "mesa"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Стіл: mesa."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La lámpara [está en la mesa|gracias|hola].",
+     "why": "La lámpara está en la mesa: лампа на столі."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери меблі.",
+     "right": [
+      "La lámpara",
+      "El sofá",
+      "La mesa"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La lámpara, el sofá, la mesa: лампа, диван, стіл."
+    }
+   ]
+  },
+  {
+   "title": "Дзеркало, подушка, ковдра",
+   "goal": "Назвати дзеркало, подушку й ковдру та сказати, що диван зручний.",
+   "repeat": [
+    "El sofá",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El espejo",
+     "uk": "дзеркало",
+     "say": "ель еспехо",
+     "exCs": "El espejo está aquí.",
+     "exUk": "Дзеркало тут."
+    },
+    {
+     "cs": "La almohada",
+     "uk": "подушка",
+     "say": "ла альмоада",
+     "exCs": "La almohada está aquí.",
+     "exUk": "Подушка тут."
+    },
+    {
+     "cs": "La manta",
+     "uk": "ковдра",
+     "say": "ла манта",
+     "exCs": "La manta está en la cama.",
+     "exUk": "Ковдра на ліжку."
+    },
+    {
+     "cs": "Es muy cómodo",
+     "uk": "дуже зручно",
+     "say": "ес муй комодо",
+     "exCs": "El sofá es muy cómodo.",
+     "exUk": "Диван дуже зручний."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El espejo",
+       "дзеркало"
+      ],
+      [
+       "La almohada",
+       "подушка"
+      ],
+      [
+       "La manta",
+       "ковдра"
+      ],
+      [
+       "Es muy cómodo",
+       "дуже зручно"
+      ]
+     ],
+     "why": "Дзеркало, подушка, ковдра і фраза про зручність."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що диван дуже зручний.",
+     "right": "El sofá es muy cómodo.",
+     "wrong": [
+      "El sofá es muy cómodo la silla y la luz.",
+      "El sofá es muy cómodo el pan y la cama."
+     ],
+     "why": "Диван дуже зручний: el sofá es muy cómodo."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що дзеркало тут.",
+     "right": "El espejo está aquí.",
+     "wrong": [
+      "El espejo está aquí la silla, la luz.",
+      "El espejo está aquí el pan, gracias."
+     ],
+     "why": "Дзеркало тут: el espejo está aquí."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Colega",
+       "¿Cómo está el sofá?"
+      ]
+     ],
+     "right": "Es muy cómodo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Колега питає про диван. Відповідаємо: es muy cómodo."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La almohada» означає «подушка».",
+     "answer": true,
+     "why": "La almohada: подушка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ковдра». Слово починається на m.",
+     "sentence": "La ___ está en la cama.",
+     "answers": [
+      "manta"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Ковдра: manta."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дім.",
+     "right": [
+      "El espejo",
+      "La almohada",
+      "La manta"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El espejo, la almohada, la manta: дзеркало, подушка, ковдра."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El espejo|Gracias|Hola] está aquí.",
+     "why": "El espejo está aquí: дзеркало тут."
+    }
+   ]
+  },
+  {
+   "title": "Дім: практика",
+   "goal": "Закріпити лампу, диван, стіл, дзеркало, подушку й ковдру.",
+   "repeat": [
+    "La lámpara",
+    "El sofá",
+    "La mesa",
+    "Está en la mesa",
+    "El espejo",
+    "La almohada",
+    "La manta",
+    "Es muy cómodo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El espejo» означає «дзеркало».",
+     "answer": true,
+     "why": "El espejo: дзеркало."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Dónde está la lámpara?",
+      "Pablo: Está en la mesa.",
+      "Marta: ¿Cómo está el sofá?",
+      "Pablo: Es muy cómodo."
+     ],
+     "why": "Спершу питання про лампу й відповідь, далі питання про диван і відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El espejo",
+       "дзеркало"
+      ],
+      [
+       "La almohada",
+       "подушка"
+      ],
+      [
+       "La manta",
+       "ковдра"
+      ],
+      [
+       "La mesa",
+       "стіл"
+      ],
+      [
+       "La lámpara",
+       "лампа"
+      ]
+     ],
+     "why": "Дзеркало, подушка, ковдра, стіл і лампа."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що подушка на дивані.",
+     "right": "La almohada está en el sofá.",
+     "wrong": [
+      "La almohada está en el sofá la silla y la luz.",
+      "La almohada está en el sofá el pan y la cama."
+     ],
+     "why": "Подушка на дивані: la almohada está en el sofá."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «лампа». Слово починається на l.",
+     "sentence": "La ___ está en la mesa.",
+     "answers": [
+      "lampara"
+     ],
+     "hint": "Шість літер.",
+     "why": "Лампа: lámpara."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La manta [es muy cómoda|gracias|hola].",
+     "why": "La manta es muy cómoda: ковдра дуже зручна."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ковдра тут.",
+     "right": "La manta está aquí.",
+     "wrong": [
+      "La manta está aquí la silla, la luz.",
+      "La manta está aquí el pan, gracias."
+     ],
+     "why": "Ковдра тут: la manta está aquí."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дім.",
+     "right": [
+      "La almohada",
+      "La mesa",
+      "El sofá"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La almohada, la mesa, el sofá: подушка, стіл, диван."
+    }
+   ]
+  },
+  {
+   "title": "Килим, штора, полиця",
+   "goal": "Назвати килим, штору й полицю та сказати, що лежить на полиці.",
+   "repeat": [
+    "La manta",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La alfombra",
+     "uk": "килим",
+     "say": "ла альфомбра",
+     "exCs": "La alfombra está aquí.",
+     "exUk": "Килим тут."
+    },
+    {
+     "cs": "La cortina",
+     "uk": "штора",
+     "say": "ла кортіна",
+     "exCs": "La cortina está aquí.",
+     "exUk": "Штора тут."
+    },
+    {
+     "cs": "El estante",
+     "uk": "полиця",
+     "say": "ель естанте",
+     "exCs": "El estante está aquí.",
+     "exUk": "Полиця тут."
+    },
+    {
+     "cs": "Está en el estante",
+     "uk": "воно на полиці",
+     "say": "еста ен ель естанте",
+     "exCs": "Está en el estante, gracias.",
+     "exUk": "Воно на полиці, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La cortina» означає «штора».",
+     "answer": true,
+     "why": "La cortina: штора."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ковдра на полиці.",
+     "right": "La manta está en el estante.",
+     "wrong": [
+      "La manta está en el estante la silla y la luz.",
+      "La manta está en el estante el pan y la cama."
+     ],
+     "why": "Ковдра на полиці: la manta está en el estante."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La alfombra",
+       "килим"
+      ],
+      [
+       "La cortina",
+       "штора"
+      ],
+      [
+       "El estante",
+       "полиця"
+      ],
+      [
+       "Está en el estante",
+       "воно на полиці"
+      ]
+     ],
+     "why": "Килим, штора, полиця і фраза про полицю."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що килим тут.",
+     "right": "La alfombra está aquí.",
+     "wrong": [
+      "La alfombra está aquí la silla, la luz.",
+      "La alfombra está aquí el pan, gracias."
+     ],
+     "why": "Килим тут: la alfombra está aquí."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "¿Dónde está la manta?"
+      ]
+     ],
+     "right": "Está en el estante.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусідка питає, де ковдра. Відповідаємо: está en el estante."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «штора». Слово починається на c.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "cortina"
+     ],
+     "hint": "Сім літер.",
+     "why": "Штора: cortina."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери речі.",
+     "right": [
+      "La alfombra",
+      "La cortina",
+      "El estante"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La alfombra, la cortina, el estante: килим, штора, полиця."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[La alfombra|Gracias|Hola] está aquí.",
+     "why": "La alfombra está aquí: килим тут."
+    }
+   ]
+  },
+  {
+   "title": "Підлога, телевізор, ванна",
+   "goal": "Назвати підлогу, телевізор і ванну та спитати, де ванна кімната.",
+   "repeat": [
+    "La alfombra",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El suelo",
+     "uk": "підлога",
+     "say": "ель суело",
+     "exCs": "La alfombra está en el suelo.",
+     "exUk": "Килим на підлозі."
+    },
+    {
+     "cs": "La televisión",
+     "uk": "телевізор",
+     "say": "ла телевісьон",
+     "exCs": "La televisión está aquí.",
+     "exUk": "Телевізор тут."
+    },
+    {
+     "cs": "El baño",
+     "uk": "ванна кімната",
+     "say": "ель баньо",
+     "exCs": "El baño está aquí.",
+     "exUk": "Ванна кімната тут."
+    },
+    {
+     "cs": "¿Dónde está el baño?",
+     "uk": "де ванна кімната?",
+     "say": "донде еста ель баньо",
+     "exCs": "¿Dónde está el baño, por favor?",
+     "exUk": "Де ванна кімната, будь ласка?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що телевізор тут.",
+     "right": "La televisión está aquí.",
+     "wrong": [
+      "La televisión está aquí la silla, la luz.",
+      "La televisión está aquí el pan, gracias."
+     ],
+     "why": "Телевізор тут: la televisión está aquí."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що килим на підлозі.",
+     "right": "La alfombra está en el suelo.",
+     "wrong": [
+      "La alfombra está en el suelo la silla y la luz.",
+      "La alfombra está en el suelo el pan y la cama."
+     ],
+     "why": "Килим на підлозі: la alfombra está en el suelo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El suelo",
+       "підлога"
+      ],
+      [
+       "La televisión",
+       "телевізор"
+      ],
+      [
+       "El baño",
+       "ванна кімната"
+      ],
+      [
+       "¿Dónde está el baño?",
+       "де ванна кімната?"
+      ]
+     ],
+     "why": "Підлога, телевізор, ванна й питання про ванну."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El suelo» означає «підлога».",
+     "answer": true,
+     "why": "El suelo: підлога."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай гостю.",
+     "dialogue": [
+      [
+       "Invitado",
+       "¿Dónde está el baño?"
+      ]
+     ],
+     "right": "Está aquí.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Гість питає, де ванна кімната. Відповідаємо: está aquí."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La televisión [está aquí|gracias|hola].",
+     "why": "La televisión está aquí: телевізор тут."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «підлога». Слово починається на s.",
+     "sentence": "La alfombra está en el ___.",
+     "answers": [
+      "suelo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Підлога: suelo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дім.",
+     "right": [
+      "El suelo",
+      "La televisión",
+      "El baño"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El suelo, la televisión, el baño: підлога, телевізор, ванна кімната."
+    }
+   ]
+  },
+  {
+   "title": "Дім: ще практика",
+   "goal": "Закріпити килим, штору, полицю, підлогу, телевізор і ванну.",
+   "repeat": [
+    "La alfombra",
+    "La cortina",
+    "El estante",
+    "Está en el estante",
+    "El suelo",
+    "La televisión",
+    "El baño",
+    "¿Dónde está el baño?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La alfombra",
+       "килим"
+      ],
+      [
+       "La cortina",
+       "штора"
+      ],
+      [
+       "El estante",
+       "полиця"
+      ],
+      [
+       "El suelo",
+       "підлога"
+      ],
+      [
+       "La televisión",
+       "телевізор"
+      ]
+     ],
+     "why": "Килим, штора, полиця, підлога, телевізор."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Dónde está el baño?",
+      "Pablo: Está aquí.",
+      "Marta: ¿Y la manta?",
+      "Pablo: Está en el estante."
+     ],
+     "why": "Спершу питання про ванну й відповідь, далі питання про ковдру і відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La televisión» означає «телевізор».",
+     "answer": true,
+     "why": "La televisión: телевізор."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що штора тут.",
+     "right": "La cortina está aquí.",
+     "wrong": [
+      "La cortina está aquí la silla y la luz.",
+      "La cortina está aquí el pan y la cama."
+     ],
+     "why": "Штора тут: la cortina está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «полиця». Слово починається на e.",
+     "sentence": "La manta está en el ___.",
+     "answers": [
+      "estante"
+     ],
+     "hint": "Шість літер.",
+     "why": "Полиця: estante."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El baño [está aquí|gracias|hola].",
+     "why": "El baño está aquí: ванна кімната тут."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дім.",
+     "right": [
+      "La alfombra",
+      "La cortina",
+      "El suelo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La alfombra, la cortina, el suelo: килим, штора, підлога."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що телевізор на полиці.",
+     "right": "La televisión está en el estante.",
+     "wrong": [
+      "La televisión está en el estante la silla, la luz.",
+      "La televisión está en el estante el pan, gracias."
+     ],
+     "why": "Телевізор на полиці: la televisión está en el estante."
+    }
+   ]
+  },
+  {
+   "title": "Стіна, кімната, питання про лампу",
+   "goal": "Сказати, де що стоїть, і спитати, де лампа.",
+   "repeat": [
+    "El espejo",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La pared",
+     "uk": "стіна",
+     "say": "ла паред",
+     "exCs": "El espejo está en la pared.",
+     "exUk": "Дзеркало на стіні."
+    },
+    {
+     "cs": "El cuarto",
+     "uk": "кімната",
+     "say": "ель куарто",
+     "exCs": "El cuarto está aquí.",
+     "exUk": "Кімната тут."
+    },
+    {
+     "cs": "Está en el suelo",
+     "uk": "воно на підлозі",
+     "say": "еста ен ель суело",
+     "exCs": "Está en el suelo, gracias.",
+     "exUk": "Воно на підлозі, дякую."
+    },
+    {
+     "cs": "¿Dónde está la lámpara?",
+     "uk": "де лампа?",
+     "say": "донде еста ла лампара",
+     "exCs": "¿Dónde está la lámpara, por favor?",
+     "exUk": "Де лампа, будь ласка?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "¿Dónde está la lámpara?"
+      ]
+     ],
+     "right": "Está en el suelo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусідка питає, де лампа. Відповідаємо: está en el suelo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La pared",
+       "стіна"
+      ],
+      [
+       "El cuarto",
+       "кімната"
+      ],
+      [
+       "Está en el suelo",
+       "воно на підлозі"
+      ],
+      [
+       "¿Dónde está la lámpara?",
+       "де лампа?"
+      ]
+     ],
+     "why": "Стіна, кімната й дві фрази."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що дзеркало на стіні.",
+     "right": "El espejo está en la pared.",
+     "wrong": [
+      "El espejo está en la pared la silla y la luz.",
+      "El espejo está en la pared el pan y la cama."
+     ],
+     "why": "Дзеркало на стіні: el espejo está en la pared."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La pared» означає «стіна».",
+     "answer": true,
+     "why": "La pared: стіна."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ковдра на підлозі.",
+     "right": "La manta está en el suelo.",
+     "wrong": [
+      "La manta está en el suelo la silla, la luz.",
+      "La manta está en el suelo el pan, gracias."
+     ],
+     "why": "Ковдра на підлозі: la manta está en el suelo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кімната». Слово починається на c.",
+     "sentence": "La lámpara está en el ___.",
+     "answers": [
+      "cuarto"
+     ],
+     "hint": "Шість літер.",
+     "why": "Кімната: cuarto."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дім.",
+     "right": [
+      "La pared",
+      "El cuarto",
+      "El suelo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La pared, el cuarto, el suelo: стіна, кімната, підлога."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El espejo [está en la pared|gracias|hola].",
+     "why": "El espejo está en la pared: дзеркало на стіні."
+    }
+   ]
+  },
+  {
+   "title": "Не працює, розбите",
+   "goal": "Сказати, що річ не працює чи розбита, і показати, де диван.",
+   "repeat": [
+    "La lámpara",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "No funciona",
+     "uk": "не працює",
+     "say": "но функціона",
+     "exCs": "La televisión no funciona.",
+     "exUk": "Телевізор не працює."
+    },
+    {
+     "cs": "Está roto",
+     "uk": "воно розбите",
+     "say": "еста рото",
+     "exCs": "El espejo está roto.",
+     "exUk": "Дзеркало розбите."
+    },
+    {
+     "cs": "Está en el cuarto",
+     "uk": "воно в кімнаті",
+     "say": "еста ен ель куарто",
+     "exCs": "La lámpara está en el cuarto.",
+     "exUk": "Лампа в кімнаті."
+    },
+    {
+     "cs": "Aquí está el sofá",
+     "uk": "ось диван",
+     "say": "акі еста ель софа",
+     "exCs": "Aquí está el sofá, gracias.",
+     "exUk": "Ось диван, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що телевізор не працює.",
+     "right": "La televisión no funciona.",
+     "wrong": [
+      "La televisión no funciona la silla y la luz.",
+      "La televisión no funciona el pan y la cama."
+     ],
+     "why": "Телевізор не працює: la televisión no funciona."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що дзеркало розбите.",
+     "right": "El espejo está roto.",
+     "wrong": [
+      "El espejo está roto la silla, la luz.",
+      "El espejo está roto el pan, gracias."
+     ],
+     "why": "Дзеркало розбите: el espejo está roto."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "No funciona",
+       "не працює"
+      ],
+      [
+       "Está roto",
+       "воно розбите"
+      ],
+      [
+       "Está en el cuarto",
+       "воно в кімнаті"
+      ],
+      [
+       "Aquí está el sofá",
+       "ось диван"
+      ]
+     ],
+     "why": "Чотири фрази про речі вдома."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«No funciona» означає «не працює».",
+     "answer": true,
+     "why": "No funciona: не працює."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусіду.",
+     "dialogue": [
+      [
+       "Vecino",
+       "¿Dónde está el sofá?"
+      ]
+     ],
+     "right": "Aquí está el sofá.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусід питає, де диван. Відповідаємо: aquí está el sofá."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «розбите». Слово починається на r.",
+     "sentence": "El espejo está ___.",
+     "answers": [
+      "roto"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Розбите: roto."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La lámpara [no funciona|gracias|hola].",
+     "why": "La lámpara no funciona: лампа не працює."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази.",
+     "right": [
+      "No funciona",
+      "Está roto",
+      "Está en el cuarto"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "No funciona, está roto, está en el cuarto: фрази про речі."
+    }
+   ]
+  },
+  {
+   "title": "Дім: повідомлення",
+   "goal": "Прочитати повідомлення про речі в кімнаті.",
+   "repeat": [
+    "La televisión",
+    "No funciona",
+    "La mesa",
+    "El sofá",
+    "La manta",
+    "El baño",
+    "El cuarto",
+    "La lámpara"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. En el cuarto: la cama, la lámpara y el espejo. El sofá está en el salón. La televisión no funciona.",
+     "question": "Що не працює?",
+     "right": "Телевізор",
+     "wrong": [
+      "Лампа в кімнаті",
+      "Дзеркало на стіні"
+     ],
+     "why": "La televisión no funciona: телевізор не працює."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La mesa",
+       "стіл"
+      ],
+      [
+       "El baño",
+       "ванна кімната"
+      ],
+      [
+       "El cuarto",
+       "кімната"
+      ],
+      [
+       "La pared",
+       "стіна"
+      ],
+      [
+       "La lámpara",
+       "лампа"
+      ]
+     ],
+     "why": "Стіл, ванна, кімната, стіна, лампа."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Vecino",
+     "body": "Buenos días. La mesa está en el cuarto. La manta está en el sofá. El baño está aquí.",
+     "question": "Де лежить ковдра?",
+     "right": "На дивані",
+     "wrong": [
+      "На підлозі в кімнаті",
+      "На полиці біля стіни"
+     ],
+     "why": "La manta está en el sofá: ковдра на дивані."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El sofá» означає «диван».",
+     "answer": true,
+     "why": "El sofá: диван."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde está la mesa?"
+      ]
+     ],
+     "right": "Está en el cuarto.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де стіл. Відповідаємо: está en el cuarto."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ковдра на дивані.",
+     "right": "La manta está en el sofá.",
+     "wrong": [
+      "La manta está en el sofá la silla y la luz.",
+      "La manta está en el sofá el pan y la cama."
+     ],
+     "why": "Ковдра на дивані: la manta está en el sofá."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Лампа на столі». Почни зі слова «La».",
+     "sentence": "La lámpara está en la mesa",
+     "why": "Спершу la lámpara, потім está en la mesa."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La televisión [no funciona|gracias|hola].",
+     "why": "La televisión no funciona: телевізор не працює."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери меблі.",
+     "right": [
+      "La mesa",
+      "El sofá",
+      "El estante"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La mesa, el sofá, el estante: стіл, диван, полиця."
+    }
+   ]
+  },
+  {
+   "title": "Речі вдома: повторення",
+   "goal": "Закріпити меблі, текстиль і фрази про речі вдома.",
+   "repeat": [
+    "La lámpara",
+    "El sofá",
+    "La mesa",
+    "El espejo",
+    "La manta",
+    "La pared",
+    "La alfombra",
+    "El baño"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Está roto» означає «воно розбите».",
+     "answer": true,
+     "why": "Está roto: воно розбите."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Меблі чи тканина?",
+     "groups": {
+      "Меблі": [
+       "El sofá",
+       "La mesa",
+       "El estante"
+      ],
+      "Тканина": [
+       "La manta",
+       "La cortina",
+       "La alfombra"
+      ]
+     },
+     "why": "El sofá, la mesa, el estante: меблі. La manta, la cortina, la alfombra: тканина."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "La lámpara está en la {mesa}.",
+      "El espejo está en la {pared}.",
+      "La televisión no {funciona}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Mesa, pared, funciona. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La pared",
+       "стіна"
+      ],
+      [
+       "El baño",
+       "ванна кімната"
+      ],
+      [
+       "La alfombra",
+       "килим"
+      ],
+      [
+       "No funciona",
+       "не працює"
+      ],
+      [
+       "El cuarto",
+       "кімната"
+      ]
+     ],
+     "why": "Стіна, ванна, килим, не працює, кімната."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що лампа не працює.",
+     "right": "La lámpara no funciona.",
+     "wrong": [
+      "La lámpara no funciona la silla y la luz.",
+      "La lámpara no funciona el pan y la cama."
+     ],
+     "why": "Лампа не працює: la lámpara no funciona."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «диван». Слово починається на s.",
+     "sentence": "El ___ es muy cómodo.",
+     "answers": [
+      "sofa"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Диван: sofá."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde está la manta?"
+      ]
+     ],
+     "right": "Está en el sofá.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де ковдра. Відповідаємо: está en el sofá."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дім.",
+     "right": [
+      "El baño",
+      "La alfombra",
+      "La cortina"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El baño, la alfombra, la cortina: ванна, килим, штора."
+    }
+   ]
+  }
+ ]
+}

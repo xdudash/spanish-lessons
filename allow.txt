@@ -25,3 +25,4 @@ manana
 marron
 pajaro
 azucar
+sofa
