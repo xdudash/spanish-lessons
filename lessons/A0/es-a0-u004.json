@@ -1,0 +1,1361 @@
+{
+ "id": "es-a0-u004",
+ "lessons": [
+  {
+   "title": "Ліфт: числа 1-4",
+   "goal": "Назвати числа від одного до чотирьох.",
+   "repeat": [
+    "Por favor",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Uno",
+     "uk": "один",
+     "say": "уно",
+     "exCs": "Uno, por favor.",
+     "exUk": "Один, будь ласка."
+    },
+    {
+     "cs": "Dos",
+     "uk": "два",
+     "say": "дос",
+     "exCs": "Dos, gracias.",
+     "exUk": "Два, дякую."
+    },
+    {
+     "cs": "Tres",
+     "uk": "три",
+     "say": "трес",
+     "exCs": "Tres, por favor.",
+     "exUk": "Три, будь ласка."
+    },
+    {
+     "cs": "Cuatro",
+     "uk": "чотири",
+     "say": "куатро",
+     "exCs": "Cuatro, por favor.",
+     "exUk": "Чотири, будь ласка."
+    },
+    {
+     "cs": "Uno, dos, tres",
+     "uk": "один два три",
+     "say": "уно дос трес",
+     "exCs": "Uno, dos, tres.",
+     "exUk": "Один, два, три."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "У ліфті сусідка питає, який поверх. Тобі на третій.",
+     "right": "Tres, por favor. Gracias.",
+     "wrong": [
+      "Dos, por favor. Gracias.",
+      "Cuatro, por favor. Gracias."
+     ],
+     "why": "Третій поверх: Tres. Por favor і Gracias роблять це ввічливим."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Uno",
+       "1"
+      ],
+      [
+       "Dos",
+       "2"
+      ],
+      [
+       "Tres",
+       "3"
+      ],
+      [
+       "Cuatro",
+       "4"
+      ]
+     ],
+     "why": "Чотири перші числа."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке число пропущене: 1, 2, ___, 4?",
+     "right": "tres",
+     "wrong": [
+      "cuatro",
+      "dos"
+     ],
+     "why": "Після двох іде три: tres."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Cuatro» означає 4.",
+     "answer": true,
+     "why": "Cuatro: чотири."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Uno, dos, [tres|cuatro|hola], cuatro.",
+     "why": "Uno, dos, tres: так рахують."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши число 3. Слово починається на t.",
+     "sentence": "Uno, dos, ___.",
+     "answers": [
+      "tres"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Tres: три."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери числа, менші за три.",
+     "right": [
+      "Uno",
+      "Dos"
+     ],
+     "wrong": [
+      "Tres",
+      "Cuatro"
+     ],
+     "why": "Uno й Dos менші за три."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Три, будь ласка». Почни зі слова «Tres».",
+     "sentence": "Tres, por favor.",
+     "why": "Спершу число, потім por favor."
+    }
+   ]
+  },
+  {
+   "title": "Автобус: числа 5-8",
+   "goal": "Назвати числа від п’яти до восьми.",
+   "repeat": [
+    "Uno",
+    "Dos",
+    "Tres",
+    "Cuatro"
+   ],
+   "words": [
+    {
+     "cs": "Cinco",
+     "uk": "п’ять",
+     "say": "сінко",
+     "exCs": "Cinco, por favor.",
+     "exUk": "П’ять, будь ласка."
+    },
+    {
+     "cs": "Seis",
+     "uk": "шість",
+     "say": "сейс",
+     "exCs": "Seis, gracias.",
+     "exUk": "Шість, дякую."
+    },
+    {
+     "cs": "Siete",
+     "uk": "сім",
+     "say": "сьєте",
+     "exCs": "Siete, por favor.",
+     "exUk": "Сім, будь ласка."
+    },
+    {
+     "cs": "Ocho",
+     "uk": "вісім",
+     "say": "очо",
+     "exCs": "Ocho, gracias.",
+     "exUk": "Вісім, дякую."
+    },
+    {
+     "cs": "Cinco, seis, siete",
+     "uk": "п’ять шість сім",
+     "say": "сінко сейс сьєте",
+     "exCs": "Cinco, seis, siete.",
+     "exUk": "П’ять, шість, сім."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Адміністратор гуртожитку питає номер твоєї кімнати. Це шостий.",
+     "right": "Seis.",
+     "wrong": [
+      "Siete.",
+      "Ocho."
+     ],
+     "why": "Номер шість: Seis."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Cinco",
+       "5"
+      ],
+      [
+       "Seis",
+       "6"
+      ],
+      [
+       "Siete",
+       "7"
+      ],
+      [
+       "Ocho",
+       "8"
+      ]
+     ],
+     "why": "Числа від п’яти до восьми."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Seis» означає 5.",
+     "answer": false,
+     "why": "Seis: шість. П’ять: cinco."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке число пропущене: 5, 6, ___, 8?",
+     "right": "siete",
+     "wrong": [
+      "cinco",
+      "seis"
+     ],
+     "why": "Після шести йде сім: siete."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Cinco, seis, siete, [ocho|uno|tres].",
+     "why": "Після siete йде ocho."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши число 6. Слово починається на s.",
+     "sentence": "Cinco, ___, siete.",
+     "answers": [
+      "seis"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Seis: шість."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери числа, більші за п’ять.",
+     "right": [
+      "Seis",
+      "Siete",
+      "Ocho"
+     ],
+     "wrong": [
+      "Cuatro",
+      "Tres"
+     ],
+     "why": "Seis, siete, ocho більші за п’ять."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Менше чи більше?",
+     "groups": {
+      "Менше за п’ять": [
+       "Uno",
+       "Dos",
+       "Tres"
+      ],
+      "Більше за п’ять": [
+       "Seis",
+       "Siete",
+       "Ocho"
+      ]
+     },
+     "why": "До п’яти: uno, dos, tres. Після п’яти: seis, siete, ocho."
+    }
+   ]
+  },
+  {
+   "title": "Числа від 1 до 8",
+   "goal": "Упевнено назвати числа від одного до восьми.",
+   "repeat": [
+    "Uno",
+    "Dos",
+    "Tres",
+    "Cuatro",
+    "Cinco",
+    "Seis",
+    "Siete",
+    "Ocho"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Buenos días, Pablo.",
+      "Pablo: Hola, Marta. Ocho, por favor.",
+      "Marta: ¿Ocho? Vale.",
+      "Pablo: Sí, gracias."
+     ],
+     "why": "Спершу привітання, потім прохання, а в кінці дякую."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "На рецепції питають номер кімнати. Це п’ята.",
+     "right": "Cinco.",
+     "wrong": [
+      "Seis.",
+      "Siete."
+     ],
+     "why": "Номер п’ять: Cinco."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "1",
+       "uno"
+      ],
+      [
+       "3",
+       "tres"
+      ],
+      [
+       "5",
+       "cinco"
+      ],
+      [
+       "7",
+       "siete"
+      ],
+      [
+       "8",
+       "ocho"
+      ]
+     ],
+     "why": "Числа цифрами й словами."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Cuatro» і «cinco» це 4 і 5.",
+     "answer": true,
+     "why": "Cuatro це 4, а cinco це 5."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке число пропущене: 6, 7, ___?",
+     "right": "ocho",
+     "wrong": [
+      "seis",
+      "cuatro"
+     ],
+     "why": "Після семи йде вісім: ocho."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сім». Слово починається на s.",
+     "sentence": "Seis, ___, ocho.",
+     "answers": [
+      "siete"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Siete: сім."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "{Uno}, dos, tres.",
+      "{Cuatro}, cinco, seis.",
+      "Siete, {ocho}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Uno, cuatro, ocho. Hola тут не число."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово. Це парні числа.",
+     "sentence": "Dos, [cuatro|cinco|ocho], seis, ocho.",
+     "why": "Парні числа: dos, cuatro, seis, ocho."
+    }
+   ]
+  },
+  {
+   "title": "Гуртожиток: числа 9-12",
+   "goal": "Назвати числа від дев’яти до дванадцяти.",
+   "repeat": [
+    "Siete",
+    "Ocho",
+    "Por favor"
+   ],
+   "words": [
+    {
+     "cs": "Nueve",
+     "uk": "дев’ять",
+     "say": "нуебе",
+     "exCs": "Nueve, por favor.",
+     "exUk": "Дев’ять, будь ласка."
+    },
+    {
+     "cs": "Diez",
+     "uk": "десять",
+     "say": "дьєс",
+     "exCs": "Diez, gracias.",
+     "exUk": "Десять, дякую."
+    },
+    {
+     "cs": "Once",
+     "uk": "одинадцять",
+     "say": "онсе",
+     "exCs": "Once, por favor.",
+     "exUk": "Одинадцять, будь ласка."
+    },
+    {
+     "cs": "Doce",
+     "uk": "дванадцять",
+     "say": "досе",
+     "exCs": "Doce, gracias.",
+     "exUk": "Дванадцять, дякую."
+    },
+    {
+     "cs": "Nueve, diez, once",
+     "uk": "дев’ять десять одинадцять",
+     "say": "нуебе дьєс онсе",
+     "exCs": "Nueve, diez, once.",
+     "exUk": "Дев’ять, десять, одинадцять."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "На рецепції гуртожитку питають номер кімнати. Це дванадцята.",
+     "right": "Doce.",
+     "wrong": [
+      "Once.",
+      "Diez."
+     ],
+     "why": "Номер дванадцять: Doce."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Nueve",
+       "9"
+      ],
+      [
+       "Diez",
+       "10"
+      ],
+      [
+       "Once",
+       "11"
+      ],
+      [
+       "Doce",
+       "12"
+      ]
+     ],
+     "why": "Числа від дев’яти до дванадцяти."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Diez» означає 10.",
+     "answer": true,
+     "why": "Diez: десять."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке число пропущене: 9, 10, ___, 12?",
+     "right": "once",
+     "wrong": [
+      "doce",
+      "nueve"
+     ],
+     "why": "Після десяти йде одинадцять: once."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Nueve, diez, once, [doce|tres|ocho].",
+     "why": "Після once йде doce."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дев’ять». Слово починається на n.",
+     "sentence": "Ocho, ___, diez.",
+     "answers": [
+      "nueve"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Nueve: дев’ять."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Дванадцять, будь ласка». Почни зі слова «Doce».",
+     "sentence": "Doce, por favor.",
+     "why": "Спершу число, потім por favor."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери числа, більші за дев’ять.",
+     "right": [
+      "Diez",
+      "Once",
+      "Doce"
+     ],
+     "wrong": [
+      "Ocho",
+      "Siete"
+     ],
+     "why": "Diez, once, doce більші за дев’ять."
+    }
+   ]
+  },
+  {
+   "title": "Каса: нуль і двадцять",
+   "goal": "Назвати нуль, п’ятнадцять, двадцять і євро.",
+   "repeat": [
+    "Por favor",
+    "Gracias",
+    "Vale",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Cero",
+     "uk": "нуль",
+     "say": "серо",
+     "exCs": "Cero, gracias.",
+     "exUk": "Нуль, дякую."
+    },
+    {
+     "cs": "Quince",
+     "uk": "п’ятнадцять",
+     "say": "кінсе",
+     "exCs": "Quince, por favor.",
+     "exUk": "П’ятнадцять, будь ласка."
+    },
+    {
+     "cs": "Veinte",
+     "uk": "двадцять",
+     "say": "бейнте",
+     "exCs": "Veinte, gracias.",
+     "exUk": "Двадцять, дякую."
+    },
+    {
+     "cs": "Euro",
+     "uk": "євро",
+     "say": "еуро",
+     "exCs": "Un euro, por favor.",
+     "exUk": "Одне євро, будь ласка."
+    },
+    {
+     "cs": "Quince euros",
+     "uk": "п’ятнадцять євро",
+     "say": "кінсе еурос",
+     "exCs": "Quince euros, por favor.",
+     "exUk": "П’ятнадцять євро, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти платиш п’ятнадцять євро.",
+     "right": "Quince euros, por favor.",
+     "wrong": [
+      "Cinco euros, por favor.",
+      "Cero euros, por favor."
+     ],
+     "why": "П’ятнадцять євро: quince euros."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Cero",
+       "0"
+      ],
+      [
+       "Quince",
+       "15"
+      ],
+      [
+       "Veinte",
+       "20"
+      ],
+      [
+       "Euro",
+       "євро"
+      ]
+     ],
+     "why": "Нуль, п’ятнадцять, двадцять і євро."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Veinte» означає 12.",
+     "answer": false,
+     "why": "Veinte: двадцять. Дванадцять: doce."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Скільки це: «veinte euros»?",
+     "right": "20 євро",
+     "wrong": [
+      "12 євро",
+      "2 євро"
+     ],
+     "why": "Veinte: двадцять."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Quince|Cero|Hola] euros, por favor.",
+     "why": "Quince euros: п’ятнадцять євро."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «двадцять». Слово починається на v.",
+     "sentence": "___ euros.",
+     "answers": [
+      "veinte"
+     ],
+     "hint": "Шість літер.",
+     "why": "Veinte: двадцять."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Veinte euros, por favor."
+      ]
+     ],
+     "right": "Vale, gracias.",
+     "wrong": [
+      "Quince, adiós.",
+      "Cero, perdón."
+     ],
+     "why": "Пабло називає суму. Погоджуємось і дякуємо."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «П’ятнадцять євро, будь ласка». Почни зі слова «Quince».",
+     "sentence": "Quince euros, por favor.",
+     "why": "Спершу сума, потім por favor."
+    }
+   ]
+  },
+  {
+   "title": "Рахуємо разом",
+   "goal": "Закріпити числа від нуля до двадцяти.",
+   "repeat": [
+    "Tres",
+    "Cinco",
+    "Siete",
+    "Nueve",
+    "Doce",
+    "Quince",
+    "Veinte",
+    "Cero",
+    "Euro"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Касир показує на екрані 12. Що це?",
+     "right": "Doce euros.",
+     "wrong": [
+      "Dos euros.",
+      "Veinte euros."
+     ],
+     "why": "Число 12 іспанською: doce."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "3",
+       "tres"
+      ],
+      [
+       "9",
+       "nueve"
+      ],
+      [
+       "12",
+       "doce"
+      ],
+      [
+       "15",
+       "quince"
+      ],
+      [
+       "20",
+       "veinte"
+      ]
+     ],
+     "why": "Числа цифрами й словами."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Buenos días. Cinco euros, por favor.",
+      "Marta: Vale, cinco euros.",
+      "Pablo: Gracias.",
+      "Marta: De nada. Hasta luego."
+     ],
+     "why": "Спершу прохання, потім згода, а в кінці прощання."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Once» означає 10.",
+     "answer": false,
+     "why": "Once: одинадцять. Десять: diez."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке число пропущене: 18, 19, ___?",
+     "right": "veinte",
+     "wrong": [
+      "quince",
+      "cero"
+     ],
+     "why": "Після дев’ятнадцяти йде двадцять: veinte."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «три євро». Слово починається на t.",
+     "sentence": "___ euros.",
+     "answers": [
+      "Tres"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Tres euros: три євро."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово. Це непарні числа.",
+     "sentence": "Tres, cinco, siete, [nueve|ocho|seis].",
+     "why": "Непарні: tres, cinco, siete, nueve."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери числа, більші за десять.",
+     "right": [
+      "Once",
+      "Doce",
+      "Quince",
+      "Veinte"
+     ],
+     "wrong": [
+      "Nueve",
+      "Cero"
+     ],
+     "why": "Once, doce, quince, veinte більші за десять."
+    }
+   ]
+  },
+  {
+   "title": "Скільки коштує?",
+   "goal": "Спитати про ціну й зрозуміти відповідь.",
+   "tip": {
+    "title": "Es чи Son",
+    "text": "Один євро: Es un euro. Більше одного: Son dos euros. Слово Son ставимо перед будь-яким числом, крім одиниці.",
+    "examples": [
+     {
+      "cs": "Es un euro.",
+      "uk": "Це один євро."
+     },
+     {
+      "cs": "Son cinco euros.",
+      "uk": "Це п’ять євро."
+     }
+    ],
+    "rule": "Один: Es. Більше: Son."
+   },
+   "repeat": [
+    "Por favor",
+    "Gracias",
+    "Cinco",
+    "Un momento"
+   ],
+   "words": [
+    {
+     "cs": "Cuánto es",
+     "uk": "скільки платити",
+     "say": "куанто ес",
+     "exCs": "¿Cuánto es?",
+     "exUk": "Скільки платити?"
+    },
+    {
+     "cs": "Cuánto cuesta",
+     "uk": "скільки коштує",
+     "say": "куанто куеста",
+     "exCs": "¿Cuánto cuesta?",
+     "exUk": "Скільки коштує?"
+    },
+    {
+     "cs": "Son",
+     "uk": "це кілька євро",
+     "say": "сон",
+     "exCs": "Son cinco euros.",
+     "exUk": "Це п’ять євро."
+    },
+    {
+     "cs": "Es un euro",
+     "uk": "це один євро",
+     "say": "ес ун еуро",
+     "exCs": "Es un euro.",
+     "exUk": "Це один євро."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти взяв хліб і хочеш спитати, скільки платити.",
+     "right": "¿Cuánto es?",
+     "wrong": [
+      "¿Cómo te llamas?",
+      "¿Dónde vives?"
+     ],
+     "why": "Скільки платити: Cuánto es."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Cuánto es",
+       "скільки платити"
+      ],
+      [
+       "Cuánto cuesta",
+       "скільки коштує"
+      ],
+      [
+       "Son",
+       "це кілька євро"
+      ],
+      [
+       "Es un euro",
+       "це один євро"
+      ]
+     ],
+     "why": "Чотири фрази для розмови про ціну."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай покупцеві. Хліб коштує п’ять євро.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿Cuánto es?"
+      ]
+     ],
+     "right": "Son cinco euros.",
+     "wrong": [
+      "Un momento, gracias.",
+      "Hasta mañana."
+     ],
+     "why": "Пабло питає ціну. Відповідаємо Son і суму."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Es un euro» кажуть, коли ціна один євро.",
+     "answer": true,
+     "why": "Es un euro: це один євро."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿Cuánto [es|eres|vives]?",
+     "why": "Cuánto es: скільки платити."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «це». Слово починається на S.",
+     "sentence": "___ cinco euros.",
+     "answers": [
+      "Son"
+     ],
+     "hint": "Три літери.",
+     "why": "Son cinco euros: це п’ять євро."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш про ціну куртки в магазині.",
+     "right": "¿Cuánto cuesta?",
+     "wrong": [
+      "¿Dónde vives?",
+      "¿De dónde eres?"
+     ],
+     "why": "Скільки коштує річ: Cuánto cuesta."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Спитай: «Скільки коштує, будь ласка?». Почни зі слова «¿Cuánto».",
+     "sentence": "¿Cuánto cuesta, por favor?",
+     "why": "Спершу Cuánto cuesta, потім por favor."
+    }
+   ]
+  },
+  {
+   "title": "Дорого чи дешево",
+   "goal": "Сказати, що ціна висока чи низька.",
+   "repeat": [
+    "Es un euro",
+    "Veinte",
+    "Gracias",
+    "Por favor"
+   ],
+   "words": [
+    {
+     "cs": "Caro",
+     "uk": "дорого",
+     "say": "каро",
+     "exCs": "Es caro.",
+     "exUk": "Це дорого."
+    },
+    {
+     "cs": "Barato",
+     "uk": "дешево",
+     "say": "барато",
+     "exCs": "Es barato.",
+     "exUk": "Це дешево."
+    },
+    {
+     "cs": "Muy caro",
+     "uk": "дуже дорого",
+     "say": "муй каро",
+     "exCs": "Es muy caro.",
+     "exUk": "Це дуже дорого."
+    },
+    {
+     "cs": "Cuesta",
+     "uk": "коштує",
+     "say": "куеста",
+     "exCs": "Cuesta veinte euros.",
+     "exUk": "Коштує двадцять євро."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Куртка коштує двісті євро. Ти хочеш сказати, що це дуже дорого.",
+     "right": "Es muy caro.",
+     "wrong": [
+      "Es muy barato.",
+      "Es un euro."
+     ],
+     "why": "Дуже висока ціна: Es muy caro."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Caro",
+       "дорого"
+      ],
+      [
+       "Barato",
+       "дешево"
+      ],
+      [
+       "Muy caro",
+       "дуже дорого"
+      ],
+      [
+       "Cuesta",
+       "коштує"
+      ]
+     ],
+     "why": "Чотири слова для ринку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Barato» означає «дорого».",
+     "answer": false,
+     "why": "Barato: дешево. Дорого: caro."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцеві. Для тебе це занадто.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Cuesta veinte euros."
+      ]
+     ],
+     "right": "Muy caro, gracias.",
+     "wrong": [
+      "Barato, por favor.",
+      "Vale, es un euro."
+     ],
+     "why": "Пабло називає ціну. Ти кажеш, що це дорого."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Хліб коштує один євро. Що скажеш?",
+     "right": "Es barato.",
+     "wrong": [
+      "Es caro.",
+      "Es muy caro."
+     ],
+     "why": "Один євро за хліб: es barato."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дешево». Слово починається на b.",
+     "sentence": "Es ___.",
+     "answers": [
+      "barato"
+     ],
+     "hint": "Шість літер.",
+     "why": "Barato: дешево."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Un euro: es [barato|caro|muy caro].",
+     "why": "Один євро це дешево."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про високу ціну.",
+     "right": [
+      "Es caro.",
+      "Es muy caro."
+     ],
+     "wrong": [
+      "Es barato.",
+      "Es un euro."
+     ],
+     "why": "Es caro й Es muy caro: ціна висока."
+    }
+   ]
+  },
+  {
+   "title": "Меню й повідомлення",
+   "goal": "Прочитати ціни в меню та коротке повідомлення.",
+   "repeat": [
+    "Cuánto es",
+    "Cuánto cuesta",
+    "Caro",
+    "Barato",
+    "Euro",
+    "Son",
+    "Doce",
+    "Quince"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_menu",
+     "instruction": "Подивись на меню й дай відповіді.",
+     "items": [
+      [
+       "Panadería",
+       "pan",
+       "1 €"
+      ],
+      [
+       "Panadería",
+       "croissant",
+       "2 €"
+      ],
+      [
+       "Bebidas",
+       "agua",
+       "1 €"
+      ],
+      [
+       "Bebidas",
+       "café",
+       "2 €"
+      ]
+     ],
+     "questions": [
+      {
+       "q": "Скільки коштує хліб (pan)?",
+       "right": "1 €",
+       "wrong": [
+        "2 €",
+        "3 €"
+       ]
+      },
+      {
+       "q": "Що з напоїв коштує 2 €?",
+       "right": "café",
+       "wrong": [
+        "agua",
+        "pan"
+       ]
+      }
+     ],
+     "why": "Дивимось на ціну в рядку: pan 1 €, café 2 €."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Son cinco euros. Gracias. Hasta luego.",
+     "question": "Скільки грошей просить Марта?",
+     "right": "5 євро",
+     "wrong": [
+      "1 євро",
+      "15 євро"
+     ],
+     "why": "Son cinco euros: це п’ять євро."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Продавець каже «Son quince euros» дуже швидко. Ти хочеш, щоб він повторив повільніше.",
+     "right": "Más despacio, por favor.",
+     "wrong": [
+      "Es muy barato.",
+      "De nada."
+     ],
+     "why": "Просимо повільніше: Más despacio, por favor."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Son diez euros» означає «це десять євро».",
+     "answer": true,
+     "why": "Son diez euros: це десять євро."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай покупцеві.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿Cuánto es?"
+      ]
+     ],
+     "right": "Son doce euros.",
+     "wrong": [
+      "Me llamo doce.",
+      "Vivo en doce."
+     ],
+     "why": "Пабло питає ціну. Відповідаємо Son і суму."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Caro",
+       "дорого"
+      ],
+      [
+       "Barato",
+       "дешево"
+      ],
+      [
+       "Cuánto cuesta",
+       "скільки коштує"
+      ],
+      [
+       "Euro",
+       "євро"
+      ]
+     ],
+     "why": "Слова, які бачиш у магазині."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «скільки». Слово починається на C.",
+     "sentence": "¿___ es?",
+     "answers": [
+      "Cuanto"
+     ],
+     "hint": "Шість літер.",
+     "why": "Cuánto es: скільки платити."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Дванадцять євро, дякую». Почни зі слова «Doce».",
+     "sentence": "Doce euros, gracias.",
+     "why": "Спершу сума, потім gracias."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Es muy [caro|barato|euro]. Veinte euros.",
+     "why": "Двадцять євро за хліб це дуже дорого."
+    }
+   ]
+  },
+  {
+   "title": "Ціни без помилок",
+   "goal": "Закріпити числа, ціни й слова про дорого й дешево.",
+   "repeat": [
+    "Cero",
+    "Veinte",
+    "Cuánto cuesta",
+    "Caro",
+    "Barato",
+    "Son",
+    "Euro",
+    "Por favor"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Cero» означає «нуль».",
+     "answer": true,
+     "why": "Cero: нуль."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Дорого чи дешево?",
+     "groups": {
+      "Дорого": [
+       "Es caro.",
+       "Es muy caro."
+      ],
+      "Дешево": [
+       "Es barato.",
+       "Es muy barato.",
+       "Es un euro."
+      ]
+     },
+     "why": "Caro: дорого. Barato й un euro: дешево."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "¿{Cuánto} cuesta?",
+      "{Son} veinte euros.",
+      "Un {euro}, por favor."
+     ],
+     "extra": [
+      "Adiós"
+     ],
+     "why": "Cuánto, Son, euro. Adiós тут не підходить."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти не розчув ціну. Продавець говорить швидко.",
+     "right": "Otra vez, más despacio, por favor.",
+     "wrong": [
+      "Es muy caro.",
+      "Vale, cero euros."
+     ],
+     "why": "Не розчув: Otra vez й Más despacio."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Скільки це: «quince euros»?",
+     "right": "15 євро",
+     "wrong": [
+      "5 євро",
+      "50 євро"
+     ],
+     "why": "Quince: п’ятнадцять."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай покупцеві.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Perdone, ¿cuánto cuesta?"
+      ]
+     ],
+     "right": "Cuesta cinco euros.",
+     "wrong": [
+      "Me llamo cinco.",
+      "Hasta luego, Pablo."
+     ],
+     "why": "Пабло питає ціну. Відповідаємо Cuesta й сума."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дорого». Слово починається на c.",
+     "sentence": "Es muy ___.",
+     "answers": [
+      "caro"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Es muy caro: це дуже дорого."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "0",
+       "cero"
+      ],
+      [
+       "1",
+       "uno"
+      ],
+      [
+       "12",
+       "doce"
+      ],
+      [
+       "15",
+       "quince"
+      ],
+      [
+       "20",
+       "veinte"
+      ]
+     ],
+     "why": "Числа цифрами й словами."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Un euro: es [barato|caro|doce].",
+     "why": "Один євро це дешево."
+    }
+   ]
+  }
+ ]
+}
