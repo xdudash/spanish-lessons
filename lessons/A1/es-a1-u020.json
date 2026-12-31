@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u020",
+ "lessons": [
+  {
+   "title": "Груша, персик, виноград",
+   "goal": "Назвати грушу, персик і виноград та спитати «можна спробувати?».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La pera",
+     "uk": "груша",
+     "say": "ла пера",
+     "exCs": "La pera está aquí.",
+     "exUk": "Груша тут."
+    },
+    {
+     "cs": "El melocotón",
+     "uk": "персик",
+     "say": "ель мелокотон",
+     "exCs": "El melocotón está aquí.",
+     "exUk": "Персик тут."
+    },
+    {
+     "cs": "Las uvas",
+     "uk": "виноград",
+     "say": "лас увас",
+     "exCs": "Las uvas están aquí.",
+     "exUk": "Виноград тут."
+    },
+    {
+     "cs": "¿Puedo probar?",
+     "uk": "можна спробувати?",
+     "say": "пуедо пробар",
+     "exCs": "¿Puedo probar una uva?",
+     "exUk": "Можна спробувати виноградину?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що груша тут.",
+     "right": "La pera está aquí.",
+     "wrong": [
+      "La pera está aquí la silla y la luz.",
+      "La pera está aquí el pan y la cama."
+     ],
+     "why": "Груша тут: la pera está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La pera",
+       "груша"
+      ],
+      [
+       "El melocotón",
+       "персик"
+      ],
+      [
+       "Las uvas",
+       "виноград"
+      ],
+      [
+       "¿Puedo probar?",
+       "можна спробувати?"
+      ]
+     ],
+     "why": "Груша, персик, виноград і питання «можна спробувати?»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що виноград на столі.",
+     "right": "Las uvas están en la mesa.",
+     "wrong": [
+      "Las uvas están en la mesa la silla, la luz.",
+      "Las uvas están en la mesa el pan, gracias."
+     ],
+     "why": "Виноград на столі: las uvas están en la mesa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El melocotón» означає «персик».",
+     "answer": true,
+     "why": "El melocotón: персик."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "Estas peras son de hoy."
+      ]
+     ],
+     "right": "¿Puedo probar?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець хвалить груші. Питаємо: ¿puedo probar?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «груша». Слово починається на p.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "pera"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Груша: pera, соковитий фрукт."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "De postre como [uvas|gracias|hola].",
+     "why": "De postre como uvas: на десерт їм виноград."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про фрукти.",
+     "right": [
+      "La pera",
+      "El melocotón",
+      "Las uvas"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La pera, el melocotón, las uvas: груша, персик, виноград."
+    }
+   ]
+  },
+  {
+   "title": "Полуниця, лимон, кавун",
+   "goal": "Назвати полуницю, лимон і кавун та попросити «дасте одну?».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La fresa",
+     "uk": "полуниця",
+     "say": "ла фреса",
+     "exCs": "La fresa está aquí.",
+     "exUk": "Полуниця тут."
+    },
+    {
+     "cs": "El limón",
+     "uk": "лимон",
+     "say": "ель лімон",
+     "exCs": "El limón está aquí.",
+     "exUk": "Лимон тут."
+    },
+    {
+     "cs": "La sandía",
+     "uk": "кавун",
+     "say": "ла сандія",
+     "exCs": "La sandía está aquí.",
+     "exUk": "Кавун тут."
+    },
+    {
+     "cs": "¿Me da una?",
+     "uk": "дасте одну?",
+     "say": "ме да уна",
+     "exCs": "¿Me da una, por favor?",
+     "exUk": "Дасте одну, будь ласка?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La fresa",
+       "полуниця"
+      ],
+      [
+       "El limón",
+       "лимон"
+      ],
+      [
+       "La sandía",
+       "кавун"
+      ],
+      [
+       "¿Me da una?",
+       "дасте одну?"
+      ]
+     ],
+     "why": "Полуниця, лимон, кавун і прохання «дасте одну?»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що полуниця тут.",
+     "right": "La fresa está aquí.",
+     "wrong": [
+      "La fresa está aquí la silla y la luz.",
+      "La fresa está aquí el pan y la cama."
+     ],
+     "why": "Полуниця тут: la fresa está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що лимон у чаї.",
+     "right": "El limón está en el té.",
+     "wrong": [
+      "El limón está en el té la silla, la luz.",
+      "El limón está en el té el pan, gracias."
+     ],
+     "why": "Лимон у чаї: el limón está en el té."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Qué quiere?"
+      ]
+     ],
+     "right": "¿Me da una?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, що ти хочеш. Показуємо кавун: ¿me da una?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La sandía» означає «кавун».",
+     "answer": true,
+     "why": "La sandía: кавун."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «лимон». Слово починається на l.",
+     "sentence": "El ___ está en el té.",
+     "answers": [
+      "limon"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Лимон: limón, жовтий кислий фрукт."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про фрукти.",
+     "right": [
+      "La fresa",
+      "El limón",
+      "La sandía"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La fresa, el limón, la sandía: полуниця, лимон, кавун."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En verano como [sandía|gracias|hola].",
+     "why": "En verano como sandía: влітку їм кавун."
+    }
+   ]
+  },
+  {
+   "title": "Фрукти: практика",
+   "goal": "Закріпити грушу, персик, виноград, полуницю, лимон і кавун.",
+   "repeat": [
+    "La pera",
+    "El melocotón",
+    "Las uvas",
+    "¿Puedo probar?",
+    "La fresa",
+    "El limón",
+    "La sandía",
+    "¿Me da una?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«¿Puedo probar?» означає «можна спробувати?».",
+     "answer": true,
+     "why": "¿Puedo probar?: можна спробувати?"
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Vendedor: Buenos días. Hoy hay fresas y uvas.",
+      "Pablo: ¿Puedo probar una uva?",
+      "Vendedor: Claro. ¿Qué tal?",
+      "Pablo: Muy rica. ¿Me da un kilo?"
+     ],
+     "why": "Спершу привітання й що є, далі прохання спробувати, дозвіл і замовлення."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La pera",
+       "груша"
+      ],
+      [
+       "El melocotón",
+       "персик"
+      ],
+      [
+       "Las uvas",
+       "виноград"
+      ],
+      [
+       "La fresa",
+       "полуниця"
+      ],
+      [
+       "El limón",
+       "лимон"
+      ]
+     ],
+     "why": "Груша, персик, виноград, полуниця, лимон."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кавун тут.",
+     "right": "La sandía está aquí.",
+     "wrong": [
+      "La sandía está aquí la silla y la luz.",
+      "La sandía está aquí el pan y la cama."
+     ],
+     "why": "Кавун тут: la sandía está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «виноград». Слово починається на u.",
+     "sentence": "Las ___ están aquí.",
+     "answers": [
+      "uvas"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Виноград: uvas, ягоди гронами."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [melocotón|gracias|hola] está en la mesa.",
+     "why": "El melocotón está en la mesa: персик на столі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що полуниця в тарілці.",
+     "right": "La fresa está en el plato.",
+     "wrong": [
+      "La fresa está en el plato la silla, la luz.",
+      "La fresa está en el plato el pan, gracias."
+     ],
+     "why": "Полуниця в тарілці: la fresa está en el plato."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про фрукти.",
+     "right": [
+      "El limón",
+      "La pera",
+      "La sandía"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El limón, la pera, la sandía: лимон, груша, кавун."
+    }
+   ]
+  },
+  {
+   "title": "Диня, ананас, ківі",
+   "goal": "Назвати диню, ананас і ківі та сказати «сезонні».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El melón",
+     "uk": "диня",
+     "say": "ель мелон",
+     "exCs": "El melón está aquí.",
+     "exUk": "Диня тут."
+    },
+    {
+     "cs": "La piña",
+     "uk": "ананас",
+     "say": "ла пінья",
+     "exCs": "La piña está aquí.",
+     "exUk": "Ананас тут."
+    },
+    {
+     "cs": "El kiwi",
+     "uk": "ківі",
+     "say": "ель ківі",
+     "exCs": "El kiwi está aquí.",
+     "exUk": "Ківі тут."
+    },
+    {
+     "cs": "De temporada",
+     "uk": "сезонні",
+     "say": "де темпорада",
+     "exCs": "Son de temporada.",
+     "exUk": "Вони сезонні."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El kiwi» означає «ківі».",
+     "answer": true,
+     "why": "El kiwi: ківі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що диня тут.",
+     "right": "El melón está aquí.",
+     "wrong": [
+      "El melón está aquí la silla y la luz.",
+      "El melón está aquí el pan y la cama."
+     ],
+     "why": "Диня тут: el melón está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El melón",
+       "диня"
+      ],
+      [
+       "La piña",
+       "ананас"
+      ],
+      [
+       "El kiwi",
+       "ківі"
+      ],
+      [
+       "De temporada",
+       "сезонні"
+      ]
+     ],
+     "why": "Диня, ананас, ківі і слова «сезонні»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ананас на столі.",
+     "right": "La piña está en la mesa.",
+     "wrong": [
+      "La piña está en la mesa la silla, la luz.",
+      "La piña está en la mesa el pan, gracias."
+     ],
+     "why": "Ананас на столі: la piña está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Por qué están tan buenos?"
+      ]
+     ],
+     "right": "Son de temporada.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, чому фрукти смачні. Відповідаємо: de temporada."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «диня». Слово починається на m.",
+     "sentence": "El ___ está aquí.",
+     "answers": [
+      "melon"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Диня: melón, велика солодка ягода."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про фрукти.",
+     "right": [
+      "El melón",
+      "La piña",
+      "El kiwi"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El melón, la piña, el kiwi: диня, ананас, ківі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Compro fruta [de temporada|gracias|hola].",
+     "why": "Compro fruta de temporada: купую сезонні фрукти."
+    }
+   ]
+  },
+  {
+   "title": "Вишня, абрикос, манго",
+   "goal": "Назвати вишню, абрикос і манго та сказати «одна штука».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La cereza",
+     "uk": "вишня",
+     "say": "ла серека",
+     "exCs": "La cereza está aquí.",
+     "exUk": "Вишня тут."
+    },
+    {
+     "cs": "El albaricoque",
+     "uk": "абрикос",
+     "say": "ель альбарікоке",
+     "exCs": "El albaricoque está aquí.",
+     "exUk": "Абрикос тут."
+    },
+    {
+     "cs": "El mango",
+     "uk": "манго",
+     "say": "ель манго",
+     "exCs": "El mango está aquí.",
+     "exUk": "Манго тут."
+    },
+    {
+     "cs": "Una pieza",
+     "uk": "одна штука",
+     "say": "уна пьєса",
+     "exCs": "Una pieza, por favor.",
+     "exUk": "Одну штуку, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що абрикос у тарілці.",
+     "right": "El albaricoque está en el plato.",
+     "wrong": [
+      "El albaricoque está en el plato la silla, la luz.",
+      "El albaricoque está en el plato el pan, gracias."
+     ],
+     "why": "Абрикос у тарілці: el albaricoque está en el plato."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що вишня тут.",
+     "right": "La cereza está aquí.",
+     "wrong": [
+      "La cereza está aquí la silla y la luz.",
+      "La cereza está aquí el pan y la cama."
+     ],
+     "why": "Вишня тут: la cereza está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La cereza",
+       "вишня"
+      ],
+      [
+       "El albaricoque",
+       "абрикос"
+      ],
+      [
+       "El mango",
+       "манго"
+      ],
+      [
+       "Una pieza",
+       "одна штука"
+      ]
+     ],
+     "why": "Вишня, абрикос, манго і слова «одна штука»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El mango» означає «манго».",
+     "answer": true,
+     "why": "El mango: манго."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Cuántas quiere?"
+      ]
+     ],
+     "right": "Una pieza.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, скільки. Відповідаємо: una pieza."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero [una pieza|gracias|hola] de mango.",
+     "why": "Quiero una pieza de mango: хочу один манго."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вишня». Слово починається на c.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "cereza"
+     ],
+     "hint": "Шість літер.",
+     "why": "Вишня: cereza, червона ягода."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про фрукти.",
+     "right": [
+      "La cereza",
+      "El albaricoque",
+      "El mango"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La cereza, el albaricoque, el mango: вишня, абрикос, манго."
+    }
+   ]
+  },
+  {
+   "title": "Диня і вишня: практика",
+   "goal": "Закріпити диню, ананас, ківі, вишню, абрикос і манго.",
+   "repeat": [
+    "El melón",
+    "La piña",
+    "El kiwi",
+    "De temporada",
+    "La cereza",
+    "El albaricoque",
+    "El mango",
+    "Una pieza"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El melón",
+       "диня"
+      ],
+      [
+       "La piña",
+       "ананас"
+      ],
+      [
+       "El kiwi",
+       "ківі"
+      ],
+      [
+       "La cereza",
+       "вишня"
+      ],
+      [
+       "El mango",
+       "манго"
+      ]
+     ],
+     "why": "Диня, ананас, ківі, вишня, манго."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Vendedor: Hola. Hoy hay melones y piñas.",
+      "Pablo: ¿Son de temporada?",
+      "Vendedor: Sí, muy buenos. ¿Cuántas quiere?",
+      "Pablo: Una pieza, por favor."
+     ],
+     "why": "Спершу привітання й що є, потім питання про сезон, відповідь і замовлення."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«De temporada» означає «сезонні».",
+     "answer": true,
+     "why": "De temporada: сезонні."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що абрикос тут.",
+     "right": "El albaricoque está aquí.",
+     "wrong": [
+      "El albaricoque está aquí la silla y la luz.",
+      "El albaricoque está aquí el pan y la cama."
+     ],
+     "why": "Абрикос тут: el albaricoque está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ананас». Слово починається на p.",
+     "sentence": "La ___ está en la mesa.",
+     "answers": [
+      "pina"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Ананас: piña, тропічний фрукт."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo pide en el mercado: [Una pieza, por favor|Adiós|Buenos días].",
+     "why": "Павло просить у продавця одну штуку: una pieza, por favor."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про фрукти.",
+     "right": [
+      "El mango",
+      "El kiwi",
+      "La piña"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El mango, el kiwi, la piña: манго, ківі, ананас."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що вишня в тарілці.",
+     "right": "La cereza está en el plato.",
+     "wrong": [
+      "La cereza está en el plato la silla, la luz.",
+      "La cereza está en el plato el pan, gracias."
+     ],
+     "why": "Вишня в тарілці: la cereza está en el plato."
+    }
+   ]
+  },
+  {
+   "title": "Авокадо, мандарин, інжир",
+   "goal": "Назвати авокадо, мандарин та інжир і зрозуміти питання «скільки вам?».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El aguacate",
+     "uk": "авокадо",
+     "say": "ель агуакате",
+     "exCs": "El aguacate está aquí.",
+     "exUk": "Авокадо тут."
+    },
+    {
+     "cs": "La mandarina",
+     "uk": "мандарин",
+     "say": "ла мандаріна",
+     "exCs": "La mandarina está aquí.",
+     "exUk": "Мандарин тут."
+    },
+    {
+     "cs": "El higo",
+     "uk": "інжир",
+     "say": "ель іго",
+     "exCs": "El higo está aquí.",
+     "exUk": "Інжир тут."
+    },
+    {
+     "cs": "¿Cuántas quiere?",
+     "uk": "скільки вам?",
+     "say": "куантас кьєре",
+     "exCs": "¿Cuántas quiere, señor?",
+     "exUk": "Скільки вам, пане?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Cuántas quiere?"
+      ]
+     ],
+     "right": "Tres, por favor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, скільки. Відповідаємо: tres, por favor."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El aguacate",
+       "авокадо"
+      ],
+      [
+       "La mandarina",
+       "мандарин"
+      ],
+      [
+       "El higo",
+       "інжир"
+      ],
+      [
+       "¿Cuántas quiere?",
+       "скільки вам?"
+      ]
+     ],
+     "why": "Авокадо, мандарин, інжир і питання продавця «скільки вам?»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що авокадо тут.",
+     "right": "El aguacate está aquí.",
+     "wrong": [
+      "El aguacate está aquí la silla y la luz.",
+      "El aguacate está aquí el pan y la cama."
+     ],
+     "why": "Авокадо тут: el aguacate está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El higo» означає «інжир».",
+     "answer": true,
+     "why": "El higo: інжир."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що мандарин у рюкзаку.",
+     "right": "La mandarina está en la mochila.",
+     "wrong": [
+      "La mandarina está en la mochila la silla, la luz.",
+      "La mandarina está en la mochila el pan, gracias."
+     ],
+     "why": "Мандарин у рюкзаку: la mandarina está en la mochila."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «авокадо». Слово починається на a.",
+     "sentence": "El ___ está aquí.",
+     "answers": [
+      "aguacate"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Авокадо: aguacate, зелений м’який фрукт."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про фрукти.",
+     "right": [
+      "El aguacate",
+      "La mandarina",
+      "El higo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El aguacate, la mandarina, el higo: авокадо, мандарин, інжир."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para el desayuno como [aguacate|gracias|hola].",
+     "why": "Para el desayuno como aguacate: на сніданок їм авокадо."
+    }
+   ]
+  },
+  {
+   "title": "Малина, кошик, миска",
+   "goal": "Назвати малину, кошик і миску та сказати «смачне».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Las frambuesas",
+     "uk": "малина",
+     "say": "лас фрамбуесас",
+     "exCs": "Las frambuesas están aquí.",
+     "exUk": "Малина тут."
+    },
+    {
+     "cs": "La cesta",
+     "uk": "кошик",
+     "say": "ла сеста",
+     "exCs": "La cesta está aquí.",
+     "exUk": "Кошик тут."
+    },
+    {
+     "cs": "El cuenco",
+     "uk": "миска",
+     "say": "ель куенко",
+     "exCs": "El cuenco está aquí.",
+     "exUk": "Миска тут."
+    },
+    {
+     "cs": "Está bueno",
+     "uk": "смачне",
+     "say": "еста буено",
+     "exCs": "El mango está bueno.",
+     "exUk": "Манго смачне."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що малина тут.",
+     "right": "Las frambuesas están aquí.",
+     "wrong": [
+      "Las frambuesas están aquí la silla y la luz.",
+      "Las frambuesas están aquí el pan y la cama."
+     ],
+     "why": "Малина тут: las frambuesas están aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що малина в мисці.",
+     "right": "Las frambuesas están en el cuenco.",
+     "wrong": [
+      "Las frambuesas están en el cuenco la silla, la luz.",
+      "Las frambuesas están en el cuenco el pan, gracias."
+     ],
+     "why": "Малина в мисці: las frambuesas están en el cuenco."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Las frambuesas",
+       "малина"
+      ],
+      [
+       "La cesta",
+       "кошик"
+      ],
+      [
+       "El cuenco",
+       "миска"
+      ],
+      [
+       "Está bueno",
+       "смачне"
+      ]
+     ],
+     "why": "Малина, кошик, миска і слова «смачне»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La cesta» означає «кошик».",
+     "answer": true,
+     "why": "La cesta: кошик."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo está el mango?"
+      ]
+     ],
+     "right": "Está bueno.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про манго. Відповідаємо: está bueno."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кошик». Слово починається на c.",
+     "sentence": "La ___ está en la mesa.",
+     "answers": [
+      "cesta"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Кошик: cesta, де носять фрукти."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pongo la fruta en [la cesta|gracias|hola].",
+     "why": "Pongo la fruta en la cesta: кладу фрукти в кошик."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про фрукти.",
+     "right": [
+      "Las frambuesas",
+      "La cesta",
+      "El cuenco"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Las frambuesas, la cesta, el cuenco: малина, кошик, миска."
+    }
+   ]
+  },
+  {
+   "title": "Фрукти: повідомлення",
+   "goal": "Прочитати повідомлення про фрукти на ринку.",
+   "repeat": [
+    "La pera",
+    "El limón",
+    "La sandía",
+    "El higo",
+    "El cuenco",
+    "¿Cuántas quiere?",
+    "¿Puedo probar?",
+    "De temporada"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Hoy voy al mercado. Quiero uvas, fresas y una piña. ¿Quieres algo? Las frutas son de temporada. ¡Y están muy buenas!",
+     "question": "Що хоче купити Марта?",
+     "right": "Виноград, полуницю й ананас",
+     "wrong": [
+      "Вишню й диню",
+      "Лимон і хліб"
+     ],
+     "why": "Uvas, fresas y una piña: виноград, полуниця й ананас."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La pera",
+       "груша"
+      ],
+      [
+       "El limón",
+       "лимон"
+      ],
+      [
+       "La sandía",
+       "кавун"
+      ],
+      [
+       "El higo",
+       "інжир"
+      ],
+      [
+       "El cuenco",
+       "миска"
+      ]
+     ],
+     "why": "Груша, лимон, кавун, інжир, миска."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Sí, ¿me traes un melón? Y tres mandarinas, por favor. Pongo la fruta en la cesta. Gracias.",
+     "question": "Що просить Пабло?",
+     "right": "Диню й три мандарини",
+     "wrong": [
+      "Манго й авокадо",
+      "Інжир і малину"
+     ],
+     "why": "Un melón y tres mandarinas: диня й три мандарини."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Están buenas» означає «вони смачні».",
+     "answer": true,
+     "why": "Están buenas: вони смачні."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Quiere una bolsa?"
+      ]
+     ],
+     "right": "Sí, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає про пакет. Відповідаємо: sí, gracias."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кошик тут.",
+     "right": "La cesta está aquí.",
+     "wrong": [
+      "La cesta está aquí la silla y la luz.",
+      "La cesta está aquí el pan y la cama."
+     ],
+     "why": "Кошик тут: la cesta está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Можна спробувати виноградину?». Почни зі слова «¿Puedo».",
+     "sentence": "¿Puedo probar una uva",
+     "why": "Спершу ¿puedo probar, потім una uva."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [mango|gracias|hola] está muy bueno.",
+     "why": "El mango está muy bueno: манго дуже смачне."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про фрукти.",
+     "right": [
+      "La mandarina",
+      "El aguacate",
+      "La fresa"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La mandarina, el aguacate, la fresa: мандарин, авокадо, полуниця."
+    }
+   ]
+  },
+  {
+   "title": "Фрукти: повторення",
+   "goal": "Закріпити фрукти та фрази на ринку.",
+   "repeat": [
+    "El aguacate",
+    "La mandarina",
+    "Las frambuesas",
+    "La piña",
+    "El kiwi",
+    "La sandía",
+    "El higo",
+    "La fresa"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«¿Me da una?» означає «дасте одну?».",
+     "answer": true,
+     "why": "¿Me da una?: дасте одну?"
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Фрукт чи не фрукт?",
+     "groups": {
+      "Фрукти": [
+       "La cereza",
+       "El melón",
+       "El mango"
+      ],
+      "Не фрукти": [
+       "La cesta",
+       "El cuenco",
+       "La pieza"
+      ]
+     },
+     "why": "La cereza, el melón, el mango: фрукти. La cesta, el cuenco, la pieza: ні."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "La {fresa} es roja.",
+      "Las {uvas} están en el cuenco.",
+      "El {limón} es amarillo."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Fresa, uvas, limón. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El aguacate",
+       "авокадо"
+      ],
+      [
+       "La mandarina",
+       "мандарин"
+      ],
+      [
+       "Las frambuesas",
+       "малина"
+      ],
+      [
+       "La piña",
+       "ананас"
+      ],
+      [
+       "El kiwi",
+       "ківі"
+      ]
+     ],
+     "why": "Авокадо, мандарин, малина, ананас, ківі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що груша на столі.",
+     "right": "La pera está en la mesa.",
+     "wrong": [
+      "La pera está en la mesa la silla y la luz.",
+      "La pera está en la mesa el pan y la cama."
+     ],
+     "why": "Груша на столі: la pera está en la mesa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «полуниця». Слово починається на f.",
+     "sentence": "La ___ es roja.",
+     "answers": [
+      "fresa"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Полуниця: fresa, червона ягода."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo está la sandía?"
+      ]
+     ],
+     "right": "Está buena.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про кавун. Відповідаємо: está buena."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про фрукти.",
+     "right": [
+      "La sandía",
+      "El higo",
+      "La cereza"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La sandía, el higo, la cereza: кавун, інжир, вишня."
+    }
+   ]
+  }
+ ]
+}
