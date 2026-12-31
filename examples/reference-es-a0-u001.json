@@ -1,0 +1,1275 @@
+{
+ "id": "es-a0-u001",
+ "lessons": [
+  {
+   "title": "Зайшов у пекарню",
+   "goal": "Привітатися вранці, вдень і ввечері.",
+   "tip": {
+    "title": "Коли що казати",
+    "text": "Вранці й до обіду кажуть Buenos días, після обіду Buenas tardes, ввечері Buenas noches. А Hola підійде майже завжди.",
+    "examples": [
+     {
+      "cs": "Buenos días.",
+      "uk": "Доброго ранку."
+     },
+     {
+      "cs": "Buenas tardes.",
+      "uk": "Добрий день."
+     }
+    ],
+    "rule": "Не знаєш, що сказати? Кажи Hola."
+   },
+   "repeat": [],
+   "words": [
+    {
+     "cs": "Hola",
+     "uk": "привіт",
+     "say": "ола",
+     "exCs": "Hola, Marta.",
+     "exUk": "Привіт, Марто."
+    },
+    {
+     "cs": "Buenos días",
+     "uk": "доброго ранку",
+     "say": "буенос діас",
+     "exCs": "Buenos días, ¿tiene pan?",
+     "exUk": "Доброго ранку, у вас є хліб?"
+    },
+    {
+     "cs": "Buenas tardes",
+     "uk": "добрий день",
+     "say": "буенас тардес",
+     "exCs": "Buenas tardes, señora.",
+     "exUk": "Добрий день, пані."
+    },
+    {
+     "cs": "Buenas noches",
+     "uk": "добрий вечір",
+     "say": "буенас ночес",
+     "exCs": "Buenas noches, Pablo.",
+     "exUk": "Добрий вечір, Пабло."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти заходиш у пекарню о восьмій ранку. За прилавком незнайома жінка.",
+     "right": "Buenos días.",
+     "wrong": [
+      "Buenas noches.",
+      "Buenas tardes."
+     ],
+     "why": "Вранці кажуть Buenos días, а не noches чи tardes."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Hola",
+       "привіт"
+      ],
+      [
+       "Buenos días",
+       "доброго ранку"
+      ],
+      [
+       "Buenas tardes",
+       "добрий день"
+      ],
+      [
+       "Buenas noches",
+       "добрий вечір"
+      ]
+     ],
+     "why": "Hola для всіх, а три інші залежать від часу доби."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яку фразу скажеш о третій дня?",
+     "right": "Buenas tardes",
+     "wrong": [
+      "Buenos días",
+      "Buenas noches"
+     ],
+     "why": "Після обіду до вечора кажуть Buenas tardes."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Коли що скажеш?",
+     "groups": {
+      "Вранці": [
+       "Buenos días",
+       "Buenos días, señora."
+      ],
+      "Після обіду": [
+       "Buenas tardes",
+       "Buenas tardes, señor."
+      ],
+      "Ввечері": [
+       "Buenas noches",
+       "Buenas noches, Pablo."
+      ]
+     },
+     "why": "Buenos días вранці, tardes після обіду, noches ввечері."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Hola» можна сказати і сусідові, і продавчині.",
+     "answer": true,
+     "why": "Hola підходить майже всім: це найпростіше привітання."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши слово «привіт». Воно починається на H.",
+     "sentence": "___, Marta.",
+     "answers": [
+      "Hola"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Hola означає «привіт»: його знають усі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавчині.",
+     "dialogue": [
+      [
+       "Marta",
+       "Buenas tardes."
+      ]
+     ],
+     "right": "Buenas tardes.",
+     "wrong": [
+      "Buenos días.",
+      "Buenas noches."
+     ],
+     "why": "Після обіду продавчиня каже Buenas tardes, і ти кажеш те саме."
+    }
+   ]
+  },
+  {
+   "title": "Виходиш і прощаєшся",
+   "goal": "Попрощатися з продавчинею й другом.",
+   "repeat": [
+    "Hola",
+    "Buenos días"
+   ],
+   "words": [
+    {
+     "cs": "Adiós",
+     "uk": "до побачення",
+     "say": "адьйос",
+     "exCs": "Adiós, señora.",
+     "exUk": "До побачення, пані."
+    },
+    {
+     "cs": "Hasta luego",
+     "uk": "до зустрічі",
+     "say": "аста луеґо",
+     "exCs": "Hasta luego, Marta.",
+     "exUk": "До зустрічі, Марто."
+    },
+    {
+     "cs": "Hasta mañana",
+     "uk": "до завтра",
+     "say": "аста маньяна",
+     "exCs": "Hasta mañana, Pablo.",
+     "exUk": "До завтра, Пабло."
+    },
+    {
+     "cs": "Chao",
+     "uk": "бувай",
+     "say": "чао",
+     "exCs": "Chao, Lucía.",
+     "exUk": "Бувай, Лусіє."
+    },
+    {
+     "cs": "Nos vemos",
+     "uk": "побачимося",
+     "say": "нос бемос",
+     "exCs": "Nos vemos pronto.",
+     "exUk": "Скоро побачимося."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Adiós",
+       "до побачення"
+      ],
+      [
+       "Hasta luego",
+       "до зустрічі"
+      ],
+      [
+       "Hasta mañana",
+       "до завтра"
+      ],
+      [
+       "Chao",
+       "бувай"
+      ],
+      [
+       "Nos vemos",
+       "побачимося"
+      ]
+     ],
+     "why": "Chao для своїх, Adiós і Hasta luego підходять майже всім."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай другові.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Hasta mañana, Marta."
+      ]
+     ],
+     "right": "Hasta mañana, Pablo.",
+     "wrong": [
+      "Buenos días, Pablo.",
+      "Hola, Pablo."
+     ],
+     "why": "Прощання відповідаємо прощанням: Hasta mañana."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти купив хліб і виходиш із пекарні. Продавчиня незнайома.",
+     "right": "Adiós.",
+     "wrong": [
+      "Hola.",
+      "Buenos días."
+     ],
+     "why": "Виходиш і прощаєшся: Adiós."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Hasta|Buenas|Hola] mañana, Pablo.",
+     "why": "Hasta mañana означає «до завтра»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Chao» краще сказати незнайомому директорові.",
+     "answer": false,
+     "why": "Chao для своїх. Директорові краще Adiós."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «до зустрічі». Слово починається на l.",
+     "sentence": "Hasta ___, Marta.",
+     "answers": [
+      "luego"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Hasta luego: до зустрічі, до скорого."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази, які кажуть, коли йдеш.",
+     "right": [
+      "Adiós",
+      "Chao",
+      "Nos vemos"
+     ],
+     "wrong": [
+      "Hola",
+      "Buenos días"
+     ],
+     "why": "Hola і Buenos días кажуть, коли приходиш, а не йдеш."
+    }
+   ]
+  },
+  {
+   "title": "Привіт чи бувай?",
+   "goal": "Не плутати привітання й прощання.",
+   "repeat": [
+    "Hola",
+    "Buenos días",
+    "Buenas tardes",
+    "Buenas noches",
+    "Adiós",
+    "Hasta luego"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Яка фраза не є привітанням?",
+     "right": "Hasta luego",
+     "wrong": [
+      "Hola",
+      "Buenos días",
+      "Buenas tardes"
+     ],
+     "why": "Hasta luego кажуть, коли йдеш."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав фрази з банку. Одна зайва.",
+     "sentences": [
+      "08:00. {Buenos días}, Marta.",
+      "15:00. {Buenas tardes}, Marta.",
+      "22:00. {Buenas noches}, Marta."
+     ],
+     "extra": [
+      "Adiós"
+     ],
+     "why": "Час доби підказує фразу. Adiós кажуть при прощанні."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай другові.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Hasta luego, Marta."
+      ]
+     ],
+     "right": "Hasta luego, Pablo.",
+     "wrong": [
+      "Hola, Pablo.",
+      "Buenos días, Pablo."
+     ],
+     "why": "Pablo прощається, і ти прощаєшся: Hasta luego."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай час із фразою.",
+     "pairs": [
+      [
+       "08:00",
+       "Buenos días"
+      ],
+      [
+       "15:00",
+       "Buenas tardes"
+      ],
+      [
+       "22:00",
+       "Buenas noches"
+      ],
+      [
+       "Прощаєшся до завтра",
+       "Hasta mañana"
+      ]
+     ],
+     "why": "Вранці días, після обіду tardes, ввечері noches, а до завтра кажуть Hasta mañana."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Добрий день, пані». Почни зі слова «Buenas».",
+     "sentence": "Buenas tardes, señora.",
+     "why": "Спочатку привітання Buenas tardes, потім señora."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Buenas noches» можна сказати о восьмій ранку.",
+     "answer": false,
+     "why": "Вранці кажуть Buenos días. Noches це вечір."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «добрий день». Слово починається на B.",
+     "sentence": "___ tardes, señora.",
+     "answers": [
+      "Buenas"
+     ],
+     "hint": "Шість літер.",
+     "why": "Перед tardes кажуть Buenas: Buenas tardes."
+    }
+   ]
+  },
+  {
+   "title": "Як справи?",
+   "goal": "Запитати, як справи, і відповісти.",
+   "repeat": [
+    "Hola",
+    "Buenas tardes"
+   ],
+   "words": [
+    {
+     "cs": "Qué tal",
+     "uk": "як справи",
+     "say": "ке таль",
+     "exCs": "Hola, Marta, ¿qué tal?",
+     "exUk": "Привіт, Марто, як справи?"
+    },
+    {
+     "cs": "Cómo estás",
+     "uk": "як ти",
+     "say": "комо естас",
+     "exCs": "Pablo, ¿cómo estás?",
+     "exUk": "Пабло, як ти?"
+    },
+    {
+     "cs": "Bien",
+     "uk": "добре",
+     "say": "бієн",
+     "exCs": "Todo bien, Marta.",
+     "exUk": "У мене все добре, Марто."
+    },
+    {
+     "cs": "Muy bien",
+     "uk": "дуже добре",
+     "say": "муй бієн",
+     "exCs": "Estoy muy bien, gracias.",
+     "exUk": "У мене все дуже добре, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай другові. У тебе чудовий день.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Hola, Marta. ¿Qué tal?"
+      ]
+     ],
+     "right": "Muy bien.",
+     "wrong": [
+      "Hasta mañana.",
+      "Buenas noches."
+     ],
+     "why": "Qué tal означає «як справи». Відповідай Bien або Muy bien."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Qué tal",
+       "як справи"
+      ],
+      [
+       "Cómo estás",
+       "як ти"
+      ],
+      [
+       "Bien",
+       "добре"
+      ],
+      [
+       "Muy bien",
+       "дуже добре"
+      ]
+     ],
+     "why": "Qué tal і Cómo estás питають про справи, а Bien і Muy bien відповідають."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Пабло питає «Cómo estás?». У тебе чудовий день.",
+     "right": "Muy bien.",
+     "wrong": [
+      "Cómo estás.",
+      "Buenas tardes."
+     ],
+     "why": "Чудовий день: Muy bien. Cómo estás це питання."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що означає «Qué tal»?",
+     "right": "як справи",
+     "wrong": [
+      "до зустрічі",
+      "добрий день"
+     ],
+     "why": "Qué tal це «як справи»: друзі питають так щодня."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hola, Pablo, ¿[qué|hasta|buenas] tal?",
+     "why": "Qué tal означає «як справи»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Muy bien» означає «погано».",
+     "answer": false,
+     "why": "Muy bien: дуже добре. Погано буде mal."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши відповідь «добре». Слово починається на B.",
+     "sentence": "¿Qué tal? — ___.",
+     "answers": [
+      "Bien"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Bien означає «добре»: так відповідають на Qué tal."
+    }
+   ]
+  },
+  {
+   "title": "Дякую, а ти?",
+   "goal": "Відповісти на «як справи» й спитати у відповідь.",
+   "tip": {
+    "title": "Ти чи Ви",
+    "text": "Другові кажемо tú, а незнайомому чи старшому usted. Тому друга питаємо ¿Y tú?, а сусіда-пенсіонера ¿Y usted?",
+    "examples": [
+     {
+      "cs": "¿Y tú?",
+      "uk": "А ти?"
+     },
+     {
+      "cs": "¿Y usted?",
+      "uk": "А ви?"
+     }
+    ],
+    "rule": "Незнайомому кажи usted."
+   },
+   "repeat": [
+    "Qué tal",
+    "Bien"
+   ],
+   "words": [
+    {
+     "cs": "Regular",
+     "uk": "посередньо",
+     "say": "реґулар",
+     "exCs": "Regular, ¿y tú?",
+     "exUk": "Посередньо, а ти?"
+    },
+    {
+     "cs": "Así así",
+     "uk": "так собі",
+     "say": "асі асі",
+     "exCs": "Así así, gracias.",
+     "exUk": "Так собі, дякую."
+    },
+    {
+     "cs": "Gracias",
+     "uk": "дякую",
+     "say": "ґрасіас",
+     "exCs": "Gracias, Marta.",
+     "exUk": "Дякую, Марто."
+    },
+    {
+     "cs": "Y tú",
+     "uk": "а ти",
+     "say": "і ту",
+     "exCs": "Bien, ¿y tú?",
+     "exUk": "Добре, а ти?"
+    },
+    {
+     "cs": "Y usted",
+     "uk": "а ви",
+     "say": "і устед",
+     "exCs": "Bien, gracias. ¿Y usted?",
+     "exUk": "Добре, дякую. А ви?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "multiple_select",
+     "instruction": "Обери відповіді, коли справи так собі.",
+     "right": [
+      "Regular.",
+      "Así así."
+     ],
+     "wrong": [
+      "Muy bien.",
+      "Hasta mañana."
+     ],
+     "why": "Regular і Así así: посередньо, так собі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Незнайомий сусід-пенсіонер питає, як ти. Ти відповідаєш і питаєш його.",
+     "right": "Bien, gracias. ¿Y usted?",
+     "wrong": [
+      "Bien, gracias. ¿Y tú?",
+      "Bien, hasta luego."
+     ],
+     "why": "Незнайомому кажемо usted, а не tú."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Regular",
+       "посередньо"
+      ],
+      [
+       "Así así",
+       "так собі"
+      ],
+      [
+       "Gracias",
+       "дякую"
+      ],
+      [
+       "Y tú",
+       "а ти"
+      ],
+      [
+       "Y usted",
+       "а ви"
+      ]
+     ],
+     "why": "Tú для друга, usted для незнайомого, Gracias усім."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Hola, Pablo. ¿Qué tal?"
+      ]
+     ],
+     "right": "Bien, ¿y tú?",
+     "wrong": [
+      "Bien, ¿y usted?",
+      "Bien, buenas noches."
+     ],
+     "why": "Подрузі кажемо tú. Usted було б надто офіційно."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Кому що скажеш?",
+     "groups": {
+      "Другові": [
+       "¿Y tú?",
+       "¿Cómo estás?",
+       "Chao, Marta."
+      ],
+      "Незнайомому": [
+       "¿Y usted?",
+       "¿Cómo está usted?"
+      ]
+     },
+     "why": "Другові tú, незнайомому usted."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Gracias» кажуть тільки продавцям.",
+     "answer": false,
+     "why": "Gracias кажуть усім: другові, сусідові, продавцеві."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши «дякую». Слово починається на g.",
+     "sentence": "Bien, ___.",
+     "answers": [
+      "gracias"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Gracias означає «дякую»."
+    }
+   ]
+  },
+  {
+   "title": "Розмова на сходах",
+   "goal": "Привітатися, спитати про справи й попрощатися.",
+   "repeat": [
+    "Buenos días",
+    "Qué tal",
+    "Bien",
+    "Gracias",
+    "Adiós",
+    "Hasta luego",
+    "Y usted",
+    "Muy bien"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Marta: Buenos días, ¿qué tal?",
+      "Pablo: Bien, gracias. ¿Y tú?",
+      "Marta: Muy bien. ¡Hasta luego!",
+      "Pablo: Adiós, Marta."
+     ],
+     "why": "Спершу привітання, потім відповідь, а наприкінці прощання."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай літній сусідці.",
+     "dialogue": [
+      [
+       "Doña Rosa",
+       "Buenas tardes, ¿qué tal?"
+      ]
+     ],
+     "right": "Muy bien, gracias. ¿Y usted?",
+     "wrong": [
+      "Muy bien, gracias. ¿Y tú?",
+      "Hasta mañana, gracias."
+     ],
+     "why": "Літній жінці кажемо usted, і відповідаємо на її питання."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти йдеш із роботи о десятій вечора. На сходах стоїть незнайомий сусід.",
+     "right": "Buenas noches.",
+     "wrong": [
+      "Buenos días.",
+      "Buenas tardes."
+     ],
+     "why": "О десятій вечора кажуть Buenas noches."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Hasta luego",
+       "до зустрічі"
+      ],
+      [
+       "Así así",
+       "так собі"
+      ],
+      [
+       "Muy bien",
+       "дуже добре"
+      ],
+      [
+       "Gracias",
+       "дякую"
+      ]
+     ],
+     "why": "Це слова з перших уроків. Повтори їх."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи другові: «Привіт, Пабло, як справи?». Почни зі слова «Hola».",
+     "sentence": "Hola, Pablo, ¿qué tal?",
+     "why": "Спочатку Hola, потім ім’я Pablo і питання ¿qué tal?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "Літній незнайомій жінці краще сказати «¿Y usted?», а не «¿Y tú?».",
+     "answer": true,
+     "why": "Незнайомим і літнім кажемо usted."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слова.",
+     "sentence": "— ¿[Qué|Hasta|Gracias] tal? — [Bien|Adiós|Hola], gracias.",
+     "why": "Qué tal питає про справи, а Bien відповідає."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дуже добре». Слово починається на b.",
+     "sentence": "Muy ___, gracias.",
+     "answers": [
+      "bien"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Muy bien: дуже добре."
+    }
+   ]
+  },
+  {
+   "title": "Гарного тобі дня",
+   "goal": "Побажати гарного дня й відповісти на побажання.",
+   "repeat": [
+    "Gracias",
+    "Bien"
+   ],
+   "words": [
+    {
+     "cs": "Buen fin de semana",
+     "uk": "гарних вихідних",
+     "say": "буен фін де семана",
+     "exCs": "¡Buen fin de semana, Marta!",
+     "exUk": "Гарних вихідних, Марто!"
+    },
+    {
+     "cs": "Que tengas un buen día",
+     "uk": "гарного тобі дня",
+     "say": "ке тенґас ун буен діа",
+     "exCs": "Que tengas un buen día, Pablo.",
+     "exUk": "Гарного тобі дня, Пабло."
+    },
+    {
+     "cs": "Igualmente",
+     "uk": "і вам того ж",
+     "say": "іґуальменте",
+     "exCs": "Igualmente, ¡hasta luego!",
+     "exUk": "І вам того ж, до зустрічі!"
+    },
+    {
+     "cs": "Cuídate",
+     "uk": "бережи себе",
+     "say": "куїдате",
+     "exCs": "Cuídate, Lucía.",
+     "exUk": "Бережи себе, Лусіє."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Продавчиня каже «Que tengas un buen día». Що це означає?",
+     "right": "гарного тобі дня",
+     "wrong": [
+      "до завтра",
+      "добрий вечір"
+     ],
+     "why": "Que tengas un buen día: гарного тобі дня."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що відповіси?",
+     "situation": "Продавчиня каже тобі «Buen fin de semana».",
+     "right": "Igualmente.",
+     "wrong": [
+      "Buenos días.",
+      "Bien, gracias."
+     ],
+     "why": "На добре побажання відповідаємо Igualmente: і вам того ж."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Buen fin de semana",
+       "гарних вихідних"
+      ],
+      [
+       "Que tengas un buen día",
+       "гарного тобі дня"
+      ],
+      [
+       "Igualmente",
+       "і вам того ж"
+      ],
+      [
+       "Cuídate",
+       "бережи себе"
+      ]
+     ],
+     "why": "Це побажання на прощання. Igualmente це відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Igualmente» кажуть у відповідь на добре побажання.",
+     "answer": true,
+     "why": "Igualmente означає «і вам того ж»."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Que tengas un buen día."
+      ]
+     ],
+     "right": "Igualmente, Marta.",
+     "wrong": [
+      "Buenas noches, Marta.",
+      "Hola, Marta."
+     ],
+     "why": "Подруга бажає гарного дня, і ти відповідаєш Igualmente."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши «і вам того ж». Слово починається на I.",
+     "sentence": "— Buen fin de semana. — ___.",
+     "answers": [
+      "Igualmente"
+     ],
+     "hint": "Десять літер.",
+     "why": "Igualmente: і вам того ж."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Що це: побажання чи відповідь?",
+     "groups": {
+      "Побажання": [
+       "Buen fin de semana",
+       "Que tengas un buen día",
+       "Cuídate"
+      ],
+      "Відповідь": [
+       "Igualmente",
+       "Gracias",
+       "Bien"
+      ]
+     },
+     "why": "Побажання кажуть, коли йдуть, а відповідають Igualmente чи Gracias."
+    }
+   ]
+  },
+  {
+   "title": "Коротке «Buenas»",
+   "goal": "Привітатися коротко, як це роблять в Іспанії.",
+   "repeat": [
+    "Hola",
+    "Muy bien"
+   ],
+   "words": [
+    {
+     "cs": "Buenas",
+     "uk": "привіт коротко",
+     "say": "буенас",
+     "exCs": "Buenas, ¿tiene pan?",
+     "exUk": "Привіт, у вас є хліб?"
+    },
+    {
+     "cs": "Muy buenas",
+     "uk": "добрий день чемно",
+     "say": "муй буенас",
+     "exCs": "Muy buenas, señora.",
+     "exUk": "Добрий день, пані."
+    },
+    {
+     "cs": "Hasta pronto",
+     "uk": "до скорого",
+     "say": "аста пронто",
+     "exCs": "Hasta pronto, Pablo.",
+     "exUk": "До скорого, Пабло."
+    },
+    {
+     "cs": "Qué pasa",
+     "uk": "що нового",
+     "say": "ке паса",
+     "exCs": "Hola, Marta, ¿qué pasa?",
+     "exUk": "Привіт, Марто, що нового?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти заходиш у ліфт. Там стоїть сусід. Хочеш привітатися коротко.",
+     "right": "Buenas.",
+     "wrong": [
+      "Adiós.",
+      "Gracias."
+     ],
+     "why": "Buenas це коротке привітання в ліфті, на сходах і в магазині."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Buenas",
+       "коротке привітання"
+      ],
+      [
+       "Muy buenas",
+       "чемне привітання"
+      ],
+      [
+       "Hasta pronto",
+       "до скорого"
+      ],
+      [
+       "Qué pasa",
+       "що нового"
+      ]
+     ],
+     "why": "Buenas і Muy buenas привітання, Hasta pronto прощання."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Хто скаже «Qué pasa»?",
+     "right": "друг другові",
+     "wrong": [
+      "клієнт директорові",
+      "продавчиня незнайомому"
+     ],
+     "why": "Qué pasa кажуть своїм: це дуже просте питання."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Віднови порядок реплік.",
+     "lines": [
+      "Marta: Hola, Pablo. ¿Qué pasa?",
+      "Pablo: Bien. ¿Y tú?",
+      "Marta: Muy bien. Hasta pronto.",
+      "Pablo: Chao, Marta."
+     ],
+     "why": "Спершу питання, потім відповідь, а далі прощання."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Muy|Adiós|Gracias] buenas, señora.",
+     "why": "Muy buenas: чемне привітання."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Hasta pronto» означає «до завтра».",
+     "answer": false,
+     "why": "Hasta pronto: до скорого. До завтра буде Hasta mañana."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши «до скорого». Слово починається на p.",
+     "sentence": "Hasta ___, Pablo.",
+     "answers": [
+      "pronto"
+     ],
+     "hint": "Шість літер.",
+     "why": "Hasta pronto: до скорого."
+    }
+   ]
+  },
+  {
+   "title": "Повідомлення від сусіда",
+   "goal": "Прочитати коротке повідомлення й розклад привітань.",
+   "repeat": [
+    "Buenas tardes",
+    "Buenas noches",
+    "Buenos días",
+    "Muy bien",
+    "Qué tal",
+    "Hasta pronto",
+    "Igualmente",
+    "Que tengas un buen día"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Як почнеш повідомлення?",
+     "situation": "Ти пишеш сусідці ввечері.",
+     "right": "Buenas noches, Marta.",
+     "wrong": [
+      "Buenos días, Marta.",
+      "Hasta pronto, Marta."
+     ],
+     "why": "Ввечері пишемо Buenas noches. Hasta pronto це прощання."
+    },
+    {
+     "type": "real_schedule",
+     "instruction": "Подивись на таблицю.",
+     "title": "Cuándo saludar",
+     "rows": [
+      [
+       "06:00 - 12:00",
+       "Buenos días"
+      ],
+      [
+       "12:00 - 20:00",
+       "Buenas tardes"
+      ],
+      [
+       "20:00 - 06:00",
+       "Buenas noches"
+      ]
+     ],
+     "question": "Яку фразу скажеш о 15:00?",
+     "right": "Buenas tardes",
+     "wrong": [
+      "Buenos días",
+      "Buenas noches"
+     ],
+     "why": "О 15:00 це проміжок 12:00 - 20:00, тому Buenas tardes."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай другові.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Buenas, Marta. ¿Qué tal?"
+      ]
+     ],
+     "right": "Muy bien, ¿y tú?",
+     "wrong": [
+      "Hasta luego, Pablo.",
+      "Buenas noches, regular."
+     ],
+     "why": "Pablo питає, як справи. Відповідай і питай у відповідь."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Buenos días, Marta. Hoy muy bien. Que tengas un buen día. Hasta pronto.",
+     "question": "Що Пабло бажає Марті?",
+     "right": "гарного дня",
+     "wrong": [
+      "гарних вихідних",
+      "на добраніч"
+     ],
+     "why": "Que tengas un buen día: гарного тобі дня."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Побажай другові гарного дня. Почни зі слова «Que».",
+     "sentence": "Que tengas un buen día, Pablo.",
+     "why": "Спершу Que tengas un buen día, потім ім’я."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Igualmente» кажуть у відповідь, коли тобі побажали гарного дня.",
+     "answer": true,
+     "why": "Igualmente означає «і вам того ж»."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «добрий вечір». Слово починається на B.",
+     "sentence": "___ noches, Pablo.",
+     "answers": [
+      "Buenas"
+     ],
+     "hint": "Шість літер.",
+     "why": "Buenas noches: добрий вечір."
+    }
+   ]
+  },
+  {
+   "title": "Хто що сказав",
+   "goal": "Закріпити привітання, прощання й побажання.",
+   "repeat": [
+    "Hola",
+    "Buenas",
+    "Muy buenas",
+    "Chao",
+    "Adiós",
+    "Hasta pronto",
+    "Nos vemos",
+    "Igualmente"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Hasta luego» кажуть, коли приходять.",
+     "answer": false,
+     "why": "Hasta luego кажуть, коли йдуть."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Привіт чи бувай?",
+     "groups": {
+      "Привіт": [
+       "Hola",
+       "Muy buenas",
+       "Buenas tardes",
+       "Buenos días"
+      ],
+      "Бувай": [
+       "Chao",
+       "Adiós",
+       "Hasta pronto",
+       "Nos vemos"
+      ]
+     },
+     "why": "Привітання кажуть, коли приходять, а прощання, коли йдуть."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "{Muy} bien, gracias.",
+      "Hasta {pronto}, Pablo.",
+      "Buenas {tardes}, señora."
+     ],
+     "extra": [
+      "Adiós"
+     ],
+     "why": "Muy bien, Hasta pronto, Buenas tardes. Adiós тут не підходить."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази, які кажуть, коли йдеш.",
+     "right": [
+      "Hasta luego",
+      "Nos vemos",
+      "Cuídate"
+     ],
+     "wrong": [
+      "Hola",
+      "Buenos días"
+     ],
+     "why": "Hola і Buenos días кажуть, коли приходять."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти зустрів друга в парку. Ви давно не бачились.",
+     "right": "¡Hola! ¿Qué tal?",
+     "wrong": [
+      "Adiós, hasta mañana.",
+      "Buenas noches, señor."
+     ],
+     "why": "Другові кажемо Hola і питаємо Qué tal."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Cuídate",
+       "бережи себе"
+      ],
+      [
+       "Igualmente",
+       "і вам того ж"
+      ],
+      [
+       "Y usted",
+       "а ви"
+      ],
+      [
+       "Gracias",
+       "дякую"
+      ]
+     ],
+     "why": "Це слова, які ти чуєш щодня."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Buen fin de semana, Pablo."
+      ]
+     ],
+     "right": "Igualmente, Marta.",
+     "wrong": [
+      "Buenos días, Marta.",
+      "Muy bien, Marta."
+     ],
+     "why": "На побажання відповідаємо Igualmente."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ти матимеш». Слово починається на t.",
+     "sentence": "Que ___ un buen día.",
+     "answers": [
+      "tengas"
+     ],
+     "hint": "Шість літер.",
+     "why": "Que tengas un buen día: гарного тобі дня."
+    }
+   ]
+  }
+ ]
+}

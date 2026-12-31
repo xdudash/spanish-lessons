@@ -1,0 +1,29 @@
+{
+ "06": {
+  "digest": "64c9357198e0",
+  "answers": {
+   "ex01": [
+    "l1",
+    "l2",
+    "l3",
+    "l4"
+   ],
+   "ex02": "Muy bien, gracias. ¿Y usted?",
+   "ex03": "Buenas noches.",
+   "ex04": {
+    "Hasta luego": "до встречи",
+    "Así así": "не очень",
+    "Muy bien": "очень хорошо",
+    "Gracias": "спасибо"
+   },
+   "ex05": "Hola, Pablo, ¿qué tal?",
+   "ex06": true,
+   "ex07": [
+    "Qué",
+    "Bien"
+   ],
+   "ex08": "bien"
+  },
+  "doubts": {}
+ }
+}
