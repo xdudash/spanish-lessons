@@ -1,0 +1,1326 @@
+{
+ "id": "es-a0-u008",
+ "lessons": [
+  {
+   "title": "Праворуч, ліворуч, прямо",
+   "goal": "Зрозуміти, куди йти: праворуч, ліворуч чи прямо.",
+   "repeat": [
+    "Perdone",
+    "Gracias",
+    "Dónde está el baño",
+    "Por favor"
+   ],
+   "words": [
+    {
+     "cs": "A la derecha",
+     "uk": "праворуч",
+     "say": "а ла дереча",
+     "exCs": "El baño está a la derecha.",
+     "exUk": "Туалет праворуч."
+    },
+    {
+     "cs": "A la izquierda",
+     "uk": "ліворуч",
+     "say": "а ла іскьєрда",
+     "exCs": "El baño está a la izquierda.",
+     "exUk": "Туалет ліворуч."
+    },
+    {
+     "cs": "Todo recto",
+     "uk": "прямо",
+     "say": "тодо ректо",
+     "exCs": "Todo recto, por favor.",
+     "exUk": "Прямо, будь ласка."
+    },
+    {
+     "cs": "Allí",
+     "uk": "там",
+     "say": "айі",
+     "exCs": "El baño está allí.",
+     "exUk": "Туалет там."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Тобі кажуть «A la derecha». Куди повертати?",
+     "right": "Праворуч",
+     "wrong": [
+      "Ліворуч",
+      "Прямо"
+     ],
+     "why": "A la derecha: праворуч."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "A la derecha",
+       "праворуч"
+      ],
+      [
+       "A la izquierda",
+       "ліворуч"
+      ],
+      [
+       "Todo recto",
+       "прямо"
+      ],
+      [
+       "Allí",
+       "там"
+      ]
+     ],
+     "why": "Чотири слова, щоб знайти дорогу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«A la izquierda» означає «праворуч».",
+     "answer": false,
+     "why": "A la izquierda: ліворуч. Праворуч: a la derecha."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай перехожому.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Perdone, ¿dónde está el baño?"
+      ]
+     ],
+     "right": "Allí, a la derecha.",
+     "wrong": [
+      "Un zumo, por favor.",
+      "Hasta mañana, Pablo."
+     ],
+     "why": "Пабло питає про туалет. Показуємо: Allí, a la derecha."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El baño está [allí|gracias|hola].",
+     "why": "El baño está allí: туалет там."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «прямо». Слово починається на r.",
+     "sentence": "Todo ___.",
+     "answers": [
+      "recto"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Todo recto: прямо."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Другові треба йти ліворуч.",
+     "right": "A la izquierda.",
+     "wrong": [
+      "A la derecha.",
+      "Todo recto."
+     ],
+     "why": "Ліворуч: a la izquierda."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про напрям.",
+     "right": [
+      "Todo recto",
+      "A la derecha",
+      "A la izquierda"
+     ],
+     "wrong": [
+      "Café",
+      "Gracias"
+     ],
+     "why": "Todo recto, a la derecha й a la izquierda: напрями."
+    }
+   ]
+  },
+  {
+   "title": "Близько чи далеко",
+   "goal": "Сказати, що місце близько, далеко чи поруч.",
+   "repeat": [
+    "Todo recto",
+    "Gracias",
+    "Perdone",
+    "Por favor"
+   ],
+   "words": [
+    {
+     "cs": "Cerca",
+     "uk": "близько",
+     "say": "серка",
+     "exCs": "El café está cerca.",
+     "exUk": "Кафе близько."
+    },
+    {
+     "cs": "Lejos",
+     "uk": "далеко",
+     "say": "лехос",
+     "exCs": "El banco está lejos.",
+     "exUk": "Банк далеко."
+    },
+    {
+     "cs": "Al lado",
+     "uk": "поруч",
+     "say": "аль ладо",
+     "exCs": "El café está al lado.",
+     "exUk": "Кафе поруч."
+    },
+    {
+     "cs": "Está cerca",
+     "uk": "воно близько",
+     "say": "ета серка",
+     "exCs": "Perdone, ¿está cerca?",
+     "exUk": "Перепрошую, це близько?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Cerca",
+       "близько"
+      ],
+      [
+       "Lejos",
+       "далеко"
+      ],
+      [
+       "Al lado",
+       "поруч"
+      ],
+      [
+       "Está cerca",
+       "воно близько"
+      ]
+     ],
+     "why": "Чотири слова про відстань."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Тобі кажуть «Está lejos». Що це означає?",
+     "right": "Воно далеко",
+     "wrong": [
+      "Воно близько",
+      "Воно праворуч"
+     ],
+     "why": "Lejos: далеко."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Cerca» означає «далеко».",
+     "answer": false,
+     "why": "Cerca: близько. Далеко: lejos."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш сказати, що кафе поруч.",
+     "right": "Está al lado.",
+     "wrong": [
+      "Está lejos.",
+      "Está cerrado."
+     ],
+     "why": "Поруч: al lado."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El baño está [cerca|gracias|hola].",
+     "why": "El baño está cerca: туалет близько."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «далеко». Слово починається на l.",
+     "sentence": "Está ___.",
+     "answers": [
+      "lejos"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Lejos: далеко."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай перехожому.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Perdone, ¿está lejos?"
+      ]
+     ],
+     "right": "No, está cerca. Todo recto.",
+     "wrong": [
+      "Sí, hasta mañana.",
+      "Con tarjeta, por favor."
+     ],
+     "why": "Пабло питає, чи далеко. Відповідаємо: No, está cerca."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про відстань.",
+     "right": [
+      "Cerca",
+      "Lejos",
+      "Al lado"
+     ],
+     "wrong": [
+      "Café",
+      "Gracias"
+     ],
+     "why": "Cerca, lejos й al lado: відстань."
+    }
+   ]
+  },
+  {
+   "title": "Знайти дорогу",
+   "goal": "Спитати дорогу й зрозуміти відповідь.",
+   "repeat": [
+    "A la derecha",
+    "A la izquierda",
+    "Todo recto",
+    "Allí",
+    "Cerca",
+    "Lejos",
+    "Al lado",
+    "Perdone"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Perdone, ¿dónde está el baño?",
+      "Marta: Todo recto.",
+      "Pablo: ¿Está lejos?",
+      "Marta: No, está cerca."
+     ],
+     "why": "Спершу питання, потім відповідь, а далі «далеко?» і «близько»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На табличці «A la izquierda». Куди йти?",
+     "right": "Ліворуч",
+     "wrong": [
+      "Праворуч",
+      "Прямо"
+     ],
+     "why": "A la izquierda: ліворуч."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "A la derecha",
+       "праворуч"
+      ],
+      [
+       "A la izquierda",
+       "ліворуч"
+      ],
+      [
+       "Todo recto",
+       "прямо"
+      ],
+      [
+       "Cerca",
+       "близько"
+      ],
+      [
+       "Lejos",
+       "далеко"
+      ]
+     ],
+     "why": "Слова про напрям і відстань."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Al lado» означає «поруч».",
+     "answer": true,
+     "why": "Al lado: поруч."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «близько». Слово починається на c.",
+     "sentence": "Está ___.",
+     "answers": [
+      "cerca"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Cerca: близько."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Está [allí|gracias|hola].",
+     "why": "Está allí: воно там."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Що це?",
+     "groups": {
+      "Куди йти": [
+       "A la derecha",
+       "A la izquierda",
+       "Todo recto"
+      ],
+      "Близько чи далеко": [
+       "Cerca",
+       "Lejos",
+       "Al lado"
+      ]
+     },
+     "why": "A la derecha, a la izquierda, todo recto: куди йти. Cerca, lejos, al lado: близько чи далеко."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш перехожого, де туалет.",
+     "right": "Perdone, ¿dónde está el baño?",
+     "wrong": [
+      "Perdone, ¿cuánto es el baño?",
+      "Perdone, el baño, hasta mañana."
+     ],
+     "why": "Питаємо, де туалет: ¿Dónde está el baño?"
+    }
+   ]
+  },
+  {
+   "title": "Вулиця, площа, ріг",
+   "goal": "Назвати вулицю, площу й ріг, щоб показати дорогу.",
+   "repeat": [
+    "Todo recto",
+    "A la derecha",
+    "Gracias",
+    "Por favor"
+   ],
+   "words": [
+    {
+     "cs": "Calle",
+     "uk": "вулиця",
+     "say": "каєє",
+     "exCs": "La calle, a la derecha.",
+     "exUk": "Вулиця праворуч."
+    },
+    {
+     "cs": "Plaza",
+     "uk": "площа",
+     "say": "пласа",
+     "exCs": "La plaza, todo recto.",
+     "exUk": "Площа прямо."
+    },
+    {
+     "cs": "Esquina",
+     "uk": "ріг вулиці",
+     "say": "ескіна",
+     "exCs": "El café está en la esquina.",
+     "exUk": "Кафе на розі."
+    },
+    {
+     "cs": "En la esquina",
+     "uk": "на розі",
+     "say": "ен ла ескіна",
+     "exCs": "El banco está en la esquina.",
+     "exUk": "Банк на розі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш площу. Яке слово шукати?",
+     "right": "Plaza",
+     "wrong": [
+      "Calle",
+      "Esquina"
+     ],
+     "why": "Площа: plaza."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Calle",
+       "вулиця"
+      ],
+      [
+       "Plaza",
+       "площа"
+      ],
+      [
+       "Esquina",
+       "ріг вулиці"
+      ],
+      [
+       "En la esquina",
+       "на розі"
+      ]
+     ],
+     "why": "Чотири слова про місто."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Calle» означає «площа».",
+     "answer": false,
+     "why": "Calle: вулиця. Площа: plaza."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти показуєш: йти прямо до рогу, а там праворуч.",
+     "right": "Todo recto hasta la esquina, a la derecha.",
+     "wrong": [
+      "A la derecha, gracias.",
+      "Todo recto, hasta mañana."
+     ],
+     "why": "Прямо до рогу: todo recto hasta la esquina."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "El café está en la esquina."
+      ]
+     ],
+     "right": "Gracias.",
+     "wrong": [
+      "Por favor, Marta.",
+      "Hasta mañana, Marta."
+     ],
+     "why": "Марта показує, де кафе: дякуємо."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вулиця». Слово починається на c.",
+     "sentence": "La ___, a la derecha.",
+     "answers": [
+      "calle"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Calle: вулиця."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En la [esquina|gracias|hola].",
+     "why": "En la esquina: на розі."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери місця в місті.",
+     "right": [
+      "Calle",
+      "Plaza"
+     ],
+     "wrong": [
+      "Zumo",
+      "Bolsa"
+     ],
+     "why": "Calle й plaza: місця в місті."
+    }
+   ]
+  },
+  {
+   "title": "Аптека, банк, супермаркет",
+   "goal": "Спитати, де аптека, банк чи супермаркет.",
+   "repeat": [
+    "Perdone",
+    "Gracias",
+    "Cerca",
+    "Hasta mañana"
+   ],
+   "words": [
+    {
+     "cs": "Farmacia",
+     "uk": "аптека",
+     "say": "фармасія",
+     "exCs": "La farmacia está cerca.",
+     "exUk": "Аптека близько."
+    },
+    {
+     "cs": "Banco",
+     "uk": "банк",
+     "say": "банко",
+     "exCs": "El banco está lejos.",
+     "exUk": "Банк далеко."
+    },
+    {
+     "cs": "Supermercado",
+     "uk": "супермаркет",
+     "say": "супермеркадо",
+     "exCs": "El supermercado está al lado.",
+     "exUk": "Супермаркет поруч."
+    },
+    {
+     "cs": "Dónde está la farmacia",
+     "uk": "де аптека",
+     "say": "донде ета ла фармасія",
+     "exCs": "Perdone, ¿dónde está la farmacia?",
+     "exUk": "Перепрошую, де аптека?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Farmacia» означає «банк».",
+     "answer": false,
+     "why": "Farmacia: аптека. Банк: banco."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш аптеку. Яке слово шукати?",
+     "right": "Farmacia",
+     "wrong": [
+      "Banco",
+      "Supermercado"
+     ],
+     "why": "Аптека: farmacia."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Farmacia",
+       "аптека"
+      ],
+      [
+       "Banco",
+       "банк"
+      ],
+      [
+       "Supermercado",
+       "супермаркет"
+      ],
+      [
+       "Dónde está la farmacia",
+       "де аптека"
+      ]
+     ],
+     "why": "Три місця й одна фраза."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, де аптека.",
+     "right": "Perdone, ¿dónde está la farmacia?",
+     "wrong": [
+      "Perdone, ¿cuánto es la farmacia?",
+      "Perdone, la farmacia, hasta mañana."
+     ],
+     "why": "Питаємо, де аптека: ¿Dónde está la farmacia?"
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "El banco está cerca."
+      ]
+     ],
+     "right": "Gracias, Marta.",
+     "wrong": [
+      "De nada, Marta.",
+      "Hasta mañana, Marta."
+     ],
+     "why": "Марта показує, де банк: дякуємо."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «банк». Слово починається на b.",
+     "sentence": "El ___ está cerca.",
+     "answers": [
+      "banco"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Banco: банк."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, ¿dónde [está|quiero|hola] el supermercado?",
+     "why": "Dónde está el supermercado: де супермаркет."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери будівлі.",
+     "right": [
+      "Farmacia",
+      "Banco",
+      "Supermercado"
+     ],
+     "wrong": [
+      "Cerca",
+      "Lejos"
+     ],
+     "why": "Farmacia, banco й supermercado: будівлі."
+    }
+   ]
+  },
+  {
+   "title": "Місця в місті",
+   "goal": "Спитати про аптеку, банк чи супермаркет і зрозуміти відповідь.",
+   "repeat": [
+    "Farmacia",
+    "Banco",
+    "Supermercado",
+    "Calle",
+    "Plaza",
+    "Esquina",
+    "Perdone",
+    "Cerca"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти шукаєш банк.",
+     "right": "Perdone, ¿dónde está el banco?",
+     "wrong": [
+      "Perdone, ¿cuánto es el banco?",
+      "Perdone, el banco, adiós."
+     ],
+     "why": "Питаємо, де банк: ¿Dónde está el banco?"
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Perdone, ¿dónde está la farmacia?",
+      "Marta: Está en la esquina.",
+      "Pablo: ¿A la derecha?",
+      "Marta: Sí, a la derecha."
+     ],
+     "why": "Спершу питання, потім відповідь, а далі уточнення «праворуч?»."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Farmacia",
+       "аптека"
+      ],
+      [
+       "Banco",
+       "банк"
+      ],
+      [
+       "Supermercado",
+       "супермаркет"
+      ],
+      [
+       "Calle",
+       "вулиця"
+      ],
+      [
+       "Plaza",
+       "площа"
+      ]
+     ],
+     "why": "Слова про місто."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Esquina» означає «ріг вулиці».",
+     "answer": true,
+     "why": "Esquina: ріг вулиці."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш купити хліб і воду. Куди йти?",
+     "right": "Supermercado",
+     "wrong": [
+      "Banco",
+      "Farmacia"
+     ],
+     "why": "Хліб і воду купуємо в супермаркеті."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «аптека». Слово починається на f.",
+     "sentence": "La ___ está cerca.",
+     "answers": [
+      "farmacia"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Farmacia: аптека."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El banco está en la [esquina|gracias|hola].",
+     "why": "En la esquina: на розі."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Що це?",
+     "groups": {
+      "Місця": [
+       "Farmacia",
+       "Banco",
+       "Supermercado"
+      ],
+      "Вулиця": [
+       "Calle",
+       "Esquina"
+      ]
+     },
+     "why": "Farmacia, banco, supermercado: місця. Calle й esquina: вулиця."
+    }
+   ]
+  },
+  {
+   "title": "Лікарня, парк, школа",
+   "goal": "Назвати місця в місті й знайти їх на мапі.",
+   "repeat": [
+    "Perdone",
+    "Gracias",
+    "Cerca",
+    "Lejos"
+   ],
+   "words": [
+    {
+     "cs": "Hospital",
+     "uk": "лікарня",
+     "say": "оспітал",
+     "exCs": "El hospital está lejos.",
+     "exUk": "Лікарня далеко."
+    },
+    {
+     "cs": "Parque",
+     "uk": "парк",
+     "say": "парке",
+     "exCs": "El parque está cerca.",
+     "exUk": "Парк близько."
+    },
+    {
+     "cs": "Colegio",
+     "uk": "школа",
+     "say": "колехіо",
+     "exCs": "El colegio está al lado.",
+     "exUk": "Школа поруч."
+    },
+    {
+     "cs": "En el mapa",
+     "uk": "на мапі",
+     "say": "ен ель мапа",
+     "exCs": "Está en el mapa.",
+     "exUk": "Воно на мапі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Hospital",
+       "лікарня"
+      ],
+      [
+       "Parque",
+       "парк"
+      ],
+      [
+       "Colegio",
+       "школа"
+      ],
+      [
+       "En el mapa",
+       "на мапі"
+      ]
+     ],
+     "why": "Три місця й одна фраза."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш парк. Яке слово шукати?",
+     "right": "Parque",
+     "wrong": [
+      "Hospital",
+      "Colegio"
+     ],
+     "why": "Парк: parque."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Colegio» означає «школа».",
+     "answer": true,
+     "why": "Colegio: школа."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, де лікарня.",
+     "right": "Perdone, ¿dónde está el hospital?",
+     "wrong": [
+      "Perdone, ¿cuánto es el hospital?",
+      "Perdone, el hospital, adiós."
+     ],
+     "why": "Питаємо, де лікарня: ¿Dónde está el hospital?"
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "El parque está lejos."
+      ]
+     ],
+     "right": "No pasa nada, gracias.",
+     "wrong": [
+      "Hay parque, adiós.",
+      "Un café, por favor."
+     ],
+     "why": "Парк далеко. Нічого страшного: No pasa nada."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «парк». Слово починається на p.",
+     "sentence": "El ___ está cerca.",
+     "answers": [
+      "parque"
+     ],
+     "hint": "Шість літер.",
+     "why": "Parque: парк."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Está en el [mapa|gracias|hola].",
+     "why": "Está en el mapa: воно на мапі."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери місця в місті.",
+     "right": [
+      "Hospital",
+      "Parque",
+      "Colegio"
+     ],
+     "wrong": [
+      "Zumo",
+      "Bolsa"
+     ],
+     "why": "Hospital, parque й colegio: місця в місті."
+    }
+   ]
+  },
+  {
+   "title": "Я заблукав",
+   "goal": "Сказати, що заблукав, і спитати, чи далеко.",
+   "repeat": [
+    "Perdone",
+    "Cerca",
+    "Lejos",
+    "Hasta mañana"
+   ],
+   "words": [
+    {
+     "cs": "Me he perdido",
+     "uk": "я заблукав",
+     "say": "ме е пердідо",
+     "exCs": "Perdone, me he perdido.",
+     "exUk": "Перепрошую, я заблукав."
+    },
+    {
+     "cs": "No sé dónde estoy",
+     "uk": "я не знаю де я",
+     "say": "но се донде естой",
+     "exCs": "Perdone, no sé dónde estoy.",
+     "exUk": "Перепрошую, я не знаю де я."
+    },
+    {
+     "cs": "Está lejos",
+     "uk": "це далеко",
+     "say": "ета лехос",
+     "exCs": "¿Está lejos?",
+     "exUk": "Це далеко?"
+    },
+    {
+     "cs": "A cinco minutos",
+     "uk": "за п’ять хвилин",
+     "say": "а сінко мінутос",
+     "exCs": "Está a cinco minutos.",
+     "exUk": "Це за п’ять хвилин."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти заблукав і просиш допомоги.",
+     "right": "Perdone, me he perdido.",
+     "wrong": [
+      "Perdone, quiero perdido.",
+      "Perdone, hasta mañana."
+     ],
+     "why": "Заблукав: me he perdido."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Me he perdido",
+       "я заблукав"
+      ],
+      [
+       "No sé dónde estoy",
+       "я не знаю де я"
+      ],
+      [
+       "Está lejos",
+       "це далеко"
+      ],
+      [
+       "A cinco minutos",
+       "за п’ять хвилин"
+      ]
+     ],
+     "why": "Чотири фрази для того, хто заблукав."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти не знаєш, де ти. Що скажеш?",
+     "right": "No sé dónde estoy.",
+     "wrong": [
+      "No sé el baño.",
+      "Estoy cerca."
+     ],
+     "why": "Не знаєш, де ти: No sé dónde estoy."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«A cinco minutos» означає «за п’ять хвилин».",
+     "answer": true,
+     "why": "A cinco minutos: за п’ять хвилин."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай перехожому.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿Está lejos?"
+      ]
+     ],
+     "right": "No, a cinco minutos.",
+     "wrong": [
+      "Sí, hasta mañana.",
+      "Con leche, gracias."
+     ],
+     "why": "Пабло питає, чи далеко. Відповідаємо: No, a cinco minutos."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «п’ять». Слово починається на c.",
+     "sentence": "A ___ minutos.",
+     "answers": [
+      "cinco"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Cinco: п’ять."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, me he [perdido|quiero|hola].",
+     "why": "Me he perdido: я заблукав."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Перепрошую, я заблукав». Почни зі слова «Perdone,».",
+     "sentence": "Perdone, me he perdido.",
+     "why": "Спершу Perdone, а потім me he perdido."
+    }
+   ]
+  },
+  {
+   "title": "Мапа й повідомлення",
+   "goal": "Прочитати короткий опис дороги й мапу.",
+   "repeat": [
+    "Farmacia",
+    "Banco",
+    "Parque",
+    "Hospital",
+    "Todo recto",
+    "A la derecha",
+    "Perdone",
+    "Esquina"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. La farmacia está cerca. Todo recto y a la derecha. Hasta luego.",
+     "question": "Куди йти після «todo recto»?",
+     "right": "Праворуч",
+     "wrong": [
+      "Ліворуч",
+      "Назад"
+     ],
+     "why": "A la derecha: праворуч."
+    },
+    {
+     "type": "real_document",
+     "instruction": "Подивись на мапу.",
+     "title": "Mapa",
+     "fields": [
+      [
+       "Farmacia",
+       "Todo recto"
+      ],
+      [
+       "Banco",
+       "A la derecha"
+      ],
+      [
+       "Parque",
+       "A la izquierda"
+      ],
+      [
+       "Hospital",
+       "Lejos"
+      ]
+     ],
+     "question": "Куди йти до банку?",
+     "right": "Праворуч",
+     "wrong": [
+      "Ліворуч",
+      "Прямо"
+     ],
+     "why": "Біля Banco написано «A la derecha»: праворуч."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти заблукав і питаєш, де площа.",
+     "right": "Perdone, me he perdido. ¿Dónde está la plaza?",
+     "wrong": [
+      "Perdone, ¿cuánto es la plaza, por favor, gracias?",
+      "Perdone, la plaza, hasta mañana, hasta luego, adiós."
+     ],
+     "why": "Заблукав і питаєш: me he perdido, dónde está."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Me he perdido» можна сказати, коли заблукав.",
+     "answer": true,
+     "why": "Me he perdido: я заблукав."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Farmacia",
+       "аптека"
+      ],
+      [
+       "Parque",
+       "парк"
+      ],
+      [
+       "Esquina",
+       "ріг вулиці"
+      ],
+      [
+       "Lejos",
+       "далеко"
+      ]
+     ],
+     "why": "Слова про місто."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай перехожому.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Está lejos el parque?"
+      ]
+     ],
+     "right": "No, está cerca.",
+     "wrong": [
+      "Sí, hasta mañana.",
+      "Un zumo, por favor."
+     ],
+     "why": "Марта питає про парк. Відповідаємо: No, está cerca."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ліворуч». Слово починається на i.",
+     "sentence": "A la ___.",
+     "answers": [
+      "izquierda"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "A la izquierda: ліворуч."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Todo [recto|gracias|hola].",
+     "why": "Todo recto: прямо."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Прямо й праворуч». Почни зі слова «Todo».",
+     "sentence": "Todo recto y a la derecha.",
+     "why": "Спершу todo recto, потім y й a la derecha."
+    }
+   ]
+  },
+  {
+   "title": "Усі напрями",
+   "goal": "Закріпити напрями, відстань і місця в місті.",
+   "repeat": [
+    "A la derecha",
+    "Todo recto",
+    "Farmacia",
+    "Banco",
+    "Cerca",
+    "Lejos",
+    "Perdone",
+    "Plaza"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Todo recto» й «a la derecha» це напрями.",
+     "answer": true,
+     "why": "Todo recto: прямо. A la derecha: праворуч."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Напрям чи місце?",
+     "groups": {
+      "Напрям": [
+       "A la derecha",
+       "A la izquierda",
+       "Todo recto"
+      ],
+      "Місце": [
+       "Farmacia",
+       "Banco",
+       "Plaza"
+      ]
+     },
+     "why": "Напрям: куди йти. Місце: куди прийдемо."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Perdone, me he {perdido}.",
+      "El baño está {cerca}.",
+      "¿Dónde {está} la farmacia?"
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Perdido, cerca, está. Gracias тут не підходить."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш сказати, що аптека далеко.",
+     "right": "La farmacia está lejos.",
+     "wrong": [
+      "La farmacia está cerca.",
+      "La farmacia está al lado."
+     ],
+     "why": "Далеко: lejos."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Тобі кажуть «Todo recto, a la izquierda». Куди ти йдеш спочатку?",
+     "right": "Прямо",
+     "wrong": [
+      "Ліворуч",
+      "Назад"
+     ],
+     "why": "Спершу todo recto: прямо."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай перехожому.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Perdone, ¿dónde está el banco?"
+      ]
+     ],
+     "right": "Está en la esquina, a la derecha.",
+     "wrong": [
+      "Quiero un banco, gracias.",
+      "Cerrado hoy, adiós."
+     ],
+     "why": "Пабло питає про банк. Показуємо: en la esquina, a la derecha."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «поруч». Слово починається на l.",
+     "sentence": "Al ___.",
+     "answers": [
+      "lado"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Al lado: поруч."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Calle",
+       "вулиця"
+      ],
+      [
+       "Hospital",
+       "лікарня"
+      ],
+      [
+       "Parque",
+       "парк"
+      ],
+      [
+       "Colegio",
+       "школа"
+      ]
+     ],
+     "why": "Чотири місця в місті."
+    }
+   ]
+  }
+ ]
+}
