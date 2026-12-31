@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u009",
+ "lessons": [
+  {
+   "title": "Банк, аптека, парк",
+   "goal": "Назвати банк, аптеку й парк та сказати, що йдеш у банк.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El banco",
+     "uk": "банк",
+     "say": "ель банко",
+     "exCs": "El banco está aquí.",
+     "exUk": "Банк тут."
+    },
+    {
+     "cs": "La farmacia",
+     "uk": "аптека",
+     "say": "ла фармасія",
+     "exCs": "La farmacia está aquí.",
+     "exUk": "Аптека тут."
+    },
+    {
+     "cs": "El parque",
+     "uk": "парк",
+     "say": "ель парке",
+     "exCs": "El parque está aquí.",
+     "exUk": "Парк тут."
+    },
+    {
+     "cs": "Voy al banco",
+     "uk": "я йду в банк",
+     "say": "бой аль банко",
+     "exCs": "Hola, voy al banco.",
+     "exUk": "Привіт, я йду в банк."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що йдеш у банк.",
+     "right": "Voy al banco.",
+     "wrong": [
+      "Voy al banco la silla y la luz.",
+      "Voy al banco el pan y la cama."
+     ],
+     "why": "Ідеш у банк: voy al banco."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El banco",
+       "банк"
+      ],
+      [
+       "La farmacia",
+       "аптека"
+      ],
+      [
+       "El parque",
+       "парк"
+      ],
+      [
+       "Voy al banco",
+       "я йду в банк"
+      ]
+     ],
+     "why": "Банк, аптека, парк і фраза про банк."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що аптека тут.",
+     "right": "La farmacia está aquí.",
+     "wrong": [
+      "La farmacia está aquí la silla, la luz.",
+      "La farmacia está aquí el pan, gracias."
+     ],
+     "why": "Аптека тут: la farmacia está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El parque» означає «парк».",
+     "answer": true,
+     "why": "El parque: парк."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Adónde vas?"
+      ]
+     ],
+     "right": "Voy al banco.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, куди ти йдеш. Відповідаємо: voy al banco."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «парк». Слово починається на p.",
+     "sentence": "Voy al ___.",
+     "answers": [
+      "parque"
+     ],
+     "hint": "Шість літер.",
+     "why": "Парк: parque."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo [va al banco|gracias|hola].",
+     "why": "Pablo va al banco: Павло йде в банк."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери місця.",
+     "right": [
+      "El banco",
+      "La farmacia",
+      "El parque"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El banco, la farmacia, el parque: банк, аптека, парк."
+    }
+   ]
+  },
+  {
+   "title": "Лікарня, супермаркет, ринок",
+   "goal": "Назвати лікарню, супермаркет і ринок та сказати, що йдеш в аптеку.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El hospital",
+     "uk": "лікарня",
+     "say": "ель оспітал",
+     "exCs": "El hospital está aquí.",
+     "exUk": "Лікарня тут."
+    },
+    {
+     "cs": "El supermercado",
+     "uk": "супермаркет",
+     "say": "ель супермеркадо",
+     "exCs": "El supermercado está aquí.",
+     "exUk": "Супермаркет тут."
+    },
+    {
+     "cs": "El mercado",
+     "uk": "ринок",
+     "say": "ель меркадо",
+     "exCs": "El mercado está aquí.",
+     "exUk": "Ринок тут."
+    },
+    {
+     "cs": "Voy a la farmacia",
+     "uk": "я йду в аптеку",
+     "say": "бой а ла фармасія",
+     "exCs": "Hola, voy a la farmacia.",
+     "exUk": "Привіт, я йду в аптеку."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El hospital",
+       "лікарня"
+      ],
+      [
+       "El supermercado",
+       "супермаркет"
+      ],
+      [
+       "El mercado",
+       "ринок"
+      ],
+      [
+       "Voy a la farmacia",
+       "я йду в аптеку"
+      ]
+     ],
+     "why": "Лікарня, супермаркет, ринок і фраза про аптеку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що йдеш в аптеку.",
+     "right": "Voy a la farmacia.",
+     "wrong": [
+      "Voy a la farmacia la silla y la luz.",
+      "Voy a la farmacia el pan y la cama."
+     ],
+     "why": "Ідеш в аптеку: voy a la farmacia."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що лікарня тут.",
+     "right": "El hospital está aquí.",
+     "wrong": [
+      "El hospital está aquí la silla, la luz.",
+      "El hospital está aquí el pan, gracias."
+     ],
+     "why": "Лікарня тут: el hospital está aquí."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусіду.",
+     "dialogue": [
+      [
+       "Vecino",
+       "¿Adónde va usted?"
+      ]
+     ],
+     "right": "Voy a la farmacia.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусід питає ввічливо, куди ти йдеш. Відповідаємо: voy a la farmacia."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El mercado» означає «ринок».",
+     "answer": true,
+     "why": "El mercado: ринок."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «лікарня». Слово починається на h.",
+     "sentence": "El ___ está aquí.",
+     "answers": [
+      "hospital"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Лікарня: hospital."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери місця.",
+     "right": [
+      "El hospital",
+      "El supermercado",
+      "El mercado"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El hospital, el supermercado, el mercado: лікарня, супермаркет, ринок."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El supermercado|Gracias|Hola] está aquí.",
+     "why": "El supermercado está aquí: супермаркет тут."
+    }
+   ]
+  },
+  {
+   "title": "Місця в місті: практика",
+   "goal": "Закріпити банк, аптеку, парк, лікарню, супермаркет і ринок.",
+   "repeat": [
+    "El banco",
+    "La farmacia",
+    "El parque",
+    "Voy al banco",
+    "El hospital",
+    "El supermercado",
+    "El mercado",
+    "Voy a la farmacia"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El hospital» означає «лікарня».",
+     "answer": true,
+     "why": "El hospital: лікарня."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Adónde vas?",
+      "Pablo: Voy al banco.",
+      "Marta: ¿Y después?",
+      "Pablo: Voy a la farmacia."
+     ],
+     "why": "Спершу питання, куди йде Павло, і відповідь, далі питання «а потім?» і відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El banco",
+       "банк"
+      ],
+      [
+       "El parque",
+       "парк"
+      ],
+      [
+       "El hospital",
+       "лікарня"
+      ],
+      [
+       "El supermercado",
+       "супермаркет"
+      ],
+      [
+       "El mercado",
+       "ринок"
+      ]
+     ],
+     "why": "Банк, парк, лікарня, супермаркет, ринок."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що парк поруч.",
+     "right": "El parque está cerca.",
+     "wrong": [
+      "El parque está cerca la silla y la luz.",
+      "El parque está cerca el pan y la cama."
+     ],
+     "why": "Парк поруч: el parque está cerca."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «аптека». Слово починається на f.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "farmacia"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Аптека: farmacia."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El supermercado [está cerca|gracias|hola].",
+     "why": "El supermercado está cerca: супермаркет поруч."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ринок тут.",
+     "right": "El mercado está aquí.",
+     "wrong": [
+      "El mercado está aquí la silla, la luz.",
+      "El mercado está aquí el pan, gracias."
+     ],
+     "why": "Ринок тут: el mercado está aquí."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери місця.",
+     "right": [
+      "El banco",
+      "El mercado",
+      "La farmacia"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El banco, el mercado, la farmacia: банк, ринок, аптека."
+    }
+   ]
+  },
+  {
+   "title": "Церква, бібліотека, музей",
+   "goal": "Назвати церкву, бібліотеку й музей та спитати, де банк.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La iglesia",
+     "uk": "церква",
+     "say": "ла іглесія",
+     "exCs": "La iglesia está aquí.",
+     "exUk": "Церква тут."
+    },
+    {
+     "cs": "La biblioteca",
+     "uk": "бібліотека",
+     "say": "ла бібліотека",
+     "exCs": "La biblioteca está aquí.",
+     "exUk": "Бібліотека тут."
+    },
+    {
+     "cs": "El museo",
+     "uk": "музей",
+     "say": "ель мусео",
+     "exCs": "El museo está aquí.",
+     "exUk": "Музей тут."
+    },
+    {
+     "cs": "¿Dónde está el banco?",
+     "uk": "де банк?",
+     "say": "донде еста ель банко",
+     "exCs": "¿Dónde está el banco, por favor?",
+     "exUk": "Де банк, будь ласка?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La biblioteca» означає «бібліотека».",
+     "answer": true,
+     "why": "La biblioteca: бібліотека, де беруть книжки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що музей тут.",
+     "right": "El museo está aquí.",
+     "wrong": [
+      "El museo está aquí la silla y la luz.",
+      "El museo está aquí el pan y la cama."
+     ],
+     "why": "Музей тут: el museo está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La iglesia",
+       "церква"
+      ],
+      [
+       "La biblioteca",
+       "бібліотека"
+      ],
+      [
+       "El museo",
+       "музей"
+      ],
+      [
+       "¿Dónde está el banco?",
+       "де банк?"
+      ]
+     ],
+     "why": "Церква, бібліотека, музей і питання про банк."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що церква поруч.",
+     "right": "La iglesia está cerca.",
+     "wrong": [
+      "La iglesia está cerca la silla, la luz.",
+      "La iglesia está cerca el pan, gracias."
+     ],
+     "why": "Церква поруч: la iglesia está cerca."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай туристу.",
+     "dialogue": [
+      [
+       "Turista",
+       "¿Dónde está el banco?"
+      ]
+     ],
+     "right": "Está cerca.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Турист питає, де банк. Відповідаємо: está cerca."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «церква». Слово починається на i.",
+     "sentence": "La ___ está cerca.",
+     "answers": [
+      "iglesia"
+     ],
+     "hint": "Сім літер.",
+     "why": "Церква: iglesia."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери місця.",
+     "right": [
+      "La iglesia",
+      "La biblioteca",
+      "El museo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La iglesia, la biblioteca, el museo: церква, бібліотека, музей."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La biblioteca [está aquí|gracias|hola].",
+     "why": "La biblioteca está aquí: бібліотека тут."
+    }
+   ]
+  },
+  {
+   "title": "Магазин, ресторан, кінотеатр",
+   "goal": "Назвати магазин, ресторан і кінотеатр та спитати, чи є тут аптека.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La tienda",
+     "uk": "магазин",
+     "say": "ла тієнда",
+     "exCs": "La tienda está aquí.",
+     "exUk": "Магазин тут."
+    },
+    {
+     "cs": "El restaurante",
+     "uk": "ресторан",
+     "say": "ель рестаранте",
+     "exCs": "El restaurante está aquí.",
+     "exUk": "Ресторан тут."
+    },
+    {
+     "cs": "El cine",
+     "uk": "кінотеатр",
+     "say": "ель сіне",
+     "exCs": "El cine está aquí.",
+     "exUk": "Кінотеатр тут."
+    },
+    {
+     "cs": "¿Hay una farmacia por aquí?",
+     "uk": "тут є аптека?",
+     "say": "ай уна фармасія пор акі",
+     "exCs": "¿Hay una farmacia por aquí, por favor?",
+     "exUk": "Тут є аптека, будь ласка?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що магазин тут.",
+     "right": "La tienda está aquí.",
+     "wrong": [
+      "La tienda está aquí la silla, la luz.",
+      "La tienda está aquí el pan, gracias."
+     ],
+     "why": "Магазин тут: la tienda está aquí."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ресторан поруч.",
+     "right": "El restaurante está cerca.",
+     "wrong": [
+      "El restaurante está cerca la silla y la luz.",
+      "El restaurante está cerca el pan y la cama."
+     ],
+     "why": "Ресторан поруч: el restaurante está cerca."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La tienda",
+       "магазин"
+      ],
+      [
+       "El restaurante",
+       "ресторан"
+      ],
+      [
+       "El cine",
+       "кінотеатр"
+      ],
+      [
+       "¿Hay una farmacia por aquí?",
+       "тут є аптека?"
+      ]
+     ],
+     "why": "Магазин, ресторан, кінотеатр і питання про аптеку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El cine» означає «кінотеатр».",
+     "answer": true,
+     "why": "El cine: кінотеатр."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Hay una farmacia por aquí?"
+      ]
+     ],
+     "right": "Sí, está cerca.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи є тут аптека. Відповідаємо: sí, está cerca."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El cine [está cerca|gracias|hola].",
+     "why": "El cine está cerca: кінотеатр поруч."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «магазин». Слово починається на t.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "tienda"
+     ],
+     "hint": "Шість літер.",
+     "why": "Магазин: tienda."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери місця.",
+     "right": [
+      "La tienda",
+      "El restaurante",
+      "El cine"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La tienda, el restaurante, el cine: магазин, ресторан, кінотеатр."
+    }
+   ]
+  },
+  {
+   "title": "Місто: ще практика",
+   "goal": "Закріпити церкву, бібліотеку, музей, магазин, ресторан і кінотеатр.",
+   "repeat": [
+    "La iglesia",
+    "La biblioteca",
+    "El museo",
+    "¿Dónde está el banco?",
+    "La tienda",
+    "El restaurante",
+    "El cine",
+    "¿Hay una farmacia por aquí?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La iglesia",
+       "церква"
+      ],
+      [
+       "La biblioteca",
+       "бібліотека"
+      ],
+      [
+       "El museo",
+       "музей"
+      ],
+      [
+       "La tienda",
+       "магазин"
+      ],
+      [
+       "El cine",
+       "кінотеатр"
+      ]
+     ],
+     "why": "Церква, бібліотека, музей, магазин, кінотеатр."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Turista: ¿Dónde está el banco?",
+      "Marta: Está cerca.",
+      "Turista: ¿Hay una farmacia por aquí?",
+      "Marta: Sí, está aquí."
+     ],
+     "why": "Спершу питання про банк і відповідь, далі питання про аптеку і відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La iglesia» означає «церква».",
+     "answer": true,
+     "why": "La iglesia: церква."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ресторан тут.",
+     "right": "El restaurante está aquí.",
+     "wrong": [
+      "El restaurante está aquí la silla y la luz.",
+      "El restaurante está aquí el pan y la cama."
+     ],
+     "why": "Ресторан тут: el restaurante está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «музей». Слово починається на m.",
+     "sentence": "El ___ está cerca.",
+     "answers": [
+      "museo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Музей: museo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El cine [está aquí|gracias|hola].",
+     "why": "El cine está aquí: кінотеатр тут."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери місця.",
+     "right": [
+      "La tienda",
+      "El museo",
+      "La iglesia"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La tienda, el museo, la iglesia: магазин, музей, церква."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що бібліотека поруч.",
+     "right": "La biblioteca está cerca.",
+     "wrong": [
+      "La biblioteca está cerca la silla, la luz.",
+      "La biblioteca está cerca el pan, gracias."
+     ],
+     "why": "Бібліотека поруч: la biblioteca está cerca."
+    }
+   ]
+  },
+  {
+   "title": "Площа, вулиця, пекарня",
+   "goal": "Назвати площу, вулицю й пекарню та сказати, що пекарня на площі.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La plaza",
+     "uk": "площа",
+     "say": "ла пласа",
+     "exCs": "La plaza está aquí.",
+     "exUk": "Площа тут."
+    },
+    {
+     "cs": "La calle",
+     "uk": "вулиця",
+     "say": "ла калє",
+     "exCs": "La calle está aquí.",
+     "exUk": "Вулиця тут."
+    },
+    {
+     "cs": "La panadería",
+     "uk": "пекарня",
+     "say": "ла панадерія",
+     "exCs": "La panadería está aquí.",
+     "exUk": "Пекарня тут."
+    },
+    {
+     "cs": "Está en la plaza",
+     "uk": "воно на площі",
+     "say": "еста ен ла пласа",
+     "exCs": "Está en la plaza, gracias.",
+     "exUk": "Воно на площі, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "¿Dónde está la panadería?"
+      ]
+     ],
+     "right": "Está en la plaza.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусідка питає, де пекарня. Відповідаємо: está en la plaza."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що пекарня на вулиці.",
+     "right": "La panadería está en la calle.",
+     "wrong": [
+      "La panadería está en la calle la silla y la luz.",
+      "La panadería está en la calle el pan y la cama."
+     ],
+     "why": "Пекарня на вулиці: la panadería está en la calle."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La plaza",
+       "площа"
+      ],
+      [
+       "La calle",
+       "вулиця"
+      ],
+      [
+       "La panadería",
+       "пекарня"
+      ],
+      [
+       "Está en la plaza",
+       "воно на площі"
+      ]
+     ],
+     "why": "Площа, вулиця, пекарня і фраза про площу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La calle» означає «вулиця».",
+     "answer": true,
+     "why": "La calle: вулиця."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що площа тут.",
+     "right": "La plaza está aquí.",
+     "wrong": [
+      "La plaza está aquí la silla, la luz.",
+      "La plaza está aquí el pan, gracias."
+     ],
+     "why": "Площа тут: la plaza está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «площа». Слово починається на p.",
+     "sentence": "La panadería está en la ___.",
+     "answers": [
+      "plaza"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Площа: plaza."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери місця.",
+     "right": [
+      "La plaza",
+      "La calle",
+      "La panadería"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La plaza, la calle, la panadería: площа, вулиця, пекарня."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La calle [está cerca|gracias|hola].",
+     "why": "La calle está cerca: вулиця поруч."
+    }
+   ]
+  },
+  {
+   "title": "Центр, спортзал, поруч із банком",
+   "goal": "Сказати, що щось у центрі чи поруч із банком.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El centro",
+     "uk": "центр",
+     "say": "ель сентро",
+     "exCs": "El centro está cerca.",
+     "exUk": "Центр поруч."
+    },
+    {
+     "cs": "El gimnasio",
+     "uk": "спортзал",
+     "say": "ель гімнасіо",
+     "exCs": "El gimnasio está aquí.",
+     "exUk": "Спортзал тут."
+    },
+    {
+     "cs": "Está en el centro",
+     "uk": "воно в центрі",
+     "say": "еста ен ель сентро",
+     "exCs": "Está en el centro, gracias.",
+     "exUk": "Воно в центрі, дякую."
+    },
+    {
+     "cs": "Está al lado del banco",
+     "uk": "воно поруч із банком",
+     "say": "еста аль ладо дель банко",
+     "exCs": "Está al lado del banco, gracias.",
+     "exUk": "Воно поруч із банком, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що спортзал у центрі.",
+     "right": "El gimnasio está en el centro.",
+     "wrong": [
+      "El gimnasio está en el centro la silla y la luz.",
+      "El gimnasio está en el centro el pan y la cama."
+     ],
+     "why": "Спортзал у центрі: el gimnasio está en el centro."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що парк поруч із банком.",
+     "right": "El parque está al lado del banco.",
+     "wrong": [
+      "El parque está al lado del banco la silla, la luz.",
+      "El parque está al lado del banco el pan, gracias."
+     ],
+     "why": "Парк поруч із банком: el parque está al lado del banco."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El centro",
+       "центр"
+      ],
+      [
+       "El gimnasio",
+       "спортзал"
+      ],
+      [
+       "Está en el centro",
+       "воно в центрі"
+      ],
+      [
+       "Está al lado del banco",
+       "воно поруч із банком"
+      ]
+     ],
+     "why": "Центр, спортзал і дві фрази про місце."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El centro» означає «центр».",
+     "answer": true,
+     "why": "El centro: центр міста."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай гостю.",
+     "dialogue": [
+      [
+       "Invitado",
+       "¿Dónde está el gimnasio?"
+      ]
+     ],
+     "right": "Está en el centro.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Гість питає, де спортзал. Відповідаємо: está en el centro."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «центр». Слово починається на c.",
+     "sentence": "Está en el ___.",
+     "answers": [
+      "centro"
+     ],
+     "hint": "Шість літер.",
+     "why": "Центр: centro."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El gimnasio [está al lado del banco|gracias|hola].",
+     "why": "El gimnasio está al lado del banco: спортзал поруч із банком."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про місто.",
+     "right": [
+      "El centro",
+      "El gimnasio",
+      "Está en el centro"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El centro, el gimnasio, está en el centro: слова про місто."
+    }
+   ]
+  },
+  {
+   "title": "Місто: повідомлення",
+   "goal": "Прочитати повідомлення про банк, аптеку й центр.",
+   "repeat": [
+    "El banco",
+    "La farmacia",
+    "El hospital",
+    "El supermercado",
+    "El centro",
+    "El parque",
+    "Voy a la farmacia",
+    "El mercado"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. El banco está cerca de la plaza. La farmacia está al lado del banco. Voy al centro.",
+     "question": "Що поруч із банком?",
+     "right": "Аптека",
+     "wrong": [
+      "Парк біля церкви",
+      "Ринок на площі"
+     ],
+     "why": "La farmacia está al lado del banco: аптека поруч із банком."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El parque",
+       "парк"
+      ],
+      [
+       "El mercado",
+       "ринок"
+      ],
+      [
+       "La plaza",
+       "площа"
+      ],
+      [
+       "El cine",
+       "кінотеатр"
+      ],
+      [
+       "La iglesia",
+       "церква"
+      ]
+     ],
+     "why": "Парк, ринок, площа, кінотеатр, церква."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Juan",
+     "body": "Buenos días. El hospital está lejos. El supermercado está en el centro. Voy a la farmacia.",
+     "question": "Куди йде Хуан?",
+     "right": "В аптеку",
+     "wrong": [
+      "У лікарню в центрі",
+      "У супермаркет біля банку"
+     ],
+     "why": "Voy a la farmacia: Хуан йде в аптеку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La farmacia» означає «аптека».",
+     "answer": true,
+     "why": "La farmacia: аптека."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Adónde vas?"
+      ]
+     ],
+     "right": "Voy a la farmacia.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, куди ти йдеш. Відповідаємо: voy a la farmacia."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що банк тут.",
+     "right": "El banco está aquí.",
+     "wrong": [
+      "El banco está aquí la silla y la luz.",
+      "El banco está aquí el pan y la cama."
+     ],
+     "why": "Банк тут: el banco está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Павло йде в банк». Почни зі слова «Pablo».",
+     "sentence": "Pablo va al banco",
+     "why": "Спершу Pablo, потім va al banco."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta [va a la farmacia|gracias|hola].",
+     "why": "Marta va a la farmacia: Марта йде в аптеку."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери місця.",
+     "right": [
+      "El hospital",
+      "El supermercado",
+      "El centro"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El hospital, el supermercado, el centro: лікарня, супермаркет, центр."
+    }
+   ]
+  },
+  {
+   "title": "Місто: повторення",
+   "goal": "Закріпити місця в місті й фрази про дорогу.",
+   "repeat": [
+    "El banco",
+    "La farmacia",
+    "El parque",
+    "El cine",
+    "El museo",
+    "La plaza",
+    "La calle",
+    "El centro"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Está al lado del banco» означає «воно поруч із банком».",
+     "answer": true,
+     "why": "Está al lado del banco: воно поруч із банком."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Послуги чи відпочинок?",
+     "groups": {
+      "Послуги": [
+       "La farmacia",
+       "El banco",
+       "El supermercado"
+      ],
+      "Відпочинок": [
+       "El parque",
+       "El cine",
+       "El museo"
+      ]
+     },
+     "why": "La farmacia, el banco, el supermercado: послуги. El parque, el cine, el museo: відпочинок."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Voy al {banco}.",
+      "Voy a la {farmacia}.",
+      "Pablo {trabaja} en el centro."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Banco, farmacia, trabaja. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La plaza",
+       "площа"
+      ],
+      [
+       "La calle",
+       "вулиця"
+      ],
+      [
+       "El centro",
+       "центр"
+      ],
+      [
+       "La panadería",
+       "пекарня"
+      ],
+      [
+       "Está al lado del banco",
+       "воно поруч із банком"
+      ]
+     ],
+     "why": "Площа, вулиця, центр, пекарня і фраза про банк."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що пекарня поруч.",
+     "right": "La panadería está cerca.",
+     "wrong": [
+      "La panadería está cerca la silla y la luz.",
+      "La panadería está cerca el pan y la cama."
+     ],
+     "why": "Пекарня поруч: la panadería está cerca."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «аптека». Слово починається на f.",
+     "sentence": "Voy a la ___.",
+     "answers": [
+      "farmacia"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Аптека: farmacia."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай другу.",
+     "dialogue": [
+      [
+       "Amigo",
+       "¿Dónde está el banco?"
+      ]
+     ],
+     "right": "Está en la plaza.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Друг питає, де банк. Відповідаємо: está en la plaza."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери місця.",
+     "right": [
+      "La plaza",
+      "La calle",
+      "El centro"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La plaza, la calle, el centro: площа, вулиця, центр."
+    }
+   ]
+  }
+ ]
+}
