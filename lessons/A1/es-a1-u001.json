@@ -1,0 +1,1318 @@
+{
+ "id": "es-a1-u001",
+ "lessons": [
+  {
+   "title": "Січень, лютий, березень, квітень",
+   "goal": "Назвати перші чотири місяці й сказати, яка тоді погода.",
+   "repeat": [
+    "Hace frío",
+    "Llueve",
+    "Hace calor"
+   ],
+   "words": [
+    {
+     "cs": "En enero",
+     "uk": "у січні",
+     "say": "ен енеро",
+     "exCs": "En enero hace frío.",
+     "exUk": "У січні холодно."
+    },
+    {
+     "cs": "En febrero",
+     "uk": "у лютому",
+     "say": "ен фебреро",
+     "exCs": "En febrero trabajo mucho.",
+     "exUk": "У лютому я багато працюю."
+    },
+    {
+     "cs": "En marzo",
+     "uk": "у березні",
+     "say": "ен марсо",
+     "exCs": "En marzo llueve.",
+     "exUk": "У березні йде дощ."
+    },
+    {
+     "cs": "En abril",
+     "uk": "у квітні",
+     "say": "ен абріль",
+     "exCs": "En abril hace calor.",
+     "exUk": "У квітні тепло."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що в січні холодно.",
+     "right": "En enero hace frío.",
+     "wrong": [
+      "En enero hace la silla y la luz.",
+      "En enero hace un billete, gracias."
+     ],
+     "why": "У січні холодно: en enero hace frío."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "En enero",
+       "у січні"
+      ],
+      [
+       "En febrero",
+       "у лютому"
+      ],
+      [
+       "En marzo",
+       "у березні"
+      ],
+      [
+       "En abril",
+       "у квітні"
+      ]
+     ],
+     "why": "Чотири місяці: січень, лютий, березень, квітень."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в березні йде дощ.",
+     "right": "En marzo llueve.",
+     "wrong": [
+      "En marzo llueve la silla y la luz.",
+      "En marzo llueve el pan, gracias."
+     ],
+     "why": "У березні дощ: en marzo llueve."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«En abril» означає «у лютому».",
+     "answer": false,
+     "why": "En abril: у квітні, а у лютому: en febrero."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Colega",
+       "¿Cuándo trabajas más?"
+      ]
+     ],
+     "right": "En febrero trabajo mucho.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Колега питає, коли ти працюєш більше. Відповідаємо: En febrero trabajo mucho."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «квітні». Слово починається на a.",
+     "sentence": "En ___ hace calor.",
+     "answers": [
+      "abril"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Квітень: abril."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En [enero|gracias|hola] hace frío.",
+     "why": "En enero: у січні."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери перші місяці року.",
+     "right": [
+      "En enero",
+      "En febrero",
+      "En marzo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "En enero, en febrero, en marzo: перші місяці року."
+    }
+   ]
+  },
+  {
+   "title": "Травень, червень, липень, серпень",
+   "goal": "Назвати місяці від травня до серпня й сказати, що тоді буває.",
+   "repeat": [
+    "Hace calor",
+    "Descanso",
+    "Cuándo cierra"
+   ],
+   "words": [
+    {
+     "cs": "En mayo",
+     "uk": "у травні",
+     "say": "ен майо",
+     "exCs": "En mayo hace calor.",
+     "exUk": "У травні тепло."
+    },
+    {
+     "cs": "En junio",
+     "uk": "у червні",
+     "say": "ен хуніо",
+     "exCs": "En junio hace calor.",
+     "exUk": "У червні жарко."
+    },
+    {
+     "cs": "En julio",
+     "uk": "у липні",
+     "say": "ен хуліо",
+     "exCs": "En julio descanso.",
+     "exUk": "У липні я відпочиваю."
+    },
+    {
+     "cs": "En agosto",
+     "uk": "у серпні",
+     "say": "ен агосто",
+     "exCs": "En agosto cierra la tienda.",
+     "exUk": "У серпні крамниця зачинена."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "En mayo",
+       "у травні"
+      ],
+      [
+       "En junio",
+       "у червні"
+      ],
+      [
+       "En julio",
+       "у липні"
+      ],
+      [
+       "En agosto",
+       "у серпні"
+      ]
+     ],
+     "why": "Чотири місяці: травень, червень, липень, серпень."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що в червні жарко.",
+     "right": "En junio hace calor.",
+     "wrong": [
+      "En junio hace la silla y la luz.",
+      "En junio hace el pan y la cama."
+     ],
+     "why": "У червні жарко: en junio hace calor."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в липні відпочиваєш.",
+     "right": "En julio descanso.",
+     "wrong": [
+      "En julio descanso la silla y la luz.",
+      "En julio la cama, el pan y la luz."
+     ],
+     "why": "У липні відпочиваю: en julio descanso."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cuándo cierra la tienda en verano?"
+      ]
+     ],
+     "right": "En agosto cierra.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, коли влітку зачинена крамниця. Відповідаємо: En agosto cierra."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«En mayo» означає «у травні».",
+     "answer": true,
+     "why": "En mayo: у травні."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «липні». Слово починається на j.",
+     "sentence": "En ___ descanso.",
+     "answers": [
+      "julio"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Липень: julio."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери літні місяці.",
+     "right": [
+      "En junio",
+      "En julio",
+      "En agosto"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "En junio, en julio, en agosto: літні місяці."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En [agosto|gracias|hola] cierra la tienda.",
+     "why": "En agosto: у серпні."
+    }
+   ]
+  },
+  {
+   "title": "Місяці: практика",
+   "goal": "Закріпити назви місяців від січня до серпня.",
+   "repeat": [
+    "En enero",
+    "En febrero",
+    "En marzo",
+    "En abril",
+    "En mayo",
+    "En junio",
+    "En julio",
+    "En agosto"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«En febrero» означає «у лютому».",
+     "answer": true,
+     "why": "En febrero: у лютому."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Cuándo hace frío?",
+      "Pablo: En enero hace frío.",
+      "Marta: ¿Y cuándo hace calor?",
+      "Pablo: En julio hace calor."
+     ],
+     "why": "Спершу питання, коли холодно, і відповідь, далі питання, коли жарко, і відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "En enero",
+       "у січні"
+      ],
+      [
+       "En marzo",
+       "у березні"
+      ],
+      [
+       "En mayo",
+       "у травні"
+      ],
+      [
+       "En julio",
+       "у липні"
+      ],
+      [
+       "En agosto",
+       "у серпні"
+      ]
+     ],
+     "why": "Слова про місяці."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що в квітні тепло.",
+     "right": "En abril hace calor.",
+     "wrong": [
+      "En abril hace la silla y la luz.",
+      "En abril hace el pan y la cama."
+     ],
+     "why": "У квітні тепло: en abril hace calor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «червні». Слово починається на j.",
+     "sentence": "En ___ voy a descansar.",
+     "answers": [
+      "junio"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Червень: junio."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En [marzo|gracias|hola] llueve.",
+     "why": "En marzo: у березні."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в січні холодно.",
+     "right": "En enero hace frío.",
+     "wrong": [
+      "En enero hace calor, gracias.",
+      "En enero hace la silla, la luz."
+     ],
+     "why": "У січні холодно: en enero hace frío."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери літні місяці.",
+     "right": [
+      "En junio",
+      "En julio",
+      "En agosto"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "En junio, en julio, en agosto: літні місяці."
+    }
+   ]
+  },
+  {
+   "title": "Вересень, жовтень, листопад, грудень",
+   "goal": "Назвати місяці від вересня до грудня й сказати, яка тоді погода.",
+   "repeat": [
+    "Llueve",
+    "Hace frío",
+    "Perdone"
+   ],
+   "words": [
+    {
+     "cs": "En septiembre",
+     "uk": "у вересні",
+     "say": "ен сеп’ємбре",
+     "exCs": "En septiembre vuelvo al trabajo.",
+     "exUk": "У вересні я повертаюся на роботу."
+    },
+    {
+     "cs": "En octubre",
+     "uk": "у жовтні",
+     "say": "ен октубре",
+     "exCs": "En octubre llueve.",
+     "exUk": "У жовтні йде дощ."
+    },
+    {
+     "cs": "En noviembre",
+     "uk": "у листопаді",
+     "say": "ен нов’ємбре",
+     "exCs": "En noviembre hace frío.",
+     "exUk": "У листопаді холодно."
+    },
+    {
+     "cs": "En diciembre",
+     "uk": "у грудні",
+     "say": "ен діс’ємбре",
+     "exCs": "En diciembre estoy en casa.",
+     "exUk": "У грудні я вдома."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«En diciembre» означає «у грудні».",
+     "answer": true,
+     "why": "En diciembre: у грудні."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що в жовтні йде дощ.",
+     "right": "En octubre llueve.",
+     "wrong": [
+      "En octubre llueve la silla y la luz.",
+      "En octubre llueve el pan y la cama."
+     ],
+     "why": "У жовтні дощ: en octubre llueve."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "En septiembre",
+       "у вересні"
+      ],
+      [
+       "En octubre",
+       "у жовтні"
+      ],
+      [
+       "En noviembre",
+       "у листопаді"
+      ],
+      [
+       "En diciembre",
+       "у грудні"
+      ]
+     ],
+     "why": "Чотири місяці: вересень, жовтень, листопад, грудень."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в листопаді холодно.",
+     "right": "En noviembre hace frío.",
+     "wrong": [
+      "En noviembre hace calor, gracias.",
+      "En noviembre hace la silla, la luz."
+     ],
+     "why": "У листопаді холодно: en noviembre hace frío."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Colega",
+       "¿Cuándo vuelves al trabajo?"
+      ]
+     ],
+     "right": "En septiembre vuelvo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Колега питає, коли ти повертаєшся на роботу. Відповідаємо: En septiembre vuelvo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вересні». Слово починається на s.",
+     "sentence": "En ___ vuelvo al trabajo.",
+     "answers": [
+      "septiembre"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Вересень: septiembre."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери осінні місяці.",
+     "right": [
+      "En septiembre",
+      "En octubre",
+      "En noviembre"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "En septiembre, en octubre, en noviembre: осінні місяці."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, [en diciembre|gracias|hola] estoy en casa.",
+     "why": "En diciembre: у грудні."
+    }
+   ]
+  },
+  {
+   "title": "Пори року",
+   "goal": "Назвати пори року й сказати, яка погода навесні, влітку, восени й взимку.",
+   "repeat": [
+    "Hace calor",
+    "Hace frío",
+    "Llueve"
+   ],
+   "words": [
+    {
+     "cs": "En primavera",
+     "uk": "навесні",
+     "say": "ен прімавера",
+     "exCs": "En primavera llueve.",
+     "exUk": "Навесні йде дощ."
+    },
+    {
+     "cs": "En verano",
+     "uk": "влітку",
+     "say": "ен верано",
+     "exCs": "En verano hace calor.",
+     "exUk": "Влітку жарко."
+    },
+    {
+     "cs": "En otoño",
+     "uk": "восени",
+     "say": "ен отоньйо",
+     "exCs": "En otoño llueve mucho.",
+     "exUk": "Восени багато дощів."
+    },
+    {
+     "cs": "En invierno",
+     "uk": "взимку",
+     "say": "ен ін’верно",
+     "exCs": "En invierno hace frío.",
+     "exUk": "Взимку холодно."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що взимку холодно.",
+     "right": "En invierno hace frío.",
+     "wrong": [
+      "En invierno hace calor, gracias.",
+      "En invierno hace la silla, la luz."
+     ],
+     "why": "Взимку холодно: en invierno hace frío."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що влітку жарко.",
+     "right": "En verano hace calor.",
+     "wrong": [
+      "En verano hace la silla y la luz.",
+      "En verano hace el pan y la cama."
+     ],
+     "why": "Влітку жарко: en verano hace calor."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "En primavera",
+       "навесні"
+      ],
+      [
+       "En verano",
+       "влітку"
+      ],
+      [
+       "En otoño",
+       "восени"
+      ],
+      [
+       "En invierno",
+       "взимку"
+      ]
+     ],
+     "why": "Чотири пори року."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«En otoño» означає «навесні».",
+     "answer": false,
+     "why": "En otoño: восени, а навесні: en primavera."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cuándo llueve más?"
+      ]
+     ],
+     "right": "En otoño llueve mucho.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, коли найбільше дощів. Відповідаємо: En otoño llueve mucho."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En [invierno|gracias|hola] hace frío.",
+     "why": "En invierno: взимку."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «навесні». Слово починається на p.",
+     "sentence": "En ___ llueve.",
+     "answers": [
+      "primavera"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Весна: primavera."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери пори року.",
+     "right": [
+      "En primavera",
+      "En verano",
+      "En otoño"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "En primavera, en verano, en otoño: пори року."
+    }
+   ]
+  },
+  {
+   "title": "Місяці й пори року: практика",
+   "goal": "Закріпити місяці від вересня до грудня й пори року.",
+   "repeat": [
+    "En septiembre",
+    "En octubre",
+    "En noviembre",
+    "En diciembre",
+    "En primavera",
+    "En verano",
+    "En otoño",
+    "En invierno"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "En septiembre",
+       "у вересні"
+      ],
+      [
+       "En noviembre",
+       "у листопаді"
+      ],
+      [
+       "En primavera",
+       "навесні"
+      ],
+      [
+       "En verano",
+       "влітку"
+      ],
+      [
+       "En invierno",
+       "взимку"
+      ]
+     ],
+     "why": "Слова про місяці й пори року."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: ¿Cuándo hace frío?",
+      "Marta: En invierno hace frío.",
+      "Pablo: ¿Y cuándo llueve?",
+      "Marta: En otoño llueve."
+     ],
+     "why": "Спершу питання, коли холодно, і відповідь, далі питання, коли дощ, і відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«En octubre» означає «у жовтні».",
+     "answer": true,
+     "why": "En octubre: у жовтні."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що в грудні холодно.",
+     "right": "En diciembre hace frío.",
+     "wrong": [
+      "En diciembre hace la silla y la luz.",
+      "En diciembre hace el pan y la cama."
+     ],
+     "why": "У грудні холодно: en diciembre hace frío."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «влітку». Слово починається на v.",
+     "sentence": "En ___ voy a descansar.",
+     "answers": [
+      "verano"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Літо: verano."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En [otoño|gracias|hola] llueve.",
+     "why": "En otoño: восени."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери осінні місяці.",
+     "right": [
+      "En septiembre",
+      "En octubre",
+      "En noviembre"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "En septiembre, en octubre, en noviembre: осінні місяці."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що навесні йде дощ.",
+     "right": "En primavera llueve.",
+     "wrong": [
+      "En primavera llueve la silla y la luz.",
+      "En primavera llueve el pan, la cama."
+     ],
+     "why": "Навесні дощ: en primavera llueve."
+    }
+   ]
+  },
+  {
+   "title": "Яка сьогодні дата?",
+   "goal": "Спитати число, сказати дату й місяць дня народження.",
+   "repeat": [
+    "Mañana",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "¿A cuántos estamos?",
+     "uk": "яке сьогодні число",
+     "say": "а куантос естамос",
+     "exCs": "¿A cuántos estamos hoy?",
+     "exUk": "Яке сьогодні число?"
+    },
+    {
+     "cs": "Hoy es uno de mayo",
+     "uk": "сьогодні перше травня",
+     "say": "ой ес уно де майо",
+     "exCs": "Hoy es uno de mayo, gracias.",
+     "exUk": "Сьогодні перше травня, дякую."
+    },
+    {
+     "cs": "Mañana es dos de mayo",
+     "uk": "завтра друге травня",
+     "say": "маньяна ес дос де майо",
+     "exCs": "Mañana es dos de mayo.",
+     "exUk": "Завтра друге травня."
+    },
+    {
+     "cs": "Mi cumpleaños es en mayo",
+     "uk": "мій день народження у травні",
+     "say": "мі кумплеаньйос ес ен майо",
+     "exCs": "Mi cumpleaños es en mayo.",
+     "exUk": "Мій день народження у травні."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Colega",
+       "¿A cuántos estamos hoy?"
+      ]
+     ],
+     "right": "Hoy es dos de mayo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Колега питає число. Відповідаємо: Hoy es dos de mayo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "¿A cuántos estamos?",
+       "яке сьогодні число"
+      ],
+      [
+       "Hoy es uno de mayo",
+       "сьогодні перше травня"
+      ],
+      [
+       "Mañana es dos de mayo",
+       "завтра друге травня"
+      ],
+      [
+       "Mi cumpleaños es en mayo",
+       "мій день народження у травні"
+      ]
+     ],
+     "why": "Чотири фрази про дату."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, яке сьогодні число.",
+     "right": "¿A cuántos estamos hoy?",
+     "wrong": [
+      "¿Quién estamos hoy?",
+      "¿Dónde estamos hoy?"
+     ],
+     "why": "Яке число: ¿A cuántos estamos?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Mi cumpleaños es en mayo» означає «мій день народження у травні».",
+     "answer": true,
+     "why": "Mi cumpleaños es en mayo: мій день народження у травні."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сьогодні перше травня.",
+     "right": "Hoy es uno de mayo.",
+     "wrong": [
+      "Hoy es uno de la silla.",
+      "Hoy es la luz de mayo."
+     ],
+     "why": "Сьогодні перше травня: hoy es uno de mayo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «два». Слово починається на d.",
+     "sentence": "Mañana es ___ de mayo.",
+     "answers": [
+      "dos"
+     ],
+     "hint": "Три літери.",
+     "why": "Як сказати «два»: слово dos."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про дату.",
+     "right": [
+      "Hoy es uno de mayo",
+      "Mañana es dos de mayo",
+      "Mi cumpleaños es en mayo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Hoy es uno de mayo, mañana es dos de mayo, mi cumpleaños es en mayo: про дату."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Mañana es dos de mayo|Gracias|Hola].",
+     "why": "Mañana es dos de mayo: завтра друге травня."
+    }
+   ]
+  },
+  {
+   "title": "Місяць і рік",
+   "goal": "Сказати «цього місяця», «наступного місяця», «цього року» і «наступного року».",
+   "repeat": [
+    "Esta semana",
+    "Mañana",
+    "Descanso"
+   ],
+   "words": [
+    {
+     "cs": "Este mes",
+     "uk": "цього місяця",
+     "say": "есте мес",
+     "exCs": "Este mes trabajo mucho.",
+     "exUk": "Цього місяця я багато працюю."
+    },
+    {
+     "cs": "El mes que viene",
+     "uk": "наступного місяця",
+     "say": "ел мес ке в’єне",
+     "exCs": "El mes que viene descanso.",
+     "exUk": "Наступного місяця я відпочиваю."
+    },
+    {
+     "cs": "Este año",
+     "uk": "цього року",
+     "say": "есте аньйо",
+     "exCs": "Este año vivo aquí.",
+     "exUk": "Цього року я живу тут."
+    },
+    {
+     "cs": "El año que viene",
+     "uk": "наступного року",
+     "say": "ел аньйо ке в’єне",
+     "exCs": "El año que viene trabajo aquí.",
+     "exUk": "Наступного року я працюю тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що цього місяця працюєш щодня.",
+     "right": "Este mes trabajo todos los días.",
+     "wrong": [
+      "Este mes trabajo la silla, la luz, la cama.",
+      "Este mes trabajo el pan y la cena y la luz."
+     ],
+     "why": "Цього місяця працюю щодня: este mes trabajo todos los días."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що наступного місяця відпочиваєш.",
+     "right": "El mes que viene descanso.",
+     "wrong": [
+      "El mes que viene descanso la silla y la luz.",
+      "Este mes que viene la cama, el pan."
+     ],
+     "why": "Наступного місяця відпочиваю: el mes que viene descanso."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Este mes",
+       "цього місяця"
+      ],
+      [
+       "El mes que viene",
+       "наступного місяця"
+      ],
+      [
+       "Este año",
+       "цього року"
+      ],
+      [
+       "El año que viene",
+       "наступного року"
+      ]
+     ],
+     "why": "Чотири фрази про час."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Este año» означає «наступного року».",
+     "answer": false,
+     "why": "Este año: цього року, а наступного: el año que viene."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Trabajas esta semana?"
+      ]
+     ],
+     "right": "Sí, y mañana.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про роботу цього тижня. Відповідаємо: Sí, y mañana."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «рік». Слово починається на a.",
+     "sentence": "Este ___ vivo aquí.",
+     "answers": [
+      "ano"
+     ],
+     "hint": "Три літери.",
+     "why": "Як сказати «рік»: слово año."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Este mes|Gracias|Hola] trabajo mucho.",
+     "why": "Este mes: цього місяця."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про час.",
+     "right": [
+      "Este mes",
+      "Este año",
+      "El año que viene"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Este mes, este año, el año que viene: про час."
+    }
+   ]
+  },
+  {
+   "title": "Дата й день народження: повідомлення",
+   "goal": "Прочитати повідомлення про дату, день народження й місяці.",
+   "repeat": [
+    "En julio",
+    "En verano",
+    "Mi cumpleaños es en mayo",
+    "El año que viene",
+    "¿A cuántos estamos?",
+    "Este mes",
+    "En invierno",
+    "En enero"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Mi cumpleaños es en mayo. En verano hace calor, voy a descansar. ¿Y tú?",
+     "question": "Коли в Марти день народження?",
+     "right": "У травні",
+     "wrong": [
+      "Наступного року влітку",
+      "Післязавтра ввечері"
+     ],
+     "why": "Mi cumpleaños es en mayo: день народження у травні."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "En enero",
+       "у січні"
+      ],
+      [
+       "En julio",
+       "у липні"
+      ],
+      [
+       "En verano",
+       "влітку"
+      ],
+      [
+       "En invierno",
+       "взимку"
+      ],
+      [
+       "Este mes",
+       "цього місяця"
+      ]
+     ],
+     "why": "Слова про час."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Jefe",
+     "body": "Buenos días. En julio cierra la tienda. El año que viene trabajo en agosto. ¿A cuántos estamos?",
+     "question": "Коли зачинена крамниця?",
+     "right": "У липні",
+     "wrong": [
+      "У грудні, коли холодно й сніг",
+      "Наступного року у вересні"
+     ],
+     "why": "En julio cierra la tienda: у липні крамниця зачинена."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El año que viene» означає «наступного року».",
+     "answer": true,
+     "why": "El año que viene: наступного року."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cuándo es tu cumpleaños?"
+      ]
+     ],
+     "right": "Es en mayo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про день народження. Відповідаємо: Es en mayo."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що цього місяця працюєш.",
+     "right": "Este mes trabajo.",
+     "wrong": [
+      "Este mes trabajo la silla y la luz.",
+      "Este mes trabajo el pan y la cama."
+     ],
+     "why": "Цього місяця працюю: este mes trabajo."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Мій день народження у травні». Почни зі слова «Mi».",
+     "sentence": "Mi cumpleaños es en mayo",
+     "why": "Спершу mi cumpleaños, потім es, потім en mayo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[En enero|Gracias|Hola] hace frío.",
+     "why": "En enero: у січні."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери пори року й місяці.",
+     "right": [
+      "En verano",
+      "En invierno",
+      "En enero"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "En verano, en invierno, en enero: пори року й місяці."
+    }
+   ]
+  },
+  {
+   "title": "Календар: практика",
+   "goal": "Закріпити місяці, пори року, дату й слова про час.",
+   "repeat": [
+    "Este año",
+    "El mes que viene",
+    "Hoy es uno de mayo",
+    "Mañana es dos de mayo",
+    "¿A cuántos estamos?",
+    "En otoño",
+    "En primavera",
+    "En diciembre"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Este mes» означає «цього місяця».",
+     "answer": true,
+     "why": "Este mes: цього місяця."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Місяць чи пора року?",
+     "groups": {
+      "Місяць": [
+       "En enero",
+       "En mayo",
+       "En octubre"
+      ],
+      "Пора року": [
+       "En verano",
+       "En otoño",
+       "En invierno"
+      ]
+     },
+     "why": "En enero, en mayo, en octubre: місяці. En verano, en otoño, en invierno: пори року."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "En {primavera} llueve.",
+      "{Mañana} es dos de mayo.",
+      "El año {que} viene descanso."
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Primavera, mañana, que. Gracias тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "¿A cuántos estamos?",
+       "яке сьогодні число"
+      ],
+      [
+       "Hoy es uno de mayo",
+       "сьогодні перше травня"
+      ],
+      [
+       "Este año",
+       "цього року"
+      ],
+      [
+       "El mes que viene",
+       "наступного місяця"
+      ]
+     ],
+     "why": "Слова про дату й час."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що наступного року працюєш тут.",
+     "right": "El año que viene trabajo aquí.",
+     "wrong": [
+      "El año que viene trabajo la silla y la luz.",
+      "El año que viene trabajo el pan y la cama."
+     ],
+     "why": "Наступного року працюю тут: el año que viene trabajo aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «один». Слово починається на u.",
+     "sentence": "Hoy es ___ de mayo.",
+     "answers": [
+      "uno"
+     ],
+     "hint": "Три літери.",
+     "why": "Один: uno."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cuándo hace frío?"
+      ]
+     ],
+     "right": "En diciembre hace frío.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, коли холодно. Відповідаємо: En diciembre hace frío."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про час.",
+     "right": [
+      "Este año",
+      "El mes que viene",
+      "En otoño"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Este año, el mes que viene, en otoño: слова про час."
+    }
+   ]
+  }
+ ]
+}
