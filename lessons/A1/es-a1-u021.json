@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u021",
+ "lessons": [
+  {
+   "title": "Духовка, мікрохвильовка, сковорідка",
+   "goal": "Назвати духовку, мікрохвильовку й сковорідку та попросити увімкнути духовку.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El horno",
+     "uk": "духовка",
+     "say": "ель орно",
+     "exCs": "El horno está aquí.",
+     "exUk": "Духовка тут."
+    },
+    {
+     "cs": "El microondas",
+     "uk": "мікрохвильовка",
+     "say": "ель мікроондас",
+     "exCs": "El microondas está aquí.",
+     "exUk": "Мікрохвильовка тут."
+    },
+    {
+     "cs": "La sartén",
+     "uk": "сковорідка",
+     "say": "ла сартен",
+     "exCs": "La sartén está aquí.",
+     "exUk": "Сковорідка тут."
+    },
+    {
+     "cs": "Enciende el horno",
+     "uk": "увімкни духовку",
+     "say": "енсьенде ель орно",
+     "exCs": "Enciende el horno, Pablo.",
+     "exUk": "Увімкни духовку, Пабло."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що духовка тут.",
+     "right": "El horno está aquí.",
+     "wrong": [
+      "El horno está aquí la silla y la luz.",
+      "El horno está aquí el pan y la cama."
+     ],
+     "why": "Духовка тут: el horno está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El horno",
+       "духовка"
+      ],
+      [
+       "El microondas",
+       "мікрохвильовка"
+      ],
+      [
+       "La sartén",
+       "сковорідка"
+      ],
+      [
+       "Enciende el horno",
+       "увімкни духовку"
+      ]
+     ],
+     "why": "Духовка, мікрохвильовка, сковорідка і прохання «увімкни духовку»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сковорідка на столі.",
+     "right": "La sartén está en la mesa.",
+     "wrong": [
+      "La sartén está en la mesa la silla, la luz.",
+      "La sartén está en la mesa el pan, gracias."
+     ],
+     "why": "Сковорідка на столі: la sartén está en la mesa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El microondas» означає «мікрохвильовка».",
+     "answer": true,
+     "why": "El microondas: мікрохвильовка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Vamos a hacer una tarta."
+      ]
+     ],
+     "right": "Enciende el horno.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта хоче пекти пиріг. Просимо: enciende el horno."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «духовка». Слово починається на h.",
+     "sentence": "El ___ está caliente.",
+     "answers": [
+      "horno"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Духовка: horno, в ній печуть."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Caliento la sopa en [el microondas|gracias|hola].",
+     "why": "Caliento la sopa en el microondas: грію суп у мікрохвильовці."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про кухню.",
+     "right": [
+      "El horno",
+      "El microondas",
+      "La sartén"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El horno, el microondas, la sartén: духовка, мікрохвильовка, сковорідка."
+    }
+   ]
+  },
+  {
+   "title": "Каструля, кришка, вогонь",
+   "goal": "Назвати каструлю, кришку й вогонь та попросити вимкнути вогонь.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La olla",
+     "uk": "каструля",
+     "say": "ла ольйя",
+     "exCs": "La olla está aquí.",
+     "exUk": "Каструля тут."
+    },
+    {
+     "cs": "La tapa",
+     "uk": "кришка",
+     "say": "ла тапа",
+     "exCs": "La tapa está aquí.",
+     "exUk": "Кришка тут."
+    },
+    {
+     "cs": "El fuego",
+     "uk": "вогонь",
+     "say": "ель фуего",
+     "exCs": "El fuego está aquí.",
+     "exUk": "Вогонь тут."
+    },
+    {
+     "cs": "Apaga el fuego",
+     "uk": "вимкни вогонь",
+     "say": "апага ель фуего",
+     "exCs": "Apaga el fuego, Pablo.",
+     "exUk": "Вимкни вогонь, Пабло."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La olla",
+       "каструля"
+      ],
+      [
+       "La tapa",
+       "кришка"
+      ],
+      [
+       "El fuego",
+       "вогонь"
+      ],
+      [
+       "Apaga el fuego",
+       "вимкни вогонь"
+      ]
+     ],
+     "why": "Каструля, кришка, вогонь і прохання «вимкни вогонь»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що каструля тут.",
+     "right": "La olla está aquí.",
+     "wrong": [
+      "La olla está aquí la silla y la luz.",
+      "La olla está aquí el pan y la cama."
+     ],
+     "why": "Каструля тут: la olla está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кришка на каструлі.",
+     "right": "La tapa está en la olla.",
+     "wrong": [
+      "La tapa está en la olla la silla, la luz.",
+      "La tapa está en la olla el pan, gracias."
+     ],
+     "why": "Кришка на каструлі: la tapa está en la olla."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "La sopa ya está."
+      ]
+     ],
+     "right": "Apaga el fuego.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Суп готовий. Просимо: apaga el fuego."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El fuego» означає «вогонь».",
+     "answer": true,
+     "why": "El fuego: вогонь."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «каструля». Слово починається на o.",
+     "sentence": "La ___ está en el fuego.",
+     "answers": [
+      "olla"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Каструля: olla, в ній варять суп."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про кухню.",
+     "right": [
+      "La olla",
+      "La tapa",
+      "El fuego"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La olla, la tapa, el fuego: каструля, кришка, вогонь."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pongo la sopa en [la olla|gracias|hola].",
+     "why": "Pongo la sopa en la olla: наливаю суп у каструлю."
+    }
+   ]
+  },
+  {
+   "title": "Кухня: практика",
+   "goal": "Закріпити духовку, мікрохвильовку, сковорідку, каструлю, кришку й вогонь.",
+   "repeat": [
+    "El horno",
+    "El microondas",
+    "La sartén",
+    "Enciende el horno",
+    "La olla",
+    "La tapa",
+    "El fuego",
+    "Apaga el fuego"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Apaga el fuego» означає «вимкни вогонь».",
+     "answer": true,
+     "why": "Apaga el fuego: вимкни вогонь."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Hola, Pablo. Hoy hacemos pasta.",
+      "Pablo: Muy bien. ¿Dónde está la olla?",
+      "Marta: Aquí. Enciende el fuego.",
+      "Pablo: Ya está. Pongo la tapa."
+     ],
+     "why": "Спершу вітання й план, далі питання про каструлю, прохання й відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El horno",
+       "духовка"
+      ],
+      [
+       "El microondas",
+       "мікрохвильовка"
+      ],
+      [
+       "La sartén",
+       "сковорідка"
+      ],
+      [
+       "La olla",
+       "каструля"
+      ],
+      [
+       "La tapa",
+       "кришка"
+      ]
+     ],
+     "why": "Духовка, мікрохвильовка, сковорідка, каструля, кришка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що вогонь тут.",
+     "right": "El fuego está aquí.",
+     "wrong": [
+      "El fuego está aquí la silla y la luz.",
+      "El fuego está aquí el pan y la cama."
+     ],
+     "why": "Вогонь тут: el fuego está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «мікрохвильовка». Слово починається на m.",
+     "sentence": "El ___ está en la cocina.",
+     "answers": [
+      "microondas"
+     ],
+     "hint": "Десять літер.",
+     "why": "Мікрохвильовка: microondas, швидко гріє їжу."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La [tapa|gracias|hola] está en la olla.",
+     "why": "La tapa está en la olla: кришка на каструлі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сковорідка на вогні.",
+     "right": "La sartén está en el fuego.",
+     "wrong": [
+      "La sartén está en el fuego la silla, la luz.",
+      "La sartén está en el fuego el pan, gracias."
+     ],
+     "why": "Сковорідка на вогні: la sartén está en el fuego."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про кухню.",
+     "right": [
+      "La sartén",
+      "La olla",
+      "El horno"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La sartén, la olla, el horno: сковорідка, каструля, духовка."
+    }
+   ]
+  },
+  {
+   "title": "Мийка, кран, губка",
+   "goal": "Назвати мийку, кран і губку та попросити помити тарілки.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El fregadero",
+     "uk": "мийка",
+     "say": "ель фрегадеро",
+     "exCs": "El fregadero está aquí.",
+     "exUk": "Мийка тут."
+    },
+    {
+     "cs": "El grifo",
+     "uk": "кран",
+     "say": "ель гріфо",
+     "exCs": "El grifo está aquí.",
+     "exUk": "Кран тут."
+    },
+    {
+     "cs": "La esponja",
+     "uk": "губка",
+     "say": "ла еспонха",
+     "exCs": "La esponja está aquí.",
+     "exUk": "Губка тут."
+    },
+    {
+     "cs": "Lava los platos",
+     "uk": "помий тарілки",
+     "say": "лава лос платос",
+     "exCs": "Lava los platos, Pablo.",
+     "exUk": "Помий тарілки, Пабло."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La esponja» означає «губка».",
+     "answer": true,
+     "why": "La esponja: губка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кран тут.",
+     "right": "El grifo está aquí.",
+     "wrong": [
+      "El grifo está aquí la silla y la luz.",
+      "El grifo está aquí el pan y la cama."
+     ],
+     "why": "Кран тут: el grifo está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El fregadero",
+       "мийка"
+      ],
+      [
+       "El grifo",
+       "кран"
+      ],
+      [
+       "La esponja",
+       "губка"
+      ],
+      [
+       "Lava los platos",
+       "помий тарілки"
+      ]
+     ],
+     "why": "Мийка, кран, губка і прохання «помий тарілки»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що губка біля мийки.",
+     "right": "La esponja está en el fregadero.",
+     "wrong": [
+      "La esponja está en el fregadero la silla, la luz.",
+      "La esponja está en el fregadero el pan, gracias."
+     ],
+     "why": "Губка біля мийки: la esponja está en el fregadero."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Ya hemos comido."
+      ]
+     ],
+     "right": "Lava los platos.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Ви пообідали. Просимо: lava los platos."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кран». Слово починається на g.",
+     "sentence": "El ___ está abierto.",
+     "answers": [
+      "grifo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Кран: grifo, з нього тече вода."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про кухню.",
+     "right": [
+      "El fregadero",
+      "El grifo",
+      "La esponja"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El fregadero, el grifo, la esponja: мийка, кран, губка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Lavo los platos en [el fregadero|gracias|hola].",
+     "why": "Lavo los platos en el fregadero: мию тарілки в мийці."
+    }
+   ]
+  },
+  {
+   "title": "Кавоварка, тостер, міксер",
+   "goal": "Назвати кавоварку, тостер і міксер та спитати, де сіль.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La cafetera",
+     "uk": "кавоварка",
+     "say": "ла кафетера",
+     "exCs": "La cafetera está aquí.",
+     "exUk": "Кавоварка тут."
+    },
+    {
+     "cs": "La tostadora",
+     "uk": "тостер",
+     "say": "ла тостадора",
+     "exCs": "La tostadora está aquí.",
+     "exUk": "Тостер тут."
+    },
+    {
+     "cs": "La batidora",
+     "uk": "міксер",
+     "say": "ла батідора",
+     "exCs": "La batidora está aquí.",
+     "exUk": "Міксер тут."
+    },
+    {
+     "cs": "¿Dónde está la sal?",
+     "uk": "де сіль?",
+     "say": "донде еста ла саль",
+     "exCs": "¿Dónde está la sal, Marta?",
+     "exUk": "Де сіль, Марто?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що тостер біля вікна.",
+     "right": "La tostadora está en la ventana.",
+     "wrong": [
+      "La tostadora está en la ventana la silla, la luz.",
+      "La tostadora está en la ventana el pan, gracias."
+     ],
+     "why": "Тостер біля вікна: la tostadora está en la ventana."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кавоварка тут.",
+     "right": "La cafetera está aquí.",
+     "wrong": [
+      "La cafetera está aquí la silla y la luz.",
+      "La cafetera está aquí el pan y la cama."
+     ],
+     "why": "Кавоварка тут: la cafetera está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La cafetera",
+       "кавоварка"
+      ],
+      [
+       "La tostadora",
+       "тостер"
+      ],
+      [
+       "La batidora",
+       "міксер"
+      ],
+      [
+       "¿Dónde está la sal?",
+       "де сіль?"
+      ]
+     ],
+     "why": "Кавоварка, тостер, міксер і питання «де сіль?»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La batidora» означає «міксер».",
+     "answer": true,
+     "why": "La batidora: міксер."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Voy a poner la sal."
+      ]
+     ],
+     "right": "¿Dónde está la sal?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта готує і питає про сіль. Питаємо: ¿dónde está la sal?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кавоварка». Слово починається на c.",
+     "sentence": "La ___ está en la cocina.",
+     "answers": [
+      "cafetera"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Кавоварка: cafetera, вона варить каву."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hago el café con [la cafetera|gracias|hola].",
+     "why": "Hago el café con la cafetera: роблю каву в кавоварці."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про кухню.",
+     "right": [
+      "La cafetera",
+      "La tostadora",
+      "La batidora"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La cafetera, la tostadora, la batidora: кавоварка, тостер, міксер."
+    }
+   ]
+  },
+  {
+   "title": "Мийка й кавоварка: практика",
+   "goal": "Закріпити мийку, кран, губку, кавоварку, тостер і міксер.",
+   "repeat": [
+    "El fregadero",
+    "El grifo",
+    "La esponja",
+    "Lava los platos",
+    "La cafetera",
+    "La tostadora",
+    "La batidora",
+    "¿Dónde está la sal?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El fregadero",
+       "мийка"
+      ],
+      [
+       "El grifo",
+       "кран"
+      ],
+      [
+       "La esponja",
+       "губка"
+      ],
+      [
+       "La cafetera",
+       "кавоварка"
+      ],
+      [
+       "La batidora",
+       "міксер"
+      ]
+     ],
+     "why": "Мийка, кран, губка, кавоварка, міксер."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Hola, Marta. ¿Dónde está la sal?",
+      "Marta: Está en el cajón. ¿Haces café?",
+      "Pablo: Sí, con la cafetera. Lava los platos, por favor.",
+      "Marta: Vale. Voy al fregadero."
+     ],
+     "why": "Спершу вітання й питання про сіль, далі відповідь, прохання й згода."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Lava los platos» означає «помий тарілки».",
+     "answer": true,
+     "why": "Lava los platos: помий тарілки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тостер тут.",
+     "right": "La tostadora está aquí.",
+     "wrong": [
+      "La tostadora está aquí la silla y la luz.",
+      "La tostadora está aquí el pan y la cama."
+     ],
+     "why": "Тостер тут: la tostadora está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «мийка». Слово починається на f.",
+     "sentence": "El ___ está en la cocina.",
+     "answers": [
+      "fregadero"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Мийка: fregadero, де миють посуд."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta pregunta por la sal: [¿Dónde está la sal?|Adiós|Buenos días].",
+     "why": "Марта шукає сіль і питає: ¿dónde está la sal?"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про кухню.",
+     "right": [
+      "El grifo",
+      "La batidora",
+      "La esponja"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El grifo, la batidora, la esponja: кран, міксер, губка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кавоварка на столі.",
+     "right": "La cafetera está en la mesa.",
+     "wrong": [
+      "La cafetera está en la mesa la silla, la luz.",
+      "La cafetera está en la mesa el pan, gracias."
+     ],
+     "why": "Кавоварка на столі: la cafetera está en la mesa."
+    }
+   ]
+  },
+  {
+   "title": "Шухляда, дошка, відкривачка",
+   "goal": "Назвати шухляду, дошку й відкривачку та сказати «відкрий шухляду».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El cajón",
+     "uk": "шухляда",
+     "say": "ель кахон",
+     "exCs": "El cajón está aquí.",
+     "exUk": "Шухляда тут."
+    },
+    {
+     "cs": "La tabla",
+     "uk": "дошка",
+     "say": "ла табла",
+     "exCs": "La tabla está aquí.",
+     "exUk": "Дошка тут."
+    },
+    {
+     "cs": "El abrelatas",
+     "uk": "відкривачка",
+     "say": "ель абрелатас",
+     "exCs": "El abrelatas está aquí.",
+     "exUk": "Відкривачка тут."
+    },
+    {
+     "cs": "Abre el cajón",
+     "uk": "відкрий шухляду",
+     "say": "абре ель кахон",
+     "exCs": "Abre el cajón, Pablo.",
+     "exUk": "Відкрий шухляду, Пабло."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde está el abrelatas?"
+      ]
+     ],
+     "right": "Abre el cajón.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта шукає відкривачку. Підказуємо: abre el cajón."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El cajón",
+       "шухляда"
+      ],
+      [
+       "La tabla",
+       "дошка"
+      ],
+      [
+       "El abrelatas",
+       "відкривачка"
+      ],
+      [
+       "Abre el cajón",
+       "відкрий шухляду"
+      ]
+     ],
+     "why": "Шухляда, дошка, відкривачка і прохання «відкрий шухляду»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що шухляда тут.",
+     "right": "El cajón está aquí.",
+     "wrong": [
+      "El cajón está aquí la silla y la luz.",
+      "El cajón está aquí el pan y la cama."
+     ],
+     "why": "Шухляда тут: el cajón está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El abrelatas» означає «відкривачка».",
+     "answer": true,
+     "why": "El abrelatas: відкривачка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що дошка на столі.",
+     "right": "La tabla está en la mesa.",
+     "wrong": [
+      "La tabla está en la mesa la silla, la luz.",
+      "La tabla está en la mesa el pan, gracias."
+     ],
+     "why": "Дошка на столі: la tabla está en la mesa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дошка». Слово починається на t.",
+     "sentence": "La ___ está en la mesa.",
+     "answers": [
+      "tabla"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Дошка: tabla, на ній ріжуть овочі."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про кухню.",
+     "right": [
+      "El cajón",
+      "La tabla",
+      "El abrelatas"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El cajón, la tabla, el abrelatas: шухляда, дошка, відкривачка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Corto las verduras en [la tabla|gracias|hola].",
+     "why": "Corto las verduras en la tabla: ріжу овочі на дошці."
+    }
+   ]
+  },
+  {
+   "title": "Глечик, келих, ганчірка",
+   "goal": "Назвати глечик, келих і ганчірку та попросити витерти тарілки.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La jarra",
+     "uk": "глечик",
+     "say": "ла харра",
+     "exCs": "La jarra está aquí.",
+     "exUk": "Глечик тут."
+    },
+    {
+     "cs": "La copa",
+     "uk": "келих",
+     "say": "ла копа",
+     "exCs": "La copa está aquí.",
+     "exUk": "Келих тут."
+    },
+    {
+     "cs": "El trapo",
+     "uk": "ганчірка",
+     "say": "ель трапо",
+     "exCs": "El trapo está aquí.",
+     "exUk": "Ганчірка тут."
+    },
+    {
+     "cs": "Seca los platos",
+     "uk": "витри тарілки",
+     "say": "сека лос платос",
+     "exCs": "Seca los platos, Pablo.",
+     "exUk": "Витри тарілки, Пабло."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що глечик тут.",
+     "right": "La jarra está aquí.",
+     "wrong": [
+      "La jarra está aquí la silla y la luz.",
+      "La jarra está aquí el pan y la cama."
+     ],
+     "why": "Глечик тут: la jarra está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що келих на столі.",
+     "right": "La copa está en la mesa.",
+     "wrong": [
+      "La copa está en la mesa la silla, la luz.",
+      "La copa está en la mesa el pan, gracias."
+     ],
+     "why": "Келих на столі: la copa está en la mesa."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La jarra",
+       "глечик"
+      ],
+      [
+       "La copa",
+       "келих"
+      ],
+      [
+       "El trapo",
+       "ганчірка"
+      ],
+      [
+       "Seca los platos",
+       "витри тарілки"
+      ]
+     ],
+     "why": "Глечик, келих, ганчірка і прохання «витри тарілки»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El trapo» означає «ганчірка».",
+     "answer": true,
+     "why": "El trapo: ганчірка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Ya he lavado los platos."
+      ]
+     ],
+     "right": "Seca los platos.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта помила тарілки. Просимо: seca los platos."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «глечик». Слово починається на j.",
+     "sentence": "La ___ está en la mesa.",
+     "answers": [
+      "jarra"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Глечик: jarra, в ньому тримають воду."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Seco los platos con [el trapo|gracias|hola].",
+     "why": "Seco los platos con el trapo: витираю тарілки ганчіркою."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про кухню.",
+     "right": [
+      "La jarra",
+      "La copa",
+      "El trapo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La jarra, la copa, el trapo: глечик, келих, ганчірка."
+    }
+   ]
+  },
+  {
+   "title": "Кухня: повідомлення",
+   "goal": "Прочитати повідомлення про вечерю вдома й прохання на кухні.",
+   "repeat": [
+    "El cajón",
+    "La tabla",
+    "La jarra",
+    "La copa",
+    "El trapo",
+    "Seca los platos",
+    "Abre el cajón",
+    "Lava los platos"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Hoy cenamos en casa. Enciende el horno, por favor. La olla está en el fuego. Voy a comprar el pan. ¿Me ayudas con la cena?",
+     "question": "Що просить Марта?",
+     "right": "Увімкнути духовку",
+     "wrong": [
+      "Помити посуд",
+      "Купити каструлю"
+     ],
+     "why": "Enciende el horno: Марта просить увімкнути духовку."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El cajón",
+       "шухляда"
+      ],
+      [
+       "La tabla",
+       "дошка"
+      ],
+      [
+       "La jarra",
+       "глечик"
+      ],
+      [
+       "La copa",
+       "келих"
+      ],
+      [
+       "El trapo",
+       "ганчірка"
+      ]
+     ],
+     "why": "Шухляда, дошка, глечик, келих, ганчірка."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Ya está el horno. Pongo la tapa en la olla. ¿Dónde está la sal? No la veo. Después lavo los platos.",
+     "question": "Що шукає Пабло?",
+     "right": "Сіль",
+     "wrong": [
+      "Кришку",
+      "Губку"
+     ],
+     "why": "¿Dónde está la sal?: Павло шукає сіль."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Abre el cajón» означає «відкрий шухляду».",
+     "answer": true,
+     "why": "Abre el cajón: відкрий шухляду."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué busco?"
+      ]
+     ],
+     "right": "Abre el cajón.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта шукає ніж. Підказуємо: abre el cajón."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ганчірка тут.",
+     "right": "El trapo está aquí.",
+     "wrong": [
+      "El trapo está aquí la silla y la luz.",
+      "El trapo está aquí el pan y la cama."
+     ],
+     "why": "Ганчірка тут: el trapo está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Витри тарілки». Почни зі слова «Seca».",
+     "sentence": "Seca los platos",
+     "why": "Спершу seca, потім los platos."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [abrelatas|gracias|hola] está en el cajón.",
+     "why": "El abrelatas está en el cajón: відкривачка в шухляді."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про кухню.",
+     "right": [
+      "La jarra",
+      "El fregadero",
+      "La cafetera"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La jarra, el fregadero, la cafetera: глечик, мийка, кавоварка."
+    }
+   ]
+  },
+  {
+   "title": "Кухня: повторення",
+   "goal": "Закріпити кухонну техніку, посуд і прохання.",
+   "repeat": [
+    "La batidora",
+    "La esponja",
+    "La tabla",
+    "La tapa",
+    "El microondas",
+    "El horno",
+    "La cafetera",
+    "La olla"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«¿Dónde está la sal?» означає «де сіль?».",
+     "answer": true,
+     "why": "¿Dónde está la sal?: де сіль?"
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Техніка чи посуд?",
+     "groups": {
+      "Техніка": [
+       "El horno",
+       "La cafetera",
+       "La tostadora"
+      ],
+      "Посуд": [
+       "La olla",
+       "La sartén",
+       "La jarra"
+      ]
+     },
+     "why": "El horno, la cafetera, la tostadora: техніка. La olla, la sartén, la jarra: посуд."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Enciendo el {horno}.",
+      "Lavo los platos en el {fregadero}.",
+      "Abro el {cajón}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Horno, fregadero, cajón. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La batidora",
+       "міксер"
+      ],
+      [
+       "La esponja",
+       "губка"
+      ],
+      [
+       "La tabla",
+       "дошка"
+      ],
+      [
+       "La tapa",
+       "кришка"
+      ],
+      [
+       "El microondas",
+       "мікрохвильовка"
+      ]
+     ],
+     "why": "Міксер, губка, дошка, кришка, мікрохвильовка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що келих тут.",
+     "right": "La copa está aquí.",
+     "wrong": [
+      "La copa está aquí la silla y la luz.",
+      "La copa está aquí el pan y la cama."
+     ],
+     "why": "Келих тут: la copa está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кран». Слово починається на g.",
+     "sentence": "Cierro el ___ del fregadero.",
+     "answers": [
+      "grifo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Кран: grifo, його відкривають і закривають."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "El café ya está."
+      ]
+     ],
+     "right": "Apaga el fuego.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Кава готова. Просимо: apaga el fuego."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про кухню.",
+     "right": [
+      "El abrelatas",
+      "El fuego",
+      "La olla"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El abrelatas, el fuego, la olla: відкривачка, вогонь, каструля."
+    }
+   ]
+  }
+ ]
+}
