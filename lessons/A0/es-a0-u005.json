@@ -1,0 +1,1306 @@
+{
+ "id": "es-a0-u005",
+ "lessons": [
+  {
+   "title": "Хліб, вода, молоко",
+   "goal": "Попросити хліб, воду чи молоко в крамниці.",
+   "repeat": [
+    "Buenos días",
+    "Por favor",
+    "Gracias",
+    "Es un euro"
+   ],
+   "words": [
+    {
+     "cs": "Pan",
+     "uk": "хліб",
+     "say": "пан",
+     "exCs": "Un pan, por favor.",
+     "exUk": "Один хліб, будь ласка."
+    },
+    {
+     "cs": "Agua",
+     "uk": "вода",
+     "say": "аґуа",
+     "exCs": "Agua, por favor.",
+     "exUk": "Воду, будь ласка."
+    },
+    {
+     "cs": "Leche",
+     "uk": "молоко",
+     "say": "лече",
+     "exCs": "Leche, gracias.",
+     "exUk": "Молоко, дякую."
+    },
+    {
+     "cs": "Un pan, por favor",
+     "uk": "один хліб будь ласка",
+     "say": "ун пан пор фабор",
+     "exCs": "Buenos días. Un pan, por favor.",
+     "exUk": "Доброго ранку. Один хліб, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти зайшов у крамницю й хочеш хліб.",
+     "right": "Buenos días. Un pan, por favor.",
+     "wrong": [
+      "Buenos días. Leche, adiós.",
+      "Buenos días. Agua, hasta luego."
+     ],
+     "why": "Привітайся й попроси: Un pan, por favor."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Pan",
+       "хліб"
+      ],
+      [
+       "Agua",
+       "вода"
+      ],
+      [
+       "Leche",
+       "молоко"
+      ],
+      [
+       "Un pan, por favor",
+       "один хліб будь ласка"
+      ]
+     ],
+     "why": "Три слова для крамниці й одна фраза."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавчині.",
+     "dialogue": [
+      [
+       "Marta",
+       "Hola. Es un euro."
+      ]
+     ],
+     "right": "Vale, gracias.",
+     "wrong": [
+      "Hasta mañana, Marta.",
+      "Encantada."
+     ],
+     "why": "Марта називає ціну. Погоджуємось і дякуємо."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Leche» означає «вода».",
+     "answer": false,
+     "why": "Leche: молоко. Вода: agua."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке слово означає «вода»?",
+     "right": "agua",
+     "wrong": [
+      "pan",
+      "leche"
+     ],
+     "why": "Agua: вода."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «хліб». Слово починається на p.",
+     "sentence": "Un ___, por favor.",
+     "answers": [
+      "pan"
+     ],
+     "hint": "Три літери.",
+     "why": "Pan: хліб."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Un [pan|nada|hola], por favor.",
+     "why": "Un pan, por favor: один хліб, будь ласка."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери те, що можна пити.",
+     "right": [
+      "Agua",
+      "Leche"
+     ],
+     "wrong": [
+      "Pan",
+      "Uno"
+     ],
+     "why": "Agua й leche п’ють. Pan їдять."
+    }
+   ]
+  },
+  {
+   "title": "Я хочу, більше нічого",
+   "goal": "Сказати, що хочеш, і що більше нічого не треба.",
+   "repeat": [
+    "Pan",
+    "Agua",
+    "Leche",
+    "Por favor"
+   ],
+   "words": [
+    {
+     "cs": "Quiero",
+     "uk": "я хочу",
+     "say": "кьєро",
+     "exCs": "Quiero pan, por favor.",
+     "exUk": "Я хочу хліб, будь ласка."
+    },
+    {
+     "cs": "Algo más",
+     "uk": "щось іще",
+     "say": "алґо мас",
+     "exCs": "¿Algo más?",
+     "exUk": "Щось іще?"
+    },
+    {
+     "cs": "Nada más",
+     "uk": "більше нічого",
+     "say": "нада мас",
+     "exCs": "Nada más, gracias.",
+     "exUk": "Більше нічого, дякую."
+    },
+    {
+     "cs": "Eso es todo",
+     "uk": "це все",
+     "say": "есо ес тодо",
+     "exCs": "Eso es todo, gracias.",
+     "exUk": "Це все, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти зайшов у крамницю й хочеш воду.",
+     "right": "Quiero agua, por favor.",
+     "wrong": [
+      "Quiero pan, gracias.",
+      "Nada más, gracias."
+     ],
+     "why": "Хочеш воду: Quiero agua."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти розплачуєшся й хочеш сказати «це все».",
+     "right": "Eso es todo.",
+     "wrong": [
+      "Algo más.",
+      "Quiero todo."
+     ],
+     "why": "Це все: Eso es todo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Quiero",
+       "я хочу"
+      ],
+      [
+       "Algo más",
+       "щось іще"
+      ],
+      [
+       "Nada más",
+       "більше нічого"
+      ],
+      [
+       "Eso es todo",
+       "це все"
+      ]
+     ],
+     "why": "Чотири фрази для каси."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Nada más» означає «щось іще».",
+     "answer": false,
+     "why": "Nada más: більше нічого. Щось іще: algo más."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай. Тобі більше нічого не треба.",
+     "dialogue": [
+      [
+       "Marta",
+       "Un pan y agua. ¿Algo más?"
+      ]
+     ],
+     "right": "Nada más, gracias.",
+     "wrong": [
+      "Quiero pan, por favor.",
+      "Algo más, gracias."
+     ],
+     "why": "Більше нічого не треба: Nada más."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿[Algo|Nada|Quiero] más?",
+     "why": "Algo más: щось іще."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «я хочу». Слово починається на q.",
+     "sentence": "___ leche, por favor.",
+     "answers": [
+      "Quiero"
+     ],
+     "hint": "Шість літер.",
+     "why": "Quiero: я хочу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Я хочу воду, будь ласка». Почни зі слова «Quiero».",
+     "sentence": "Quiero agua, por favor.",
+     "why": "Спершу Quiero, потім agua й por favor."
+    }
+   ]
+  },
+  {
+   "title": "У крамниці",
+   "goal": "Купити хліб, воду чи молоко й закінчити розмову.",
+   "repeat": [
+    "Pan",
+    "Agua",
+    "Leche",
+    "Quiero",
+    "Algo más",
+    "Nada más",
+    "Eso es todo",
+    "Por favor"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Buenos días. ¿Qué tal?",
+      "Pablo: Buenos días. Quiero pan, por favor.",
+      "Marta: Vale. ¿Algo más?",
+      "Pablo: Nada más, gracias."
+     ],
+     "why": "Спершу привітання, потім прохання, а в кінці «більше нічого»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш молоко.",
+     "right": "Quiero leche, por favor.",
+     "wrong": [
+      "Quiero pan, por favor.",
+      "Nada más, gracias."
+     ],
+     "why": "Хочеш молоко: Quiero leche."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Pan",
+       "хліб"
+      ],
+      [
+       "Agua",
+       "вода"
+      ],
+      [
+       "Leche",
+       "молоко"
+      ],
+      [
+       "Nada más",
+       "більше нічого"
+      ],
+      [
+       "Eso es todo",
+       "це все"
+      ]
+     ],
+     "why": "Слова й фрази з перших уроків про крамницю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Eso es todo» кажуть, коли хочеш купити ще щось.",
+     "answer": false,
+     "why": "Eso es todo: це все. Більше нічого не треба."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Продавчиня питає «¿Algo más?». Ти хочеш ще хліб.",
+     "right": "Sí, quiero pan, por favor.",
+     "wrong": [
+      "Nada más.",
+      "Eso es todo."
+     ],
+     "why": "Хочеш ще щось: Sí й Quiero."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «більше нічого». Слово починається на n.",
+     "sentence": "___ más, gracias.",
+     "answers": [
+      "Nada"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Nada más: більше нічого."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Що це?",
+     "groups": {
+      "Їжа й напої": [
+       "Pan",
+       "Agua",
+       "Leche"
+      ],
+      "Розмова": [
+       "Quiero",
+       "Nada más",
+       "Eso es todo"
+      ]
+     },
+     "why": "Pan, agua, leche: що купуємо. Решта: що кажемо."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Quiero|Hasta|Perdón] agua, por favor.",
+     "why": "Quiero agua: я хочу воду."
+    }
+   ]
+  },
+  {
+   "title": "Пакет і чек",
+   "goal": "Попросити пакет, чек і вибрати спосіб оплати.",
+   "repeat": [
+    "Quiero",
+    "Nada más",
+    "Por favor",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Bolsa",
+     "uk": "пакет",
+     "say": "больса",
+     "exCs": "Una bolsa, por favor.",
+     "exUk": "Пакет, будь ласка."
+    },
+    {
+     "cs": "Ticket",
+     "uk": "чек",
+     "say": "тікет",
+     "exCs": "Un ticket, gracias.",
+     "exUk": "Чек, дякую."
+    },
+    {
+     "cs": "Con tarjeta",
+     "uk": "карткою",
+     "say": "кон тархета",
+     "exCs": "Con tarjeta, por favor.",
+     "exUk": "Карткою, будь ласка."
+    },
+    {
+     "cs": "En efectivo",
+     "uk": "готівкою",
+     "say": "ен ефектібо",
+     "exCs": "En efectivo, gracias.",
+     "exUk": "Готівкою, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "На касі ти хочеш пакет.",
+     "right": "Quiero una bolsa, por favor.",
+     "wrong": [
+      "Un ticket, por favor.",
+      "Con tarjeta, gracias."
+     ],
+     "why": "Просимо пакет: Una bolsa, por favor."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Bolsa",
+       "пакет"
+      ],
+      [
+       "Ticket",
+       "чек"
+      ],
+      [
+       "Con tarjeta",
+       "карткою"
+      ],
+      [
+       "En efectivo",
+       "готівкою"
+      ]
+     ],
+     "why": "Чотири слова біля каси."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«En efectivo» означає «карткою».",
+     "answer": false,
+     "why": "En efectivo: готівкою. Карткою: con tarjeta."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Con [tarjeta|bolsa|agua], por favor.",
+     "why": "Con tarjeta: карткою."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай. У тебе лише готівка.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Con tarjeta o en efectivo?"
+      ]
+     ],
+     "right": "En efectivo, gracias.",
+     "wrong": [
+      "Una bolsa, gracias.",
+      "Nada más, adiós."
+     ],
+     "why": "Платиш готівкою: En efectivo."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш чек.",
+     "right": "Un ticket, por favor.",
+     "wrong": [
+      "Una bolsa, por favor.",
+      "Con tarjeta, por favor."
+     ],
+     "why": "Чек: ticket."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «пакет». Слово починається на b.",
+     "sentence": "Una ___, por favor.",
+     "answers": [
+      "bolsa"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Bolsa: пакет."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери способи заплатити.",
+     "right": [
+      "Con tarjeta",
+      "En efectivo"
+     ],
+     "wrong": [
+      "Una bolsa",
+      "Un ticket"
+     ],
+     "why": "Платимо карткою або готівкою."
+    }
+   ]
+  },
+  {
+   "title": "Чи є хліб?",
+   "goal": "Спитати, чи є товар, і зрозуміти «немає».",
+   "repeat": [
+    "Pan",
+    "Leche",
+    "Quiero",
+    "Perdone"
+   ],
+   "words": [
+    {
+     "cs": "Tiene",
+     "uk": "у вас є",
+     "say": "тьєне",
+     "exCs": "¿Tiene pan?",
+     "exUk": "У вас є хліб?"
+    },
+    {
+     "cs": "Hay",
+     "uk": "є",
+     "say": "ай",
+     "exCs": "Hay leche.",
+     "exUk": "Молоко є."
+    },
+    {
+     "cs": "No hay",
+     "uk": "немає",
+     "say": "но ай",
+     "exCs": "No hay pan.",
+     "exUk": "Хліба немає."
+    },
+    {
+     "cs": "Otro",
+     "uk": "інший",
+     "say": "отро",
+     "exCs": "Quiero otro pan.",
+     "exUk": "Я хочу інший хліб."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш у продавчині, чи є хліб.",
+     "right": "Perdone, ¿tiene pan?",
+     "wrong": [
+      "Perdone, ¿quiero pan?",
+      "Perdone, no hay pan."
+     ],
+     "why": "Питаємо про наявність: Tiene pan."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Tiene",
+       "у вас є"
+      ],
+      [
+       "Hay",
+       "є"
+      ],
+      [
+       "No hay",
+       "немає"
+      ],
+      [
+       "Otro",
+       "інший"
+      ]
+     ],
+     "why": "Чотири слова про наявність."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Продавчиня каже «No hay leche». Що це означає?",
+     "right": "Молока немає",
+     "wrong": [
+      "Молоко є",
+      "Молоко дороге"
+     ],
+     "why": "No hay: немає."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Продавчиня каже, що хліба немає.",
+     "dialogue": [
+      [
+       "Marta",
+       "Lo siento, no hay pan."
+      ]
+     ],
+     "right": "No pasa nada, gracias.",
+     "wrong": [
+      "De nada, Marta.",
+      "Hay pan, gracias."
+     ],
+     "why": "Продавчиня перепрошує: No pasa nada."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«No hay» означає «є».",
+     "answer": false,
+     "why": "No hay: немає. Є: hay."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, ¿[tiene|quiero|gracias] pan?",
+     "why": "Perdone, ¿tiene pan?: вибачте, у вас є хліб?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «інший». Слово починається на o.",
+     "sentence": "Quiero ___ pan, por favor.",
+     "answers": [
+      "otro"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Otro: інший."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Спитай: «У вас є молоко, будь ласка?». Почни зі слова «¿Tiene».",
+     "sentence": "¿Tiene leche, por favor?",
+     "why": "Спершу Tiene, потім leche й por favor."
+    }
+   ]
+  },
+  {
+   "title": "Є чи немає?",
+   "goal": "Спитати про товар, пакет і спосіб оплати.",
+   "repeat": [
+    "Tiene",
+    "Hay",
+    "No hay",
+    "Bolsa",
+    "Ticket",
+    "Con tarjeta",
+    "En efectivo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Perdone, ¿tiene pan?",
+      "Marta: Sí, hay pan.",
+      "Pablo: Una bolsa, por favor.",
+      "Marta: Vale. Son dos euros."
+     ],
+     "why": "Спершу питання, потім відповідь, а далі прохання й ціна."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "У магазині немає пакетів.",
+     "right": "No pasa nada, gracias.",
+     "wrong": [
+      "Una bolsa, por favor.",
+      "Con tarjeta, gracias."
+     ],
+     "why": "Пакетів немає, і це не страшно: No pasa nada."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Tiene",
+       "у вас є"
+      ],
+      [
+       "Hay",
+       "є"
+      ],
+      [
+       "No hay",
+       "немає"
+      ],
+      [
+       "Bolsa",
+       "пакет"
+      ],
+      [
+       "Ticket",
+       "чек"
+      ]
+     ],
+     "why": "Слова з уроків про крамницю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«¿Tiene pan?» можна спитати в крамниці.",
+     "answer": true,
+     "why": "Tiene pan: у вас є хліб. Так питають продавця."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У тебе немає готівки. Що скажеш на касі?",
+     "right": "Con tarjeta, por favor.",
+     "wrong": [
+      "En efectivo, por favor.",
+      "Un ticket, gracias."
+     ],
+     "why": "Платиш карткою: Con tarjeta."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «немає». Слово починається на n.",
+     "sentence": "___ hay leche.",
+     "answers": [
+      "No"
+     ],
+     "hint": "Дві літери.",
+     "why": "No hay: немає."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿[Tiene|Hola|Adiós] bolsa?",
+     "why": "Tiene bolsa: у вас є пакет."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази, якими питають про наявність.",
+     "right": [
+      "¿Tiene pan?",
+      "¿Hay leche?"
+     ],
+     "wrong": [
+      "Nada más.",
+      "Una bolsa."
+     ],
+     "why": "Tiene й hay: так питають про наявність."
+    }
+   ]
+  },
+  {
+   "title": "Кілограм і пляшка",
+   "goal": "Назвати кількість: кілограм, пляшка, пачка.",
+   "repeat": [
+    "Quiero",
+    "Agua",
+    "Por favor",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Un kilo",
+     "uk": "кілограм",
+     "say": "ун кіло",
+     "exCs": "Un kilo, por favor.",
+     "exUk": "Кілограм, будь ласка."
+    },
+    {
+     "cs": "Medio kilo",
+     "uk": "півкілограма",
+     "say": "медіо кіло",
+     "exCs": "Medio kilo, gracias.",
+     "exUk": "Півкілограма, дякую."
+    },
+    {
+     "cs": "Una botella",
+     "uk": "пляшка",
+     "say": "уна ботея",
+     "exCs": "Una botella de agua.",
+     "exUk": "Пляшка води."
+    },
+    {
+     "cs": "Un paquete",
+     "uk": "пачка",
+     "say": "ун пакете",
+     "exCs": "Un paquete, por favor.",
+     "exUk": "Пачку, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш пляшку води.",
+     "right": "Quiero una botella de agua, por favor.",
+     "wrong": [
+      "Quiero un kilo de agua, por favor.",
+      "Quiero medio kilo de agua, por favor."
+     ],
+     "why": "Воду беремо пляшкою: Una botella."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Un kilo",
+       "кілограм"
+      ],
+      [
+       "Medio kilo",
+       "півкілограма"
+      ],
+      [
+       "Una botella",
+       "пляшка"
+      ],
+      [
+       "Un paquete",
+       "пачка"
+      ]
+     ],
+     "why": "Чотири способи назвати кількість."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Medio kilo» означає «два кілограми».",
+     "answer": false,
+     "why": "Medio kilo: півкілограма."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш пачку.",
+     "right": "Un paquete, por favor.",
+     "wrong": [
+      "Una botella, por favor.",
+      "Medio kilo, gracias."
+     ],
+     "why": "Пачка: paquete."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавчині.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cuánto quiere?"
+      ]
+     ],
+     "right": "Un kilo, por favor.",
+     "wrong": [
+      "Cinco euros, gracias.",
+      "Hasta luego, Marta."
+     ],
+     "why": "Марта питає кількість. Відповідаємо: Un kilo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Medio|Una|Cinco] kilo, por favor.",
+     "why": "Medio kilo: півкілограма."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «пляшка». Слово починається на b.",
+     "sentence": "Una ___ de agua.",
+     "answers": [
+      "botella"
+     ],
+     "hint": "Сім літер.",
+     "why": "Botella: пляшка."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Один кілограм, будь ласка». Почни зі слова «Un».",
+     "sentence": "Un kilo, por favor.",
+     "why": "Спершу кількість, потім por favor."
+    }
+   ]
+  },
+  {
+   "title": "Ось ваша решта",
+   "goal": "Зрозуміти, коли тобі щось віддають, і подякувати.",
+   "repeat": [
+    "Bolsa",
+    "Ticket",
+    "Gracias",
+    "Por favor"
+   ],
+   "words": [
+    {
+     "cs": "Aquí tiene",
+     "uk": "ось візьміть",
+     "say": "акі тьєне",
+     "exCs": "Aquí tiene la bolsa.",
+     "exUk": "Ось пакет."
+    },
+    {
+     "cs": "El cambio",
+     "uk": "решта",
+     "say": "ель камбіо",
+     "exCs": "Aquí tiene el cambio.",
+     "exUk": "Ось решта."
+    },
+    {
+     "cs": "Tome",
+     "uk": "візьміть",
+     "say": "томе",
+     "exCs": "Tome, por favor.",
+     "exUk": "Візьміть, будь ласка."
+    },
+    {
+     "cs": "Gracias a usted",
+     "uk": "і вам дякую",
+     "say": "ґрасіас а устед",
+     "exCs": "Gracias a usted, adiós.",
+     "exUk": "І вам дякую, до побачення."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Продавчиня віддає тобі пакет і каже «Aquí tiene».",
+     "right": "Gracias.",
+     "wrong": [
+      "Aquí tiene.",
+      "Hasta mañana."
+     ],
+     "why": "Тобі віддали пакет: дякуємо. Gracias."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Aquí tiene",
+       "ось візьміть"
+      ],
+      [
+       "El cambio",
+       "решта"
+      ],
+      [
+       "Tome",
+       "візьміть"
+      ],
+      [
+       "Gracias a usted",
+       "і вам дякую"
+      ]
+     ],
+     "why": "Чотири фрази біля каси."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавчині.",
+     "dialogue": [
+      [
+       "Marta",
+       "Gracias, hasta luego."
+      ]
+     ],
+     "right": "Gracias a usted, adiós.",
+     "wrong": [
+      "Aquí tiene, perdone.",
+      "Quiero pan, por favor."
+     ],
+     "why": "Продавчиня дякує тобі. Відповідаємо: Gracias a usted."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Продавчиня повертає тобі гроші. Як це називається?",
+     "right": "El cambio",
+     "wrong": [
+      "La bolsa",
+      "El ticket"
+     ],
+     "why": "Гроші, які повертають: el cambio."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Tome» означає «візьміть».",
+     "answer": true,
+     "why": "Tome: візьміть."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ось». Слово починається на A.",
+     "sentence": "___ tiene.",
+     "answers": [
+      "Aqui"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Aquí tiene: ось, візьміть."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Aquí [tiene|quiero|hay] el cambio.",
+     "why": "Aquí tiene el cambio: ось решта."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова, якими щось віддають.",
+     "right": [
+      "Aquí tiene.",
+      "Tome."
+     ],
+     "wrong": [
+      "Quiero.",
+      "No hay."
+     ],
+     "why": "Aquí tiene й Tome: так віддають."
+    }
+   ]
+  },
+  {
+   "title": "Чек і оголошення",
+   "goal": "Прочитати чек і коротке оголошення крамниці.",
+   "repeat": [
+    "Pan",
+    "Leche",
+    "Agua",
+    "Tiene",
+    "No hay",
+    "Aquí tiene",
+    "El cambio",
+    "Bolsa"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Прочитай чек.",
+     "title": "Ticket",
+     "fields": [
+      [
+       "Pan",
+       "1,20 €"
+      ],
+      [
+       "Leche",
+       "0,90 €"
+      ],
+      [
+       "Bolsa",
+       "0,10 €"
+      ],
+      [
+       "Total",
+       "2,20 €"
+      ]
+     ],
+     "question": "Скільки коштує пакет (bolsa)?",
+     "right": "0,10 €",
+     "wrong": [
+      "1,20 €",
+      "2,20 €"
+     ],
+     "why": "Дивимось на рядок Bolsa: 0,10 €."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай оголошення.",
+     "sender": "Tienda",
+     "body": "Hola. Hay pan y leche. No hay agua. Hasta mañana.",
+     "question": "Чого немає?",
+     "right": "води",
+     "wrong": [
+      "хліба",
+      "молока"
+     ],
+     "why": "No hay agua: води немає."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти не розчув, скільки платити.",
+     "right": "Perdone, ¿cuánto es?",
+     "wrong": [
+      "Perdone, ¿tiene pan?",
+      "Perdone, quiero una bolsa."
+     ],
+     "why": "Питаємо суму: Cuánto es."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "Чек (ticket) можна попросити на касі.",
+     "answer": true,
+     "why": "Un ticket, por favor: так просимо чек."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавчині.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Algo más?"
+      ]
+     ],
+     "right": "Eso es todo, gracias.",
+     "wrong": [
+      "Aquí tiene, perdone.",
+      "Hasta mañana, Marta."
+     ],
+     "why": "Більше нічого не треба: Eso es todo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Tiene",
+       "у вас є"
+      ],
+      [
+       "No hay",
+       "немає"
+      ],
+      [
+       "Aquí tiene",
+       "ось візьміть"
+      ],
+      [
+       "El cambio",
+       "решта"
+      ]
+     ],
+     "why": "Слова з розмови біля каси."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «картка». Слово починається на t.",
+     "sentence": "Con ___.",
+     "answers": [
+      "tarjeta"
+     ],
+     "hint": "Сім літер.",
+     "why": "Con tarjeta: карткою."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Я хочу молоко, будь ласка». Почни зі слова «Quiero».",
+     "sentence": "Quiero leche, por favor.",
+     "why": "Спершу Quiero, потім leche й por favor."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Aquí [tiene|hay|no] el ticket.",
+     "why": "Aquí tiene: ось, візьміть."
+    }
+   ]
+  },
+  {
+   "title": "Усе в крамниці",
+   "goal": "Закріпити слова й фрази для покупок.",
+   "repeat": [
+    "Quiero",
+    "Algo más",
+    "Nada más",
+    "Eso es todo",
+    "Tiene",
+    "Hay",
+    "Un kilo",
+    "Una botella"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Nada más» і «Eso es todo» можна сказати, коли тобі більше нічого не треба.",
+     "answer": true,
+     "why": "Обидві фрази кажуть: більше нічого."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Прошу чи питаю?",
+     "groups": {
+      "Прошу": [
+       "Quiero pan.",
+       "Un kilo, por favor.",
+       "Una botella, por favor."
+      ],
+      "Питаю": [
+       "¿Tiene leche?",
+       "¿Hay pan?",
+       "¿Algo más?"
+      ]
+     },
+     "why": "Quiero й por favor: просимо. Tiene, hay й algo más: питаємо."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "{Quiero} una bolsa.",
+      "¿{Tiene} leche?",
+      "{Nada} más, gracias."
+     ],
+     "extra": [
+      "Adiós"
+     ],
+     "why": "Quiero, tiene, nada. Adiós тут не підходить."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти все купив і хочеш сказати, що це все.",
+     "right": "Eso es todo, gracias.",
+     "wrong": [
+      "¿Algo más, por favor?",
+      "No hay, gracias."
+     ],
+     "why": "Це все: Eso es todo."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке слово означає «пляшка»?",
+     "right": "botella",
+     "wrong": [
+      "bolsa",
+      "paquete"
+     ],
+     "why": "Botella: пляшка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай покупцеві.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Perdone, ¿tiene leche?"
+      ]
+     ],
+     "right": "Sí, hay leche.",
+     "wrong": [
+      "Quiero leche, adiós.",
+      "Con tarjeta, gracias."
+     ],
+     "why": "Пабло питає, чи є молоко. Відповідаємо: Sí, hay."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «півкілограма». Слово починається на m.",
+     "sentence": "___ kilo, por favor.",
+     "answers": [
+      "Medio"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Medio kilo: півкілограма."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Un kilo",
+       "кілограм"
+      ],
+      [
+       "Una botella",
+       "пляшка"
+      ],
+      [
+       "Un paquete",
+       "пачка"
+      ],
+      [
+       "Medio kilo",
+       "півкілограма"
+      ]
+     ],
+     "why": "Чотири способи назвати кількість."
+    }
+   ]
+  }
+ ]
+}
