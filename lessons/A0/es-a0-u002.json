@@ -1,0 +1,1283 @@
+{
+ "id": "es-a0-u002",
+ "lessons": [
+  {
+   "title": "Так, ні, добре",
+   "goal": "Погодитися або відмовитися одним словом.",
+   "repeat": [
+    "Hola",
+    "Gracias",
+    "Hasta mañana"
+   ],
+   "words": [
+    {
+     "cs": "Sí",
+     "uk": "так",
+     "say": "сі",
+     "exCs": "Sí, gracias.",
+     "exUk": "Так, дякую."
+    },
+    {
+     "cs": "No",
+     "uk": "ні",
+     "say": "но",
+     "exCs": "No, gracias.",
+     "exUk": "Ні, дякую."
+    },
+    {
+     "cs": "Vale",
+     "uk": "добре домовились",
+     "say": "бале",
+     "exCs": "Vale, hasta mañana.",
+     "exUk": "Добре, до завтра."
+    },
+    {
+     "cs": "Claro",
+     "uk": "звичайно",
+     "say": "кларо",
+     "exCs": "Claro, Pablo.",
+     "exUk": "Звичайно, Пабло."
+    },
+    {
+     "cs": "Sí, gracias",
+     "uk": "так дякую",
+     "say": "сі ґрасіас",
+     "exCs": "Sí, gracias, Marta.",
+     "exUk": "Так, дякую, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Сусід питає, чи допомогти тобі з важкими сумками. Ти хочеш, щоб він допоміг.",
+     "right": "Sí, gracias.",
+     "wrong": [
+      "No, gracias.",
+      "Hasta mañana."
+     ],
+     "why": "Ти згоден, тому Sí. Gracias додає ввічливості."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Sí",
+       "так"
+      ],
+      [
+       "No",
+       "ні"
+      ],
+      [
+       "Vale",
+       "добре домовились"
+      ],
+      [
+       "Claro",
+       "звичайно"
+      ],
+      [
+       "Sí, gracias",
+       "так дякую"
+      ]
+     ],
+     "why": "Sí і No: так і ні. Vale і Claro: згода."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі. Ти згоден.",
+     "dialogue": [
+      [
+       "Marta",
+       "Hola, Pablo. ¿Nos vemos mañana?"
+      ]
+     ],
+     "right": "Vale, hasta mañana.",
+     "wrong": [
+      "Adiós, Marta.",
+      "Buenas noches."
+     ],
+     "why": "Марта питає про завтра. Згода: Vale."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Claro» означає «звичайно».",
+     "answer": true,
+     "why": "Claro: звичайно, ясна річ."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿Nos vemos mañana? — [Vale|Hola|Buenos], hasta mañana.",
+     "why": "На «Nos vemos mañana?» згоджуємось словом Vale."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Напиши «добре, домовились». Слово починається на V.",
+     "sentence": "___, hasta mañana.",
+     "answers": [
+      "Vale"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Vale: так ми погоджуємось на пропозицію."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова, якими погоджуєшся.",
+     "right": [
+      "Sí",
+      "Vale",
+      "Claro"
+     ],
+     "wrong": [
+      "No",
+      "Adiós"
+     ],
+     "why": "Sí, Vale, Claro: згода. No: відмова."
+    }
+   ]
+  },
+  {
+   "title": "Проси ввічливо",
+   "goal": "Попросити, подякувати й вибачитися.",
+   "tip": {
+    "title": "Perdón чи Perdone",
+    "text": "Другові скажи Perdón. Незнайомому чи старшому скажи Perdone: так ввічливіше.",
+    "examples": [
+     {
+      "cs": "Perdón, Marta.",
+      "uk": "Вибач, Марто."
+     },
+     {
+      "cs": "Perdone, señora.",
+      "uk": "Вибачте, пані."
+     }
+    ],
+    "rule": "Незнайомим кажи Perdone."
+   },
+   "repeat": [
+    "Hola",
+    "Gracias",
+    "Adiós"
+   ],
+   "words": [
+    {
+     "cs": "Por favor",
+     "uk": "будь ласка",
+     "say": "пор фабор",
+     "exCs": "Hola, por favor.",
+     "exUk": "Добрий день, будь ласка."
+    },
+    {
+     "cs": "De nada",
+     "uk": "немає за що",
+     "say": "де нада",
+     "exCs": "De nada, Pablo.",
+     "exUk": "Немає за що, Пабло."
+    },
+    {
+     "cs": "Perdón",
+     "uk": "вибач",
+     "say": "пердон",
+     "exCs": "Perdón, Marta.",
+     "exUk": "Вибач, Марто."
+    },
+    {
+     "cs": "Perdone",
+     "uk": "вибачте",
+     "say": "пердоне",
+     "exCs": "Perdone, señora.",
+     "exUk": "Вибачте, пані."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "У метро ти випадково наступив комусь на ногу.",
+     "right": "¡Perdón!",
+     "wrong": [
+      "De nada.",
+      "Por favor."
+     ],
+     "why": "Наступив на ногу: перепрошуємо. Perdón."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Por favor",
+       "будь ласка"
+      ],
+      [
+       "De nada",
+       "немає за що"
+      ],
+      [
+       "Perdón",
+       "вибач"
+      ],
+      [
+       "Perdone",
+       "вибачте"
+      ]
+     ],
+     "why": "Por favor просять, De nada відповідають на Gracias."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Doña Rosa",
+       "Gracias, Pablo."
+      ]
+     ],
+     "right": "De nada, Doña Rosa.",
+     "wrong": [
+      "Por favor, Doña Rosa.",
+      "Adiós, Doña Rosa."
+     ],
+     "why": "Сусідка дякує, тож відповідаємо De nada."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«De nada» кажуть, коли про щось просять.",
+     "answer": false,
+     "why": "De nada відповідь на Gracias. Просять словами Por favor."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти штовхнув незнайому літню жінку. Що скажеш?",
+     "right": "Perdone, señora.",
+     "wrong": [
+      "Adiós, señora.",
+      "Perdón, Marta."
+     ],
+     "why": "Незнайомій жінці кажемо Perdone, а не дружнє Perdón."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «будь ласка». Слово починається на f.",
+     "sentence": "Hola, por ___.",
+     "answers": [
+      "favor"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Por favor: так просимо ввічливо."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "— Gracias, Marta. — [De nada|Por favor|Perdone].",
+     "why": "На Gracias відповідаємо De nada."
+    }
+   ]
+  },
+  {
+   "title": "Що сказати?",
+   "goal": "Вибрати правильне слово у п’яти звичайних ситуаціях.",
+   "repeat": [
+    "Sí",
+    "No",
+    "Vale",
+    "Claro",
+    "Por favor",
+    "De nada",
+    "Perdón",
+    "Perdone",
+    "Gracias"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Незнайомий сусід притримав тобі двері.",
+     "right": "Gracias.",
+     "wrong": [
+      "Perdone.",
+      "Claro."
+     ],
+     "why": "Притримав двері: дякуємо. Gracias."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що до чого?",
+     "pairs": [
+      [
+       "Тобі подякували",
+       "De nada"
+      ],
+      [
+       "Ти штовхнув незнайомку",
+       "Perdone"
+      ],
+      [
+       "Ти згоден",
+       "Vale"
+      ],
+      [
+       "Ти просиш про щось",
+       "Por favor"
+      ]
+     ],
+     "why": "Кожна ситуація має своє слово."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Hola, Pablo. ¿Nos vemos mañana?",
+      "Pablo: Sí, claro.",
+      "Marta: Vale, gracias.",
+      "Pablo: De nada. Hasta mañana."
+     ],
+     "why": "Спершу питання, потім відповідь, а в кінці прощання."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Perdón» і «Perdone» обидва означають «вибач».",
+     "answer": true,
+     "why": "Так, але Perdone ввічливіше: незнайомим і старшим."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Так чи ні?",
+     "groups": {
+      "Так": [
+       "Sí",
+       "Vale",
+       "Claro",
+       "Sí, gracias."
+      ],
+      "Ні": [
+       "No",
+       "No, gracias."
+      ]
+     },
+     "why": "Sí, Vale, Claro: згода. No: відмова."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши відповідь на «дякую». Слово починається на n.",
+     "sentence": "Gracias, Pablo. — De ___.",
+     "answers": [
+      "nada"
+     ],
+     "hint": "Чотири літери.",
+     "why": "De nada: немає за що."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Вибачте, пані, будь ласка». Почни зі слова «Perdone».",
+     "sentence": "Perdone, señora, por favor.",
+     "why": "Спершу Perdone, потім señora й por favor."
+    }
+   ]
+  },
+  {
+   "title": "Нічого не розумію",
+   "goal": "Чесно сказати, що не розумієш або не знаєш.",
+   "repeat": [
+    "Por favor",
+    "Gracias",
+    "Vale"
+   ],
+   "words": [
+    {
+     "cs": "No entiendo",
+     "uk": "не розумію",
+     "say": "но ентьєндо",
+     "exCs": "No entiendo, Pablo.",
+     "exUk": "Не розумію, Пабло."
+    },
+    {
+     "cs": "No sé",
+     "uk": "не знаю",
+     "say": "но се",
+     "exCs": "No sé, gracias.",
+     "exUk": "Не знаю, дякую."
+    },
+    {
+     "cs": "Otra vez",
+     "uk": "ще раз",
+     "say": "отра бес",
+     "exCs": "Otra vez, por favor.",
+     "exUk": "Ще раз, будь ласка."
+    },
+    {
+     "cs": "Más despacio",
+     "uk": "повільніше",
+     "say": "мас деспасіо",
+     "exCs": "Más despacio, por favor.",
+     "exUk": "Повільніше, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Продавець говорить дуже швидко, і ти нічого не зрозумів.",
+     "right": "No entiendo.",
+     "wrong": [
+      "Vale, claro.",
+      "Hasta luego."
+     ],
+     "why": "Не зрозумів: так і скажи. No entiendo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "No entiendo",
+       "не розумію"
+      ],
+      [
+       "No sé",
+       "не знаю"
+      ],
+      [
+       "Otra vez",
+       "ще раз"
+      ],
+      [
+       "Más despacio",
+       "повільніше"
+      ]
+     ],
+     "why": "Чотири фрази, які рятують у розмові."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш, щоб співрозмовник говорив повільніше. Що скажеш?",
+     "right": "Más despacio, por favor.",
+     "wrong": [
+      "Otra vez, adiós.",
+      "No sé, gracias."
+     ],
+     "why": "Повільніше: Más despacio. Por favor робить це ввічливим."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«No sé» означає «не розумію».",
+     "answer": false,
+     "why": "No sé: не знаю. Не розумію: No entiendo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Más|Buenos|Hasta] despacio, por favor.",
+     "why": "Más despacio: повільніше."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ще раз». Слово починається на v.",
+     "sentence": "Otra ___, por favor.",
+     "answers": [
+      "vez"
+     ],
+     "hint": "Три літери.",
+     "why": "Otra vez: ще раз."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Що можна сказати, коли ти нічого не зрозумів?",
+     "right": [
+      "No entiendo.",
+      "Más despacio, por favor.",
+      "Otra vez, por favor."
+     ],
+     "wrong": [
+      "Hasta luego.",
+      "De nada."
+     ],
+     "why": "Ці три фрази просять допомоги. Hasta luego це прощання."
+    }
+   ]
+  },
+  {
+   "title": "Що це означає?",
+   "goal": "Попросити повторити й пояснити слово.",
+   "repeat": [
+    "No entiendo",
+    "Otra vez",
+    "Más despacio",
+    "Por favor"
+   ],
+   "words": [
+    {
+     "cs": "Cómo",
+     "uk": "перепитую",
+     "say": "комо",
+     "exCs": "¿Cómo? No entiendo.",
+     "exUk": "Що? Не розумію."
+    },
+    {
+     "cs": "Repita, por favor",
+     "uk": "повторіть будь ласка",
+     "say": "репіта пор фабор",
+     "exCs": "Repita, por favor, Pablo.",
+     "exUk": "Повторіть, будь ласка, Пабло."
+    },
+    {
+     "cs": "Qué significa",
+     "uk": "що це означає",
+     "say": "ке сіґніфіка",
+     "exCs": "¿Qué significa?",
+     "exUk": "Що це означає?"
+    },
+    {
+     "cs": "Un momento",
+     "uk": "хвилинку",
+     "say": "ун моменто",
+     "exCs": "Un momento, por favor.",
+     "exUk": "Хвилинку, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Колега сказав слово, якого ти не знаєш. Хочеш дізнатися, що воно означає.",
+     "right": "¿Qué significa?",
+     "wrong": [
+      "¿Cómo?",
+      "Un momento."
+     ],
+     "why": "Що слово означає: Qué significa. Cómo лише перепитує."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Cómo",
+       "перепитую"
+      ],
+      [
+       "Repita, por favor",
+       "повторіть будь ласка"
+      ],
+      [
+       "Qué significa",
+       "що це означає"
+      ],
+      [
+       "Un momento",
+       "хвилинку"
+      ]
+     ],
+     "why": "Чотири фрази для розмови з начальником чи сусідом."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти не розчув і хочеш, щоб тобі повторили.",
+     "right": "Repita, por favor.",
+     "wrong": [
+      "Un momento, gracias.",
+      "De nada."
+     ],
+     "why": "Просимо повторити: Repita, por favor."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Un momento» кажуть, коли просять хвилинку.",
+     "answer": true,
+     "why": "Un momento: хвилинку. Потрібно подумати чи знайти слово."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Repita|Perdón|Hasta], por favor.",
+     "why": "Repita, por favor: повторіть, будь ласка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «хвилинку». Слово починається на m.",
+     "sentence": "Un ___, por favor.",
+     "answers": [
+      "momento"
+     ],
+     "hint": "Сім літер.",
+     "why": "Un momento: хвилинку."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Повторіть, будь ласка, Пабло». Почни зі слова «Repita».",
+     "sentence": "Repita, por favor, Pablo.",
+     "why": "Спершу Repita, потім por favor і ім’я."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«No entiendo. Otra vez, más despacio, por favor.» Так кажуть, коли прощаються.",
+     "answer": false,
+     "why": "Це фрази, коли ти не розчув, а не прощання."
+    }
+   ]
+  },
+  {
+   "title": "Розмова на роботі",
+   "goal": "Попросити пояснити, коли нічого не зрозуміло.",
+   "repeat": [
+    "No entiendo",
+    "No sé",
+    "Otra vez",
+    "Más despacio",
+    "Repita, por favor",
+    "Un momento",
+    "Qué significa"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, un momento, por favor.",
+      "Marta: Claro, Pablo.",
+      "Pablo: Gracias. No entiendo. Otra vez, por favor.",
+      "Marta: Vale. Más despacio."
+     ],
+     "why": "Спершу прохання, потім згода, а далі пояснення."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти слухаєш голосове повідомлення від майстра. Він говорить швидко.",
+     "right": "Más despacio, por favor.",
+     "wrong": [
+      "De nada.",
+      "Hasta mañana."
+     ],
+     "why": "Швидко говорить: просимо Más despacio."
+    },
+    {
+     "type": "matching",
+     "instruction": "Що до чого?",
+     "pairs": [
+      [
+       "Не знаєш відповіді",
+       "No sé"
+      ],
+      [
+       "Не розчув",
+       "Otra vez"
+      ],
+      [
+       "Потрібна хвилина",
+       "Un momento"
+      ],
+      [
+       "Не знаєш слова",
+       "¿Qué significa?"
+      ]
+     ],
+     "why": "Кожна ситуація має свою фразу."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Más despacio» означає «ще раз».",
+     "answer": false,
+     "why": "Más despacio: повільніше. Ще раз: Otra vez."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти все зрозумів, але відповіді не знаєш. Що скажеш?",
+     "right": "No sé.",
+     "wrong": [
+      "No entiendo.",
+      "De nada."
+     ],
+     "why": "Ти розумієш, але не знаєш: No sé."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «не розумію». Слово починається на e.",
+     "sentence": "No ___. Otra vez, por favor.",
+     "answers": [
+      "entiendo"
+     ],
+     "hint": "Вісім літер.",
+     "why": "No entiendo: не розумію."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, [más|muy|hasta] despacio, por favor.",
+     "why": "Más despacio: повільніше."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Що скажеш, якщо нічого не зрозумів?",
+     "right": [
+      "No entiendo.",
+      "Otra vez, por favor."
+     ],
+     "wrong": [
+      "De nada.",
+      "Vale, claro.",
+      "Buenas noches."
+     ],
+     "why": "Не зрозумів: No entiendo й Otra vez."
+    }
+   ]
+  },
+  {
+   "title": "Потрібна допомога",
+   "goal": "Попросити допомоги й спитати про англійську.",
+   "repeat": [
+    "Perdone",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Ayuda",
+     "uk": "допомога",
+     "say": "айюда",
+     "exCs": "Ayuda, por favor.",
+     "exUk": "Допомога, будь ласка."
+    },
+    {
+     "cs": "Necesito ayuda",
+     "uk": "мені потрібна допомога",
+     "say": "несесіто айюда",
+     "exCs": "Necesito ayuda, señora.",
+     "exUk": "Мені потрібна допомога, пані."
+    },
+    {
+     "cs": "Habla inglés",
+     "uk": "ви говорите англійською",
+     "say": "абла інґлес",
+     "exCs": "¿Habla inglés?",
+     "exUk": "Ви говорите англійською?"
+    },
+    {
+     "cs": "Un poco",
+     "uk": "трохи",
+     "say": "ун поко",
+     "exCs": "Un poco de español.",
+     "exUk": "Трохи іспанської."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти загубився на вокзалі. Поруч стоїть незнайома працівниця.",
+     "right": "Perdone, necesito ayuda.",
+     "wrong": [
+      "Buenas noches, señora.",
+      "De nada, adiós."
+     ],
+     "why": "Незнайомій працівниці кажемо Perdone й просимо про допомогу."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Ayuda",
+       "допомога"
+      ],
+      [
+       "Necesito ayuda",
+       "мені потрібна допомога"
+      ],
+      [
+       "Habla inglés",
+       "ви говорите англійською"
+      ],
+      [
+       "Un poco",
+       "трохи"
+      ]
+     ],
+     "why": "Чотири фрази, коли ти в незнайомому місці."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш спитати незнайомого, чи він говорить англійською.",
+     "right": "Perdone, ¿habla inglés?",
+     "wrong": [
+      "Perdone, ¿necesito ayuda?",
+      "Perdone, un poco, ¿vale?"
+     ],
+     "why": "Спершу Perdone, потім ¿Habla inglés?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Un poco» означає «трохи».",
+     "answer": true,
+     "why": "Un poco: трохи. Можна сказати про свою іспанську."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Doña Rosa",
+       "Hola. ¿Habla español?"
+      ]
+     ],
+     "right": "Un poco, gracias.",
+     "wrong": [
+      "Sí, hasta luego.",
+      "De nada, señora."
+     ],
+     "why": "Ти знаєш трохи іспанської: Un poco."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «мені потрібна допомога». Слово починається на a.",
+     "sentence": "Necesito ___.",
+     "answers": [
+      "ayuda"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Necesito ayuda: мені потрібна допомога."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, [necesito|hablo|gracias] ayuda.",
+     "why": "Necesito ayuda: мені потрібна допомога."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Вибачте, мені потрібна допомога». Почни зі слова «Perdone».",
+     "sentence": "Perdone, necesito ayuda.",
+     "why": "Спершу Perdone, потім necesito ayuda."
+    }
+   ]
+  },
+  {
+   "title": "У тисняві",
+   "goal": "Пройти, перепросити, відповісти на вибачення.",
+   "tip": {
+    "title": "Три способи вибачитись",
+    "text": "Con permiso кажуть, коли проходиш повз людей. Disculpe допомагає гукнути когось. Lo siento кажуть, коли ти винен.",
+    "examples": [
+     {
+      "cs": "Con permiso.",
+      "uk": "Дозвольте пройти."
+     },
+     {
+      "cs": "Disculpe.",
+      "uk": "Перепрошую вас."
+     },
+     {
+      "cs": "Lo siento.",
+      "uk": "Мені шкода."
+     }
+    ],
+    "rule": "Пройти: Con permiso."
+   },
+   "repeat": [
+    "Perdón",
+    "Gracias",
+    "Por favor",
+    "De nada"
+   ],
+   "words": [
+    {
+     "cs": "Lo siento",
+     "uk": "мені шкода",
+     "say": "ло сьєнто",
+     "exCs": "Lo siento, Marta.",
+     "exUk": "Мені шкода, Марто."
+    },
+    {
+     "cs": "No pasa nada",
+     "uk": "нічого страшного",
+     "say": "но паса нада",
+     "exCs": "No pasa nada, Pablo.",
+     "exUk": "Нічого страшного, Пабло."
+    },
+    {
+     "cs": "Con permiso",
+     "uk": "дозвольте пройти",
+     "say": "кон пермісо",
+     "exCs": "Con permiso, señora.",
+     "exUk": "Дозвольте пройти, пані."
+    },
+    {
+     "cs": "Disculpe",
+     "uk": "перепрошую вас",
+     "say": "дискульпе",
+     "exCs": "Disculpe, ¿habla inglés?",
+     "exUk": "Перепрошую, ви говорите англійською?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш пройти до виходу в переповненому автобусі.",
+     "right": "Con permiso.",
+     "wrong": [
+      "No pasa nada.",
+      "Gracias, adiós."
+     ],
+     "why": "Пройти повз людей: Con permiso."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Lo siento",
+       "мені шкода"
+      ],
+      [
+       "No pasa nada",
+       "нічого страшного"
+      ],
+      [
+       "Con permiso",
+       "дозвольте пройти"
+      ],
+      [
+       "Disculpe",
+       "перепрошую вас"
+      ]
+     ],
+     "why": "Чотири слова для тісного метро."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай другові.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Perdón, Marta. Lo siento."
+      ]
+     ],
+     "right": "No pasa nada, Pablo.",
+     "wrong": [
+      "Gracias, Pablo.",
+      "Con permiso, Pablo."
+     ],
+     "why": "Пабло перепрошує. Відповідаємо No pasa nada."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«No pasa nada» кажуть, коли тобі подякували.",
+     "answer": false,
+     "why": "No pasa nada: нічого страшного. На Gracias кажуть De nada."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш гукнути офіціанта. З чого почнеш?",
+     "right": "Disculpe.",
+     "wrong": [
+      "No pasa nada.",
+      "Lo siento."
+     ],
+     "why": "Привернути увагу: Disculpe."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «мені шкода». Слово починається на s.",
+     "sentence": "Lo ___, Marta.",
+     "answers": [
+      "siento"
+     ],
+     "hint": "Шість літер.",
+     "why": "Lo siento: мені шкода."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Con [permiso|favor|nada], señora.",
+     "why": "Con permiso: дозвольте пройти."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Ти наступив комусь на ногу. Що скажеш?",
+     "right": [
+      "Lo siento.",
+      "Perdón."
+     ],
+     "wrong": [
+      "De nada.",
+      "Con permiso.",
+      "Por favor."
+     ],
+     "why": "Перепрошуємо словами Lo siento й Perdón."
+    }
+   ]
+  },
+  {
+   "title": "Повідомлення й оголошення",
+   "goal": "Прочитати коротке повідомлення й оголошення.",
+   "repeat": [
+    "Disculpe",
+    "Con permiso",
+    "No pasa nada",
+    "Lo siento",
+    "Habla inglés",
+    "Necesito ayuda",
+    "Un poco",
+    "Ayuda"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Lo siento, no entiendo. Necesito ayuda. ¿Vale? Gracias.",
+     "question": "Що потрібно Марті?",
+     "right": "допомога",
+     "wrong": [
+      "хвилинка",
+      "ще один день"
+     ],
+     "why": "Necesito ayuda: їй потрібна допомога."
+    },
+    {
+     "type": "real_schedule",
+     "instruction": "Подивись на оголошення.",
+     "title": "Punto de ayuda",
+     "rows": [
+      [
+       "Mañana",
+       "09:00 - 13:00"
+      ],
+      [
+       "Tarde",
+       "16:00 - 19:00"
+      ]
+     ],
+     "question": "Коли працює пункт допомоги після обіду?",
+     "right": "16:00 - 19:00",
+     "wrong": [
+      "09:00 - 13:00",
+      "20:00 - 22:00"
+     ],
+     "why": "Tarde: після обіду. Це 16:00 - 19:00."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай незнайомому.",
+     "dialogue": [
+      [
+       "Vecino",
+       "Perdone, ¿habla inglés?"
+      ]
+     ],
+     "right": "Un poco. Más despacio, por favor.",
+     "wrong": [
+      "No pasa nada, adiós.",
+      "Con permiso, gracias."
+     ],
+     "why": "Ти знаєш трохи й просиш говорити повільно."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Con permiso» кажуть, коли хочеш пройти.",
+     "answer": true,
+     "why": "Con permiso: дозвольте пройти."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Хтось наступив тобі на ногу й каже «Lo siento».",
+     "right": "No pasa nada.",
+     "wrong": [
+      "De nada.",
+      "Con permiso."
+     ],
+     "why": "На вибачення відповідаємо No pasa nada."
+    },
+    {
+     "type": "matching",
+     "instruction": "Питання й відповідь.",
+     "pairs": [
+      [
+       "Perdón, Marta.",
+       "No pasa nada."
+      ],
+      [
+       "Gracias.",
+       "De nada."
+      ],
+      [
+       "¿Habla inglés?",
+       "Un poco."
+      ],
+      [
+       "¿Nos vemos mañana?",
+       "Vale, claro."
+      ]
+     ],
+     "why": "Кожному питанню підходить своя відповідь."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «перепрошую вас». Слово починається на D.",
+     "sentence": "___, ¿habla inglés?",
+     "answers": [
+      "Disculpe"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Disculpe: так привертаємо увагу."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Мені потрібна допомога, будь ласка». Почни зі слова «Necesito».",
+     "sentence": "Necesito ayuda, por favor.",
+     "why": "Спершу Necesito ayuda, потім por favor."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hablo [un poco|no sé|De nada] de español.",
+     "why": "Un poco: трохи."
+    }
+   ]
+  },
+  {
+   "title": "Рятівний набір",
+   "goal": "Закріпити слова згоди, прохання й допомоги.",
+   "repeat": [
+    "Sí",
+    "Claro",
+    "Por favor",
+    "Perdone",
+    "No entiendo",
+    "Otra vez",
+    "Un momento",
+    "Con permiso"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Claro» і «Vale» можна сказати, коли ти згоден.",
+     "answer": true,
+     "why": "Claro і Vale: згода."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Прошу чи перепрошую?",
+     "groups": {
+      "Прошу": [
+       "Por favor",
+       "Otra vez, por favor",
+       "Más despacio, por favor"
+      ],
+      "Перепрошую": [
+       "Perdón",
+       "Lo siento",
+       "Perdone"
+      ]
+     },
+     "why": "Por favor: прохання. Perdón і Lo siento: вибачення."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "{No} entiendo.",
+      "Un {momento}, por favor.",
+      "{Más} despacio, por favor."
+     ],
+     "extra": [
+      "Adiós"
+     ],
+     "why": "No entiendo, Un momento, Más despacio. Adiós тут не підходить."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази, якими просиш або перепрошуєш.",
+     "right": [
+      "Por favor.",
+      "Perdone.",
+      "Con permiso."
+     ],
+     "wrong": [
+      "De nada.",
+      "Vale."
+     ],
+     "why": "De nada й Vale: відповіді, а не прохання."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти не розчув слів майстра. Він говорить швидко.",
+     "right": "Otra vez, más despacio, por favor.",
+     "wrong": [
+      "De nada, adiós.",
+      "Vale, claro."
+     ],
+     "why": "Не розчув: просимо Otra vez й Más despacio."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Doña Rosa",
+       "¿Necesita ayuda?"
+      ]
+     ],
+     "right": "Sí, por favor.",
+     "wrong": [
+      "De nada, señora.",
+      "No pasa nada, adiós."
+     ],
+     "why": "Тобі потрібна допомога: Sí, por favor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «так, будь ласка». Слово починається на p.",
+     "sentence": "Sí, ___ favor.",
+     "answers": [
+      "por"
+     ],
+     "hint": "Три літери.",
+     "why": "Sí, por favor: так, будь ласка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Що скажеш, коли хочеш пройти між людьми?",
+     "right": "Con permiso.",
+     "wrong": [
+      "No pasa nada.",
+      "De nada."
+     ],
+     "why": "Пройти між людьми: Con permiso."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Ще раз, будь ласка». Почни зі слова «Otra».",
+     "sentence": "Otra vez, por favor.",
+     "why": "Спершу Otra vez, потім por favor."
+    }
+   ]
+  }
+ ]
+}
