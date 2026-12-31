@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u025",
+ "lessons": [
+  {
+   "title": "Телятина, баранина, сосиска",
+   "goal": "Назвати телятину, баранину й сосиску та спитати, чи м’ясо свіже.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La ternera",
+     "uk": "телятина",
+     "say": "ла тернера",
+     "exCs": "La ternera está aquí.",
+     "exUk": "Телятина тут."
+    },
+    {
+     "cs": "El cordero",
+     "uk": "баранина",
+     "say": "ель кордеро",
+     "exCs": "El cordero está aquí.",
+     "exUk": "Баранина тут."
+    },
+    {
+     "cs": "La salchicha",
+     "uk": "сосиска",
+     "say": "ла сальчіча",
+     "exCs": "La salchicha está aquí.",
+     "exUk": "Сосиска тут."
+    },
+    {
+     "cs": "¿Es fresco?",
+     "uk": "воно свіже?",
+     "say": "ес фреско",
+     "exCs": "¿Es fresco, señor?",
+     "exUk": "Воно свіже, пане?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що телятина тут.",
+     "right": "La ternera está aquí.",
+     "wrong": [
+      "La ternera está aquí la silla y la luz.",
+      "La ternera está aquí el pan y la cama."
+     ],
+     "why": "Телятина тут: la ternera está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La ternera",
+       "телятина"
+      ],
+      [
+       "El cordero",
+       "баранина"
+      ],
+      [
+       "La salchicha",
+       "сосиска"
+      ],
+      [
+       "¿Es fresco?",
+       "воно свіже?"
+      ]
+     ],
+     "why": "Телятина, баранина, сосиска і питання «воно свіже?»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що баранина на столі.",
+     "right": "El cordero está en la mesa.",
+     "wrong": [
+      "El cordero está en la mesa la silla, la luz.",
+      "El cordero está en la mesa el pan, gracias."
+     ],
+     "why": "Баранина на столі: el cordero está en la mesa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La salchicha» означає «сосиска».",
+     "answer": true,
+     "why": "La salchicha: сосиска."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "Hoy hay cordero."
+      ]
+     ],
+     "right": "¿Es fresco?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сьогодні є баранина. Питаємо, чи свіже: ¿es fresco?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сосиска». Слово починається на s.",
+     "sentence": "Como la ___ con pan.",
+     "answers": [
+      "salchicha"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Сосиска: salchicha, її їдять із хлібом."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Compro [la ternera|gracias|hola] en la carnicería.",
+     "why": "Compro la ternera en la carnicería: купую телятину в м’ясній крамниці."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про м’ясо.",
+     "right": [
+      "La ternera",
+      "El cordero",
+      "La salchicha"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La ternera, el cordero, la salchicha: телятина, баранина, сосиска."
+    }
+   ]
+  },
+  {
+   "title": "Чорізо, відбивна, філе",
+   "goal": "Назвати чорізо, відбивну й філе та попросити нарізати.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El chorizo",
+     "uk": "чорізо",
+     "say": "ель чорісо",
+     "exCs": "El chorizo está aquí.",
+     "exUk": "Чорізо тут."
+    },
+    {
+     "cs": "La chuleta",
+     "uk": "відбивна",
+     "say": "ла чулета",
+     "exCs": "La chuleta está aquí.",
+     "exUk": "Відбивна тут."
+    },
+    {
+     "cs": "El filete",
+     "uk": "філе",
+     "say": "ель філете",
+     "exCs": "El filete está aquí.",
+     "exUk": "Філе тут."
+    },
+    {
+     "cs": "¿Me lo corta?",
+     "uk": "наріжете?",
+     "say": "ме ло корта",
+     "exCs": "¿Me lo corta, por favor?",
+     "exUk": "Наріжете, будь ласка?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El chorizo",
+       "чорізо"
+      ],
+      [
+       "La chuleta",
+       "відбивна"
+      ],
+      [
+       "El filete",
+       "філе"
+      ],
+      [
+       "¿Me lo corta?",
+       "наріжете?"
+      ]
+     ],
+     "why": "Чорізо, відбивна, філе і прохання «наріжете?»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що чорізо тут.",
+     "right": "El chorizo está aquí.",
+     "wrong": [
+      "El chorizo está aquí la silla y la luz.",
+      "El chorizo está aquí el pan y la cama."
+     ],
+     "why": "Чорізо тут: el chorizo está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що відбивна на тарілці.",
+     "right": "La chuleta está en el plato.",
+     "wrong": [
+      "La chuleta está en el plato la silla, la luz.",
+      "La chuleta está en el plato el pan, gracias."
+     ],
+     "why": "Відбивна на тарілці: la chuleta está en el plato."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "Aquí tiene el filete entero."
+      ]
+     ],
+     "right": "¿Me lo corta?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Філе ціле. Просимо нарізати: ¿me lo corta?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El filete» означає «філе».",
+     "answer": true,
+     "why": "El filete: філе."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «чорізо». Слово починається на c.",
+     "sentence": "Pongo el ___ en el pan.",
+     "answers": [
+      "chorizo"
+     ],
+     "hint": "Сім літер.",
+     "why": "Чорізо: chorizo, червона ковбаса."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про м’ясо.",
+     "right": [
+      "El chorizo",
+      "La chuleta",
+      "El filete"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El chorizo, la chuleta, el filete: чорізо, відбивна, філе."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Frío [la chuleta|gracias|hola] en la sartén.",
+     "why": "Frío la chuleta en la sartén: смажу відбивну на сковорідці."
+    }
+   ]
+  },
+  {
+   "title": "М’ясо: практика",
+   "goal": "Закріпити телятину, баранину, сосиску, чорізо, відбивну й філе.",
+   "repeat": [
+    "La ternera",
+    "El cordero",
+    "La salchicha",
+    "¿Es fresco?",
+    "El chorizo",
+    "La chuleta",
+    "El filete",
+    "¿Me lo corta?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«¿Es fresco?» означає «воно свіже?».",
+     "answer": true,
+     "why": "¿Es fresco?: воно свіже?"
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Buenos días. Quiero el filete.",
+      "Vendedor: Aquí tiene. Es de ternera.",
+      "Pablo: ¿Es fresco?",
+      "Vendedor: Sí, de hoy. ¿Lo quiere entero?"
+     ],
+     "why": "Спершу вітання й прохання, далі відповідь, питання про свіжість і відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La ternera",
+       "телятина"
+      ],
+      [
+       "El cordero",
+       "баранина"
+      ],
+      [
+       "La salchicha",
+       "сосиска"
+      ],
+      [
+       "El chorizo",
+       "чорізо"
+      ],
+      [
+       "La chuleta",
+       "відбивна"
+      ]
+     ],
+     "why": "Телятина, баранина, сосиска, чорізо, відбивна."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що відбивна тут.",
+     "right": "La chuleta está aquí.",
+     "wrong": [
+      "La chuleta está aquí la silla y la luz.",
+      "La chuleta está aquí el pan y la cama."
+     ],
+     "why": "Відбивна тут: la chuleta está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «телятина». Слово починається на t.",
+     "sentence": "Quiero la ___ para la comida.",
+     "answers": [
+      "ternera"
+     ],
+     "hint": "Сім літер.",
+     "why": "Телятина: ternera, м’ясо молодої корови."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo quiere cortar la carne: [¿Me lo corta?|Adiós|Buenos días].",
+     "why": "Пабло просить нарізати м’ясо: ¿me lo corta?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що баранина на сковорідці.",
+     "right": "El cordero está en la sartén.",
+     "wrong": [
+      "El cordero está en la sartén la silla, la luz.",
+      "El cordero está en la sartén el pan, gracias."
+     ],
+     "why": "Баранина на сковорідці: el cordero está en la sartén."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про м’ясо.",
+     "right": [
+      "La salchicha",
+      "El cordero",
+      "La chuleta"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La salchicha, el cordero, la chuleta: сосиска, баранина, відбивна."
+    }
+   ]
+  },
+  {
+   "title": "Індичка, грудка, стегенце",
+   "goal": "Назвати індичку, грудку й стегенце та сказати «без кістки».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El pavo",
+     "uk": "індичка",
+     "say": "ель паво",
+     "exCs": "El pavo está aquí.",
+     "exUk": "Індичка тут."
+    },
+    {
+     "cs": "La pechuga",
+     "uk": "грудка",
+     "say": "ла печуга",
+     "exCs": "La pechuga está aquí.",
+     "exUk": "Грудка тут."
+    },
+    {
+     "cs": "El muslo",
+     "uk": "стегенце",
+     "say": "ель мусло",
+     "exCs": "El muslo está aquí.",
+     "exUk": "Стегенце тут."
+    },
+    {
+     "cs": "Sin hueso",
+     "uk": "без кістки",
+     "say": "сін уесо",
+     "exCs": "Sin hueso, por favor.",
+     "exUk": "Без кістки, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El muslo» означає «стегенце».",
+     "answer": true,
+     "why": "El muslo: стегенце."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що індичка тут.",
+     "right": "El pavo está aquí.",
+     "wrong": [
+      "El pavo está aquí la silla y la luz.",
+      "El pavo está aquí el pan y la cama."
+     ],
+     "why": "Індичка тут: el pavo está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El pavo",
+       "індичка"
+      ],
+      [
+       "La pechuga",
+       "грудка"
+      ],
+      [
+       "El muslo",
+       "стегенце"
+      ],
+      [
+       "Sin hueso",
+       "без кістки"
+      ]
+     ],
+     "why": "Індичка, грудка, стегенце і слова «без кістки»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що грудка на столі.",
+     "right": "La pechuga está en la mesa.",
+     "wrong": [
+      "La pechuga está en la mesa la silla, la luz.",
+      "La pechuga está en la mesa el pan, gracias."
+     ],
+     "why": "Грудка на столі: la pechuga está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Cómo quiere la pechuga?"
+      ]
+     ],
+     "right": "Sin hueso.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, як подати грудку. Без кістки: sin hueso."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «індичка». Слово починається на p.",
+     "sentence": "El ___ está en el horno.",
+     "answers": [
+      "pavo"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Індичка: pavo, велика птиця."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про м’ясо.",
+     "right": [
+      "El pavo",
+      "La pechuga",
+      "El muslo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El pavo, la pechuga, el muslo: індичка, грудка, стегенце."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero [el muslo|gracias|hola] de pollo.",
+     "why": "Quiero el muslo de pollo: хочу курячу ніжку."
+    }
+   ]
+  },
+  {
+   "title": "Тунець, лосось, хек",
+   "goal": "Назвати тунця, лосося й хека та сказати «на грилі».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El atún",
+     "uk": "тунець",
+     "say": "ель атун",
+     "exCs": "El atún está aquí.",
+     "exUk": "Тунець тут."
+    },
+    {
+     "cs": "El salmón",
+     "uk": "лосось",
+     "say": "ель сальмон",
+     "exCs": "El salmón está aquí.",
+     "exUk": "Лосось тут."
+    },
+    {
+     "cs": "La merluza",
+     "uk": "хек",
+     "say": "ла мерлуса",
+     "exCs": "La merluza está aquí.",
+     "exUk": "Хек тут."
+    },
+    {
+     "cs": "A la plancha",
+     "uk": "на грилі",
+     "say": "а ла планча",
+     "exCs": "Pollo a la plancha, gracias.",
+     "exUk": "Курка на грилі, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що лосось на тарілці.",
+     "right": "El salmón está en el plato.",
+     "wrong": [
+      "El salmón está en el plato la silla, la luz.",
+      "El salmón está en el plato el pan, gracias."
+     ],
+     "why": "Лосось на тарілці: el salmón está en el plato."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тунець тут.",
+     "right": "El atún está aquí.",
+     "wrong": [
+      "El atún está aquí la silla y la luz.",
+      "El atún está aquí el pan y la cama."
+     ],
+     "why": "Тунець тут: el atún está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El atún",
+       "тунець"
+      ],
+      [
+       "El salmón",
+       "лосось"
+      ],
+      [
+       "La merluza",
+       "хек"
+      ],
+      [
+       "A la plancha",
+       "на грилі"
+      ]
+     ],
+     "why": "Тунець, лосось, хек і слова «на грилі»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La merluza» означає «хек».",
+     "answer": true,
+     "why": "La merluza: хек."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo haces el pescado?"
+      ]
+     ],
+     "right": "A la plancha.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, як ти готуєш рибу. На грилі: a la plancha."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «тунець». Слово починається на a.",
+     "sentence": "En la lata hay ___.",
+     "answers": [
+      "atun"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Тунець: atún, його купують у банках."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hago el pescado [a la plancha|gracias|hola].",
+     "why": "Hago el pescado a la plancha: готую рибу на грилі."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про рибу.",
+     "right": [
+      "El atún",
+      "El salmón",
+      "La merluza"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El atún, el salmón, la merluza: тунець, лосось, хек."
+    }
+   ]
+  },
+  {
+   "title": "Індичка й риба: практика",
+   "goal": "Закріпити індичку, грудку, стегенце, тунця, лосося й хека.",
+   "repeat": [
+    "El pavo",
+    "La pechuga",
+    "El muslo",
+    "Sin hueso",
+    "El atún",
+    "El salmón",
+    "La merluza",
+    "A la plancha"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El pavo",
+       "індичка"
+      ],
+      [
+       "El muslo",
+       "стегенце"
+      ],
+      [
+       "El atún",
+       "тунець"
+      ],
+      [
+       "El salmón",
+       "лосось"
+      ],
+      [
+       "La merluza",
+       "хек"
+      ]
+     ],
+     "why": "Індичка, стегенце, тунець, лосось, хек."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Hola, Marta. ¿Cómo hacemos el pescado?",
+      "Marta: A la plancha, con limón.",
+      "Pablo: Muy bien. ¿Y la pechuga de pavo?",
+      "Marta: Sin hueso, por favor."
+     ],
+     "why": "Спершу вітання й питання, далі відповідь, нове питання й побажання."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Sin hueso» означає «без кістки».",
+     "answer": true,
+     "why": "Sin hueso: без кістки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що хек тут.",
+     "right": "La merluza está aquí.",
+     "wrong": [
+      "La merluza está aquí la silla y la luz.",
+      "La merluza está aquí el pan y la cama."
+     ],
+     "why": "Хек тут: la merluza está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «лосось». Слово починається на s.",
+     "sentence": "El ___ es un pescado rosa.",
+     "answers": [
+      "salmon"
+     ],
+     "hint": "Шість літер.",
+     "why": "Лосось: salmón, риба з рожевим м’ясом."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero la pechuga [sin hueso|gracias|hola].",
+     "why": "Quiero la pechuga sin hueso: хочу грудку без кістки."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про їжу.",
+     "right": [
+      "El salmón",
+      "El atún",
+      "El pavo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El salmón, el atún, el pavo: лосось, тунець, індичка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що стегенце на сковорідці.",
+     "right": "El muslo está en la sartén.",
+     "wrong": [
+      "El muslo está en la sartén la silla, la luz.",
+      "El muslo está en la sartén el pan, gracias."
+     ],
+     "why": "Стегенце на сковорідці: el muslo está en la sartén."
+    }
+   ]
+  },
+  {
+   "title": "Креветки, кальмар, сардини",
+   "goal": "Назвати креветки, кальмара й сардини та сказати «чверть кілограма».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Las gambas",
+     "uk": "креветки",
+     "say": "лас гамбас",
+     "exCs": "Las gambas están aquí.",
+     "exUk": "Креветки тут."
+    },
+    {
+     "cs": "El calamar",
+     "uk": "кальмар",
+     "say": "ель каламар",
+     "exCs": "El calamar está aquí.",
+     "exUk": "Кальмар тут."
+    },
+    {
+     "cs": "Las sardinas",
+     "uk": "сардини",
+     "say": "лас сардінас",
+     "exCs": "Las sardinas están aquí.",
+     "exUk": "Сардини тут."
+    },
+    {
+     "cs": "Un cuarto de kilo",
+     "uk": "чверть кілограма",
+     "say": "ун куарто де кіло",
+     "exCs": "Un cuarto de kilo, gracias.",
+     "exUk": "Чверть кілограма, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Cuánto quiere?"
+      ]
+     ],
+     "right": "Un cuarto de kilo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, скільки. Чверть кілограма: un cuarto de kilo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Las gambas",
+       "креветки"
+      ],
+      [
+       "El calamar",
+       "кальмар"
+      ],
+      [
+       "Las sardinas",
+       "сардини"
+      ],
+      [
+       "Un cuarto de kilo",
+       "чверть кілограма"
+      ]
+     ],
+     "why": "Креветки, кальмар, сардини і «чверть кілограма»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що креветки тут.",
+     "right": "Las gambas están aquí.",
+     "wrong": [
+      "Las gambas están aquí la silla y la luz.",
+      "Las gambas están aquí el pan y la cama."
+     ],
+     "why": "Креветки тут: las gambas están aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Las sardinas» означає «сардини».",
+     "answer": true,
+     "why": "Las sardinas: сардини."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кальмар на столі.",
+     "right": "El calamar está en la mesa.",
+     "wrong": [
+      "El calamar está en la mesa la silla, la luz.",
+      "El calamar está en la mesa el pan, gracias."
+     ],
+     "why": "Кальмар на столі: el calamar está en la mesa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «креветки». Слово починається на g.",
+     "sentence": "Las ___ son rosas.",
+     "answers": [
+      "gambas"
+     ],
+     "hint": "Шість літер.",
+     "why": "Креветки: gambas, рожеві морепродукти."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про морепродукти.",
+     "right": [
+      "Las gambas",
+      "El calamar",
+      "Las sardinas"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Las gambas, el calamar, las sardinas: креветки, кальмар, сардини."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Compro [las sardinas|gracias|hola] en la pescadería.",
+     "why": "Compro las sardinas en la pescadería: купую сардини в рибній крамниці."
+    }
+   ]
+  },
+  {
+   "title": "М’ясна й рибна крамниця",
+   "goal": "Назвати м’ясну й рибну крамниці та кістку й сказати «щоб смажити».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La carnicería",
+     "uk": "м’ясна крамниця",
+     "say": "ла карнісерія",
+     "exCs": "La carnicería está aquí.",
+     "exUk": "М’ясна крамниця тут."
+    },
+    {
+     "cs": "La pescadería",
+     "uk": "рибна крамниця",
+     "say": "ла пескадерія",
+     "exCs": "La pescadería está aquí.",
+     "exUk": "Рибна крамниця тут."
+    },
+    {
+     "cs": "El hueso",
+     "uk": "кістка",
+     "say": "ель уесо",
+     "exCs": "El hueso está aquí.",
+     "exUk": "Кістка тут."
+    },
+    {
+     "cs": "Para freír",
+     "uk": "щоб смажити",
+     "say": "пара фреїр",
+     "exCs": "Pollo para freír, gracias.",
+     "exUk": "Курка, щоб смажити, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що м’ясна крамниця тут.",
+     "right": "La carnicería está aquí.",
+     "wrong": [
+      "La carnicería está aquí la silla y la luz.",
+      "La carnicería está aquí el pan y la cama."
+     ],
+     "why": "М’ясна крамниця тут: la carnicería está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що рибна крамниця на вулиці.",
+     "right": "La pescadería está en la calle.",
+     "wrong": [
+      "La pescadería está en la calle la silla, la luz.",
+      "La pescadería está en la calle el pan, gracias."
+     ],
+     "why": "Рибна крамниця на вулиці: la pescadería está en la calle."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La carnicería",
+       "м’ясна крамниця"
+      ],
+      [
+       "La pescadería",
+       "рибна крамниця"
+      ],
+      [
+       "El hueso",
+       "кістка"
+      ],
+      [
+       "Para freír",
+       "щоб смажити"
+      ]
+     ],
+     "why": "М’ясна крамниця, рибна крамниця, кістка і слова «щоб смажити»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El hueso» означає «кістка».",
+     "answer": true,
+     "why": "El hueso: кістка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Para qué es el aceite?"
+      ]
+     ],
+     "right": "Para freír.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про олію. Щоб смажити: para freír."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кістка». Слово починається на h.",
+     "sentence": "El perro come un ___.",
+     "answers": [
+      "hueso"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Кістка: hueso, її гризе собака."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Compro pollo en [la carnicería|gracias|hola].",
+     "why": "Compro pollo en la carnicería: купую курку в м’ясній крамниці."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про м’ясо й рибу.",
+     "right": [
+      "La carnicería",
+      "La pescadería",
+      "El hueso"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La carnicería, la pescadería, el hueso: м’ясна крамниця, рибна крамниця, кістка."
+    }
+   ]
+  },
+  {
+   "title": "М’ясо й риба: повідомлення",
+   "goal": "Прочитати повідомлення про покупки в рибній і м’ясній крамницях.",
+   "repeat": [
+    "Las gambas",
+    "El calamar",
+    "Las sardinas",
+    "Un cuarto de kilo",
+    "La carnicería",
+    "La pescadería",
+    "El hueso",
+    "Para freír"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Estoy en la pescadería. Quiero las gambas y el calamar. Y un cuarto de kilo de sardinas.",
+     "question": "Що купує Марта?",
+     "right": "Креветки й кальмара",
+     "wrong": [
+      "Курку й ковбасу",
+      "Тунця й хека"
+     ],
+     "why": "Las gambas y el calamar: креветки й кальмар."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Las gambas",
+       "креветки"
+      ],
+      [
+       "El calamar",
+       "кальмар"
+      ],
+      [
+       "Las sardinas",
+       "сардини"
+      ],
+      [
+       "La carnicería",
+       "м’ясна крамниця"
+      ],
+      [
+       "La pescadería",
+       "рибна крамниця"
+      ]
+     ],
+     "why": "Креветки, кальмар, сардини, м’ясна й рибна крамниці."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Voy a la carnicería. Compro pollo para freír. El perro quiere el hueso.",
+     "question": "Для чого курка?",
+     "right": "Щоб смажити",
+     "wrong": [
+      "Щоб варити",
+      "Щоб заморозити"
+     ],
+     "why": "Pollo para freír: курка, щоб смажити."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Un cuarto de kilo» означає «чверть кілограма».",
+     "answer": true,
+     "why": "Un cuarto de kilo: чверть кілограма."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Cuánto pescado quiere?"
+      ]
+     ],
+     "right": "Un cuarto de kilo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, скільки риби. Чверть кілограма: un cuarto de kilo."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що рибна крамниця тут.",
+     "right": "La pescadería está aquí.",
+     "wrong": [
+      "La pescadería está aquí la silla y la luz.",
+      "La pescadería está aquí el pan y la cama."
+     ],
+     "why": "Рибна крамниця тут: la pescadería está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Чверть кілограма, будь ласка». Почни зі слова «Un».",
+     "sentence": "Un cuarto de kilo",
+     "why": "Фраза: un cuarto de kilo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Las [sardinas|gracias|hola] son pequeñas.",
+     "why": "Las sardinas son pequeñas: сардини маленькі."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про м’ясо й рибу.",
+     "right": [
+      "El hueso",
+      "La carnicería",
+      "El calamar"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El hueso, la carnicería, el calamar: кістка, м’ясна крамниця, кальмар."
+    }
+   ]
+  },
+  {
+   "title": "М’ясо й риба: повторення",
+   "goal": "Закріпити м’ясо, рибу й магазини.",
+   "repeat": [
+    "La ternera",
+    "El cordero",
+    "El filete",
+    "El salmón",
+    "Las gambas",
+    "La pescadería",
+    "La carnicería",
+    "A la plancha"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La pescadería» означає «рибна крамниця».",
+     "answer": true,
+     "why": "La pescadería: рибна крамниця."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "М’ясо чи риба?",
+     "groups": {
+      "М’ясо": [
+       "La ternera",
+       "El cordero",
+       "El filete"
+      ],
+      "Риба": [
+       "El salmón",
+       "La merluza",
+       "El atún"
+      ]
+     },
+     "why": "La ternera, el cordero, el filete: м’ясо. El salmón, la merluza, el atún: риба."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Compro la carne en la {carnicería}.",
+      "Compro el pescado en la {pescadería}.",
+      "Quiero medio {kilo} de gambas."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Carnicería, pescadería, kilo. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La carnicería",
+       "м’ясна крамниця"
+      ],
+      [
+       "La pescadería",
+       "рибна крамниця"
+      ],
+      [
+       "El filete",
+       "філе"
+      ],
+      [
+       "Las gambas",
+       "креветки"
+      ],
+      [
+       "El cordero",
+       "баранина"
+      ]
+     ],
+     "why": "М’ясна крамниця, рибна крамниця, філе, креветки, баранина."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що філе тут.",
+     "right": "El filete está aquí.",
+     "wrong": [
+      "El filete está aquí la silla y la luz.",
+      "El filete está aquí el pan y la cama."
+     ],
+     "why": "Філе тут: el filete está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «хек». Слово починається на m.",
+     "sentence": "La ___ es un pescado blanco.",
+     "answers": [
+      "merluza"
+     ],
+     "hint": "Сім літер.",
+     "why": "Хек: merluza, біла риба."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo cocinas la merluza?"
+      ]
+     ],
+     "right": "A la plancha.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, як ти готуєш хека. На грилі: a la plancha."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про їжу.",
+     "right": [
+      "Las gambas",
+      "La ternera",
+      "El calamar"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Las gambas, la ternera, el calamar: креветки, телятина, кальмар."
+    }
+   ]
+  }
+ ]
+}

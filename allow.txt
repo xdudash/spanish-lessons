@@ -60,3 +60,7 @@ panuelo
 монетницю
 монетниця
 relampago
+atun
+salmon
+pescadería
+Pescadería
