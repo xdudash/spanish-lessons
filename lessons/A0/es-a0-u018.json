@@ -1,0 +1,1334 @@
+{
+ "id": "es-a0-u018",
+ "lessons": [
+  {
+   "title": "Родина: мама й тато",
+   "goal": "Назвати родину, маму, тата й батьків.",
+   "repeat": [
+    "Mucho gusto",
+    "Hasta el lunes",
+    "Son las tres"
+   ],
+   "words": [
+    {
+     "cs": "La familia",
+     "uk": "родина",
+     "say": "ла фамілія",
+     "exCs": "La familia está aquí.",
+     "exUk": "Родина тут."
+    },
+    {
+     "cs": "La madre",
+     "uk": "мама",
+     "say": "ла мадре",
+     "exCs": "Mi madre vive allí.",
+     "exUk": "Моя мама живе там."
+    },
+    {
+     "cs": "El padre",
+     "uk": "тато",
+     "say": "ель падре",
+     "exCs": "El padre trabaja aquí.",
+     "exUk": "Тато тут працює."
+    },
+    {
+     "cs": "Los padres",
+     "uk": "батьки",
+     "say": "лос падрес",
+     "exCs": "Los padres están aquí.",
+     "exUk": "Батьки тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти показуєш фото й кажеш: це моя мама.",
+     "right": "Es mi madre.",
+     "wrong": [
+      "Es mi llave.",
+      "Es mi cama."
+     ],
+     "why": "Це мама: Es mi madre."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La familia",
+       "родина"
+      ],
+      [
+       "La madre",
+       "мама"
+      ],
+      [
+       "El padre",
+       "тато"
+      ],
+      [
+       "Los padres",
+       "батьки"
+      ]
+     ],
+     "why": "Чотири слова про родину."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш подругу про її родину. Що скажеш?",
+     "right": "¿Cómo está tu familia?",
+     "wrong": [
+      "¿Cómo está tu nevera?",
+      "¿Cómo está tu hora?"
+     ],
+     "why": "Про родину: ¿Cómo está tu familia?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El padre» означає «батько».",
+     "answer": true,
+     "why": "El padre: батько."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Esta es mi madre."
+      ]
+     ],
+     "right": "Mucho gusto.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Марта показує маму. Відповідаємо: Mucho gusto."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «мама». Слово починається на m.",
+     "sentence": "Mi ___ vive aquí.",
+     "answers": [
+      "madre"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Madre: мама."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Los [padres|gracias|hola] viven aquí.",
+     "why": "Los padres: батьки."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про родину.",
+     "right": [
+      "La familia",
+      "La madre",
+      "El padre"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Familia, madre, padre: про родину."
+    }
+   ]
+  },
+  {
+   "title": "Мій син, моя донька",
+   "goal": "Показати сина, доньку, чоловіка чи дружину.",
+   "repeat": [
+    "Te presento a",
+    "Mucho gusto",
+    "Hasta el lunes",
+    "Son las dos"
+   ],
+   "words": [
+    {
+     "cs": "Mi hijo",
+     "uk": "мій син",
+     "say": "мі іхо",
+     "exCs": "Mi hijo está aquí.",
+     "exUk": "Мій син тут."
+    },
+    {
+     "cs": "Mi hija",
+     "uk": "моя донька",
+     "say": "мі іха",
+     "exCs": "Mi hija tiene seis años.",
+     "exUk": "Моїй доньці шість років."
+    },
+    {
+     "cs": "Mi marido",
+     "uk": "мій чоловік",
+     "say": "мі марідо",
+     "exCs": "Mi marido trabaja hoy.",
+     "exUk": "Мій чоловік сьогодні працює."
+    },
+    {
+     "cs": "Mi mujer",
+     "uk": "моя дружина",
+     "say": "мі мухер",
+     "exCs": "Mi mujer está en casa.",
+     "exUk": "Моя дружина вдома."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Mi hijo",
+       "мій син"
+      ],
+      [
+       "Mi hija",
+       "моя донька"
+      ],
+      [
+       "Mi marido",
+       "мій чоловік"
+      ],
+      [
+       "Mi mujer",
+       "моя дружина"
+      ]
+     ],
+     "why": "Чотири слова про сім’ю."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти показуєш сина й кажеш: це мій син.",
+     "right": "Es mi hijo.",
+     "wrong": [
+      "Es mi luz.",
+      "Es mi puerta."
+     ],
+     "why": "Це син: Es mi hijo."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти показуєш доньку. Що скажеш?",
+     "right": "Esta es mi hija.",
+     "wrong": [
+      "Esta es mi silla.",
+      "Esta es mi hora."
+     ],
+     "why": "Це донька: Esta es mi hija."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Mi mujer» означає «моя дружина».",
+     "answer": true,
+     "why": "Mi mujer: моя дружина."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Te presento a mi marido."
+      ]
+     ],
+     "right": "Mucho gusto.",
+     "wrong": [
+      "Son las dos.",
+      "Hasta el lunes."
+     ],
+     "why": "Марта представляє чоловіка. Відповідаємо: Mucho gusto."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «донька». Слово починається на h.",
+     "sentence": "Mi ___ se llama Ana.",
+     "answers": [
+      "hija"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Hija: донька."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про сім’ю.",
+     "right": [
+      "Mi hijo",
+      "Mi hija",
+      "Mi marido"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Hijo, hija, marido: про сім’ю."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Mi|Gracias|Hola] mujer se llama Eva.",
+     "why": "Mi mujer: моя дружина."
+    }
+   ]
+  },
+  {
+   "title": "Родина: практика",
+   "goal": "Розповісти про свою родину.",
+   "repeat": [
+    "La familia",
+    "La madre",
+    "El padre",
+    "Los padres",
+    "Mi hijo",
+    "Mi hija",
+    "Mi marido",
+    "Mi mujer"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Los padres» означає «батьки».",
+     "answer": true,
+     "why": "Los padres: батьки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Este es mi marido, Luis.",
+      "Pablo: Mucho gusto, Luis.",
+      "Marta: Y esta es mi hija, Ana.",
+      "Pablo: Hola, Ana."
+     ],
+     "why": "Спершу Марта показує чоловіка Луїса, Пабло вітає його, далі Марта показує доньку Ану й Пабло вітає її."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La familia",
+       "родина"
+      ],
+      [
+       "La madre",
+       "мама"
+      ],
+      [
+       "El padre",
+       "тато"
+      ],
+      [
+       "Los padres",
+       "батьки"
+      ],
+      [
+       "Mi hijo",
+       "мій син"
+      ]
+     ],
+     "why": "Слова про родину."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти показуєш дружину й кажеш: це моя дружина.",
+     "right": "Esta es mi mujer.",
+     "wrong": [
+      "Esta es mi cama.",
+      "Esta es mi llave."
+     ],
+     "why": "Це дружина: Esta es mi mujer."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «тато». Слово починається на p.",
+     "sentence": "Mi ___ trabaja aquí.",
+     "answers": [
+      "padre"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Padre: тато."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi [familia|gracias|hola] vive aquí.",
+     "why": "La familia: родина."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, чи це її син.",
+     "right": "¿Es tu hijo?",
+     "wrong": [
+      "¿Es tu llave?",
+      "¿Es tu hora?"
+     ],
+     "why": "Чи це син: ¿Es tu hijo?"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про родину.",
+     "right": [
+      "La madre",
+      "El padre",
+      "Los padres"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Madre, padre, padres: про родину."
+    }
+   ]
+  },
+  {
+   "title": "Діти: хлопчик, дівчинка, немовля",
+   "goal": "Назвати хлопчика, дівчинку, немовля й дітей.",
+   "repeat": [
+    "Parque",
+    "Hay",
+    "Hasta el lunes",
+    "Son las tres"
+   ],
+   "words": [
+    {
+     "cs": "El niño",
+     "uk": "хлопчик",
+     "say": "ель ніньо",
+     "exCs": "El niño está aquí.",
+     "exUk": "Хлопчик тут."
+    },
+    {
+     "cs": "La niña",
+     "uk": "дівчинка",
+     "say": "ла ніньа",
+     "exCs": "La niña está allí.",
+     "exUk": "Дівчинка там."
+    },
+    {
+     "cs": "El bebé",
+     "uk": "немовля",
+     "say": "ель бебе",
+     "exCs": "El bebé está en casa.",
+     "exUk": "Немовля вдома."
+    },
+    {
+     "cs": "Los niños",
+     "uk": "діти",
+     "say": "лос ніньос",
+     "exCs": "Los niños están en el parque.",
+     "exUk": "Діти в парку."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El niño» означає «хлопчик».",
+     "answer": true,
+     "why": "El niño: хлопчик."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти показуєш дівчинку й кажеш: це дівчинка.",
+     "right": "Es una niña.",
+     "wrong": [
+      "Es una llave.",
+      "Es una silla."
+     ],
+     "why": "Дівчинка: Es una niña."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El niño",
+       "хлопчик"
+      ],
+      [
+       "La niña",
+       "дівчинка"
+      ],
+      [
+       "El bebé",
+       "немовля"
+      ],
+      [
+       "Los niños",
+       "діти"
+      ]
+     ],
+     "why": "Чотири слова про дітей."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що діти тут. Що скажеш?",
+     "right": "Los niños están aquí.",
+     "wrong": [
+      "Los niños están en la nevera.",
+      "Los niños están en la silla."
+     ],
+     "why": "Діти тут: Los niños están aquí."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "¿Es un niño?"
+      ]
+     ],
+     "right": "No, es una niña.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Сусідка питає про дитину. Відповідаємо: No, es una niña."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «парк». Слово починається на p.",
+     "sentence": "Hay niños en el ___.",
+     "answers": [
+      "parque"
+     ],
+     "hint": "Шість літер.",
+     "why": "Parque: парк."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дітей.",
+     "right": [
+      "El niño",
+      "La niña",
+      "El bebé"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Niño, niña, bebé: про дітей."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [bebé|gracias|hola] está aquí.",
+     "why": "El bebé: немовля."
+    }
+   ]
+  },
+  {
+   "title": "Брат, сестра, бабуся й дідусь",
+   "goal": "Розповісти про братів, сестер, бабусю й дідуся.",
+   "repeat": [
+    "Mi hijo",
+    "Hasta el lunes",
+    "Son las dos"
+   ],
+   "words": [
+    {
+     "cs": "El hermano",
+     "uk": "брат",
+     "say": "ель ерм’яно",
+     "exCs": "Mi hermano trabaja aquí.",
+     "exUk": "Мій брат тут працює."
+    },
+    {
+     "cs": "La hermana",
+     "uk": "сестра",
+     "say": "ла ерм’яна",
+     "exCs": "Mi hermana vive allí.",
+     "exUk": "Моя сестра живе там."
+    },
+    {
+     "cs": "Los abuelos",
+     "uk": "бабуся й дідусь",
+     "say": "лос абуелос",
+     "exCs": "Los abuelos viven en casa.",
+     "exUk": "Бабуся й дідусь живуть удома."
+    },
+    {
+     "cs": "Tengo dos hijos",
+     "uk": "маю двох дітей",
+     "say": "тенго дос іхос",
+     "exCs": "Tengo dos hijos pequeños.",
+     "exUk": "Маю двох маленьких дітей."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що в тебе двоє дітей.",
+     "right": "Tengo dos hijos.",
+     "wrong": [
+      "Tengo dos llaves.",
+      "Tengo dos camas."
+     ],
+     "why": "Двоє дітей: Tengo dos hijos."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El hermano",
+       "брат"
+      ],
+      [
+       "La hermana",
+       "сестра"
+      ],
+      [
+       "Los abuelos",
+       "бабуся й дідусь"
+      ],
+      [
+       "Tengo dos hijos",
+       "маю двох дітей"
+      ]
+     ],
+     "why": "Чотири слова про родину."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти показуєш сестру. Що скажеш?",
+     "right": "Esta es mi hermana.",
+     "wrong": [
+      "Esta es mi nevera.",
+      "Esta es mi parada."
+     ],
+     "why": "Це сестра: Esta es mi hermana."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Tienes hermanos?"
+      ]
+     ],
+     "right": "Sí, tengo un hermano.",
+     "wrong": [
+      "Son las dos.",
+      "Hasta el lunes."
+     ],
+     "why": "Марта питає про братів і сестер. Відповідаємо: Sí, tengo un hermano."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Los abuelos» означає «бабуся й дідусь».",
+     "answer": true,
+     "why": "Los abuelos: бабуся й дідусь."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сестра». Слово починається на h.",
+     "sentence": "Mi ___ vive en Ucrania.",
+     "answers": [
+      "hermana"
+     ],
+     "hint": "Сім літер.",
+     "why": "Hermana: сестра."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про родину.",
+     "right": [
+      "El hermano",
+      "La hermana",
+      "Los abuelos"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Hermano, hermana, abuelos: про родину."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Mi|Gracias|Hola] hijo vive aquí.",
+     "why": "Mi hijo: мій син."
+    }
+   ]
+  },
+  {
+   "title": "Діти й сім’я: практика",
+   "goal": "Розповісти про дітей, братів і сестер.",
+   "repeat": [
+    "El niño",
+    "La niña",
+    "El bebé",
+    "Los niños",
+    "El hermano",
+    "La hermana",
+    "Los abuelos",
+    "Tengo dos hijos"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El niño",
+       "хлопчик"
+      ],
+      [
+       "La niña",
+       "дівчинка"
+      ],
+      [
+       "El bebé",
+       "немовля"
+      ],
+      [
+       "Los niños",
+       "діти"
+      ],
+      [
+       "El hermano",
+       "брат"
+      ]
+     ],
+     "why": "Слова про дітей і родину."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Vecina: ¿Tiene hijos?",
+      "Pablo: Sí, tengo dos hijos.",
+      "Vecina: ¿Son niños?",
+      "Pablo: Una niña y un bebé."
+     ],
+     "why": "Спершу питання про дітей, потім відповідь, далі уточнення й відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La hermana» означає «сестра».",
+     "answer": true,
+     "why": "La hermana: сестра."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що бабуся й дідусь живуть в Україні.",
+     "right": "Los abuelos viven en Ucrania.",
+     "wrong": [
+      "Los abuelos viven en la nevera.",
+      "Los abuelos viven en la hora."
+     ],
+     "why": "Бабуся й дідусь в Україні: Los abuelos viven en Ucrania."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «брат». Слово починається на h.",
+     "sentence": "Mi ___ vive aquí.",
+     "answers": [
+      "hermano"
+     ],
+     "hint": "Сім літер.",
+     "why": "Hermano: брат."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hay un [bebé|gracias|hola] aquí.",
+     "why": "El bebé: немовля."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дітей.",
+     "right": [
+      "La niña",
+      "El bebé",
+      "Los niños"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Niña, bebé, niños: про дітей."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, як звати дівчинку. Ви на «ви».",
+     "right": "Perdone, ¿cómo se llama la niña?",
+     "wrong": [
+      "Perdone, ¿cómo se llama la hora?",
+      "Perdone, ¿cómo se llama la llave?"
+     ],
+     "why": "Як звати: ¿Cómo se llama la niña?"
+    }
+   ]
+  },
+  {
+   "title": "Скільки років, школа, дитсадок",
+   "goal": "Спитати про вік дитини й назвати школу чи дитсадок.",
+   "repeat": [
+    "Perdone",
+    "Tres",
+    "Seis",
+    "Hasta el lunes"
+   ],
+   "words": [
+    {
+     "cs": "Cuántos años tiene",
+     "uk": "скільки років",
+     "say": "куантос аньос тьєне",
+     "exCs": "¿Cuántos años tiene su hija?",
+     "exUk": "Скільки років вашій доньці?"
+    },
+    {
+     "cs": "Tiene tres años",
+     "uk": "йому три роки",
+     "say": "тьєне трес аньос",
+     "exCs": "Mi hijo tiene tres años.",
+     "exUk": "Моєму сину три роки."
+    },
+    {
+     "cs": "La escuela",
+     "uk": "школа",
+     "say": "ла ескуела",
+     "exCs": "La escuela está cerca.",
+     "exUk": "Школа поруч."
+    },
+    {
+     "cs": "La guardería",
+     "uk": "дитсадок",
+     "say": "ла гардерія",
+     "exCs": "La guardería está allí.",
+     "exUk": "Дитсадок там."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що дитині три роки. Що скажеш?",
+     "right": "Tiene tres años.",
+     "wrong": [
+      "Tiene tres camas.",
+      "Tiene tres llaves."
+     ],
+     "why": "Три роки: Tiene tres años."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Cuántos años tiene",
+       "скільки років"
+      ],
+      [
+       "Tiene tres años",
+       "йому три роки"
+      ],
+      [
+       "La escuela",
+       "школа"
+      ],
+      [
+       "La guardería",
+       "дитсадок"
+      ]
+     ],
+     "why": "Чотири слова про дітей."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, скільки років дитині. Ви на «ви».",
+     "right": "Perdone, ¿cuántos años tiene?",
+     "wrong": [
+      "Perdone, ¿cuántas camas tiene?",
+      "Perdone, ¿cuántas llaves tiene?"
+     ],
+     "why": "Скільки років: ¿Cuántos años tiene?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La escuela» означає «школа».",
+     "answer": true,
+     "why": "La escuela: школа."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай вчительці.",
+     "dialogue": [
+      [
+       "Profesora",
+       "¿Cuántos años tiene su hijo?"
+      ]
+     ],
+     "right": "Tiene seis años.",
+     "wrong": [
+      "Son las dos.",
+      "Hasta el lunes."
+     ],
+     "why": "Вчителька питає про вік сина. Відповідаємо: Tiene seis años."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «школа». Слово починається на e.",
+     "sentence": "Mi hijo va a la ___.",
+     "answers": [
+      "escuela"
+     ],
+     "hint": "Сім літер.",
+     "why": "Escuela: школа."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дітей.",
+     "right": [
+      "Cuántos años tiene",
+      "Tiene tres años",
+      "La escuela"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Скільки років, три роки, школа: про дітей."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi hija va a [la guardería|gracias|hola].",
+     "why": "La guardería: дитсадок."
+    }
+   ]
+  },
+  {
+   "title": "Вчителька, домашнє завдання, рюкзак",
+   "goal": "Забрати дитину зі школи й розуміти слова про навчання.",
+   "repeat": [
+    "Perdone",
+    "Mi hijo",
+    "Hasta el lunes"
+   ],
+   "words": [
+    {
+     "cs": "La profesora",
+     "uk": "вчителька",
+     "say": "ла професора",
+     "exCs": "La profesora está allí.",
+     "exUk": "Вчителька там."
+    },
+    {
+     "cs": "Los deberes",
+     "uk": "домашнє завдання",
+     "say": "лос деберес",
+     "exCs": "Los deberes están aquí.",
+     "exUk": "Домашнє завдання тут."
+    },
+    {
+     "cs": "La mochila",
+     "uk": "рюкзак",
+     "say": "ла мочіла",
+     "exCs": "La mochila está aquí.",
+     "exUk": "Рюкзак тут."
+    },
+    {
+     "cs": "Recojo a mi hijo",
+     "uk": "забираю сина",
+     "say": "рекохо а мі іхо",
+     "exCs": "Recojo a mi hijo a las tres.",
+     "exUk": "Забираю сина о третій."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La profesora",
+       "вчителька"
+      ],
+      [
+       "Los deberes",
+       "домашнє завдання"
+      ],
+      [
+       "La mochila",
+       "рюкзак"
+      ],
+      [
+       "Recojo a mi hijo",
+       "забираю сина"
+      ]
+     ],
+     "why": "Чотири слова про школу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що забираєш сина зі школи.",
+     "right": "Recojo a mi hijo.",
+     "wrong": [
+      "Recojo a mi llave.",
+      "Recojo a mi cama."
+     ],
+     "why": "Забираю сина: Recojo a mi hijo."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, де вчителька. Ви на «ви».",
+     "right": "Perdone, ¿dónde está la profesora?",
+     "wrong": [
+      "Perdone, ¿dónde está la nevera?",
+      "Perdone, ¿dónde está la hora?"
+     ],
+     "why": "Де вчителька: ¿Dónde está la profesora?"
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай вчительці.",
+     "dialogue": [
+      [
+       "Profesora",
+       "Hola. ¿Recoge a su hijo?"
+      ]
+     ],
+     "right": "Sí, recojo a mi hijo a las tres.",
+     "wrong": [
+      "Son las dos.",
+      "Hasta el lunes."
+     ],
+     "why": "Вчителька питає, чи ти забираєш сина. Відповідаємо: Sí, recojo a mi hijo."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Los deberes» означає «домашнє завдання».",
+     "answer": true,
+     "why": "Los deberes: домашнє завдання."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «рюкзак». Слово починається на m.",
+     "sentence": "Mi hijo tiene la ___.",
+     "answers": [
+      "mochila"
+     ],
+     "hint": "Сім літер.",
+     "why": "Mochila: рюкзак."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про школу.",
+     "right": [
+      "La profesora",
+      "Los deberes",
+      "La mochila"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Profesora, deberes, mochila: про школу."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Los [deberes|gracias|hola] están aquí.",
+     "why": "Los deberes: домашнє завдання."
+    }
+   ]
+  },
+  {
+   "title": "Школа: графік і повідомлення",
+   "goal": "Прочитати графік школи й повідомлення від вчительки.",
+   "repeat": [
+    "Cuántos años tiene",
+    "Tiene tres años",
+    "La escuela",
+    "La guardería",
+    "La profesora",
+    "Los deberes",
+    "La mochila",
+    "Recojo a mi hijo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_schedule",
+     "instruction": "Подивись на графік і дай відповідь.",
+     "title": "Horario del colegio",
+     "rows": [
+      [
+       "Lunes",
+       "9:00-14:00"
+      ],
+      [
+       "Martes",
+       "9:00-14:00"
+      ],
+      [
+       "Miércoles",
+       "9:00-12:00"
+      ],
+      [
+       "Jueves",
+       "9:00-14:00"
+      ],
+      [
+       "Viernes",
+       "9:00-14:00"
+      ]
+     ],
+     "question": "Коли діти йдуть зі школи раніше?",
+     "right": "У середу",
+     "wrong": [
+      "У понеділок після обіду",
+      "У четвер після уроків"
+     ],
+     "why": "Miércoles: до 12:00. Це середа."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Profesora",
+     "body": "Hola. Mañana no hay clase. Recoja a su hija a las doce, por favor. Gracias.",
+     "question": "О котрій забрати доньку?",
+     "right": "О дванадцятій",
+     "wrong": [
+      "О чотирнадцятій годині дня",
+      "О дев’ятій годині ранку"
+     ],
+     "why": "A las doce: о дванадцятій."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, скільки років доньці вчительки. Ви на «ви».",
+     "right": "Perdone, ¿cuántos años tiene su hija?",
+     "wrong": [
+      "Perdone, ¿cuántas camas tiene su hija?",
+      "Perdone, ¿cuántas llaves tiene su hija?"
+     ],
+     "why": "Скільки років доньці: ¿Cuántos años tiene su hija?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Tiene tres años» означає «їй три роки».",
+     "answer": true,
+     "why": "Tiene tres años: їй три роки."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La escuela",
+       "школа"
+      ],
+      [
+       "La profesora",
+       "вчителька"
+      ],
+      [
+       "Los deberes",
+       "домашнє завдання"
+      ],
+      [
+       "La mochila",
+       "рюкзак"
+      ]
+     ],
+     "why": "Слова про школу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай вчительці.",
+     "dialogue": [
+      [
+       "Profesora",
+       "¿Recoge a su hijo?"
+      ]
+     ],
+     "right": "Sí, recojo a mi hijo a las tres.",
+     "wrong": [
+      "Son las dos.",
+      "Hasta el lunes."
+     ],
+     "why": "Вчителька питає, чи ти забираєш сина. Відповідаємо: Sí, recojo a mi hijo."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Я забираю сина сьогодні». Почни зі слова «Recojo».",
+     "sentence": "Recojo a mi hijo hoy",
+     "why": "Спершу recojo a mi hijo, потім hoy."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[La guardería|Gracias|Hola] está cerca.",
+     "why": "La guardería: дитсадок."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про дітей.",
+     "right": [
+      "Tiene tres años",
+      "La mochila",
+      "Los deberes"
+     ],
+     "wrong": [
+      "La parada",
+      "Un billete"
+     ],
+     "why": "Три роки, рюкзак, домашнє завдання: про дітей."
+    }
+   ]
+  },
+  {
+   "title": "Родина й школа: практика",
+   "goal": "Закріпити слова про родину, дітей і школу.",
+   "repeat": [
+    "La familia",
+    "Mi mujer",
+    "El padre",
+    "El bebé",
+    "Los abuelos",
+    "La hermana",
+    "La escuela",
+    "Los deberes"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La familia» означає «родина».",
+     "answer": true,
+     "why": "La familia: родина."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Родина чи школа?",
+     "groups": {
+      "Родина": [
+       "La madre",
+       "El padre",
+       "La hermana"
+      ],
+      "Школа": [
+       "La profesora",
+       "La mochila",
+       "Los deberes"
+      ]
+     },
+     "why": "Madre, padre, hermana: родина. Profesora, mochila, deberes: школа."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Mi {hijo} va a la escuela.",
+      "Los {abuelos} viven en Ucrania.",
+      "Esta es mi {mujer}."
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Hijo, abuelos, mujer. Gracias тут не підходить."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що немовля тут.",
+     "right": "El bebé está aquí.",
+     "wrong": [
+      "El bebé es la silla.",
+      "El bebé es la hora."
+     ],
+     "why": "Немовля тут: El bebé está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти представляєш свою родину. Що скажеш?",
+     "right": "Te presento a mi familia.",
+     "wrong": [
+      "Te presento a mi nevera.",
+      "Te presento a mi hora."
+     ],
+     "why": "Представляємо родину: Te presento a mi familia."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "¿Tiene hijos?"
+      ]
+     ],
+     "right": "Sí, tengo dos hijos.",
+     "wrong": [
+      "Son las dos.",
+      "Hoy es lunes."
+     ],
+     "why": "Сусідка питає про дітей. Відповідаємо: Sí, tengo dos hijos."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «школа». Слово починається на e.",
+     "sentence": "La ___ está cerca.",
+     "answers": [
+      "escuela"
+     ],
+     "hint": "Сім літер.",
+     "why": "Escuela: школа."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La madre",
+       "мама"
+      ],
+      [
+       "El padre",
+       "тато"
+      ],
+      [
+       "La hermana",
+       "сестра"
+      ],
+      [
+       "Los abuelos",
+       "бабуся й дідусь"
+      ]
+     ],
+     "why": "Слова про родину."
+    }
+   ]
+  }
+ ]
+}
