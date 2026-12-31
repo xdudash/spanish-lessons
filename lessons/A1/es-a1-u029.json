@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u029",
+ "lessons": [
+  {
+   "title": "Євро й центи",
+   "goal": "Назвати євро, цент і монету та спитати, скільки коштує.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El euro",
+     "uk": "євро",
+     "say": "ель еуро",
+     "exCs": "El euro está aquí.",
+     "exUk": "Євро тут."
+    },
+    {
+     "cs": "El céntimo",
+     "uk": "цент",
+     "say": "ель сентімо",
+     "exCs": "El céntimo está aquí.",
+     "exUk": "Цент тут."
+    },
+    {
+     "cs": "La moneda",
+     "uk": "монета",
+     "say": "ла монеда",
+     "exCs": "La moneda está aquí.",
+     "exUk": "Монета тут."
+    },
+    {
+     "cs": "¿Cuánto es?",
+     "uk": "скільки?",
+     "say": "куанто ес",
+     "exCs": "¿Cuánto es, por favor?",
+     "exUk": "Скільки, будь ласка?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що євро тут.",
+     "right": "El euro está aquí.",
+     "wrong": [
+      "El euro está aquí la silla y la luz.",
+      "El euro está aquí el pan y la cama."
+     ],
+     "why": "Євро тут: el euro está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El euro",
+       "євро"
+      ],
+      [
+       "El céntimo",
+       "цент"
+      ],
+      [
+       "La moneda",
+       "монета"
+      ],
+      [
+       "¿Cuánto es?",
+       "скільки?"
+      ]
+     ],
+     "why": "Євро, цент, монета і питання «скільки?»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що монета на столі.",
+     "right": "La moneda está en la mesa.",
+     "wrong": [
+      "La moneda está en la mesa la silla, la luz.",
+      "La moneda está en la mesa el pan, gracias."
+     ],
+     "why": "Монета на столі: la moneda está en la mesa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El céntimo» означає «цент».",
+     "answer": true,
+     "why": "El céntimo: цент."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай касирці.",
+     "dialogue": [
+      [
+       "Cajera",
+       "Aquí tiene el pan."
+      ]
+     ],
+     "right": "¿Cuánto es?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Питаємо про ціну: ¿cuánto es?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «монета». Слово починається на m.",
+     "sentence": "Una ___ de un euro.",
+     "answers": [
+      "moneda"
+     ],
+     "hint": "Шість літер.",
+     "why": "Монета: moneda, її кладуть у гаманець."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Tengo [una moneda|gracias|hola] de un euro.",
+     "why": "Tengo una moneda de un euro: маю монету в один євро."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про гроші.",
+     "right": [
+      "El euro",
+      "El céntimo",
+      "La moneda"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El euro, el céntimo, la moneda: євро, цент, монета."
+    }
+   ]
+  },
+  {
+   "title": "Чайові, ПДВ, рахунок",
+   "goal": "Назвати чайові, ПДВ, рахунок-фактуру й суму до сплати.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La propina",
+     "uk": "чайові",
+     "say": "ла пропіна",
+     "exCs": "La propina está aquí.",
+     "exUk": "Чайові тут."
+    },
+    {
+     "cs": "El IVA",
+     "uk": "ПДВ",
+     "say": "ель іба",
+     "exCs": "El IVA está aquí.",
+     "exUk": "ПДВ тут."
+    },
+    {
+     "cs": "La factura",
+     "uk": "рахунок-фактура",
+     "say": "ла фактура",
+     "exCs": "La factura está aquí.",
+     "exUk": "Рахунок-фактура тут."
+    },
+    {
+     "cs": "El importe",
+     "uk": "сума до сплати",
+     "say": "ель імпорте",
+     "exCs": "El importe está aquí.",
+     "exUk": "Сума до сплати тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La propina",
+       "чайові"
+      ],
+      [
+       "El IVA",
+       "ПДВ"
+      ],
+      [
+       "La factura",
+       "рахунок-фактура"
+      ],
+      [
+       "El importe",
+       "сума до сплати"
+      ]
+     ],
+     "why": "Чайові, ПДВ, рахунок-фактура і сума до сплати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що рахунок-фактура тут.",
+     "right": "La factura está aquí.",
+     "wrong": [
+      "La factura está aquí la silla y la luz.",
+      "La factura está aquí el pan y la cama."
+     ],
+     "why": "Рахунок-фактура тут: la factura está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що чайові на тарілці.",
+     "right": "La propina está en el plato.",
+     "wrong": [
+      "La propina está en el plato la silla, la luz.",
+      "La propina está en el plato el pan, gracias."
+     ],
+     "why": "Чайові на тарілці: la propina está en el plato."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай касирці.",
+     "dialogue": [
+      [
+       "Cajera",
+       "El importe es diez euros."
+      ]
+     ],
+     "right": "Aquí tiene, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Касирка називає суму. Даємо гроші: aquí tiene, gracias."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El IVA» означає «ПДВ».",
+     "answer": true,
+     "why": "El IVA: ПДВ."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «чайові». Слово починається на p.",
+     "sentence": "Dejo una ___ en el bar.",
+     "answers": [
+      "propina"
+     ],
+     "hint": "Сім літер.",
+     "why": "Чайові: propina, невелика сума понад рахунок."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про оплату.",
+     "right": [
+      "La propina",
+      "El IVA",
+      "La factura"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La propina, el IVA, la factura: чайові, ПДВ, рахунок-фактура."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pido [la factura|gracias|hola], por favor.",
+     "why": "Pido la factura, por favor: прошу рахунок-фактуру."
+    }
+   ]
+  },
+  {
+   "title": "Гроші: практика",
+   "goal": "Закріпити євро, центи, чайові, ПДВ і питання «скільки?».",
+   "repeat": [
+    "El euro",
+    "El céntimo",
+    "La moneda",
+    "¿Cuánto es?",
+    "La propina",
+    "El IVA",
+    "La factura",
+    "El importe"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El importe» означає «сума до сплати».",
+     "answer": true,
+     "why": "El importe: сума до сплати."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Perdone, ¿cuánto es?",
+      "Cajera: El importe son diez euros.",
+      "Pablo: Aquí tiene. ¿Me da la factura?",
+      "Cajera: Sí, un momento."
+     ],
+     "why": "Спершу питання про ціну, далі відповідь, гроші з проханням і фінал."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El euro",
+       "євро"
+      ],
+      [
+       "El céntimo",
+       "цент"
+      ],
+      [
+       "La moneda",
+       "монета"
+      ],
+      [
+       "La propina",
+       "чайові"
+      ],
+      [
+       "El IVA",
+       "ПДВ"
+      ]
+     ],
+     "why": "Євро, цент, монета, чайові, ПДВ."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ПДВ тут.",
+     "right": "El IVA está aquí.",
+     "wrong": [
+      "El IVA está aquí la silla y la luz.",
+      "El IVA está aquí el pan y la cama."
+     ],
+     "why": "ПДВ тут: el IVA está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «євро». Слово починається на e.",
+     "sentence": "Cuesta un ___.",
+     "answers": [
+      "euro"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Євро: euro, гроші в Іспанії."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo pregunta el precio: [¿Cuánto es?|Adiós|Buenos días].",
+     "why": "Пабло питає ціну: ¿cuánto es?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що цент на столі.",
+     "right": "El céntimo está en la mesa.",
+     "wrong": [
+      "El céntimo está en la mesa la silla, la luz.",
+      "El céntimo está en la mesa el pan, gracias."
+     ],
+     "why": "Цент на столі: el céntimo está en la mesa."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про гроші.",
+     "right": [
+      "El euro",
+      "La factura",
+      "El importe"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El euro, la factura, el importe: євро, рахунок-фактура, сума до сплати."
+    }
+   ]
+  },
+  {
+   "title": "Картка й код",
+   "goal": "Назвати кредитну картку, код і оплату та спитати про картки.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La tarjeta de crédito",
+     "uk": "кредитна картка",
+     "say": "ла таргета де кредіто",
+     "exCs": "La tarjeta de crédito está aquí.",
+     "exUk": "Кредитна картка тут."
+    },
+    {
+     "cs": "El código",
+     "uk": "код",
+     "say": "ель кодіго",
+     "exCs": "El código está aquí.",
+     "exUk": "Код тут."
+    },
+    {
+     "cs": "El pago",
+     "uk": "оплата",
+     "say": "ель паго",
+     "exCs": "El pago está aquí.",
+     "exUk": "Оплата тут."
+    },
+    {
+     "cs": "¿Aceptan tarjeta?",
+     "uk": "ви приймаєте картки?",
+     "say": "асептан таргета",
+     "exCs": "¿Aceptan tarjeta, por favor?",
+     "exUk": "Ви приймаєте картки, будь ласка?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El pago» означає «оплата».",
+     "answer": true,
+     "why": "El pago: оплата."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що код тут.",
+     "right": "El código está aquí.",
+     "wrong": [
+      "El código está aquí la silla y la luz.",
+      "El código está aquí el pan y la cama."
+     ],
+     "why": "Код тут: el código está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La tarjeta de crédito",
+       "кредитна картка"
+      ],
+      [
+       "El código",
+       "код"
+      ],
+      [
+       "El pago",
+       "оплата"
+      ],
+      [
+       "¿Aceptan tarjeta?",
+       "ви приймаєте картки?"
+      ]
+     ],
+     "why": "Кредитна картка, код, оплата і питання «ви приймаєте картки?»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кредитна картка на столі.",
+     "right": "La tarjeta de crédito está en la mesa.",
+     "wrong": [
+      "La tarjeta de crédito está en la mesa la silla, la luz.",
+      "La tarjeta de crédito está en la mesa el pan, gracias."
+     ],
+     "why": "Кредитна картка на столі: la tarjeta de crédito está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай касирці.",
+     "dialogue": [
+      [
+       "Cajera",
+       "Son doce euros."
+      ]
+     ],
+     "right": "¿Aceptan tarjeta?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Касирка називає суму. Питаємо про картку: ¿aceptan tarjeta?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «код». Слово починається на c.",
+     "sentence": "Tecleo el ___ de la tarjeta.",
+     "answers": [
+      "codigo"
+     ],
+     "hint": "Шість літер.",
+     "why": "Код: código, його вводять у терміналі."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про картку.",
+     "right": [
+      "La tarjeta de crédito",
+      "El código",
+      "El pago"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La tarjeta de crédito, el código, el pago: кредитна картка, код, оплата."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [pago|gracias|hola] es con tarjeta.",
+     "why": "El pago es con tarjeta: оплата карткою."
+    }
+   ]
+  },
+  {
+   "title": "Готівка, купон, акції",
+   "goal": "Сказати «лише готівка» й назвати безкоштовне, акцію й купон.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Solo efectivo",
+     "uk": "лише готівка",
+     "say": "соло ефектіво",
+     "exCs": "Solo efectivo, por favor.",
+     "exUk": "Лише готівка, будь ласка."
+    },
+    {
+     "cs": "Gratis",
+     "uk": "безкоштовно",
+     "say": "гратіс",
+     "exCs": "El café es gratis.",
+     "exUk": "Кава безкоштовна."
+    },
+    {
+     "cs": "Dos por uno",
+     "uk": "два за ціною одного",
+     "say": "дос пор уно",
+     "exCs": "Hoy hay dos por uno.",
+     "exUk": "Сьогодні два за ціною одного."
+    },
+    {
+     "cs": "El cupón",
+     "uk": "купон",
+     "say": "ель купон",
+     "exCs": "El cupón está aquí.",
+     "exUk": "Купон тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що купон на столі.",
+     "right": "El cupón está en la mesa.",
+     "wrong": [
+      "El cupón está en la mesa la silla, la luz.",
+      "El cupón está en la mesa el pan, gracias."
+     ],
+     "why": "Купон на столі: el cupón está en la mesa."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що купон тут.",
+     "right": "El cupón está aquí.",
+     "wrong": [
+      "El cupón está aquí la silla y la luz.",
+      "El cupón está aquí el pan y la cama."
+     ],
+     "why": "Купон тут: el cupón está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Solo efectivo",
+       "лише готівка"
+      ],
+      [
+       "Gratis",
+       "безкоштовно"
+      ],
+      [
+       "Dos por uno",
+       "два за ціною одного"
+      ],
+      [
+       "El cupón",
+       "купон"
+      ]
+     ],
+     "why": "Лише готівка, безкоштовно, два за ціною одного і купон."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Gratis» означає «безкоштовно».",
+     "answer": true,
+     "why": "Gratis: безкоштовно."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Paga con tarjeta?"
+      ]
+     ],
+     "right": "Solo efectivo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає про картку. Тільки готівка: solo efectivo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «безкоштовно». Слово починається на g.",
+     "sentence": "Hoy el café es ___.",
+     "answers": [
+      "gratis"
+     ],
+     "hint": "Шість літер.",
+     "why": "Безкоштовно: gratis, платити не треба."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hoy hay [dos por uno|gracias|hola] en el pan.",
+     "why": "Hoy hay dos por uno en el pan: сьогодні два за ціною одного."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про оплату.",
+     "right": [
+      "Solo efectivo",
+      "Gratis",
+      "Dos por uno"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Solo efectivo, gratis, dos por uno: лише готівка, безкоштовно, два за ціною одного."
+    }
+   ]
+  },
+  {
+   "title": "Оплата: практика",
+   "goal": "Закріпити картку, код, готівку, купон і акції.",
+   "repeat": [
+    "La tarjeta de crédito",
+    "El código",
+    "El pago",
+    "¿Aceptan tarjeta?",
+    "Solo efectivo",
+    "Gratis",
+    "Dos por uno",
+    "El cupón"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La tarjeta de crédito",
+       "кредитна картка"
+      ],
+      [
+       "El pago",
+       "оплата"
+      ],
+      [
+       "Solo efectivo",
+       "лише готівка"
+      ],
+      [
+       "Gratis",
+       "безкоштовно"
+      ],
+      [
+       "El cupón",
+       "купон"
+      ]
+     ],
+     "why": "Кредитна картка, оплата, лише готівка, безкоштовно, купон."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Hola. ¿Aceptan tarjeta?",
+      "Cajera: Sí. Escriba el código, por favor.",
+      "Pablo: Ya está. ¿Hay descuento con el cupón?",
+      "Cajera: Sí, dos por uno."
+     ],
+     "why": "Спершу питання про картку, далі код, питання про купон і відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Dos por uno» означає «два за ціною одного».",
+     "answer": true,
+     "why": "Dos por uno: два за ціною одного."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що оплата тут.",
+     "right": "El pago está aquí.",
+     "wrong": [
+      "El pago está aquí la silla y la luz.",
+      "El pago está aquí el pan y la cama."
+     ],
+     "why": "Оплата тут: el pago está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «купон». Слово починається на c.",
+     "sentence": "Hay un ___ en el ticket.",
+     "answers": [
+      "cupon"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Купон: cupón, він дає знижку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pago con la [tarjeta de crédito|gracias|hola].",
+     "why": "Pago con la tarjeta de crédito: плачу кредитною карткою."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про знижки.",
+     "right": [
+      "Gratis",
+      "Dos por uno",
+      "El cupón"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Gratis, dos por uno, el cupón: безкоштовно, два за ціною одного, купон."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що код на картці.",
+     "right": "El código está en la tarjeta.",
+     "wrong": [
+      "El código está en la tarjeta la silla, la luz.",
+      "El código está en la tarjeta el pan, gracias."
+     ],
+     "why": "Код на картці: el código está en la tarjeta."
+    }
+   ]
+  },
+  {
+   "title": "Повернення й гарантія",
+   "goal": "Сказати «повернути» й «обміняти» та назвати гарантію.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Devolver",
+     "uk": "повернути",
+     "say": "девольвер",
+     "exCs": "Quiero devolver esto.",
+     "exUk": "Хочу повернути це."
+    },
+    {
+     "cs": "La devolución",
+     "uk": "повернення",
+     "say": "ла деволусьон",
+     "exCs": "La devolución está aquí.",
+     "exUk": "Повернення тут."
+    },
+    {
+     "cs": "La garantía",
+     "uk": "гарантія",
+     "say": "ла гарантія",
+     "exCs": "La garantía está aquí.",
+     "exUk": "Гарантія тут."
+    },
+    {
+     "cs": "Cambiar",
+     "uk": "обміняти",
+     "say": "камб’яр",
+     "exCs": "Quiero cambiar esto.",
+     "exUk": "Хочу обміняти це."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай касирці.",
+     "dialogue": [
+      [
+       "Cajera",
+       "¿Qué problema hay?"
+      ]
+     ],
+     "right": "Quiero devolver esto.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Касирка питає про проблему. Хочемо повернути товар: quiero devolver esto."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Devolver",
+       "повернути"
+      ],
+      [
+       "La devolución",
+       "повернення"
+      ],
+      [
+       "La garantía",
+       "гарантія"
+      ],
+      [
+       "Cambiar",
+       "обміняти"
+      ]
+     ],
+     "why": "Повернути, повернення, гарантія й обміняти."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що повернення тут.",
+     "right": "La devolución está aquí.",
+     "wrong": [
+      "La devolución está aquí la silla y la luz.",
+      "La devolución está aquí el pan y la cama."
+     ],
+     "why": "Повернення тут: la devolución está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Devolver» означає «повернути».",
+     "answer": true,
+     "why": "Devolver: повернути."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що гарантія в касі.",
+     "right": "La garantía está en la caja.",
+     "wrong": [
+      "La garantía está en la caja la silla, la luz.",
+      "La garantía está en la caja el pan, gracias."
+     ],
+     "why": "Гарантія в касі: la garantía está en la caja."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «гарантія». Слово починається на g.",
+     "sentence": "Mira la ___ del móvil.",
+     "answers": [
+      "garantia"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Гарантія: garantía, папір про справність товару."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про повернення.",
+     "right": [
+      "Devolver",
+      "La devolución",
+      "La garantía"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Devolver, la devolución, la garantía: повернути, повернення, гарантія."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero [cambiar|gracias|hola] los zapatos.",
+     "why": "Quiero cambiar los zapatos: хочу обміняти взуття."
+    }
+   ]
+  },
+  {
+   "title": "Картка клієнта й решта",
+   "goal": "Назвати картку клієнта й сказати «лишіть решту собі».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La tarjeta de cliente",
+     "uk": "картка клієнта",
+     "say": "ла таргета де клієнте",
+     "exCs": "La tarjeta de cliente está aquí.",
+     "exUk": "Картка клієнта тут."
+    },
+    {
+     "cs": "Pagar con el móvil",
+     "uk": "платити телефоном",
+     "say": "пагар кон ель мовіль",
+     "exCs": "Quiero pagar con el móvil.",
+     "exUk": "Хочу платити телефоном."
+    },
+    {
+     "cs": "Ahorrar",
+     "uk": "заощаджувати",
+     "say": "аорарр",
+     "exCs": "Quiero ahorrar dinero.",
+     "exUk": "Хочу заощадити гроші."
+    },
+    {
+     "cs": "Quédese con el cambio",
+     "uk": "лишіть решту собі",
+     "say": "кедесе кон ель камбьо",
+     "exCs": "Quédese con el cambio, gracias.",
+     "exUk": "Лишіть решту собі, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що картка клієнта тут.",
+     "right": "La tarjeta de cliente está aquí.",
+     "wrong": [
+      "La tarjeta de cliente está aquí la silla y la luz.",
+      "La tarjeta de cliente está aquí el pan y la cama."
+     ],
+     "why": "Картка клієнта тут: la tarjeta de cliente está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що картка клієнта в касі.",
+     "right": "La tarjeta de cliente está en la caja.",
+     "wrong": [
+      "La tarjeta de cliente está en la caja la silla, la luz.",
+      "La tarjeta de cliente está en la caja el pan, gracias."
+     ],
+     "why": "Картка клієнта в касі: la tarjeta de cliente está en la caja."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La tarjeta de cliente",
+       "картка клієнта"
+      ],
+      [
+       "Pagar con el móvil",
+       "платити телефоном"
+      ],
+      [
+       "Ahorrar",
+       "заощаджувати"
+      ],
+      [
+       "Quédese con el cambio",
+       "лишіть решту собі"
+      ]
+     ],
+     "why": "Картка клієнта, платити телефоном, заощаджувати і «лишіть решту собі»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Ahorrar» означає «заощаджувати».",
+     "answer": true,
+     "why": "Ahorrar: заощаджувати."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай касирці.",
+     "dialogue": [
+      [
+       "Cajera",
+       "Son siete con cincuenta."
+      ]
+     ],
+     "right": "Quédese con el cambio.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Касирка називає суму. Решту лишаємо собі: quédese con el cambio."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «заощаджувати». Слово починається на a.",
+     "sentence": "Con la tarjeta puedo ___ dinero.",
+     "answers": [
+      "ahorrar"
+     ],
+     "hint": "Сім літер.",
+     "why": "Заощаджувати: ahorrar, витрачати менше."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero [pagar con el móvil|gracias|hola].",
+     "why": "Quiero pagar con el móvil: хочу платити телефоном."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про економію.",
+     "right": [
+      "La tarjeta de cliente",
+      "Ahorrar",
+      "Pagar con el móvil"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La tarjeta de cliente, ahorrar, pagar con el móvil: картка клієнта, заощаджувати, платити телефоном."
+    }
+   ]
+  },
+  {
+   "title": "Гроші: повідомлення",
+   "goal": "Прочитати повідомлення про обмін, повернення й економію.",
+   "repeat": [
+    "Devolver",
+    "La devolución",
+    "La garantía",
+    "Cambiar",
+    "La tarjeta de cliente",
+    "Pagar con el móvil",
+    "Ahorrar",
+    "Quédese con el cambio"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Los zapatos son pequeños. Quiero cambiar los zapatos. Tengo el ticket y la garantía.",
+     "question": "Що хоче Марта зробити з взуттям?",
+     "right": "Обміняти його",
+     "wrong": [
+      "Заощадити на ньому",
+      "Лишити решту"
+     ],
+     "why": "Quiero cambiar los zapatos: хочу обміняти взуття."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Devolver",
+       "повернути"
+      ],
+      [
+       "La devolución",
+       "повернення"
+      ],
+      [
+       "Cambiar",
+       "обміняти"
+      ],
+      [
+       "Ahorrar",
+       "заощаджувати"
+      ],
+      [
+       "Quédese con el cambio",
+       "лишіть решту собі"
+      ]
+     ],
+     "why": "Повернути, повернення, обміняти, заощаджувати, «лишіть решту собі»."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Uso la tarjeta de cliente para ahorrar. Hoy pagar con el móvil es fácil.",
+     "question": "Для чого Пабло використовує картку клієнта?",
+     "right": "Щоб заощадити",
+     "wrong": [
+      "Щоб повернути товар",
+      "Щоб зробити фото"
+     ],
+     "why": "Uso la tarjeta de cliente para ahorrar: картка допомагає заощаджувати."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La tarjeta de cliente» означає «картка клієнта».",
+     "answer": true,
+     "why": "La tarjeta de cliente: картка клієнта."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Quieres cambiar los zapatos?"
+      ]
+     ],
+     "right": "Quiero devolverlos.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про взуття. Ми хочемо повернути: quiero devolverlos."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що гарантія тут.",
+     "right": "La garantía está aquí.",
+     "wrong": [
+      "La garantía está aquí la silla y la luz.",
+      "La garantía está aquí el pan y la cama."
+     ],
+     "why": "Гарантія тут: la garantía está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Плачу телефоном». Почни зі слова «Pago».",
+     "sentence": "Pago con el móvil",
+     "why": "Фраза: pago con el móvil."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero [ahorrar|gracias|hola] dinero.",
+     "why": "Quiero ahorrar dinero: хочу заощадити гроші."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про покупки.",
+     "right": [
+      "La garantía",
+      "Cambiar",
+      "La tarjeta de cliente"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La garantía, cambiar, la tarjeta de cliente: гарантія, обміняти, картка клієнта."
+    }
+   ]
+  },
+  {
+   "title": "Гроші й знижки: повторення",
+   "goal": "Закріпити гроші, оплату, знижки й повернення.",
+   "repeat": [
+    "El euro",
+    "La moneda",
+    "¿Cuánto es?",
+    "La factura",
+    "Gratis",
+    "Dos por uno",
+    "Devolver",
+    "Ahorrar"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El euro» означає «євро».",
+     "answer": true,
+     "why": "El euro: євро."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Гроші чи знижки?",
+     "groups": {
+      "Гроші": [
+       "El euro",
+       "La moneda",
+       "El céntimo"
+      ],
+      "Знижки": [
+       "Gratis",
+       "Dos por uno",
+       "El cupón"
+      ]
+     },
+     "why": "El euro, la moneda, el céntimo: гроші. Gratis, dos por uno, el cupón: знижки."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Dejo una {propina} en el bar.",
+      "Guardo la {garantía} del móvil nuevo.",
+      "Pago con la {tarjeta} de crédito."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Propina, garantía, tarjeta. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Devolver",
+       "повернути"
+      ],
+      [
+       "Ahorrar",
+       "заощаджувати"
+      ],
+      [
+       "La factura",
+       "рахунок-фактура"
+      ],
+      [
+       "La moneda",
+       "монета"
+      ],
+      [
+       "¿Cuánto es?",
+       "скільки?"
+      ]
+     ],
+     "why": "Повернути, заощаджувати, рахунок-фактура, монета, «скільки?»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що сума до сплати тут.",
+     "right": "El importe está aquí.",
+     "wrong": [
+      "El importe está aquí la silla y la luz.",
+      "El importe está aquí el pan y la cama."
+     ],
+     "why": "Сума до сплати тут: el importe está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «рахунок-фактура». Слово починається на f.",
+     "sentence": "Pido la ___ para la empresa.",
+     "answers": [
+      "factura"
+     ],
+     "hint": "Сім літер.",
+     "why": "Рахунок-фактура: factura, документ про оплату."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Pagamos con tarjeta o en efectivo?"
+      ]
+     ],
+     "right": "En efectivo, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, як платимо. Готівкою: en efectivo, gracias."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про гроші.",
+     "right": [
+      "El euro",
+      "La moneda",
+      "El céntimo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El euro, la moneda, el céntimo: євро, монета, цент."
+    }
+   ]
+  }
+ ]
+}
