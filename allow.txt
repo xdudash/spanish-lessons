@@ -95,3 +95,6 @@ jabon
 fregona
 lejia
 limpiacristales
+calcetin
+lavanderia
+tintoreria

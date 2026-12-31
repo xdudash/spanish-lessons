@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u035",
+ "lessons": [
+  {
+   "title": "Пральня",
+   "goal": "Назвати пральню, сушильну машину, жетон і програму.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La lavandería",
+     "uk": "пральня",
+     "say": "ла лабандерія",
+     "exCs": "La lavandería está cerca.",
+     "exUk": "Пральня близько."
+    },
+    {
+     "cs": "La secadora",
+     "uk": "сушильна машина",
+     "say": "ла секадора",
+     "exCs": "La secadora está aquí.",
+     "exUk": "Сушильна машина тут."
+    },
+    {
+     "cs": "La ficha",
+     "uk": "жетон",
+     "say": "ла фіча",
+     "exCs": "La ficha está aquí.",
+     "exUk": "Жетон тут."
+    },
+    {
+     "cs": "El programa",
+     "uk": "програма",
+     "say": "ель програма",
+     "exCs": "El programa está aquí.",
+     "exUk": "Програма тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що пральня тут.",
+     "right": "La lavandería está aquí.",
+     "wrong": [
+      "La lavandería está aquí la silla y la luz.",
+      "La lavandería está aquí el pan y la cama."
+     ],
+     "why": "Пральня тут: la lavandería está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La lavandería",
+       "пральня"
+      ],
+      [
+       "La secadora",
+       "сушильна машина"
+      ],
+      [
+       "La ficha",
+       "жетон"
+      ],
+      [
+       "El programa",
+       "програма"
+      ]
+     ],
+     "why": "Пральня, сушильна машина, жетон і програма."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сушильна машина біля дверей.",
+     "right": "La secadora está cerca de la puerta.",
+     "wrong": [
+      "La secadora está cerca de la puerta la silla, la luz.",
+      "La secadora está cerca de la puerta el pan, gracias."
+     ],
+     "why": "Сушильна машина біля дверей: la secadora está cerca de la puerta."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La ficha» означає «жетон».",
+     "answer": true,
+     "why": "La ficha: жетон для машини."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué necesitas?"
+      ]
+     ],
+     "right": "Una ficha, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що потрібно. Потрібен жетон: una ficha, gracias."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «програма». Слово починається на p.",
+     "sentence": "Elijo el ___ de lavado.",
+     "answers": [
+      "programa"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Програма: programa, її обирають на машині."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para pagar uso [la ficha|gracias|hola].",
+     "why": "Para pagar uso la ficha: щоб заплатити, беру жетон."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про пральню.",
+     "right": [
+      "La lavandería",
+      "La secadora",
+      "El programa"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La lavandería, la secadora, el programa: пральня, сушильна машина, програма."
+    }
+   ]
+  },
+  {
+   "title": "Прання вручну й віджим",
+   "goal": "Сказати «прати вручну», «віджим» і «сушити» та назвати кошик для білизни.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Lavar a mano",
+     "uk": "прати вручну",
+     "say": "лабар а мано",
+     "exCs": "Voy a lavar a mano.",
+     "exUk": "Піду прати вручну."
+    },
+    {
+     "cs": "El centrifugado",
+     "uk": "віджим",
+     "say": "ель сентрифугадо",
+     "exCs": "Pongo el centrifugado.",
+     "exUk": "Вмикаю віджим."
+    },
+    {
+     "cs": "Secar",
+     "uk": "сушити",
+     "say": "секар",
+     "exCs": "Voy a secar la ropa.",
+     "exUk": "Піду сушити одяг."
+    },
+    {
+     "cs": "El cesto de la ropa",
+     "uk": "кошик для білизни",
+     "say": "ель сесто де ла ропа",
+     "exCs": "El cesto de la ropa está aquí.",
+     "exUk": "Кошик для білизни тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Lavar a mano",
+       "прати вручну"
+      ],
+      [
+       "El centrifugado",
+       "віджим"
+      ],
+      [
+       "Secar",
+       "сушити"
+      ],
+      [
+       "El cesto de la ropa",
+       "кошик для білизни"
+      ]
+     ],
+     "why": "Прати вручну, віджим, сушити і кошик для білизни."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кошик для білизни тут.",
+     "right": "El cesto de la ropa está aquí.",
+     "wrong": [
+      "El cesto de la ropa está aquí la silla y la luz.",
+      "El cesto de la ropa está aquí el pan y la cama."
+     ],
+     "why": "Кошик для білизни тут: el cesto de la ropa está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що підеш прати вручну.",
+     "right": "Voy a lavar a mano.",
+     "wrong": [
+      "Voy a lavar a mano la silla, la luz.",
+      "Voy a lavar a mano el pan, gracias."
+     ],
+     "why": "Піду прати вручну: voy a lavar a mano."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué haces con el jersey?"
+      ]
+     ],
+     "right": "Lavar a mano.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про светр. Пере вручну: lavar a mano."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El centrifugado» означає «віджим».",
+     "answer": true,
+     "why": "El centrifugado: віджим, коли барабан крутиться швидко."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сушити». Слово починається на s.",
+     "sentence": "Después hay que ___ la ropa.",
+     "answers": [
+      "secar"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Сушити: secar."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про прання.",
+     "right": [
+      "Lavar a mano",
+      "Secar",
+      "El cesto de la ropa"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Lavar a mano, secar, el cesto de la ropa: прати вручну, сушити, кошик для білизни."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Al final pongo [el centrifugado|gracias|hola].",
+     "why": "Al final pongo el centrifugado: наприкінці вмикаю віджим."
+    }
+   ]
+  },
+  {
+   "title": "Пральня: практика",
+   "goal": "Закріпити слова про пральню й прання.",
+   "repeat": [
+    "La lavandería",
+    "La secadora",
+    "La ficha",
+    "El programa",
+    "Lavar a mano",
+    "El centrifugado",
+    "Secar",
+    "El cesto de la ropa"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Secar» означає «сушити».",
+     "answer": true,
+     "why": "Secar: сушити."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, ¿dónde está la lavandería?",
+      "Marta: Aquí al lado, en la esquina.",
+      "Pablo: ¿Necesito una ficha?",
+      "Marta: Sí, y elige el programa en la lavadora."
+     ],
+     "why": "Спершу питання про пральню, далі відповідь, питання про жетон і фінал."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La lavandería",
+       "пральня"
+      ],
+      [
+       "La secadora",
+       "сушильна машина"
+      ],
+      [
+       "La ficha",
+       "жетон"
+      ],
+      [
+       "El programa",
+       "програма"
+      ],
+      [
+       "Lavar a mano",
+       "прати вручну"
+      ]
+     ],
+     "why": "Пральня, сушильна машина, жетон, програма і прати вручну."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кошик для білизни у ванній.",
+     "right": "El cesto de la ropa está en el baño.",
+     "wrong": [
+      "El cesto de la ropa está en el baño la silla y la luz.",
+      "El cesto de la ropa está en el baño el pan y la cama."
+     ],
+     "why": "Кошик для білизни у ванній: el cesto de la ropa está en el baño."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «жетон». Слово починається на f.",
+     "sentence": "Para la secadora necesito una ___.",
+     "answers": [
+      "ficha"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Жетон: ficha."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Uso [la secadora|gracias|hola] después de lavar.",
+     "why": "Uso la secadora después de lavar: після прання користуюся сушильною машиною."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що пральня біля дому.",
+     "right": "La lavandería está cerca de casa.",
+     "wrong": [
+      "La lavandería está cerca de casa la silla, la luz.",
+      "La lavandería está cerca de casa el pan, gracias."
+     ],
+     "why": "Пральня біля дому: la lavandería está cerca de casa."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про прання.",
+     "right": [
+      "El centrifugado",
+      "Secar",
+      "Lavar a mano"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El centrifugado, secar, lavar a mano: віджим, сушити, прати вручну."
+    }
+   ]
+  },
+  {
+   "title": "Брудний і чистий одяг",
+   "goal": "Сказати «брудний одяг» і «чистий одяг» та назвати шкарпетку й вішак.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La ropa sucia",
+     "uk": "брудний одяг",
+     "say": "ла ропа сусія",
+     "exCs": "La ropa sucia está aquí.",
+     "exUk": "Брудний одяг тут."
+    },
+    {
+     "cs": "La ropa limpia",
+     "uk": "чистий одяг",
+     "say": "ла ропа лімпія",
+     "exCs": "La ropa limpia está aquí.",
+     "exUk": "Чистий одяг тут."
+    },
+    {
+     "cs": "El calcetín",
+     "uk": "шкарпетка",
+     "say": "ель кальсетін",
+     "exCs": "El calcetín está aquí.",
+     "exUk": "Шкарпетка тут."
+    },
+    {
+     "cs": "La percha",
+     "uk": "вішак",
+     "say": "ла перча",
+     "exCs": "La percha está en el armario.",
+     "exUk": "Вішак у шафі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El calcetín» означає «шкарпетка».",
+     "answer": true,
+     "why": "El calcetín: шкарпетка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що вішак тут.",
+     "right": "La percha está aquí.",
+     "wrong": [
+      "La percha está aquí la silla y la luz.",
+      "La percha está aquí el pan y la cama."
+     ],
+     "why": "Вішак тут: la percha está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La ropa sucia",
+       "брудний одяг"
+      ],
+      [
+       "La ropa limpia",
+       "чистий одяг"
+      ],
+      [
+       "El calcetín",
+       "шкарпетка"
+      ],
+      [
+       "La percha",
+       "вішак"
+      ]
+     ],
+     "why": "Брудний одяг, чистий одяг, шкарпетка і вішак."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що брудний одяг у кошику.",
+     "right": "La ropa sucia está en el cesto.",
+     "wrong": [
+      "La ropa sucia está en el cesto la silla, la luz.",
+      "La ropa sucia está en el cesto el pan, gracias."
+     ],
+     "why": "Брудний одяг у кошику: la ropa sucia está en el cesto."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde pongo la camisa?"
+      ]
+     ],
+     "right": "En la percha.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, куди покласти сорочку. На вішак: en la percha."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «шкарпетка». Слово починається на c.",
+     "sentence": "He perdido un ___ en la lavadora.",
+     "answers": [
+      "calcetin"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Шкарпетка: calcetín, одна загубилась у машині."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про одяг.",
+     "right": [
+      "La ropa sucia",
+      "La ropa limpia",
+      "El calcetín"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La ropa sucia, la ropa limpia, el calcetín: брудний одяг, чистий одяг, шкарпетка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pongo la ropa [sucia|gracias|hola] en el cesto.",
+     "why": "Pongo la ropa sucia en el cesto: брудний одяг кладу в кошик."
+    }
+   ]
+  },
+  {
+   "title": "Сушіння білизни",
+   "goal": "Сказати «розвішувати білизну» й «складати» та назвати сушарку й прищіпку.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Tender la ropa",
+     "uk": "розвішувати білизну",
+     "say": "тендер ла ропа",
+     "exCs": "Voy a tender la ropa.",
+     "exUk": "Піду розвішувати білизну."
+    },
+    {
+     "cs": "El tendedero",
+     "uk": "сушарка для білизни",
+     "say": "ель тенедеро",
+     "exCs": "El tendedero está en el balcón.",
+     "exUk": "Сушарка для білизни на балконі."
+    },
+    {
+     "cs": "La pinza",
+     "uk": "прищіпка",
+     "say": "ла пінса",
+     "exCs": "La pinza está aquí.",
+     "exUk": "Прищіпка тут."
+    },
+    {
+     "cs": "Doblar",
+     "uk": "складати",
+     "say": "доблар",
+     "exCs": "Voy a doblar la ropa.",
+     "exUk": "Піду складати одяг."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сушарка для білизни на балконі.",
+     "right": "El tendedero está en el balcón.",
+     "wrong": [
+      "El tendedero está en el balcón la silla, la luz.",
+      "El tendedero está en el balcón el pan, gracias."
+     ],
+     "why": "Сушарка для білизни на балконі: el tendedero está en el balcón."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що прищіпка тут.",
+     "right": "La pinza está aquí.",
+     "wrong": [
+      "La pinza está aquí la silla y la luz.",
+      "La pinza está aquí el pan y la cama."
+     ],
+     "why": "Прищіпка тут: la pinza está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Tender la ropa",
+       "розвішувати білизну"
+      ],
+      [
+       "El tendedero",
+       "сушарка для білизни"
+      ],
+      [
+       "La pinza",
+       "прищіпка"
+      ],
+      [
+       "Doblar",
+       "складати"
+      ]
+     ],
+     "why": "Розвішувати білизну, сушарка для білизни, прищіпка і складати."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Doblar» означає «складати».",
+     "answer": true,
+     "why": "Doblar: складати одяг."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué hacemos ahora?"
+      ]
+     ],
+     "right": "Tender la ropa.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що робимо тепер. Розвішуємо білизну: tender la ropa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «складати». Слово починається на d.",
+     "sentence": "Voy a ___ las camisetas.",
+     "answers": [
+      "doblar"
+     ],
+     "hint": "Шість літер.",
+     "why": "Складати: doblar."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Cuelgo la ropa con [la pinza|gracias|hola].",
+     "why": "Cuelgo la ropa con la pinza: вішаю одяг прищіпкою."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про сушіння.",
+     "right": [
+      "Tender la ropa",
+      "El tendedero",
+      "La pinza"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Tender la ropa, el tendedero, la pinza: розвішувати білизну, сушарка, прищіпка."
+    }
+   ]
+  },
+  {
+   "title": "Одяг і сушіння: практика",
+   "goal": "Закріпити слова про одяг і сушіння білизни.",
+   "repeat": [
+    "La ropa sucia",
+    "La ropa limpia",
+    "El calcetín",
+    "La percha",
+    "Tender la ropa",
+    "El tendedero",
+    "La pinza",
+    "Doblar"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La ropa sucia",
+       "брудний одяг"
+      ],
+      [
+       "La ropa limpia",
+       "чистий одяг"
+      ],
+      [
+       "El calcetín",
+       "шкарпетка"
+      ],
+      [
+       "La percha",
+       "вішак"
+      ],
+      [
+       "Tender la ropa",
+       "розвішувати білизну"
+      ]
+     ],
+     "why": "Брудний одяг, чистий одяг, шкарпетка, вішак і розвішувати білизну."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, ¿dónde tiendo la ropa?",
+      "Marta: En el tendedero del balcón.",
+      "Pablo: ¿Y los calcetines?",
+      "Marta: También, con una pinza."
+     ],
+     "why": "Спершу питання, де сушити, далі відповідь, питання про шкарпетки й фінал."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La pinza» означає «прищіпка».",
+     "answer": true,
+     "why": "La pinza: прищіпка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що вішак у шафі.",
+     "right": "La percha está en el armario.",
+     "wrong": [
+      "La percha está en el armario la silla y la luz.",
+      "La percha está en el armario el pan y la cama."
+     ],
+     "why": "Вішак у шафі: la percha está en el armario."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «прищіпка». Слово починається на p.",
+     "sentence": "Cuelgo la camiseta con una ___.",
+     "answers": [
+      "pinza"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Прищіпка: pinza."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para secar la ropa uso [el tendedero|gracias|hola].",
+     "why": "Para secar la ropa uso el tendedero: щоб висушити одяг, беру сушарку."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про одяг.",
+     "right": [
+      "La ropa limpia",
+      "Doblar",
+      "La percha"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La ropa limpia, doblar, la percha: чистий одяг, складати, вішак."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що підеш складати одяг.",
+     "right": "Voy a doblar la ropa.",
+     "wrong": [
+      "Voy a doblar la ropa la silla, la luz.",
+      "Voy a doblar la ropa el pan, gracias."
+     ],
+     "why": "Піду складати одяг: voy a doblar la ropa."
+    }
+   ]
+  },
+  {
+   "title": "Плями й проблеми з одягом",
+   "goal": "Сказати «виводити пляму», «линяти», «сідати» і «пом’ятий».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Quitar la mancha",
+     "uk": "виводити пляму",
+     "say": "кітар ла манча",
+     "exCs": "Quiero quitar la mancha.",
+     "exUk": "Хочу вивести пляму."
+    },
+    {
+     "cs": "Desteñir",
+     "uk": "линяти",
+     "say": "дестеньір",
+     "exCs": "La camiseta roja va a desteñir.",
+     "exUk": "Червона футболка злиняє."
+    },
+    {
+     "cs": "Encoger",
+     "uk": "сідати після прання",
+     "say": "енкохер",
+     "exCs": "El jersey puede encoger.",
+     "exUk": "Светр може сісти."
+    },
+    {
+     "cs": "Arrugado",
+     "uk": "пом’ятий",
+     "say": "аругадо",
+     "exCs": "El jersey está arrugado.",
+     "exUk": "Светр пом’ятий."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué le pasa al jersey?"
+      ]
+     ],
+     "right": "Va a encoger.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про светр. Він сяде: va a encoger."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Quitar la mancha",
+       "виводити пляму"
+      ],
+      [
+       "Desteñir",
+       "линяти"
+      ],
+      [
+       "Encoger",
+       "сідати після прання"
+      ],
+      [
+       "Arrugado",
+       "пом’ятий"
+      ]
+     ],
+     "why": "Виводити пляму, линяти, сідати після прання і пом’ятий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що светр пом’ятий.",
+     "right": "El jersey está arrugado.",
+     "wrong": [
+      "El jersey está arrugado la silla y la luz.",
+      "El jersey está arrugado el pan y la cama."
+     ],
+     "why": "Светр пом’ятий: el jersey está arrugado."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Desteñir» означає «линяти».",
+     "answer": true,
+     "why": "Desteñir: коли колір сходить із тканини."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш вивести пляму.",
+     "right": "Quiero quitar la mancha.",
+     "wrong": [
+      "Quiero quitar la mancha la silla, la luz.",
+      "Quiero quitar la mancha el pan, gracias."
+     ],
+     "why": "Хочу вивести пляму: quiero quitar la mancha."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «пом’ятий». Слово починається на a.",
+     "sentence": "Este jersey está muy ___.",
+     "answers": [
+      "arrugado"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Пом’ятий: arrugado."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про плями й проблеми.",
+     "right": [
+      "Quitar la mancha",
+      "Desteñir",
+      "Encoger"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Quitar la mancha, desteñir, encoger: виводити пляму, линяти, сідати."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Con agua fría el jersey no va a [desteñir|gracias|hola].",
+     "why": "Con agua fría el jersey no va a desteñir: у холодній воді светр не злиняє."
+    }
+   ]
+  },
+  {
+   "title": "Чекаємо й сушимо",
+   "goal": "Сказати «чекати», «мокрий» і «сухий» та назвати хімчистку.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Esperar",
+     "uk": "чекати",
+     "say": "есперар",
+     "exCs": "Voy a esperar aquí.",
+     "exUk": "Почекаю тут."
+    },
+    {
+     "cs": "Mojado",
+     "uk": "мокрий",
+     "say": "мохадо",
+     "exCs": "El jersey está mojado.",
+     "exUk": "Светр мокрий."
+    },
+    {
+     "cs": "Seco",
+     "uk": "сухий",
+     "say": "секо",
+     "exCs": "El jersey está seco.",
+     "exUk": "Светр сухий."
+    },
+    {
+     "cs": "La tintorería",
+     "uk": "хімчистка",
+     "say": "ла тінторерія",
+     "exCs": "La tintorería está cerca.",
+     "exUk": "Хімчистка близько."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що хімчистка тут.",
+     "right": "La tintorería está aquí.",
+     "wrong": [
+      "La tintorería está aquí la silla y la luz.",
+      "La tintorería está aquí el pan y la cama."
+     ],
+     "why": "Хімчистка тут: la tintorería está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що светр мокрий.",
+     "right": "El jersey está mojado.",
+     "wrong": [
+      "El jersey está mojado la silla, la luz.",
+      "El jersey está mojado el pan, gracias."
+     ],
+     "why": "Светр мокрий: el jersey está mojado."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Esperar",
+       "чекати"
+      ],
+      [
+       "Mojado",
+       "мокрий"
+      ],
+      [
+       "Seco",
+       "сухий"
+      ],
+      [
+       "La tintorería",
+       "хімчистка"
+      ]
+     ],
+     "why": "Чекати, мокрий, сухий і хімчистка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Seco» означає «сухий».",
+     "answer": true,
+     "why": "Seco: сухий."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Y ahora qué?"
+      ]
+     ],
+     "right": "Esperar un poco.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що тепер. Трохи чекаємо: esperar un poco."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «хімчистка». Слово починається на t.",
+     "sentence": "Llevo el abrigo a la ___.",
+     "answers": [
+      "tintoreria"
+     ],
+     "hint": "Десять літер.",
+     "why": "Хімчистка: tintorería, туди несуть пальто."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El jersey ya está [seco|gracias|hola].",
+     "why": "El jersey ya está seco: светр уже сухий."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про сушіння.",
+     "right": [
+      "Esperar",
+      "Mojado",
+      "Seco"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Esperar, mojado, seco: чекати, мокрий, сухий."
+    }
+   ]
+  },
+  {
+   "title": "Пральня: повідомлення",
+   "goal": "Прочитати повідомлення про светр і плями.",
+   "repeat": [
+    "Quitar la mancha",
+    "Desteñir",
+    "Encoger",
+    "Arrugado",
+    "Esperar",
+    "Mojado",
+    "Seco",
+    "La tintorería"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Estoy en la lavandería. Tu jersey blanco está muy arrugado y tiene una mancha. Voy a quitar la mancha ahora.",
+     "question": "Що Марта хоче зробити зі светром?",
+     "right": "Вивести пляму",
+     "wrong": [
+      "Віднести в хімчистку",
+      "Скласти в шафу"
+     ],
+     "why": "Voy a quitar la mancha: піду виводити пляму."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Esperar",
+       "чекати"
+      ],
+      [
+       "Mojado",
+       "мокрий"
+      ],
+      [
+       "Seco",
+       "сухий"
+      ],
+      [
+       "Desteñir",
+       "линяти"
+      ],
+      [
+       "La tintorería",
+       "хімчистка"
+      ]
+     ],
+     "why": "Чекати, мокрий, сухий, линяти і хімчистка."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Gracias, Marta. Con agua caliente puede encoger y desteñir. Si no sale, lo llevo a la tintorería.",
+     "question": "Що Пабло зробить, якщо пляма не зійде?",
+     "right": "Віднесе светр у хімчистку",
+     "wrong": [
+      "Викине светр",
+      "Складе светр у шафу"
+     ],
+     "why": "Lo llevo a la tintorería: віднесу в хімчистку."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Encoger» означає «сідати після прання».",
+     "answer": true,
+     "why": "Encoger: коли одяг стає меншим після прання."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo está el jersey?"
+      ]
+     ],
+     "right": "Todavía mojado.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про светр. Він ще мокрий: todavía mojado."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що светр сухий.",
+     "right": "El jersey está seco.",
+     "wrong": [
+      "El jersey está seco la silla y la luz.",
+      "El jersey está seco el pan y la cama."
+     ],
+     "why": "Светр сухий: el jersey está seco."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Піду трохи почекаю». Почни зі слова «Voy».",
+     "sentence": "Voy a esperar un poco",
+     "why": "Фраза: voy a esperar un poco."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Si no sale, voy a la [tintorería|gracias|hola].",
+     "why": "Si no sale, voy a la tintorería: якщо не відійде, піду в хімчистку."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про светр.",
+     "right": [
+      "Mojado",
+      "Seco",
+      "Arrugado"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Mojado, seco, arrugado: мокрий, сухий, пом’ятий."
+    }
+   ]
+  },
+  {
+   "title": "Пральня: повторення",
+   "goal": "Закріпити прання, сушіння й догляд за одягом.",
+   "repeat": [
+    "La lavandería",
+    "La ficha",
+    "El programa",
+    "Lavar a mano",
+    "La ropa sucia",
+    "Tender la ropa",
+    "Doblar",
+    "Quitar la mancha"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La lavandería» означає «пральня».",
+     "answer": true,
+     "why": "La lavandería: пральня."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Прання чи сушіння?",
+     "groups": {
+      "Прання": [
+       "Lavar a mano",
+       "El detergente",
+       "La lavadora"
+      ],
+      "Сушіння": [
+       "El tendedero",
+       "La pinza",
+       "La secadora"
+      ]
+     },
+     "why": "Прати вручну, пральний засіб, пральна машина: прання. Сушарка, прищіпка, сушильна машина: сушіння."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Hay que {doblar} la ropa limpia.",
+      "La {pinza} sujeta la camiseta.",
+      "Pongo la {ficha} en la máquina."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Doblar, pinza, ficha. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La ficha",
+       "жетон"
+      ],
+      [
+       "El programa",
+       "програма"
+      ],
+      [
+       "Lavar a mano",
+       "прати вручну"
+      ],
+      [
+       "La ropa sucia",
+       "брудний одяг"
+      ],
+      [
+       "Doblar",
+       "складати"
+      ]
+     ],
+     "why": "Жетон, програма, прати вручну, брудний одяг і складати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що жетон у кишені.",
+     "right": "La ficha está en el bolsillo.",
+     "wrong": [
+      "La ficha está en el bolsillo la silla y la luz.",
+      "La ficha está en el bolsillo el pan y la cama."
+     ],
+     "why": "Жетон у кишені: la ficha está en el bolsillo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «пральня». Слово починається на l.",
+     "sentence": "Llevo la ropa a la ___.",
+     "answers": [
+      "lavanderia"
+     ],
+     "hint": "Десять літер.",
+     "why": "Пральня: lavandería."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Puedes tender la ropa?"
+      ]
+     ],
+     "right": "Sí, ya voy.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта просить розвісити білизну. Відповідаємо: sí, ya voy."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери дії з одягом.",
+     "right": [
+      "Quitar la mancha",
+      "Doblar",
+      "Lavar a mano"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Quitar la mancha, doblar, lavar a mano: виводити пляму, складати, прати вручну."
+    }
+   ]
+  }
+ ]
+}
