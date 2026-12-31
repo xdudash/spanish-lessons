@@ -1,0 +1,1318 @@
+{
+ "id": "es-a1-u003",
+ "lessons": [
+  {
+   "title": "Червоний, синій, зелений",
+   "goal": "Назвати три кольори й спитати, якого кольору річ.",
+   "repeat": [
+    "El abrigo",
+    "El paraguas",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Rojo",
+     "uk": "червоний",
+     "say": "рохо",
+     "exCs": "El abrigo es rojo.",
+     "exUk": "Пальто червоне."
+    },
+    {
+     "cs": "Azul",
+     "uk": "синій",
+     "say": "асуль",
+     "exCs": "El paraguas es azul.",
+     "exUk": "Парасолька синя."
+    },
+    {
+     "cs": "Verde",
+     "uk": "зелений",
+     "say": "верде",
+     "exCs": "El uniforme es verde.",
+     "exUk": "Уніформа зелена."
+    },
+    {
+     "cs": "¿De qué color es?",
+     "uk": "якого це кольору",
+     "say": "де ке колор ес",
+     "exCs": "¿De qué color es el abrigo?",
+     "exUk": "Якого кольору пальто?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що пальто червоне.",
+     "right": "El abrigo es rojo.",
+     "wrong": [
+      "El abrigo es rojo la silla y la luz.",
+      "El abrigo es rojo el pan y la cama."
+     ],
+     "why": "Пальто червоне: el abrigo es rojo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Rojo",
+       "червоний"
+      ],
+      [
+       "Azul",
+       "синій"
+      ],
+      [
+       "Verde",
+       "зелений"
+      ],
+      [
+       "¿De qué color es?",
+       "якого це кольору"
+      ]
+     ],
+     "why": "Три кольори й питання про колір."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що парасолька синя.",
+     "right": "El paraguas es azul.",
+     "wrong": [
+      "El paraguas es azul la silla, la luz.",
+      "El paraguas es azul el pan, gracias."
+     ],
+     "why": "Парасолька синя: el paraguas es azul."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«¿De qué color es?» означає «якого це кольору».",
+     "answer": true,
+     "why": "De qué color es: якого це кольору."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿De qué color es el abrigo?"
+      ]
+     ],
+     "right": "Es rojo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про колір пальта. Відповідаємо: es rojo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «синій». Слово починається на a.",
+     "sentence": "El paraguas es ___.",
+     "answers": [
+      "azul"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Синій: azul."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El uniforme es verde|Gracias|Hola].",
+     "why": "El uniforme es verde: уніформа зелена."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери кольори.",
+     "right": [
+      "Rojo",
+      "Azul",
+      "Verde"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Rojo, azul, verde: червоний, синій, зелений."
+    }
+   ]
+  },
+  {
+   "title": "Жовтий, чорний, білий",
+   "goal": "Назвати жовтий, чорний і білий та описати колір речі.",
+   "repeat": [
+    "El abrigo",
+    "El paraguas",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Amarillo",
+     "uk": "жовтий",
+     "say": "амарійо",
+     "exCs": "El paraguas es amarillo.",
+     "exUk": "Парасолька жовта."
+    },
+    {
+     "cs": "Negro",
+     "uk": "чорний",
+     "say": "негро",
+     "exCs": "El abrigo es negro.",
+     "exUk": "Пальто чорне."
+    },
+    {
+     "cs": "Blanco",
+     "uk": "білий",
+     "say": "бланко",
+     "exCs": "El uniforme es blanco.",
+     "exUk": "Уніформа біла."
+    },
+    {
+     "cs": "Es blanco y negro",
+     "uk": "білий і чорний",
+     "say": "ес бланко і негро",
+     "exCs": "El uniforme es blanco y negro.",
+     "exUk": "Уніформа біла й чорна."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Amarillo",
+       "жовтий"
+      ],
+      [
+       "Negro",
+       "чорний"
+      ],
+      [
+       "Blanco",
+       "білий"
+      ],
+      [
+       "Es blanco y negro",
+       "білий і чорний"
+      ]
+     ],
+     "why": "Жовтий, чорний, білий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що парасолька жовта.",
+     "right": "El paraguas es amarillo.",
+     "wrong": [
+      "El paraguas es amarillo la silla y la luz.",
+      "El paraguas es amarillo el pan y la cama."
+     ],
+     "why": "Парасолька жовта: el paraguas es amarillo."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що пальто чорне.",
+     "right": "El abrigo es negro.",
+     "wrong": [
+      "El abrigo es negro la silla, la luz.",
+      "El abrigo es negro el pan, gracias."
+     ],
+     "why": "Пальто чорне: el abrigo es negro."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Colega",
+       "¿De qué color es el uniforme?"
+      ]
+     ],
+     "right": "Es blanco y negro.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Колега питає про колір уніформи. Відповідаємо: es blanco y negro."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Blanco» означає «білий».",
+     "answer": true,
+     "why": "Blanco: білий."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «жовтий». Слово починається на a.",
+     "sentence": "El paraguas es ___.",
+     "answers": [
+      "amarillo"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Жовтий: amarillo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери кольори.",
+     "right": [
+      "Amarillo",
+      "Negro",
+      "Blanco"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Amarillo, negro, blanco: жовтий, чорний, білий."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El uniforme es blanco|Gracias|Hola].",
+     "why": "El uniforme es blanco: уніформа біла."
+    }
+   ]
+  },
+  {
+   "title": "Кольори: практика",
+   "goal": "Закріпити шість кольорів і питання про колір.",
+   "repeat": [
+    "Rojo",
+    "Azul",
+    "Verde",
+    "Amarillo",
+    "Negro",
+    "Blanco",
+    "¿De qué color es?",
+    "Es blanco y negro"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Negro» означає «чорний».",
+     "answer": true,
+     "why": "Negro: чорний."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿De qué color es el abrigo?",
+      "Pablo: Es negro.",
+      "Marta: ¿Y el paraguas?",
+      "Pablo: Es azul."
+     ],
+     "why": "Спершу питання про пальто й відповідь, далі питання про парасольку й відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Rojo",
+       "червоний"
+      ],
+      [
+       "Azul",
+       "синій"
+      ],
+      [
+       "Verde",
+       "зелений"
+      ],
+      [
+       "Amarillo",
+       "жовтий"
+      ],
+      [
+       "Blanco",
+       "білий"
+      ]
+     ],
+     "why": "Шість кольорів: червоний, синій, зелений, жовтий, білий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що уніформа зелена.",
+     "right": "El uniforme es verde.",
+     "wrong": [
+      "El uniforme es verde la silla y la luz.",
+      "El uniforme es verde el pan y la cama."
+     ],
+     "why": "Уніформа зелена: el uniforme es verde."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «червоний». Слово починається на r.",
+     "sentence": "El abrigo es ___.",
+     "answers": [
+      "rojo"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Червоний: rojo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[¿De qué color es?|Gracias|Hola] Es rojo.",
+     "why": "De qué color es: якого це кольору."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що уніформа біла й чорна.",
+     "right": "El uniforme es blanco y negro.",
+     "wrong": [
+      "El uniforme es blanco y negro la silla, la luz.",
+      "El uniforme es blanco y negro el pan, gracias."
+     ],
+     "why": "Біла й чорна: es blanco y negro."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери кольори.",
+     "right": [
+      "Rojo",
+      "Amarillo",
+      "Blanco"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Rojo, amarillo, blanco: червоний, жовтий, білий."
+    }
+   ]
+  },
+  {
+   "title": "Сірий, коричневий, темний, світлий",
+   "goal": "Назвати сірий і коричневий та сказати «темно-синій» і «світло-зелений».",
+   "repeat": [
+    "Es grande",
+    "El abrigo",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Gris",
+     "uk": "сірий",
+     "say": "гріс",
+     "exCs": "El abrigo es gris.",
+     "exUk": "Пальто сіре."
+    },
+    {
+     "cs": "Marrón",
+     "uk": "коричневий",
+     "say": "маррон",
+     "exCs": "El paraguas es marrón.",
+     "exUk": "Парасолька коричнева."
+    },
+    {
+     "cs": "Azul oscuro",
+     "uk": "темно-синій",
+     "say": "асуль оскуро",
+     "exCs": "El paraguas es azul oscuro.",
+     "exUk": "Парасолька темно-синя."
+    },
+    {
+     "cs": "Verde claro",
+     "uk": "світло-зелений",
+     "say": "верде кларо",
+     "exCs": "El uniforme es verde claro.",
+     "exUk": "Уніформа світло-зелена."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Marrón» означає «коричневий».",
+     "answer": true,
+     "why": "Marrón: коричневий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що пальто сіре.",
+     "right": "El abrigo es gris.",
+     "wrong": [
+      "El abrigo es gris la silla y la luz.",
+      "El abrigo es gris el pan y la cama."
+     ],
+     "why": "Пальто сіре: el abrigo es gris."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Gris",
+       "сірий"
+      ],
+      [
+       "Marrón",
+       "коричневий"
+      ],
+      [
+       "Azul oscuro",
+       "темно-синій"
+      ],
+      [
+       "Verde claro",
+       "світло-зелений"
+      ]
+     ],
+     "why": "Сірий, коричневий, темний і світлий."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що парасолька темно-синя.",
+     "right": "El paraguas es azul oscuro.",
+     "wrong": [
+      "El paraguas es azul oscuro la silla, la luz.",
+      "El paraguas es azul oscuro el pan, gracias."
+     ],
+     "why": "Парасолька темно-синя: el paraguas es azul oscuro."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Es grande el abrigo?"
+      ]
+     ],
+     "right": "Sí, es grande y gris.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про розмір пальта. Відповідаємо: sí, es grande y gris."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сірий». Слово починається на g.",
+     "sentence": "El abrigo es ___.",
+     "answers": [
+      "gris"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Сірий: gris."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери кольори.",
+     "right": [
+      "Gris",
+      "Marrón",
+      "Azul oscuro"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Gris, marrón, azul oscuro: сірий, коричневий, темно-синій."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El uniforme es verde claro|Gracias|Hola].",
+     "why": "El uniforme es verde claro: уніформа світло-зелена."
+    }
+   ]
+  },
+  {
+   "title": "Світлофор",
+   "goal": "Сказати, який колір горить на світлофорі.",
+   "repeat": [
+    "Rojo",
+    "Verde",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El semáforo",
+     "uk": "світлофор",
+     "say": "ель семафоро",
+     "exCs": "El semáforo está en rojo.",
+     "exUk": "Світлофор червоний."
+    },
+    {
+     "cs": "Está en rojo",
+     "uk": "горить червоний",
+     "say": "еста ен рохо",
+     "exCs": "Está en rojo, esperamos.",
+     "exUk": "Горить червоний, чекаємо."
+    },
+    {
+     "cs": "Está en verde",
+     "uk": "горить зелений",
+     "say": "еста ен верде",
+     "exCs": "Está en verde, vamos.",
+     "exUk": "Горить зелений, ідемо."
+    },
+    {
+     "cs": "Está en amarillo",
+     "uk": "горить жовтий",
+     "say": "еста ен амарійо",
+     "exCs": "Está en amarillo, cuidado.",
+     "exUk": "Горить жовтий, обережно."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що горить зелений.",
+     "right": "Está en verde.",
+     "wrong": [
+      "Está en verde la silla, la luz.",
+      "Está en verde el pan, gracias."
+     ],
+     "why": "Горить зелений: está en verde."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що світлофор червоний.",
+     "right": "El semáforo está en rojo.",
+     "wrong": [
+      "El semáforo está en rojo la silla y la luz.",
+      "El semáforo está en rojo el pan y la cama."
+     ],
+     "why": "Світлофор червоний: el semáforo está en rojo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El semáforo",
+       "світлофор"
+      ],
+      [
+       "Está en rojo",
+       "горить червоний"
+      ],
+      [
+       "Está en verde",
+       "горить зелений"
+      ],
+      [
+       "Está en amarillo",
+       "горить жовтий"
+      ]
+     ],
+     "why": "Світлофор і його кольори."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Está en amarillo» означає «горить жовтий».",
+     "answer": true,
+     "why": "Está en amarillo: горить жовтий."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Colega",
+       "¿De qué color está el semáforo?"
+      ]
+     ],
+     "right": "Está en rojo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Колега питає про світлофор. Відповідаємо: está en rojo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El semáforo|Gracias|Hola] está en rojo.",
+     "why": "El semáforo: світлофор."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «зелений». Слово починається на v.",
+     "sentence": "El semáforo está en ___.",
+     "answers": [
+      "verde"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Зелений: verde."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про світлофор.",
+     "right": [
+      "El semáforo",
+      "Está en rojo",
+      "Está en verde"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El semáforo, está en rojo, está en verde: про світлофор."
+    }
+   ]
+  },
+  {
+   "title": "Кольори й світлофор: практика",
+   "goal": "Закріпити сірий, коричневий, темний, світлий і світлофор.",
+   "repeat": [
+    "Gris",
+    "Marrón",
+    "Azul oscuro",
+    "Verde claro",
+    "El semáforo",
+    "Está en rojo",
+    "Está en verde",
+    "Está en amarillo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Gris",
+       "сірий"
+      ],
+      [
+       "Marrón",
+       "коричневий"
+      ],
+      [
+       "Azul oscuro",
+       "темно-синій"
+      ],
+      [
+       "Verde claro",
+       "світло-зелений"
+      ],
+      [
+       "El semáforo",
+       "світлофор"
+      ]
+     ],
+     "why": "Кольори й світлофор."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: ¿De qué color está el semáforo?",
+      "Marta: Está en rojo.",
+      "Pablo: ¿Y ahora?",
+      "Marta: Ahora está en verde."
+     ],
+     "why": "Спершу питання про колір світлофора й відповідь, далі питання «а тепер?» і відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Verde claro» означає «світло-зелений».",
+     "answer": true,
+     "why": "Verde claro: світло-зелений."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що горить жовтий.",
+     "right": "Está en amarillo.",
+     "wrong": [
+      "Está en amarillo la silla y la luz.",
+      "Está en amarillo el pan y la cama."
+     ],
+     "why": "Горить жовтий: está en amarillo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «коричневий». Слово починається на m.",
+     "sentence": "El paraguas es ___.",
+     "answers": [
+      "marron"
+     ],
+     "hint": "Шість літер.",
+     "why": "Коричневий: marrón."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El semáforo [está en rojo|gracias|hola], esperamos.",
+     "why": "Está en rojo: горить червоний."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про світлофор.",
+     "right": [
+      "Está en rojo",
+      "Está en verde",
+      "Está en amarillo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Está en rojo, está en verde, está en amarillo: про світлофор."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що пальто сіре.",
+     "right": "El abrigo es gris.",
+     "wrong": [
+      "El abrigo es gris la silla, la luz.",
+      "El abrigo es gris el pan, gracias."
+     ],
+     "why": "Пальто сіре: el abrigo es gris."
+    }
+   ]
+  },
+  {
+   "title": "Мій улюблений колір",
+   "goal": "Сказати, який колір тобі подобається чи ні.",
+   "repeat": [
+    "Me gusta",
+    "No me gusta",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Mi color favorito",
+     "uk": "мій улюблений колір",
+     "say": "мі колор фаворіто",
+     "exCs": "Mi color favorito es el azul.",
+     "exUk": "Мій улюблений колір синій."
+    },
+    {
+     "cs": "Me gusta el rojo",
+     "uk": "мені подобається червоний",
+     "say": "ме густа ель рохо",
+     "exCs": "Me gusta el rojo, gracias.",
+     "exUk": "Мені подобається червоний, дякую."
+    },
+    {
+     "cs": "Me gusta el azul",
+     "uk": "мені подобається синій",
+     "say": "ме густа ель асуль",
+     "exCs": "Me gusta el azul y el verde.",
+     "exUk": "Мені подобається синій і зелений."
+    },
+    {
+     "cs": "No me gusta el negro",
+     "uk": "мені не подобається чорний",
+     "say": "но ме густа ель негро",
+     "exCs": "No me gusta el negro.",
+     "exUk": "Мені не подобається чорний."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cuál es tu color favorito?"
+      ]
+     ],
+     "right": "Me gusta el azul.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про улюблений колір. Відповідаємо: me gusta el azul."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Mi color favorito",
+       "мій улюблений колір"
+      ],
+      [
+       "Me gusta el rojo",
+       "мені подобається червоний"
+      ],
+      [
+       "Me gusta el azul",
+       "мені подобається синій"
+      ],
+      [
+       "No me gusta el negro",
+       "мені не подобається чорний"
+      ]
+     ],
+     "why": "Улюблений колір і смаки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тобі подобається червоний.",
+     "right": "Me gusta el rojo.",
+     "wrong": [
+      "Me gusta el rojo la silla y la luz.",
+      "Me gusta el rojo el pan y la cama."
+     ],
+     "why": "Мені подобається червоний: me gusta el rojo."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«No me gusta el negro» означає «мені не подобається чорний».",
+     "answer": true,
+     "why": "No me gusta el negro: мені не подобається чорний."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що тобі подобається синій.",
+     "right": "Me gusta el azul.",
+     "wrong": [
+      "Me gusta el azul la silla, la luz.",
+      "Me gusta el azul el pan, gracias."
+     ],
+     "why": "Мені подобається синій: me gusta el azul."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «чорний». Слово починається на n.",
+     "sentence": "No me gusta el ___.",
+     "answers": [
+      "negro"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Чорний: negro."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про смаки.",
+     "right": [
+      "Me gusta el rojo",
+      "Me gusta el azul",
+      "No me gusta el negro"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Me gusta el rojo, me gusta el azul, no me gusta el negro: про смаки."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Mi color favorito|Gracias|Hola] es el azul.",
+     "why": "Mi color favorito: мій улюблений колір."
+    }
+   ]
+  },
+  {
+   "title": "У крамниці: інший колір",
+   "goal": "Спитати в крамниці про інший колір і сказати, який хочеш.",
+   "repeat": [
+    "Perdone",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Otro color",
+     "uk": "інший колір",
+     "say": "отро колор",
+     "exCs": "¿Lo tiene en otro color?",
+     "exUk": "Чи є це в іншому кольорі?"
+    },
+    {
+     "cs": "¿Lo tiene en negro?",
+     "uk": "чи є це чорним",
+     "say": "ло тьєне ен негро",
+     "exCs": "Perdone, ¿lo tiene en negro?",
+     "exUk": "Перепрошую, чи є це чорним?"
+    },
+    {
+     "cs": "¿Lo tiene en azul?",
+     "uk": "чи є це синім",
+     "say": "ло тьєне ен асуль",
+     "exCs": "¿Lo tiene en azul?",
+     "exUk": "Чи є це синім?"
+    },
+    {
+     "cs": "Lo quiero en blanco",
+     "uk": "хочу це білим",
+     "say": "ло кьєро ен бланко",
+     "exCs": "Lo quiero en blanco, gracias.",
+     "exUk": "Хочу це білим, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш у крамниці, чи є це чорним.",
+     "right": "¿Lo tiene en negro?",
+     "wrong": [
+      "¿Lo tiene en negro la silla y la luz?",
+      "¿Lo tiene en negro el pan, gracias?"
+     ],
+     "why": "У чорному: ¿lo tiene en negro?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш це білим.",
+     "right": "Lo quiero en blanco.",
+     "wrong": [
+      "Lo quiero en blanco la silla, la luz.",
+      "Lo quiero en blanco el pan, gracias."
+     ],
+     "why": "Хочу білим: lo quiero en blanco."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Otro color",
+       "інший колір"
+      ],
+      [
+       "¿Lo tiene en negro?",
+       "чи є це чорним"
+      ],
+      [
+       "¿Lo tiene en azul?",
+       "чи є це синім"
+      ],
+      [
+       "Lo quiero en blanco",
+       "хочу це білим"
+      ]
+     ],
+     "why": "Попросити інший колір."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Otro color» означає «інший колір».",
+     "answer": true,
+     "why": "Otro color: інший колір."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Qué color quiere?"
+      ]
+     ],
+     "right": "Lo quiero en blanco.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає про колір. Відповідаємо: lo quiero en blanco."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «інший». Слово починається на o.",
+     "sentence": "Quiero ___ color.",
+     "answers": [
+      "otro"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Інший: otro."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, [¿lo tiene en azul?|gracias|hola]",
+     "why": "¿Lo tiene en azul?: чи є це синім."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про колір у крамниці.",
+     "right": [
+      "Otro color",
+      "¿Lo tiene en negro?",
+      "Lo quiero en blanco"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Otro color, ¿lo tiene en negro?, lo quiero en blanco: у крамниці."
+    }
+   ]
+  },
+  {
+   "title": "Колір у повідомленнях",
+   "goal": "Прочитати повідомлення про колір одягу, світлофор і смаки.",
+   "repeat": [
+    "Azul oscuro",
+    "Verde claro",
+    "El semáforo",
+    "Está en rojo",
+    "Mi color favorito",
+    "Me gusta el rojo",
+    "¿Lo tiene en negro?",
+    "Otro color"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Mi color favorito es el azul. Me gusta el rojo, pero el abrigo es azul oscuro. ¿Lo tienen en otro color?",
+     "question": "Якого кольору пальто в Марти?",
+     "right": "Темно-синього",
+     "wrong": [
+      "Світло-зеленого, як уніформа",
+      "Білого й чорного, як парасолька"
+     ],
+     "why": "El abrigo es azul oscuro: пальто темно-синє."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Verde claro",
+       "світло-зелений"
+      ],
+      [
+       "¿Lo tiene en negro?",
+       "чи є це чорним"
+      ],
+      [
+       "Está en verde",
+       "горить зелений"
+      ],
+      [
+       "Mi color favorito",
+       "мій улюблений колір"
+      ],
+      [
+       "Me gusta el rojo",
+       "мені подобається червоний"
+      ]
+     ],
+     "why": "Слова про колір."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Jefe",
+     "body": "Buenos días. El semáforo está en rojo, esperamos. Mañana el uniforme es blanco, por favor.",
+     "question": "Який колір горить на світлофорі?",
+     "right": "Червоний",
+     "wrong": [
+      "Зелений, їдемо одразу",
+      "Жовтий, але вже пізно"
+     ],
+     "why": "El semáforo está en rojo: на світлофорі червоний."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Mi color favorito» означає «мій улюблений колір».",
+     "answer": true,
+     "why": "Mi color favorito: мій улюблений колір."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Te gusta el verde?"
+      ]
+     ],
+     "right": "No, no me gusta el verde.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про зелений. Відповідаємо: no, no me gusta el verde."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що горить червоний.",
+     "right": "Está en rojo.",
+     "wrong": [
+      "Está en rojo la silla y la luz.",
+      "Está en rojo el pan y la cama."
+     ],
+     "why": "Горить червоний: está en rojo."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Мені подобається червоний». Почни зі слова «Me».",
+     "sentence": "Me gusta el rojo",
+     "why": "Спершу me gusta, потім el rojo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Azul oscuro|Gracias|Hola]",
+     "why": "Azul oscuro: темно-синій."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про колір.",
+     "right": [
+      "Azul oscuro",
+      "El semáforo",
+      "Otro color"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Azul oscuro, el semáforo, otro color: слова про колір."
+    }
+   ]
+  },
+  {
+   "title": "Кольори: повторення",
+   "goal": "Закріпити кольори, світлофор, смаки й слова для крамниці.",
+   "repeat": [
+    "Gris",
+    "Marrón",
+    "Verde claro",
+    "Está en verde",
+    "No me gusta el negro",
+    "Lo quiero en blanco",
+    "Me gusta el azul",
+    "Blanco"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Lo quiero en blanco» означає «хочу це білим».",
+     "answer": true,
+     "why": "Lo quiero en blanco: хочу це білим."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Світлий чи темний?",
+     "groups": {
+      "Світлі": [
+       "Blanco",
+       "Amarillo",
+       "Verde claro"
+      ],
+      "Темні": [
+       "Negro",
+       "Azul oscuro",
+       "Marrón"
+      ]
+     },
+     "why": "Blanco, amarillo, verde claro: світлі кольори. Negro, azul oscuro, marrón: темні."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "¿De qué {color} es?",
+      "El {semáforo} está en rojo.",
+      "No me {gusta} el negro."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Color, semáforo, gusta. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Gris",
+       "сірий"
+      ],
+      [
+       "Está en verde",
+       "горить зелений"
+      ],
+      [
+       "No me gusta el negro",
+       "мені не подобається чорний"
+      ],
+      [
+       "Lo quiero en blanco",
+       "хочу це білим"
+      ]
+     ],
+     "why": "Кольори й смаки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тобі подобається синій.",
+     "right": "Me gusta el azul.",
+     "wrong": [
+      "Me gusta el azul la silla y la luz.",
+      "Me gusta el azul el pan y la cama."
+     ],
+     "why": "Мені подобається синій: me gusta el azul."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «зелений». Слово починається на v.",
+     "sentence": "Está en ___.",
+     "answers": [
+      "verde"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Зелений: verde."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Lo quiere en negro?"
+      ]
+     ],
+     "right": "No, lo quiero en blanco.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає про чорний. Відповідаємо: no, lo quiero en blanco."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про колір.",
+     "right": [
+      "Gris",
+      "Marrón",
+      "Verde claro"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Gris, marrón, verde claro: слова про колір."
+    }
+   ]
+  }
+ ]
+}
