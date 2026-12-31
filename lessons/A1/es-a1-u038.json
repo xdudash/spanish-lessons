@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u038",
+ "lessons": [
+  {
+   "title": "Рослини й горщики",
+   "goal": "Назвати рослину, горщик, насіння й землю.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La planta",
+     "uk": "рослина",
+     "say": "ла планта",
+     "exCs": "La planta está aquí.",
+     "exUk": "Рослина тут."
+    },
+    {
+     "cs": "La maceta",
+     "uk": "квітковий горщик",
+     "say": "ла масета",
+     "exCs": "La maceta está aquí.",
+     "exUk": "Горщик тут."
+    },
+    {
+     "cs": "La semilla",
+     "uk": "насіння",
+     "say": "ла семійя",
+     "exCs": "La semilla está aquí.",
+     "exUk": "Насіння тут."
+    },
+    {
+     "cs": "La tierra",
+     "uk": "земля",
+     "say": "ла тьєрра",
+     "exCs": "La tierra está aquí.",
+     "exUk": "Земля тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що рослина тут.",
+     "right": "La planta está aquí.",
+     "wrong": [
+      "La planta está aquí la silla y la luz.",
+      "La planta está aquí el pan y la cama."
+     ],
+     "why": "Рослина тут: la planta está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La planta",
+       "рослина"
+      ],
+      [
+       "La maceta",
+       "квітковий горщик"
+      ],
+      [
+       "La semilla",
+       "насіння"
+      ],
+      [
+       "La tierra",
+       "земля"
+      ]
+     ],
+     "why": "Рослина, квітковий горщик, насіння і земля."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що горщик на балконі.",
+     "right": "La maceta está en el balcón.",
+     "wrong": [
+      "La maceta está en el balcón la silla, la luz.",
+      "La maceta está en el balcón el pan, gracias."
+     ],
+     "why": "Горщик на балконі: la maceta está en el balcón."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La tierra» означає «земля».",
+     "answer": true,
+     "why": "La tierra: земля, у якій ростуть рослини."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué necesitas?"
+      ]
+     ],
+     "right": "Una maceta, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що потрібно. Потрібен горщик: una maceta, gracias."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «земля». Слово починається на t.",
+     "sentence": "La planta necesita ___ nueva.",
+     "answers": [
+      "tierra"
+     ],
+     "hint": "Шість літер.",
+     "why": "Земля: tierra."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pongo la planta en [la maceta|gracias|hola].",
+     "why": "Pongo la planta en la maceta: саджу рослину в горщик."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про рослини.",
+     "right": [
+      "La planta",
+      "La maceta",
+      "La semilla"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La planta, la maceta, la semilla: рослина, горщик, насіння."
+    }
+   ]
+  },
+  {
+   "title": "Поливаємо й садимо",
+   "goal": "Сказати «поливати рослини», «обрізати», «садити» і «сіяти».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Regar las plantas",
+     "uk": "поливати рослини",
+     "say": "регар лас плантас",
+     "exCs": "Voy a regar las plantas.",
+     "exUk": "Піду поливати рослини."
+    },
+    {
+     "cs": "Podar",
+     "uk": "обрізати",
+     "say": "подар",
+     "exCs": "Voy a podar el rosal.",
+     "exUk": "Піду обрізати кущ троянд."
+    },
+    {
+     "cs": "Plantar",
+     "uk": "садити",
+     "say": "плантар",
+     "exCs": "Voy a plantar flores.",
+     "exUk": "Піду садити квіти."
+    },
+    {
+     "cs": "Sembrar",
+     "uk": "сіяти",
+     "say": "сембрар",
+     "exCs": "Voy a sembrar tomates.",
+     "exUk": "Піду сіяти помідори."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Regar las plantas",
+       "поливати рослини"
+      ],
+      [
+       "Podar",
+       "обрізати"
+      ],
+      [
+       "Plantar",
+       "садити"
+      ],
+      [
+       "Sembrar",
+       "сіяти"
+      ]
+     ],
+     "why": "Поливати рослини, обрізати, садити і сіяти."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що підеш поливати рослини.",
+     "right": "Voy a regar las plantas.",
+     "wrong": [
+      "Voy a regar las plantas la silla y la luz.",
+      "Voy a regar las plantas el pan y la cama."
+     ],
+     "why": "Піду поливати рослини: voy a regar las plantas."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що підеш обрізати дерево.",
+     "right": "Voy a podar el árbol.",
+     "wrong": [
+      "Voy a podar el árbol la silla, la luz.",
+      "Voy a podar el árbol el pan, gracias."
+     ],
+     "why": "Піду обрізати дерево: voy a podar el árbol."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué haces hoy?"
+      ]
+     ],
+     "right": "Voy a plantar.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що робимо сьогодні. Садимо: voy a plantar."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Sembrar» означає «сіяти».",
+     "answer": true,
+     "why": "Sembrar: сіяти насіння."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «поливати». Слово починається на r.",
+     "sentence": "Hay que ___ las plantas cada día.",
+     "answers": [
+      "regar"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Поливати: regar."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери садові роботи.",
+     "right": [
+      "Regar las plantas",
+      "Podar",
+      "Plantar"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Regar las plantas, podar, plantar: поливати, обрізати, садити."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En primavera voy a [sembrar|gracias|hola] tomates.",
+     "why": "En primavera voy a sembrar tomates: навесні посіяти помідори."
+    }
+   ]
+  },
+  {
+   "title": "Рослини: практика",
+   "goal": "Закріпити слова про рослини й садові роботи.",
+   "repeat": [
+    "La planta",
+    "La maceta",
+    "La semilla",
+    "La tierra",
+    "Regar las plantas",
+    "Podar",
+    "Plantar",
+    "Sembrar"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Podar» означає «обрізати».",
+     "answer": true,
+     "why": "Podar: обрізати гілки."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, ¿dónde pongo la maceta?",
+      "Marta: En la terraza, al sol.",
+      "Pablo: ¿Y las semillas?",
+      "Marta: Voy a sembrar hoy."
+     ],
+     "why": "Спершу питання про горщик, далі відповідь, питання про насіння і фінал."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La planta",
+       "рослина"
+      ],
+      [
+       "La maceta",
+       "квітковий горщик"
+      ],
+      [
+       "La semilla",
+       "насіння"
+      ],
+      [
+       "La tierra",
+       "земля"
+      ],
+      [
+       "Regar las plantas",
+       "поливати рослини"
+      ]
+     ],
+     "why": "Рослина, квітковий горщик, насіння, земля і поливати рослини."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що будеш садити тут.",
+     "right": "Voy a plantar aquí.",
+     "wrong": [
+      "Voy a plantar aquí la silla y la luz.",
+      "Voy a plantar aquí el pan y la cama."
+     ],
+     "why": "Буду садити тут: voy a plantar aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «обрізати». Слово починається на p.",
+     "sentence": "Hay que ___ el rosal.",
+     "answers": [
+      "podar"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Обрізати: podar."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pongo la tierra en [la maceta|gracias|hola].",
+     "why": "Pongo la tierra en la maceta: насипаю землю в горщик."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що підеш сіяти.",
+     "right": "Voy a sembrar hoy.",
+     "wrong": [
+      "Voy a sembrar hoy la silla, la luz.",
+      "Voy a sembrar hoy el pan, gracias."
+     ],
+     "why": "Піду сіяти: voy a sembrar hoy."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери садові роботи.",
+     "right": [
+      "Plantar",
+      "Sembrar",
+      "Regar las plantas"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Plantar, sembrar, regar las plantas: садити, сіяти, поливати."
+    }
+   ]
+  },
+  {
+   "title": "Садові інструменти",
+   "goal": "Назвати лопату, граблі, шланг і секатор.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La pala",
+     "uk": "лопата",
+     "say": "ла пала",
+     "exCs": "La pala está aquí.",
+     "exUk": "Лопата тут."
+    },
+    {
+     "cs": "El rastrillo",
+     "uk": "граблі",
+     "say": "ель растрійо",
+     "exCs": "El rastrillo está aquí.",
+     "exUk": "Граблі тут."
+    },
+    {
+     "cs": "La manguera",
+     "uk": "шланг",
+     "say": "ла мангера",
+     "exCs": "La manguera está aquí.",
+     "exUk": "Шланг тут."
+    },
+    {
+     "cs": "Las tijeras de podar",
+     "uk": "секатор",
+     "say": "лас тіхерас де подар",
+     "exCs": "Las tijeras de podar están aquí.",
+     "exUk": "Секатор тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El rastrillo» означає «граблі».",
+     "answer": true,
+     "why": "El rastrillo: граблі, ними збирають листя."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що лопата тут.",
+     "right": "La pala está aquí.",
+     "wrong": [
+      "La pala está aquí la silla y la luz.",
+      "La pala está aquí el pan y la cama."
+     ],
+     "why": "Лопата тут: la pala está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La pala",
+       "лопата"
+      ],
+      [
+       "El rastrillo",
+       "граблі"
+      ],
+      [
+       "La manguera",
+       "шланг"
+      ],
+      [
+       "Las tijeras de podar",
+       "секатор"
+      ]
+     ],
+     "why": "Лопата, граблі, шланг і секатор."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що шланг у саду.",
+     "right": "La manguera está en el jardín.",
+     "wrong": [
+      "La manguera está en el jardín la silla, la luz.",
+      "La manguera está en el jardín el pan, gracias."
+     ],
+     "why": "Шланг у саду: la manguera está en el jardín."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué cojo?"
+      ]
+     ],
+     "right": "Las tijeras de podar.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що взяти. Секатор: las tijeras de podar."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «лопата». Слово починається на p.",
+     "sentence": "Cavo un hoyo con la ___.",
+     "answers": [
+      "pala"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Лопата: pala."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери садові інструменти.",
+     "right": [
+      "La pala",
+      "La manguera",
+      "Las tijeras de podar"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La pala, la manguera, las tijeras de podar: лопата, шланг, секатор."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Recojo las hojas con [el rastrillo|gracias|hola].",
+     "why": "Recojo las hojas con el rastrillo: листя збираю граблями."
+    }
+   ]
+  },
+  {
+   "title": "Газон і паркан",
+   "goal": "Сказати «косити газон» і назвати газон, газонокосарку й паркан.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El césped",
+     "uk": "газон",
+     "say": "ель сеспед",
+     "exCs": "El césped está aquí.",
+     "exUk": "Газон тут."
+    },
+    {
+     "cs": "Cortar el césped",
+     "uk": "косити газон",
+     "say": "кортар ель сеспед",
+     "exCs": "Voy a cortar el césped.",
+     "exUk": "Піду косити газон."
+    },
+    {
+     "cs": "La cortadora de césped",
+     "uk": "газонокосарка",
+     "say": "ла кортадора де сеспед",
+     "exCs": "La cortadora de césped está aquí.",
+     "exUk": "Газонокосарка тут."
+    },
+    {
+     "cs": "La valla",
+     "uk": "паркан",
+     "say": "ла бійя",
+     "exCs": "La valla está aquí.",
+     "exUk": "Паркан тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що газонокосарка в гаражі.",
+     "right": "La cortadora de césped está en el garaje.",
+     "wrong": [
+      "La cortadora de césped está en el garaje la silla, la luz.",
+      "La cortadora de césped está en el garaje el pan, gracias."
+     ],
+     "why": "Газонокосарка в гаражі: la cortadora de césped está en el garaje."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що паркан тут.",
+     "right": "La valla está aquí.",
+     "wrong": [
+      "La valla está aquí la silla y la luz.",
+      "La valla está aquí el pan y la cama."
+     ],
+     "why": "Паркан тут: la valla está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El césped",
+       "газон"
+      ],
+      [
+       "Cortar el césped",
+       "косити газон"
+      ],
+      [
+       "La cortadora de césped",
+       "газонокосарка"
+      ],
+      [
+       "La valla",
+       "паркан"
+      ]
+     ],
+     "why": "Газон, косити газон, газонокосарка і паркан."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La valla» означає «паркан».",
+     "answer": true,
+     "why": "La valla: паркан навколо саду."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué haces hoy?"
+      ]
+     ],
+     "right": "Cortar el césped.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що робимо сьогодні. Косимо газон: cortar el césped."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «газон». Слово починається на c.",
+     "sentence": "Los niños juegan en el ___.",
+     "answers": [
+      "cesped"
+     ],
+     "hint": "Шість літер.",
+     "why": "Газон: césped."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mañana voy a [cortar el césped|gracias|hola].",
+     "why": "Mañana voy a cortar el césped: завтра піду косити газон."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про сад.",
+     "right": [
+      "El césped",
+      "La valla",
+      "La cortadora de césped"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El césped, la valla, la cortadora de césped: газон, паркан, газонокосарка."
+    }
+   ]
+  },
+  {
+   "title": "Інструменти й газон: практика",
+   "goal": "Закріпити садові інструменти й догляд за газоном.",
+   "repeat": [
+    "La pala",
+    "El rastrillo",
+    "La manguera",
+    "Las tijeras de podar",
+    "El césped",
+    "Cortar el césped",
+    "La cortadora de césped",
+    "La valla"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La pala",
+       "лопата"
+      ],
+      [
+       "El rastrillo",
+       "граблі"
+      ],
+      [
+       "La manguera",
+       "шланг"
+      ],
+      [
+       "Las tijeras de podar",
+       "секатор"
+      ],
+      [
+       "El césped",
+       "газон"
+      ]
+     ],
+     "why": "Лопата, граблі, шланг, секатор і газон."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, ¿dónde está la manguera?",
+      "Marta: En el garaje, junto a la pala.",
+      "Pablo: Voy a cortar el césped.",
+      "Marta: Vale. Luego usa el rastrillo."
+     ],
+     "why": "Спершу питання про шланг, далі відповідь, план Пабло й фінал."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La cortadora de césped» означає «газонокосарка».",
+     "answer": true,
+     "why": "La cortadora de césped: газонокосарка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що паркан у саду.",
+     "right": "La valla está en el jardín.",
+     "wrong": [
+      "La valla está en el jardín la silla y la luz.",
+      "La valla está en el jardín el pan y la cama."
+     ],
+     "why": "Паркан у саду: la valla está en el jardín."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «шланг». Слово починається на m.",
+     "sentence": "Riego con la ___.",
+     "answers": [
+      "manguera"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Шланг: manguera."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para cortar ramas uso [las tijeras de podar|gracias|hola].",
+     "why": "Para cortar ramas uso las tijeras de podar: гілки ріжу секатором."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери речі в саду.",
+     "right": [
+      "La pala",
+      "El rastrillo",
+      "La valla"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La pala, el rastrillo, la valla: лопата, граблі, паркан."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що підеш косити газон.",
+     "right": "Voy a cortar el césped.",
+     "wrong": [
+      "Voy a cortar el césped la silla, la luz.",
+      "Voy a cortar el césped el pan, gracias."
+     ],
+     "why": "Піду косити газон: voy a cortar el césped."
+    }
+   ]
+  },
+  {
+   "title": "Город і добриво",
+   "goal": "Назвати город і добриво та сказати «рости» й «цвісти».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El huerto",
+     "uk": "город",
+     "say": "ель уерто",
+     "exCs": "El huerto está aquí.",
+     "exUk": "Город тут."
+    },
+    {
+     "cs": "El abono",
+     "uk": "добриво",
+     "say": "ель абоно",
+     "exCs": "El abono está aquí.",
+     "exUk": "Добриво тут."
+    },
+    {
+     "cs": "Crecer",
+     "uk": "рости",
+     "say": "кресер",
+     "exCs": "Los tomates van a crecer.",
+     "exUk": "Помідори виростуть."
+    },
+    {
+     "cs": "Florecer",
+     "uk": "цвісти",
+     "say": "флоресер",
+     "exCs": "Las rosas van a florecer.",
+     "exUk": "Троянди зацвітуть."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué pasa con las rosas?"
+      ]
+     ],
+     "right": "Van a florecer.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про троянди. Вони зацвітуть: van a florecer."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El huerto",
+       "город"
+      ],
+      [
+       "El abono",
+       "добриво"
+      ],
+      [
+       "Crecer",
+       "рости"
+      ],
+      [
+       "Florecer",
+       "цвісти"
+      ]
+     ],
+     "why": "Город, добриво, рости і цвісти."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що город тут.",
+     "right": "El huerto está aquí.",
+     "wrong": [
+      "El huerto está aquí la silla y la luz.",
+      "El huerto está aquí el pan y la cama."
+     ],
+     "why": "Город тут: el huerto está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Crecer» означає «рости».",
+     "answer": true,
+     "why": "Crecer: рости, ставати більшим."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що добриво в гаражі.",
+     "right": "El abono está en el garaje.",
+     "wrong": [
+      "El abono está en el garaje la silla, la luz.",
+      "El abono está en el garaje el pan, gracias."
+     ],
+     "why": "Добриво в гаражі: el abono está en el garaje."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «город». Слово починається на h.",
+     "sentence": "Cultivo tomates en el ___.",
+     "answers": [
+      "huerto"
+     ],
+     "hint": "Шість літер.",
+     "why": "Город: huerto."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про город.",
+     "right": [
+      "El huerto",
+      "El abono",
+      "Crecer"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El huerto, el abono, crecer: город, добриво, рости."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Los tomates van a [crecer|gracias|hola] pronto.",
+     "why": "Los tomates van a crecer pronto: помідори скоро виростуть."
+    }
+   ]
+  },
+  {
+   "title": "Відпочинок у саду",
+   "goal": "Назвати барбекю, гамак, парасолю від сонця й тінь.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La barbacoa",
+     "uk": "барбекю",
+     "say": "ла барбакоа",
+     "exCs": "La barbacoa está aquí.",
+     "exUk": "Барбекю тут."
+    },
+    {
+     "cs": "La hamaca",
+     "uk": "гамак",
+     "say": "ла амака",
+     "exCs": "La hamaca está aquí.",
+     "exUk": "Гамак тут."
+    },
+    {
+     "cs": "La sombrilla",
+     "uk": "парасоля від сонця",
+     "say": "ла сомбрійя",
+     "exCs": "La sombrilla está aquí.",
+     "exUk": "Парасоля від сонця тут."
+    },
+    {
+     "cs": "La sombra",
+     "uk": "тінь",
+     "say": "ла сомбра",
+     "exCs": "Estamos a la sombra.",
+     "exUk": "Ми в тіні."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що барбекю тут.",
+     "right": "La barbacoa está aquí.",
+     "wrong": [
+      "La barbacoa está aquí la silla y la luz.",
+      "La barbacoa está aquí el pan y la cama."
+     ],
+     "why": "Барбекю тут: la barbacoa está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що гамак у саду.",
+     "right": "La hamaca está en el jardín.",
+     "wrong": [
+      "La hamaca está en el jardín la silla, la luz.",
+      "La hamaca está en el jardín el pan, gracias."
+     ],
+     "why": "Гамак у саду: la hamaca está en el jardín."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La barbacoa",
+       "барбекю"
+      ],
+      [
+       "La hamaca",
+       "гамак"
+      ],
+      [
+       "La sombrilla",
+       "парасоля від сонця"
+      ],
+      [
+       "La sombra",
+       "тінь"
+      ]
+     ],
+     "why": "Барбекю, гамак, парасоля від сонця і тінь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La sombrilla» означає «парасоля від сонця».",
+     "answer": true,
+     "why": "La sombrilla: парасоля, що дає тінь."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde nos sentamos?"
+      ]
+     ],
+     "right": "A la sombra.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де сядемо. У тіні: a la sombra."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «гамак». Слово починається на h.",
+     "sentence": "Leo un libro en la ___.",
+     "answers": [
+      "hamaca"
+     ],
+     "hint": "Шість літер.",
+     "why": "Гамак: hamaca."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hacemos carne en [la barbacoa|gracias|hola].",
+     "why": "Hacemos carne en la barbacoa: смажимо м’ясо на барбекю."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери речі для відпочинку в саду.",
+     "right": [
+      "La barbacoa",
+      "La hamaca",
+      "La sombrilla"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La barbacoa, la hamaca, la sombrilla: барбекю, гамак, парасоля від сонця."
+    }
+   ]
+  },
+  {
+   "title": "Сад: повідомлення",
+   "goal": "Прочитати повідомлення про город і барбекю.",
+   "repeat": [
+    "El huerto",
+    "El abono",
+    "Crecer",
+    "Florecer",
+    "La barbacoa",
+    "La hamaca",
+    "La sombrilla",
+    "La sombra"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. En el huerto los tomates van a crecer rápido con el abono. Las rosas van a florecer en mayo.",
+     "question": "Що допоможе помідорам рости?",
+     "right": "Добриво",
+     "wrong": [
+      "Парасоля",
+      "Барбекю"
+     ],
+     "why": "Con el abono: з добривом."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La sombrilla",
+       "парасоля від сонця"
+      ],
+      [
+       "La sombra",
+       "тінь"
+      ],
+      [
+       "La barbacoa",
+       "барбекю"
+      ],
+      [
+       "La hamaca",
+       "гамак"
+      ],
+      [
+       "Crecer",
+       "рости"
+      ]
+     ],
+     "why": "Парасоля від сонця, тінь, барбекю, гамак і рости."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Genial. El sábado hacemos la barbacoa en el jardín. Pon la hamaca a la sombra, por favor.",
+     "question": "Куди Пабло просить поставити гамак?",
+     "right": "У тінь",
+     "wrong": [
+      "Біля паркану",
+      "У гараж"
+     ],
+     "why": "A la sombra: у тінь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Florecer» означає «цвісти».",
+     "answer": true,
+     "why": "Florecer: цвісти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué compramos?"
+      ]
+     ],
+     "right": "Una sombrilla nueva.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що купуємо. Нову парасолю: una sombrilla nueva."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що гамак тут.",
+     "right": "La hamaca está aquí.",
+     "wrong": [
+      "La hamaca está aquí la silla y la luz.",
+      "La hamaca está aquí el pan y la cama."
+     ],
+     "why": "Гамак тут: la hamaca está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Помідори виростуть». Почни зі слова «Los».",
+     "sentence": "Los tomates van a crecer",
+     "why": "Фраза: los tomates van a crecer."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pongo [el abono|gracias|hola] en el huerto.",
+     "why": "Pongo el abono en el huerto: кладу добриво на город."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про сад.",
+     "right": [
+      "El abono",
+      "La sombra",
+      "El huerto"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El abono, la sombra, el huerto: добриво, тінь, город."
+    }
+   ]
+  },
+  {
+   "title": "Сад: повторення",
+   "goal": "Закріпити рослини, інструменти, газон і відпочинок у саду.",
+   "repeat": [
+    "La planta",
+    "La maceta",
+    "Regar las plantas",
+    "La manguera",
+    "El césped",
+    "La valla",
+    "El huerto",
+    "La sombra"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La manguera» означає «шланг».",
+     "answer": true,
+     "why": "La manguera: шланг для води."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Інструмент чи рослина?",
+     "groups": {
+      "Інструменти": [
+       "La pala",
+       "El rastrillo",
+       "La cortadora de césped"
+      ],
+      "Рослини": [
+       "La planta",
+       "La semilla",
+       "El árbol"
+      ]
+     },
+     "why": "Лопата, граблі, газонокосарка: інструменти. Рослина, насіння, дерево: про рослини."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Voy a {regar} las plantas.",
+      "Pongo la planta en la {maceta}.",
+      "Mi hamaca está a la {sombra}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Regar, maceta, sombra. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La planta",
+       "рослина"
+      ],
+      [
+       "La maceta",
+       "квітковий горщик"
+      ],
+      [
+       "Regar las plantas",
+       "поливати рослини"
+      ],
+      [
+       "El césped",
+       "газон"
+      ],
+      [
+       "El huerto",
+       "город"
+      ]
+     ],
+     "why": "Рослина, квітковий горщик, поливати рослини, газон і город."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що паркан біля гаража.",
+     "right": "La valla está cerca del garaje.",
+     "wrong": [
+      "La valla está cerca del garaje la silla y la luz.",
+      "La valla está cerca del garaje el pan y la cama."
+     ],
+     "why": "Паркан біля гаража: la valla está cerca del garaje."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «насіння». Слово починається на s.",
+     "sentence": "Compro ___ de tomate.",
+     "answers": [
+      "semillas"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Насіння: semillas."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde ponemos las sillas?"
+      ]
+     ],
+     "right": "A la sombra.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де поставити стільці. У тіні: a la sombra."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери речі в саду.",
+     "right": [
+      "La manguera",
+      "La valla",
+      "La sombra"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "La manguera, la valla, la sombra: шланг, паркан, тінь."
+    }
+   ]
+  }
+ ]
+}
