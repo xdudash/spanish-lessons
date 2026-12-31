@@ -1,0 +1,1314 @@
+{
+ "id": "es-a1-u028",
+ "lessons": [
+  {
+   "title": "Каса й черга",
+   "goal": "Назвати касу, касирку й чергу та спитати, хто останній.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La caja",
+     "uk": "каса",
+     "say": "ла каха",
+     "exCs": "La caja está aquí.",
+     "exUk": "Каса тут."
+    },
+    {
+     "cs": "La cajera",
+     "uk": "касирка",
+     "say": "ла кахера",
+     "exCs": "La cajera está aquí.",
+     "exUk": "Касирка тут."
+    },
+    {
+     "cs": "La cola",
+     "uk": "черга",
+     "say": "ла кола",
+     "exCs": "Hay mucha cola.",
+     "exUk": "Багато черги."
+    },
+    {
+     "cs": "¿Quién es el último?",
+     "uk": "хто останній?",
+     "say": "кьєн ес ель ультімо",
+     "exCs": "¿Quién es el último, por favor?",
+     "exUk": "Хто останній, будь ласка?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що каса тут.",
+     "right": "La caja está aquí.",
+     "wrong": [
+      "La caja está aquí la silla y la luz.",
+      "La caja está aquí el pan y la cama."
+     ],
+     "why": "Каса тут: la caja está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La caja",
+       "каса"
+      ],
+      [
+       "La cajera",
+       "касирка"
+      ],
+      [
+       "La cola",
+       "черга"
+      ],
+      [
+       "¿Quién es el último?",
+       "хто останній?"
+      ]
+     ],
+     "why": "Каса, касирка, черга і питання «хто останній?»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що касирка біля каси.",
+     "right": "La cajera está en la caja.",
+     "wrong": [
+      "La cajera está en la caja la silla, la luz.",
+      "La cajera está en la caja el pan, gracias."
+     ],
+     "why": "Касирка біля каси: la cajera está en la caja."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La cola» означає «черга».",
+     "answer": true,
+     "why": "La cola: черга."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай чоловікові.",
+     "dialogue": [
+      [
+       "Hombre",
+       "Hay mucha cola."
+      ]
+     ],
+     "right": "¿Quién es el último?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Багато людей у черзі. Питаємо, хто останній: ¿quién es el último?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «черга». Слово починається на c.",
+     "sentence": "Hay mucha ___ en la caja.",
+     "answers": [
+      "cola"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Черга: cola, люди стоять одне за одним."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pago en [la caja|gracias|hola].",
+     "why": "Pago en la caja: плачу на касі."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про касу.",
+     "right": [
+      "La caja",
+      "La cajera",
+      "La cola"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La caja, la cajera, la cola: каса, касирка, черга."
+    }
+   ]
+  },
+  {
+   "title": "Візок і прохід",
+   "goal": "Назвати візок, прохід і акцію та спитати, де молоко.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El carrito",
+     "uk": "візок",
+     "say": "ель каррито",
+     "exCs": "El carrito está aquí.",
+     "exUk": "Візок тут."
+    },
+    {
+     "cs": "El pasillo",
+     "uk": "прохід між полицями",
+     "say": "ель пасійо",
+     "exCs": "El pasillo está aquí.",
+     "exUk": "Прохід тут."
+    },
+    {
+     "cs": "La oferta",
+     "uk": "акція",
+     "say": "ла оферта",
+     "exCs": "La oferta está aquí.",
+     "exUk": "Акція тут."
+    },
+    {
+     "cs": "¿Dónde está la leche?",
+     "uk": "де молоко?",
+     "say": "донде еста ла лече",
+     "exCs": "¿Dónde está la leche, por favor?",
+     "exUk": "Де молоко, будь ласка?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El carrito",
+       "візок"
+      ],
+      [
+       "El pasillo",
+       "прохід між полицями"
+      ],
+      [
+       "La oferta",
+       "акція"
+      ],
+      [
+       "¿Dónde está la leche?",
+       "де молоко?"
+      ]
+     ],
+     "why": "Візок, прохід, акція і питання «де молоко?»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що візок тут.",
+     "right": "El carrito está aquí.",
+     "wrong": [
+      "El carrito está aquí la silla y la luz.",
+      "El carrito está aquí el pan y la cama."
+     ],
+     "why": "Візок тут: el carrito está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що акція в проході.",
+     "right": "La oferta está en el pasillo.",
+     "wrong": [
+      "La oferta está en el pasillo la silla, la luz.",
+      "La oferta está en el pasillo el pan, gracias."
+     ],
+     "why": "Акція в проході: la oferta está en el pasillo."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Necesito leche."
+      ]
+     ],
+     "right": "¿Dónde está la leche?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта хоче молоко. Питаємо, де воно: ¿dónde está la leche?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La oferta» означає «акція».",
+     "answer": true,
+     "why": "La oferta: акція."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «візок». Слово починається на c.",
+     "sentence": "Pongo la compra en el ___.",
+     "answers": [
+      "carrito"
+     ],
+     "hint": "Сім літер.",
+     "why": "Візок: carrito, у нього кладуть покупки."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про магазин.",
+     "right": [
+      "El carrito",
+      "El pasillo",
+      "La oferta"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El carrito, el pasillo, la oferta: візок, прохід, акція."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Busco la leche en el [pasillo|gracias|hola].",
+     "why": "Busco la leche en el pasillo: шукаю молоко в проході."
+    }
+   ]
+  },
+  {
+   "title": "У магазині: практика",
+   "goal": "Закріпити касу, чергу, візок, прохід, акцію й питання про молоко.",
+   "repeat": [
+    "La caja",
+    "La cajera",
+    "La cola",
+    "¿Quién es el último?",
+    "El carrito",
+    "El pasillo",
+    "La oferta",
+    "¿Dónde está la leche?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«¿Quién es el último?» означає «хто останній?».",
+     "answer": true,
+     "why": "¿Quién es el último?: хто останній?"
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Perdone, ¿dónde está la leche?",
+      "Vendedor: En el pasillo cinco.",
+      "Pablo: Gracias. ¿Y la caja?",
+      "Vendedor: Allí, al fondo."
+     ],
+     "why": "Спершу питання про молоко, далі відповідь, нове питання про касу й відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La caja",
+       "каса"
+      ],
+      [
+       "La cajera",
+       "касирка"
+      ],
+      [
+       "La cola",
+       "черга"
+      ],
+      [
+       "El carrito",
+       "візок"
+      ],
+      [
+       "El pasillo",
+       "прохід між полицями"
+      ]
+     ],
+     "why": "Каса, касирка, черга, візок, прохід."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що акція тут.",
+     "right": "La oferta está aquí.",
+     "wrong": [
+      "La oferta está aquí la silla y la luz.",
+      "La oferta está aquí el pan y la cama."
+     ],
+     "why": "Акція тут: la oferta está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «касирка». Слово починається на c.",
+     "sentence": "La ___ está en la caja.",
+     "answers": [
+      "cajera"
+     ],
+     "hint": "Шість літер.",
+     "why": "Касирка: cajera, вона працює на касі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo busca la leche: [¿Dónde está la leche?|Adiós|Buenos días].",
+     "why": "Пабло шукає молоко: ¿dónde está la leche?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що черга біля каси.",
+     "right": "La cola está en la caja.",
+     "wrong": [
+      "La cola está en la caja la silla, la luz.",
+      "La cola está en la caja el pan, gracias."
+     ],
+     "why": "Черга біля каси: la cola está en la caja."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про магазин.",
+     "right": [
+      "La caja",
+      "La cola",
+      "El pasillo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La caja, la cola, el pasillo: каса, черга, прохід."
+    }
+   ]
+  },
+  {
+   "title": "Чек, знижка, розпродаж",
+   "goal": "Назвати чек, знижку, розпродаж і цінник.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El ticket",
+     "uk": "чек",
+     "say": "ель тікет",
+     "exCs": "El ticket está aquí.",
+     "exUk": "Чек тут."
+    },
+    {
+     "cs": "El descuento",
+     "uk": "знижка",
+     "say": "ель дескуенто",
+     "exCs": "El descuento está aquí.",
+     "exUk": "Знижка тут."
+    },
+    {
+     "cs": "Las rebajas",
+     "uk": "розпродаж",
+     "say": "лас ребахас",
+     "exCs": "Hoy hay rebajas.",
+     "exUk": "Сьогодні розпродаж."
+    },
+    {
+     "cs": "La etiqueta",
+     "uk": "цінник",
+     "say": "ла етікета",
+     "exCs": "La etiqueta está aquí.",
+     "exUk": "Цінник тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Las rebajas» означає «розпродаж».",
+     "answer": true,
+     "why": "Las rebajas: розпродаж."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що чек тут.",
+     "right": "El ticket está aquí.",
+     "wrong": [
+      "El ticket está aquí la silla y la luz.",
+      "El ticket está aquí el pan y la cama."
+     ],
+     "why": "Чек тут: el ticket está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El ticket",
+       "чек"
+      ],
+      [
+       "El descuento",
+       "знижка"
+      ],
+      [
+       "Las rebajas",
+       "розпродаж"
+      ],
+      [
+       "La etiqueta",
+       "цінник"
+      ]
+     ],
+     "why": "Чек, знижка, розпродаж і цінник."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що цінник на столі.",
+     "right": "La etiqueta está en la mesa.",
+     "wrong": [
+      "La etiqueta está en la mesa la silla, la luz.",
+      "La etiqueta está en la mesa el pan, gracias."
+     ],
+     "why": "Цінник на столі: la etiqueta está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай касирці.",
+     "dialogue": [
+      [
+       "Cajera",
+       "¿Quiere el ticket?"
+      ]
+     ],
+     "right": "Sí, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Касирка питає про чек. Так: sí, gracias."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «знижка». Слово починається на d.",
+     "sentence": "En este pan hay un ___.",
+     "answers": [
+      "descuento"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Знижка: descuento, товар стає дешевшим."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про покупки.",
+     "right": [
+      "El ticket",
+      "El descuento",
+      "Las rebajas"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El ticket, el descuento, las rebajas: чек, знижка, розпродаж."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Miro [la etiqueta|gracias|hola] del precio.",
+     "why": "Miro la etiqueta del precio: дивлюся цінник."
+    }
+   ]
+  },
+  {
+   "title": "Відділи й заморожене",
+   "goal": "Назвати відділ, заморожені продукти, морозильник і ваги.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La sección",
+     "uk": "відділ",
+     "say": "ла сексьон",
+     "exCs": "La sección está aquí.",
+     "exUk": "Відділ тут."
+    },
+    {
+     "cs": "Los congelados",
+     "uk": "заморожені продукти",
+     "say": "лос конгеладос",
+     "exCs": "Los congelados están aquí.",
+     "exUk": "Заморожені продукти тут."
+    },
+    {
+     "cs": "El congelador",
+     "uk": "морозильник",
+     "say": "ель конгеладор",
+     "exCs": "El congelador está aquí.",
+     "exUk": "Морозильник тут."
+    },
+    {
+     "cs": "La balanza",
+     "uk": "ваги",
+     "say": "ла баланса",
+     "exCs": "La balanza está aquí.",
+     "exUk": "Ваги тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що морозильник на кухні.",
+     "right": "El congelador está en la cocina.",
+     "wrong": [
+      "El congelador está en la cocina la silla, la luz.",
+      "El congelador está en la cocina el pan, gracias."
+     ],
+     "why": "Морозильник на кухні: el congelador está en la cocina."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що відділ тут.",
+     "right": "La sección está aquí.",
+     "wrong": [
+      "La sección está aquí la silla y la luz.",
+      "La sección está aquí el pan y la cama."
+     ],
+     "why": "Відділ тут: la sección está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La sección",
+       "відділ"
+      ],
+      [
+       "Los congelados",
+       "заморожені продукти"
+      ],
+      [
+       "El congelador",
+       "морозильник"
+      ],
+      [
+       "La balanza",
+       "ваги"
+      ]
+     ],
+     "why": "Відділ, заморожені продукти, морозильник і ваги."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La balanza» означає «ваги».",
+     "answer": true,
+     "why": "La balanza: ваги."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Dónde están los helados?"
+      ]
+     ],
+     "right": "En los congelados.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Питаємо про морозиво. Воно серед заморожених продуктів: en los congelados."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ваги». Слово починається на b.",
+     "sentence": "Peso la fruta en la ___.",
+     "answers": [
+      "balanza"
+     ],
+     "hint": "Сім літер.",
+     "why": "Ваги: balanza, на них зважують фрукти."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Compro [los congelados|gracias|hola] en la sección tres.",
+     "why": "Compro los congelados en la sección tres: купую заморожене у третьому відділі."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про магазин.",
+     "right": [
+      "La sección",
+      "Los congelados",
+      "El congelador"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La sección, los congelados, el congelador: відділ, заморожені продукти, морозильник."
+    }
+   ]
+  },
+  {
+   "title": "Знижки й відділи: практика",
+   "goal": "Закріпити чек, знижку, розпродаж, відділи й заморожене.",
+   "repeat": [
+    "El ticket",
+    "El descuento",
+    "Las rebajas",
+    "La etiqueta",
+    "La sección",
+    "Los congelados",
+    "El congelador",
+    "La balanza"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El ticket",
+       "чек"
+      ],
+      [
+       "El descuento",
+       "знижка"
+      ],
+      [
+       "Las rebajas",
+       "розпродаж"
+      ],
+      [
+       "La etiqueta",
+       "цінник"
+      ],
+      [
+       "La balanza",
+       "ваги"
+      ]
+     ],
+     "why": "Чек, знижка, розпродаж, цінник, ваги."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Mira, hay rebajas.",
+      "Pablo: ¿Hay descuento en los congelados?",
+      "Marta: Sí, mira la etiqueta.",
+      "Pablo: Perfecto. Guardo el ticket."
+     ],
+     "why": "Спершу Марта каже про розпродаж, далі питання, відповідь і фінал."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El congelador» означає «морозильник».",
+     "answer": true,
+     "why": "El congelador: морозильник."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що заморожені продукти тут.",
+     "right": "Los congelados están aquí.",
+     "wrong": [
+      "Los congelados están aquí la silla y la luz.",
+      "Los congelados están aquí el pan y la cama."
+     ],
+     "why": "Заморожені продукти тут: los congelados están aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «чек». Слово починається на t.",
+     "sentence": "Guardo el ___ de la compra.",
+     "answers": [
+      "ticket"
+     ],
+     "hint": "Шість літер.",
+     "why": "Чек: ticket, його дає касирка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Los [congelados|gracias|hola] están fríos.",
+     "why": "Los congelados están fríos: заморожені продукти холодні."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про магазин.",
+     "right": [
+      "El descuento",
+      "El congelador",
+      "La etiqueta"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El descuento, el congelador, la etiqueta: знижка, морозильник, цінник."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ваги у відділі.",
+     "right": "La balanza está en la sección.",
+     "wrong": [
+      "La balanza está en la sección la silla, la luz.",
+      "La balanza está en la sección el pan, gracias."
+     ],
+     "why": "Ваги у відділі: la balanza está en la sección."
+    }
+   ]
+  },
+  {
+   "title": "Список покупок і пакет",
+   "goal": "Назвати список покупок і пакет та спитати, чи є пакет.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La lista de la compra",
+     "uk": "список покупок",
+     "say": "ла ліста де ла компра",
+     "exCs": "La lista de la compra está aquí.",
+     "exUk": "Список покупок тут."
+    },
+    {
+     "cs": "La compra",
+     "uk": "покупки",
+     "say": "ла компра",
+     "exCs": "La compra está aquí.",
+     "exUk": "Покупки тут."
+    },
+    {
+     "cs": "¿Tiene bolsa?",
+     "uk": "у вас є пакет?",
+     "say": "тьєне больса",
+     "exCs": "¿Tiene bolsa, por favor?",
+     "exUk": "У вас є пакет, будь ласка?"
+    },
+    {
+     "cs": "La bolsa de plástico",
+     "uk": "пластиковий пакет",
+     "say": "ла больса де пластіко",
+     "exCs": "La bolsa de plástico está aquí.",
+     "exUk": "Пластиковий пакет тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай касирці.",
+     "dialogue": [
+      [
+       "Cajera",
+       "¿Algo más?"
+      ]
+     ],
+     "right": "¿Tiene bolsa?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Касирка питає, чи ще щось. Просимо пакет: ¿tiene bolsa?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La lista de la compra",
+       "список покупок"
+      ],
+      [
+       "La compra",
+       "покупки"
+      ],
+      [
+       "¿Tiene bolsa?",
+       "у вас є пакет?"
+      ],
+      [
+       "La bolsa de plástico",
+       "пластиковий пакет"
+      ]
+     ],
+     "why": "Список покупок, покупки, питання про пакет і пластиковий пакет."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що покупки тут.",
+     "right": "La compra está aquí.",
+     "wrong": [
+      "La compra está aquí la silla y la luz.",
+      "La compra está aquí el pan y la cama."
+     ],
+     "why": "Покупки тут: la compra está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La compra» означає «покупки».",
+     "answer": true,
+     "why": "La compra: покупки."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що пластиковий пакет на столі.",
+     "right": "La bolsa de plástico está en la mesa.",
+     "wrong": [
+      "La bolsa de plástico está en la mesa la silla, la luz.",
+      "La bolsa de plástico está en la mesa el pan, gracias."
+     ],
+     "why": "Пластиковий пакет на столі: la bolsa de plástico está en la mesa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «покупки». Слово починається на c.",
+     "sentence": "Hago la ___ en el súper.",
+     "answers": [
+      "compra"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Покупки: compra, їх роблять у магазині."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про покупки.",
+     "right": [
+      "La lista de la compra",
+      "La compra",
+      "La bolsa de plástico"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La lista de la compra, la compra, la bolsa de plástico: список покупок, покупки, пластиковий пакет."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Miro [la lista de la compra|gracias|hola] en el móvil.",
+     "why": "Miro la lista de la compra en el móvil: дивлюся список покупок у телефоні."
+    }
+   ]
+  },
+  {
+   "title": "Оплата на касі",
+   "goal": "Сказати «платити», спитати про решту й назвати швидку касу.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Pagar",
+     "uk": "платити",
+     "say": "пагар",
+     "exCs": "Quiero pagar, por favor.",
+     "exUk": "Хочу платити, будь ласка."
+    },
+    {
+     "cs": "¿Tiene cambio?",
+     "uk": "у вас є решта?",
+     "say": "тьєне камбьо",
+     "exCs": "¿Tiene cambio, por favor?",
+     "exUk": "У вас є решта, будь ласка?"
+    },
+    {
+     "cs": "La caja rápida",
+     "uk": "швидка каса",
+     "say": "ла каха рапіда",
+     "exCs": "La caja rápida está aquí.",
+     "exUk": "Швидка каса тут."
+    },
+    {
+     "cs": "El mostrador",
+     "uk": "прилавок",
+     "say": "ель мострадор",
+     "exCs": "El mostrador está aquí.",
+     "exUk": "Прилавок тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що прилавок тут.",
+     "right": "El mostrador está aquí.",
+     "wrong": [
+      "El mostrador está aquí la silla y la luz.",
+      "El mostrador está aquí el pan y la cama."
+     ],
+     "why": "Прилавок тут: el mostrador está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що швидка каса біля входу.",
+     "right": "La caja rápida está en la entrada.",
+     "wrong": [
+      "La caja rápida está en la entrada la silla, la luz.",
+      "La caja rápida está en la entrada el pan, gracias."
+     ],
+     "why": "Швидка каса біля входу: la caja rápida está en la entrada."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Pagar",
+       "платити"
+      ],
+      [
+       "¿Tiene cambio?",
+       "у вас є решта?"
+      ],
+      [
+       "La caja rápida",
+       "швидка каса"
+      ],
+      [
+       "El mostrador",
+       "прилавок"
+      ]
+     ],
+     "why": "Платити, питання про решту, швидка каса і прилавок."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Pagar» означає «платити».",
+     "answer": true,
+     "why": "Pagar: платити."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай касирці.",
+     "dialogue": [
+      [
+       "Cajera",
+       "¿Cómo quiere pagar?"
+      ]
+     ],
+     "right": "Con tarjeta, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Касирка питає, як платити. Карткою: con tarjeta, gracias."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «прилавок». Слово починається на m.",
+     "sentence": "El pan está en el ___.",
+     "answers": [
+      "mostrador"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Прилавок: mostrador, на ньому лежить товар."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pago con un billete grande: [¿Tiene cambio?|gracias|hola].",
+     "why": "Плачу великою купюрою: ¿tiene cambio?"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про оплату.",
+     "right": [
+      "Pagar",
+      "El mostrador",
+      "La caja rápida"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Pagar, el mostrador, la caja rápida: платити, прилавок, швидка каса."
+    }
+   ]
+  },
+  {
+   "title": "Покупки: повідомлення",
+   "goal": "Прочитати повідомлення про покупки в супермаркеті.",
+   "repeat": [
+    "La lista de la compra",
+    "La compra",
+    "¿Tiene bolsa?",
+    "La bolsa de plástico",
+    "Pagar",
+    "¿Tiene cambio?",
+    "La caja rápida",
+    "El mostrador"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Estoy en el súper con la lista de la compra. La caja rápida está libre. Quiero pagar ahora.",
+     "question": "Яка каса вільна?",
+     "right": "Швидка каса",
+     "wrong": [
+      "Каса біля входу",
+      "Каса з чергою"
+     ],
+     "why": "La caja rápida está libre: швидка каса вільна."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La lista de la compra",
+       "список покупок"
+      ],
+      [
+       "La compra",
+       "покупки"
+      ],
+      [
+       "La bolsa de plástico",
+       "пластиковий пакет"
+      ],
+      [
+       "La caja rápida",
+       "швидка каса"
+      ],
+      [
+       "El mostrador",
+       "прилавок"
+      ]
+     ],
+     "why": "Список покупок, покупки, пластиковий пакет, швидка каса, прилавок."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Hago la compra. ¿Tiene bolsa? Necesito la bolsa de plástico. Pago en el mostrador. ¿Tiene cambio?",
+     "question": "Що потрібно Пабло?",
+     "right": "Пластиковий пакет",
+     "wrong": [
+      "Візок",
+      "Знижка"
+     ],
+     "why": "Necesito la bolsa de plástico: потрібен пластиковий пакет."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«¿Tiene cambio?» означає «у вас є решта?».",
+     "answer": true,
+     "why": "¿Tiene cambio?: у вас є решта?"
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай касирці.",
+     "dialogue": [
+      [
+       "Cajera",
+       "¿Quiere una bolsa?"
+      ]
+     ],
+     "right": "La bolsa de plástico.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Касирка питає про пакет. Беремо пластиковий: la bolsa de plástico."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що пластиковий пакет тут.",
+     "right": "La bolsa de plástico está aquí.",
+     "wrong": [
+      "La bolsa de plástico está aquí la silla y la luz.",
+      "La bolsa de plástico está aquí el pan y la cama."
+     ],
+     "why": "Пластиковий пакет тут: la bolsa de plástico está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Хочу платити карткою». Почни зі слова «Quiero».",
+     "sentence": "Quiero pagar con tarjeta",
+     "why": "Фраза: quiero pagar con tarjeta."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pago en [el mostrador|gracias|hola].",
+     "why": "Pago en el mostrador: плачу на прилавку."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про покупки.",
+     "right": [
+      "Pagar",
+      "¿Tiene bolsa?",
+      "La lista de la compra"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Pagar, ¿tiene bolsa?, la lista de la compra: платити, чи є пакет, список покупок."
+    }
+   ]
+  },
+  {
+   "title": "Супермаркет: повторення",
+   "goal": "Закріпити касу, візок, проходи, чеки й пакети.",
+   "repeat": [
+    "La cajera",
+    "La cola",
+    "El carrito",
+    "El pasillo",
+    "El ticket",
+    "Las rebajas",
+    "Los congelados",
+    "¿Tiene bolsa?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El carrito» означає «візок».",
+     "answer": true,
+     "why": "El carrito: візок."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Гроші чи продукти?",
+     "groups": {
+      "Гроші": [
+       "El ticket",
+       "El descuento",
+       "Las rebajas"
+      ],
+      "Продукти": [
+       "Los congelados",
+       "La leche",
+       "El pan"
+      ]
+     },
+     "why": "El ticket, el descuento, las rebajas: гроші. Los congelados, la leche, el pan: продукти."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Pongo la compra en el {carrito}.",
+      "Busco la leche en el {pasillo}.",
+      "Pago en el {mostrador}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Carrito, pasillo, mostrador. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La cajera",
+       "касирка"
+      ],
+      [
+       "La cola",
+       "черга"
+      ],
+      [
+       "El carrito",
+       "візок"
+      ],
+      [
+       "El pasillo",
+       "прохід між полицями"
+      ],
+      [
+       "Las rebajas",
+       "розпродаж"
+      ]
+     ],
+     "why": "Касирка, черга, візок, прохід, розпродаж."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що касирка тут.",
+     "right": "La cajera está aquí.",
+     "wrong": [
+      "La cajera está aquí la silla y la luz.",
+      "La cajera está aquí el pan y la cama."
+     ],
+     "why": "Касирка тут: la cajera está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «акція». Слово починається на o.",
+     "sentence": "En el súper hay una ___ de leche.",
+     "answers": [
+      "oferta"
+     ],
+     "hint": "Шість літер.",
+     "why": "Акція: oferta, товар дешевший."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde está la leche?"
+      ]
+     ],
+     "right": "En el pasillo cinco.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де молоко. Воно в п’ятому проході: en el pasillo cinco."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En la caja pregunto: [¿Tiene bolsa?|Adiós|Buenos días].",
+     "why": "На касі питаю: ¿tiene bolsa?"
+    }
+   ]
+  }
+ ]
+}
