@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u036",
+ "lessons": [
+  {
+   "title": "Меблі вдома",
+   "goal": "Назвати крісло, стелаж, письмовий стіл і комод.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El sillón",
+     "uk": "крісло",
+     "say": "ель сільйон",
+     "exCs": "El sillón está aquí.",
+     "exUk": "Крісло тут."
+    },
+    {
+     "cs": "La estantería",
+     "uk": "стелаж",
+     "say": "ла естантерія",
+     "exCs": "La estantería está aquí.",
+     "exUk": "Стелаж тут."
+    },
+    {
+     "cs": "El escritorio",
+     "uk": "письмовий стіл",
+     "say": "ель ескріторіо",
+     "exCs": "El escritorio está aquí.",
+     "exUk": "Письмовий стіл тут."
+    },
+    {
+     "cs": "La cómoda",
+     "uk": "комод",
+     "say": "ла комода",
+     "exCs": "La cómoda está aquí.",
+     "exUk": "Комод тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що крісло тут.",
+     "right": "El sillón está aquí.",
+     "wrong": [
+      "El sillón está aquí la silla y la luz.",
+      "El sillón está aquí el pan y la cama."
+     ],
+     "why": "Крісло тут: el sillón está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El sillón",
+       "крісло"
+      ],
+      [
+       "La estantería",
+       "стелаж"
+      ],
+      [
+       "El escritorio",
+       "письмовий стіл"
+      ],
+      [
+       "La cómoda",
+       "комод"
+      ]
+     ],
+     "why": "Крісло, стелаж, письмовий стіл і комод."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що стелаж біля стіни.",
+     "right": "La estantería está cerca de la pared.",
+     "wrong": [
+      "La estantería está cerca de la pared la silla, la luz.",
+      "La estantería está cerca de la pared el pan, gracias."
+     ],
+     "why": "Стелаж біля стіни: la estantería está cerca de la pared."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El escritorio» означає «письмовий стіл».",
+     "answer": true,
+     "why": "El escritorio: письмовий стіл, за ним працюють."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué necesitas?"
+      ]
+     ],
+     "right": "Una cómoda, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що потрібно. Потрібен комод: una cómoda, gracias."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «стелаж». Слово починається на e.",
+     "sentence": "Pongo los libros en la ___.",
+     "answers": [
+      "estanteria"
+     ],
+     "hint": "Десять літер.",
+     "why": "Стелаж: estantería, на ньому стоять книжки."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Me siento en [el sillón|gracias|hola].",
+     "why": "Me siento en el sillón: сідаю в крісло."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери меблі.",
+     "right": [
+      "El sillón",
+      "La estantería",
+      "El escritorio"
+     ],
+     "wrong": [
+      "El pan",
+      "La luz"
+     ],
+     "why": "El sillón, la estantería, el escritorio: крісло, стелаж, письмовий стіл."
+    }
+   ]
+  },
+  {
+   "title": "Спальня: меблі й постіль",
+   "goal": "Назвати тумбочку, матрац, простирадло й пухову ковдру.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La mesita de noche",
+     "uk": "тумбочка",
+     "say": "ла месіта де ноче",
+     "exCs": "La mesita de noche está aquí.",
+     "exUk": "Тумбочка тут."
+    },
+    {
+     "cs": "El colchón",
+     "uk": "матрац",
+     "say": "ель колчон",
+     "exCs": "El colchón está en el dormitorio.",
+     "exUk": "Матрац у спальні."
+    },
+    {
+     "cs": "La sábana",
+     "uk": "простирадло",
+     "say": "ла сабана",
+     "exCs": "La sábana está aquí.",
+     "exUk": "Простирадло тут."
+    },
+    {
+     "cs": "El edredón",
+     "uk": "пухова ковдра",
+     "say": "ель едредон",
+     "exCs": "El edredón está aquí.",
+     "exUk": "Пухова ковдра тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La mesita de noche",
+       "тумбочка"
+      ],
+      [
+       "El colchón",
+       "матрац"
+      ],
+      [
+       "La sábana",
+       "простирадло"
+      ],
+      [
+       "El edredón",
+       "пухова ковдра"
+      ]
+     ],
+     "why": "Тумбочка, матрац, простирадло і пухова ковдра."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тумбочка тут.",
+     "right": "La mesita de noche está aquí.",
+     "wrong": [
+      "La mesita de noche está aquí la silla y la luz.",
+      "La mesita de noche está aquí el pan y la cama."
+     ],
+     "why": "Тумбочка тут: la mesita de noche está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що матрац у спальні.",
+     "right": "El colchón está en el dormitorio.",
+     "wrong": [
+      "El colchón está en el dormitorio la silla, la luz.",
+      "El colchón está en el dormitorio el pan, gracias."
+     ],
+     "why": "Матрац у спальні: el colchón está en el dormitorio."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué compramos?"
+      ]
+     ],
+     "right": "Un colchón nuevo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що купуємо. Новий матрац: un colchón nuevo."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El edredón» означає «пухова ковдра».",
+     "answer": true,
+     "why": "El edredón: тепла ковдра на ліжку."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «простирадло». Слово починається на s.",
+     "sentence": "Cambio la ___ cada semana.",
+     "answers": [
+      "sabana"
+     ],
+     "hint": "Шість літер.",
+     "why": "Простирадло: sábana, його міняють на ліжку."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери речі в спальні.",
+     "right": [
+      "La mesita de noche",
+      "El colchón",
+      "La sábana"
+     ],
+     "wrong": [
+      "El pan",
+      "La luz"
+     ],
+     "why": "La mesita de noche, el colchón, la sábana: тумбочка, матрац, простирадло."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En invierno duermo bajo [el edredón|gracias|hola].",
+     "why": "En invierno duermo bajo el edredón: узимку сплю під пуховою ковдрою."
+    }
+   ]
+  },
+  {
+   "title": "Меблі: практика",
+   "goal": "Закріпити назви меблів і постелі.",
+   "repeat": [
+    "El sillón",
+    "La estantería",
+    "El escritorio",
+    "La cómoda",
+    "La mesita de noche",
+    "El colchón",
+    "La sábana",
+    "El edredón"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La cómoda» означає «комод».",
+     "answer": true,
+     "why": "La cómoda: комод із шухлядами."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, ¿dónde ponemos el sillón?",
+      "Marta: Al lado de la estantería.",
+      "Pablo: ¿Y el escritorio?",
+      "Marta: Junto a la ventana, con la lámpara."
+     ],
+     "why": "Спершу питання про крісло, далі відповідь, питання про стіл і фінал."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La cómoda",
+       "комод"
+      ],
+      [
+       "La mesita de noche",
+       "тумбочка"
+      ],
+      [
+       "El colchón",
+       "матрац"
+      ],
+      [
+       "La sábana",
+       "простирадло"
+      ],
+      [
+       "El edredón",
+       "пухова ковдра"
+      ]
+     ],
+     "why": "Комод, тумбочка, матрац, простирадло і пухова ковдра."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що матрац на ліжку.",
+     "right": "El colchón está en la cama.",
+     "wrong": [
+      "El colchón está en la cama la silla y la luz.",
+      "El colchón está en la cama el pan y la cama."
+     ],
+     "why": "Матрац на ліжку: el colchón está en la cama."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «письмовий стіл». Слово починається на e.",
+     "sentence": "Trabajo en mi ___.",
+     "answers": [
+      "escritorio"
+     ],
+     "hint": "Десять літер.",
+     "why": "Письмовий стіл: escritorio."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pongo los libros en [la estantería|gracias|hola].",
+     "why": "Pongo los libros en la estantería: книжки ставлю на стелаж."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що простирадло в шафі.",
+     "right": "La sábana está en el armario.",
+     "wrong": [
+      "La sábana está en el armario la silla, la luz.",
+      "La sábana está en el armario el pan, gracias."
+     ],
+     "why": "Простирадло в шафі: la sábana está en el armario."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери меблі.",
+     "right": [
+      "El sillón",
+      "El escritorio",
+      "La cómoda"
+     ],
+     "wrong": [
+      "El pan",
+      "La luz"
+     ],
+     "why": "El sillón, el escritorio, la cómoda: крісло, письмовий стіл, комод."
+    }
+   ]
+  },
+  {
+   "title": "Збираємо меблі",
+   "goal": "Сказати «збирати» й «розбирати» та назвати гвинт і викрутку.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Montar",
+     "uk": "збирати",
+     "say": "монтар",
+     "exCs": "Voy a montar la mesa.",
+     "exUk": "Піду збирати стіл."
+    },
+    {
+     "cs": "Desmontar",
+     "uk": "розбирати",
+     "say": "десмонтар",
+     "exCs": "Voy a desmontar la cama.",
+     "exUk": "Піду розбирати ліжко."
+    },
+    {
+     "cs": "El tornillo",
+     "uk": "гвинт",
+     "say": "ель торнійо",
+     "exCs": "El tornillo está aquí.",
+     "exUk": "Гвинт тут."
+    },
+    {
+     "cs": "El destornillador",
+     "uk": "викрутка",
+     "say": "ель десторнійадор",
+     "exCs": "El destornillador está aquí.",
+     "exUk": "Викрутка тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Desmontar» означає «розбирати».",
+     "answer": true,
+     "why": "Desmontar: розбирати на частини."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що викрутка тут.",
+     "right": "El destornillador está aquí.",
+     "wrong": [
+      "El destornillador está aquí la silla y la luz.",
+      "El destornillador está aquí el pan y la cama."
+     ],
+     "why": "Викрутка тут: el destornillador está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Montar",
+       "збирати"
+      ],
+      [
+       "Desmontar",
+       "розбирати"
+      ],
+      [
+       "El tornillo",
+       "гвинт"
+      ],
+      [
+       "El destornillador",
+       "викрутка"
+      ]
+     ],
+     "why": "Збирати, розбирати, гвинт і викрутка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що гвинт у коробці.",
+     "right": "El tornillo está en la caja.",
+     "wrong": [
+      "El tornillo está en la caja la silla, la luz.",
+      "El tornillo está en la caja el pan, gracias."
+     ],
+     "why": "Гвинт у коробці: el tornillo está en la caja."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué hacemos con el armario?"
+      ]
+     ],
+     "right": "Montar el armario.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про шафу. Збираємо її: montar el armario."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «гвинт». Слово починається на t.",
+     "sentence": "Me falta un ___ para la mesa.",
+     "answers": [
+      "tornillo"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Гвинт: tornillo, ним скріплюють частини."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про збирання меблів.",
+     "right": [
+      "Montar",
+      "Desmontar",
+      "El tornillo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Montar, desmontar, el tornillo: збирати, розбирати, гвинт."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Voy a [montar|gracias|hola] la estantería.",
+     "why": "Voy a montar la estantería: піду збирати стелаж."
+    }
+   ]
+  },
+  {
+   "title": "Важкий і легкий",
+   "goal": "Сказати «важкий», «легкий», «рухати» й «переставити».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Pesado",
+     "uk": "важкий",
+     "say": "песадо",
+     "exCs": "El sillón es pesado.",
+     "exUk": "Крісло важке."
+    },
+    {
+     "cs": "Ligero",
+     "uk": "легкий",
+     "say": "ліхеро",
+     "exCs": "El sofá es ligero.",
+     "exUk": "Диван легкий."
+    },
+    {
+     "cs": "Mover",
+     "uk": "рухати",
+     "say": "мовер",
+     "exCs": "Vamos a mover la mesa.",
+     "exUk": "Рухаємо стіл."
+    },
+    {
+     "cs": "Cambiar de sitio",
+     "uk": "переставити",
+     "say": "камбіар де сітіо",
+     "exCs": "Vamos a cambiar de sitio la mesa.",
+     "exUk": "Переставимо стіл."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що диван легкий.",
+     "right": "El sofá es ligero.",
+     "wrong": [
+      "El sofá es ligero la silla, la luz.",
+      "El sofá es ligero el pan, gracias."
+     ],
+     "why": "Диван легкий: el sofá es ligero."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що крісло важке.",
+     "right": "El sillón es pesado.",
+     "wrong": [
+      "El sillón es pesado la silla y la luz.",
+      "El sillón es pesado el pan y la cama."
+     ],
+     "why": "Крісло важке: el sillón es pesado."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Pesado",
+       "важкий"
+      ],
+      [
+       "Ligero",
+       "легкий"
+      ],
+      [
+       "Mover",
+       "рухати"
+      ],
+      [
+       "Cambiar de sitio",
+       "переставити"
+      ]
+     ],
+     "why": "Важкий, легкий, рухати і переставити."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Ligero» означає «легкий».",
+     "answer": true,
+     "why": "Ligero: легкий, його легко нести."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Puedes ayudarme?"
+      ]
+     ],
+     "right": "Sí, vamos a moverlo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта просить допомогти. Рухаємо разом: sí, vamos a moverlo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «важкий». Слово починається на p.",
+     "sentence": "El sillón es muy ___.",
+     "answers": [
+      "pesado"
+     ],
+     "hint": "Шість літер.",
+     "why": "Важкий: pesado."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿Podemos [cambiar de sitio|gracias|hola] la mesa?",
+     "why": "¿Podemos cambiar de sitio la mesa?: чи можемо переставити стіл?"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про переміщення меблів.",
+     "right": [
+      "Ligero",
+      "Mover",
+      "Cambiar de sitio"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Ligero, mover, cambiar de sitio: легкий, рухати, переставити."
+    }
+   ]
+  },
+  {
+   "title": "Збирання й переміщення: практика",
+   "goal": "Закріпити слова про збирання й переставлення меблів.",
+   "repeat": [
+    "Montar",
+    "Desmontar",
+    "El tornillo",
+    "El destornillador",
+    "Pesado",
+    "Ligero",
+    "Mover",
+    "Cambiar de sitio"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Montar",
+       "збирати"
+      ],
+      [
+       "Desmontar",
+       "розбирати"
+      ],
+      [
+       "El tornillo",
+       "гвинт"
+      ],
+      [
+       "El destornillador",
+       "викрутка"
+      ],
+      [
+       "Pesado",
+       "важкий"
+      ]
+     ],
+     "why": "Збирати, розбирати, гвинт, викрутка і важкий."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, ¿me ayudas a mover el escritorio?",
+      "Marta: Sí, pero es muy pesado.",
+      "Pablo: Vamos a desmontarlo primero.",
+      "Marta: Vale. ¿Dónde está el destornillador?"
+     ],
+     "why": "Спершу прохання, далі застереження, план і фінал."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Cambiar de sitio» означає «переставити».",
+     "answer": true,
+     "why": "Cambiar de sitio: поставити в інше місце."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що гвинт тут.",
+     "right": "El tornillo está aquí.",
+     "wrong": [
+      "El tornillo está aquí la silla y la luz.",
+      "El tornillo está aquí el pan y la cama."
+     ],
+     "why": "Гвинт тут: el tornillo está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «рухати». Слово починається на m.",
+     "sentence": "¿Me ayudas a ___ la mesa?",
+     "answers": [
+      "mover"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Рухати: mover."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Primero voy a [montar|gracias|hola] la mesita.",
+     "why": "Primero voy a montar la mesita: спершу складу тумбочку."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про збирання й переміщення.",
+     "right": [
+      "Montar",
+      "Mover",
+      "Cambiar de sitio"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Montar, mover, cambiar de sitio: збирати, рухати, переставляти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що крісло легке.",
+     "right": "El sillón es ligero.",
+     "wrong": [
+      "El sillón es ligero la silla, la luz.",
+      "El sillón es ligero el pan, gracias."
+     ],
+     "why": "Крісло легке: el sillón es ligero."
+    }
+   ]
+  },
+  {
+   "title": "Зручно й незручно",
+   "goal": "Сказати «зручний», «незручний», «м’який» і «кут».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Cómodo",
+     "uk": "зручний",
+     "say": "комодо",
+     "exCs": "El sillón es cómodo.",
+     "exUk": "Крісло зручне."
+    },
+    {
+     "cs": "Incómodo",
+     "uk": "незручний",
+     "say": "інкомодо",
+     "exCs": "El colchón es incómodo.",
+     "exUk": "Матрац незручний."
+    },
+    {
+     "cs": "Mullido",
+     "uk": "м’який",
+     "say": "муйідо",
+     "exCs": "El colchón es mullido.",
+     "exUk": "Матрац м’який."
+    },
+    {
+     "cs": "El rincón",
+     "uk": "кут",
+     "say": "ель рінкон",
+     "exCs": "El rincón está aquí.",
+     "exUk": "Кут тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Te gusta el colchón?"
+      ]
+     ],
+     "right": "Sí, es muy cómodo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про матрац. Так, зручний: sí, es muy cómodo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Cómodo",
+       "зручний"
+      ],
+      [
+       "Incómodo",
+       "незручний"
+      ],
+      [
+       "Mullido",
+       "м’який"
+      ],
+      [
+       "El rincón",
+       "кут"
+      ]
+     ],
+     "why": "Зручний, незручний, м’який і кут."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кут тут.",
+     "right": "El rincón está aquí.",
+     "wrong": [
+      "El rincón está aquí la silla y la luz.",
+      "El rincón está aquí el pan y la cama."
+     ],
+     "why": "Кут тут: el rincón está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Incómodo» означає «незручний».",
+     "answer": true,
+     "why": "Incómodo: незручний, ним неприємно користуватися."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що крісло зручне.",
+     "right": "El sillón es cómodo.",
+     "wrong": [
+      "El sillón es cómodo la silla, la luz.",
+      "El sillón es cómodo el pan, gracias."
+     ],
+     "why": "Крісло зручне: el sillón es cómodo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «м’який». Слово починається на m.",
+     "sentence": "El colchón es muy ___.",
+     "answers": [
+      "mullido"
+     ],
+     "hint": "Сім літер.",
+     "why": "М’який: mullido."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про зручність.",
+     "right": [
+      "Cómodo",
+      "Incómodo",
+      "Mullido"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Cómodo, incómodo, mullido: зручний, незручний, м’який."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Este sillón es [incómodo|gracias|hola].",
+     "why": "Este sillón es incómodo: це крісло незручне."
+    }
+   ]
+  },
+  {
+   "title": "Лагодимо меблі",
+   "goal": "Сказати «лагодити» й «зламаний» та назвати предмет меблів і картину.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El mueble",
+     "uk": "предмет меблів",
+     "say": "ель муебле",
+     "exCs": "El mueble está aquí.",
+     "exUk": "Предмет меблів тут."
+    },
+    {
+     "cs": "Arreglar",
+     "uk": "лагодити",
+     "say": "арреглар",
+     "exCs": "Voy a arreglar la silla.",
+     "exUk": "Піду лагодити стілець."
+    },
+    {
+     "cs": "Roto",
+     "uk": "зламаний",
+     "say": "рото",
+     "exCs": "El sillón está roto.",
+     "exUk": "Крісло зламане."
+    },
+    {
+     "cs": "El cuadro",
+     "uk": "картина",
+     "say": "ель куадро",
+     "exCs": "El cuadro está en la pared.",
+     "exUk": "Картина на стіні."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що предмет меблів тут.",
+     "right": "El mueble está aquí.",
+     "wrong": [
+      "El mueble está aquí la silla y la luz.",
+      "El mueble está aquí el pan y la cama."
+     ],
+     "why": "Предмет меблів тут: el mueble está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що картина на стіні.",
+     "right": "El cuadro está en la pared.",
+     "wrong": [
+      "El cuadro está en la pared la silla, la luz.",
+      "El cuadro está en la pared el pan, gracias."
+     ],
+     "why": "Картина на стіні: el cuadro está en la pared."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El mueble",
+       "предмет меблів"
+      ],
+      [
+       "Arreglar",
+       "лагодити"
+      ],
+      [
+       "Roto",
+       "зламаний"
+      ],
+      [
+       "El cuadro",
+       "картина"
+      ]
+     ],
+     "why": "Предмет меблів, лагодити, зламаний і картина."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Arreglar» означає «лагодити».",
+     "answer": true,
+     "why": "Arreglar: лагодити зламане."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué le pasa al sillón?"
+      ]
+     ],
+     "right": "Está roto.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про крісло. Воно зламане: está roto."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «картина». Слово починається на c.",
+     "sentence": "Cuelgo el ___ en la pared.",
+     "answers": [
+      "cuadro"
+     ],
+     "hint": "Шість літер.",
+     "why": "Картина: cuadro, її вішають на стіну."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Voy a [arreglar|gracias|hola] la silla.",
+     "why": "Voy a arreglar la silla: піду лагодити стілець."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про меблі.",
+     "right": [
+      "El mueble",
+      "Arreglar",
+      "Roto"
+     ],
+     "wrong": [
+      "El pan",
+      "La luz"
+     ],
+     "why": "El mueble, arreglar, roto: предмет меблів, лагодити, зламаний."
+    }
+   ]
+  },
+  {
+   "title": "Меблі: повідомлення",
+   "goal": "Прочитати повідомлення про нові й зламані меблі.",
+   "repeat": [
+    "Cómodo",
+    "Incómodo",
+    "Mullido",
+    "El rincón",
+    "El mueble",
+    "Arreglar",
+    "Roto",
+    "El cuadro"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. El sillón nuevo es muy cómodo y mullido. Lo pongo en el rincón. Desde allí veo el cuadro.",
+     "question": "Де Марта ставить крісло?",
+     "right": "У кут",
+     "wrong": [
+      "Біля дверей",
+      "На балкон"
+     ],
+     "why": "Lo pongo en el rincón: ставлю його в кут."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Incómodo",
+       "незручний"
+      ],
+      [
+       "El mueble",
+       "предмет меблів"
+      ],
+      [
+       "Roto",
+       "зламаний"
+      ],
+      [
+       "Arreglar",
+       "лагодити"
+      ],
+      [
+       "El cuadro",
+       "картина"
+      ]
+     ],
+     "why": "Незручний, предмет меблів, зламаний, лагодити і картина."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Genial, Marta. Pero el otro mueble está roto. Voy a arreglar la pata este fin de semana.",
+     "question": "Що Пабло зробить на вихідних?",
+     "right": "Полагодить зламаний предмет меблів",
+     "wrong": [
+      "Купити новий стіл",
+      "Винесе все на смітник"
+     ],
+     "why": "Voy a arreglar: піду лагодити."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Mullido» означає «м’який».",
+     "answer": true,
+     "why": "Mullido: м’який на дотик."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo está el sofá?"
+      ]
+     ],
+     "right": "Muy cómodo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про диван. Він дуже зручний: muy cómodo."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що картина тут.",
+     "right": "El cuadro está aquí.",
+     "wrong": [
+      "El cuadro está aquí la silla y la luz.",
+      "El cuadro está aquí el pan y la cama."
+     ],
+     "why": "Картина тут: el cuadro está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Піду полагоджу крісло». Почни зі слова «Voy».",
+     "sentence": "Voy a arreglar el sillón",
+     "why": "Фраза: voy a arreglar el sillón."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero un sofá más [cómodo|gracias|hola].",
+     "why": "Quiero un sofá más cómodo: хочу зручніший диван."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про меблі.",
+     "right": [
+      "Mullido",
+      "Cómodo",
+      "Roto"
+     ],
+     "wrong": [
+      "El pan",
+      "La luz"
+     ],
+     "why": "Mullido, cómodo, roto: м’який, зручний, зламаний."
+    }
+   ]
+  },
+  {
+   "title": "Меблі: повторення",
+   "goal": "Закріпити меблі, збирання й лагодження.",
+   "repeat": [
+    "El sillón",
+    "La estantería",
+    "El colchón",
+    "Montar",
+    "El destornillador",
+    "Pesado",
+    "Cambiar de sitio",
+    "Roto"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La estantería» означає «стелаж».",
+     "answer": true,
+     "why": "La estantería: стелаж для книжок."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Спальня чи кухня?",
+     "groups": {
+      "Спальня": [
+       "El colchón",
+       "La sábana",
+       "La mesita de noche"
+      ],
+      "Кухня": [
+       "La nevera",
+       "El horno",
+       "La sartén"
+      ]
+     },
+     "why": "Матрац, простирадло, тумбочка: спальня. Холодильник, духовка, сковорідка: кухня."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Voy a {montar} la estantería nueva.",
+      "Necesito un {destornillador} grande.",
+      "El sillón es muy {pesado}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Montar, destornillador, pesado. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El colchón",
+       "матрац"
+      ],
+      [
+       "Montar",
+       "збирати"
+      ],
+      [
+       "El destornillador",
+       "викрутка"
+      ],
+      [
+       "Pesado",
+       "важкий"
+      ],
+      [
+       "Cambiar de sitio",
+       "переставити"
+      ]
+     ],
+     "why": "Матрац, збирати, викрутка, важкий і переставити."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що крісло зламане.",
+     "right": "El sillón está roto.",
+     "wrong": [
+      "El sillón está roto la silla y la luz.",
+      "El sillón está roto el pan y la cama."
+     ],
+     "why": "Крісло зламане: el sillón está roto."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «матрац». Слово починається на c.",
+     "sentence": "Duermo mejor en un ___ nuevo.",
+     "answers": [
+      "colchon"
+     ],
+     "hint": "Сім літер.",
+     "why": "Матрац: colchón."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde ponemos la estantería?"
+      ]
+     ],
+     "right": "En el rincón.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де поставити стелаж. У куті: en el rincón."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери дії з меблями.",
+     "right": [
+      "Montar",
+      "Cambiar de sitio",
+      "Arreglar"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Montar, cambiar de sitio, arreglar: збирати, переставляти, лагодити."
+    }
+   ]
+  }
+ ]
+}
