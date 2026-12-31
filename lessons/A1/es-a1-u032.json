@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u032",
+ "lessons": [
+  {
+   "title": "Спеції",
+   "goal": "Назвати чорний перець, орегано, паприку й корицю.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La pimienta",
+     "uk": "чорний перець",
+     "say": "ла пімьєнта",
+     "exCs": "La pimienta está aquí.",
+     "exUk": "Чорний перець тут."
+    },
+    {
+     "cs": "El orégano",
+     "uk": "орегано",
+     "say": "ель орегано",
+     "exCs": "El orégano está aquí.",
+     "exUk": "Орегано тут."
+    },
+    {
+     "cs": "El pimentón",
+     "uk": "паприка",
+     "say": "ель піментон",
+     "exCs": "El pimentón está en el armario.",
+     "exUk": "Паприка в шафі."
+    },
+    {
+     "cs": "La canela",
+     "uk": "кориця",
+     "say": "ла канела",
+     "exCs": "La canela está aquí.",
+     "exUk": "Кориця тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що паприка тут.",
+     "right": "El pimentón está aquí.",
+     "wrong": [
+      "El pimentón está aquí la silla y la luz.",
+      "El pimentón está aquí el pan y la cama."
+     ],
+     "why": "Паприка тут: el pimentón está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La pimienta",
+       "чорний перець"
+      ],
+      [
+       "El orégano",
+       "орегано"
+      ],
+      [
+       "El pimentón",
+       "паприка"
+      ],
+      [
+       "La canela",
+       "кориця"
+      ]
+     ],
+     "why": "Чорний перець, орегано, паприка і кориця."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кориця в шафі.",
+     "right": "La canela está en el armario.",
+     "wrong": [
+      "La canela está en el armario la silla, la luz.",
+      "La canela está en el armario el pan, gracias."
+     ],
+     "why": "Кориця в шафі: la canela está en el armario."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El orégano» означає «орегано».",
+     "answer": true,
+     "why": "El orégano: орегано, трава для піци."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué necesitas para la pizza?"
+      ]
+     ],
+     "right": "El orégano, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що треба для піци. Орегано: el orégano, gracias."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кориця». Слово починається на c.",
+     "sentence": "Pongo ___ en el café.",
+     "answers": [
+      "canela"
+     ],
+     "hint": "Шість літер.",
+     "why": "Кориця: canela, нею посипають каву."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pongo [la pimienta|gracias|hola] en la sopa.",
+     "why": "Pongo la pimienta en la sopa: кладу чорний перець у суп."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про спеції.",
+     "right": [
+      "La pimienta",
+      "El orégano",
+      "La canela"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La pimienta, el orégano, la canela: чорний перець, орегано, кориця."
+    }
+   ]
+  },
+  {
+   "title": "Соуси",
+   "goal": "Назвати майонез, кетчуп, гірчицю й томатний соус.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La mayonesa",
+     "uk": "майонез",
+     "say": "ла майонеса",
+     "exCs": "La mayonesa está en la nevera.",
+     "exUk": "Майонез у холодильнику."
+    },
+    {
+     "cs": "El kétchup",
+     "uk": "кетчуп",
+     "say": "ель кечуп",
+     "exCs": "El kétchup está aquí.",
+     "exUk": "Кетчуп тут."
+    },
+    {
+     "cs": "La mostaza",
+     "uk": "гірчиця",
+     "say": "ла мостаса",
+     "exCs": "La mostaza está aquí.",
+     "exUk": "Гірчиця тут."
+    },
+    {
+     "cs": "El tomate frito",
+     "uk": "томатний соус",
+     "say": "ель томате фріто",
+     "exCs": "El tomate frito está aquí.",
+     "exUk": "Томатний соус тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La mayonesa",
+       "майонез"
+      ],
+      [
+       "El kétchup",
+       "кетчуп"
+      ],
+      [
+       "La mostaza",
+       "гірчиця"
+      ],
+      [
+       "El tomate frito",
+       "томатний соус"
+      ]
+     ],
+     "why": "Майонез, кетчуп, гірчиця і томатний соус."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що майонез тут.",
+     "right": "La mayonesa está aquí.",
+     "wrong": [
+      "La mayonesa está aquí la silla y la luz.",
+      "La mayonesa está aquí el pan y la cama."
+     ],
+     "why": "Майонез тут: la mayonesa está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що гірчиця на столі.",
+     "right": "La mostaza está en la mesa.",
+     "wrong": [
+      "La mostaza está en la mesa la silla, la luz.",
+      "La mostaza está en la mesa el pan, gracias."
+     ],
+     "why": "Гірчиця на столі: la mostaza está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Qué salsa quiere?"
+      ]
+     ],
+     "right": "Mayonesa, por favor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає про соус. Просимо майонез: mayonesa, por favor."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El kétchup» означає «кетчуп».",
+     "answer": true,
+     "why": "El kétchup: кетчуп."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «гірчиця». Слово починається на m.",
+     "sentence": "Para el perrito caliente quiero ___.",
+     "answers": [
+      "mostaza"
+     ],
+     "hint": "Сім літер.",
+     "why": "Гірчиця: mostaza, її додають до сосиски в булці."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про соуси.",
+     "right": [
+      "El kétchup",
+      "La mostaza",
+      "El tomate frito"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El kétchup, la mostaza, el tomate frito: кетчуп, гірчиця, томатний соус."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Con las patatas pido [kétchup|gracias|hola].",
+     "why": "Con las patatas pido kétchup: до картоплі прошу кетчуп."
+    }
+   ]
+  },
+  {
+   "title": "Спеції й соуси: практика",
+   "goal": "Закріпити спеції та соуси.",
+   "repeat": [
+    "La pimienta",
+    "El orégano",
+    "El pimentón",
+    "La canela",
+    "La mayonesa",
+    "El kétchup",
+    "La mostaza",
+    "El tomate frito"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La canela» означає «кориця».",
+     "answer": true,
+     "why": "La canela: кориця."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Hola, Marta. ¿Qué hay para la cena?",
+      "Marta: Pasta con tomate frito.",
+      "Pablo: ¿Hay orégano?",
+      "Marta: Sí, está en el armario."
+     ],
+     "why": "Спершу привітання й питання про вечерю, далі відповідь, питання про орегано й фінал."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La pimienta",
+       "чорний перець"
+      ],
+      [
+       "El orégano",
+       "орегано"
+      ],
+      [
+       "El pimentón",
+       "паприка"
+      ],
+      [
+       "La mayonesa",
+       "майонез"
+      ],
+      [
+       "El kétchup",
+       "кетчуп"
+      ]
+     ],
+     "why": "Чорний перець, орегано, паприка, майонез і кетчуп."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що томатний соус у холодильнику.",
+     "right": "El tomate frito está en la nevera.",
+     "wrong": [
+      "El tomate frito está en la nevera la silla y la luz.",
+      "El tomate frito está en la nevera el pan y la cama."
+     ],
+     "why": "Томатний соус у холодильнику: el tomate frito está en la nevera."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «майонез». Слово починається на m.",
+     "sentence": "El bocadillo lleva ___.",
+     "answers": [
+      "mayonesa"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Майонез: mayonesa, білий соус."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En la tortilla pongo [la pimienta|gracias|hola].",
+     "why": "En la tortilla pongo la pimienta: в омлет кладу чорний перець."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що гірчиця в холодильнику.",
+     "right": "La mostaza está en la nevera.",
+     "wrong": [
+      "La mostaza está en la nevera la silla, la luz.",
+      "La mostaza está en la nevera el pan, gracias."
+     ],
+     "why": "Гірчиця в холодильнику: la mostaza está en la nevera."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про соуси.",
+     "right": [
+      "La mayonesa",
+      "El kétchup",
+      "El tomate frito"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La mayonesa, el kétchup, el tomate frito: майонез, кетчуп, томатний соус."
+    }
+   ]
+  },
+  {
+   "title": "Олія й оцет",
+   "goal": "Назвати оливкову й соняшникову олію, оцет і заправку.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El aceite de oliva",
+     "uk": "оливкова олія",
+     "say": "ель асейте де оліба",
+     "exCs": "El aceite de oliva está aquí.",
+     "exUk": "Оливкова олія тут."
+    },
+    {
+     "cs": "El aceite de girasol",
+     "uk": "соняшникова олія",
+     "say": "ель асейте де гірасоль",
+     "exCs": "El aceite de girasol está aquí.",
+     "exUk": "Соняшникова олія тут."
+    },
+    {
+     "cs": "El vinagre",
+     "uk": "оцет",
+     "say": "ель бінагре",
+     "exCs": "El vinagre está aquí.",
+     "exUk": "Оцет тут."
+    },
+    {
+     "cs": "El aliño",
+     "uk": "заправка",
+     "say": "ель аліньо",
+     "exCs": "El aliño está en la mesa.",
+     "exUk": "Заправка на столі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El aliño» означає «заправка».",
+     "answer": true,
+     "why": "El aliño: заправка до салату."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що оцет тут.",
+     "right": "El vinagre está aquí.",
+     "wrong": [
+      "El vinagre está aquí la silla y la luz.",
+      "El vinagre está aquí el pan y la cama."
+     ],
+     "why": "Оцет тут: el vinagre está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El aceite de oliva",
+       "оливкова олія"
+      ],
+      [
+       "El aceite de girasol",
+       "соняшникова олія"
+      ],
+      [
+       "El vinagre",
+       "оцет"
+      ],
+      [
+       "El aliño",
+       "заправка"
+      ]
+     ],
+     "why": "Оливкова олія, соняшникова олія, оцет і заправка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що оливкова олія на столі.",
+     "right": "El aceite de oliva está en la mesa.",
+     "wrong": [
+      "El aceite de oliva está en la mesa la silla, la luz.",
+      "El aceite de oliva está en la mesa el pan, gracias."
+     ],
+     "why": "Оливкова олія на столі: el aceite de oliva está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué le pongo a la ensalada?"
+      ]
+     ],
+     "right": "Solo aceite, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про салат. Хочемо лише олію: solo aceite, gracias."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «оцет». Слово починається на v.",
+     "sentence": "La ensalada lleva aceite y ___.",
+     "answers": [
+      "vinagre"
+     ],
+     "hint": "Сім літер.",
+     "why": "Оцет: vinagre, кислий додаток до салату."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про заправку.",
+     "right": [
+      "El aceite de oliva",
+      "El vinagre",
+      "El aliño"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El aceite de oliva, el vinagre, el aliño: оливкова олія, оцет, заправка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para freír uso [el aceite de girasol|gracias|hola].",
+     "why": "Para freír uso el aceite de girasol: для смаження беру соняшникову олію."
+    }
+   ]
+  },
+  {
+   "title": "Гостре",
+   "goal": "Сказати «гостре», «дуже гостре» й «не дуже гостре».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El picante",
+     "uk": "гостре",
+     "say": "ель піканте",
+     "exCs": "El picante está aquí.",
+     "exUk": "Гостре тут."
+    },
+    {
+     "cs": "Muy picante",
+     "uk": "дуже гостре",
+     "say": "муй піканте",
+     "exCs": "La salsa es muy picante.",
+     "exUk": "Соус дуже гострий."
+    },
+    {
+     "cs": "Poco picante",
+     "uk": "не дуже гостре",
+     "say": "поко піканте",
+     "exCs": "Poco picante, por favor.",
+     "exUk": "Не дуже гостре, будь ласка."
+    },
+    {
+     "cs": "La guindilla",
+     "uk": "гострий перець",
+     "say": "ла гіндія",
+     "exCs": "La guindilla está aquí.",
+     "exUk": "Гострий перець тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що соус дуже гострий.",
+     "right": "La salsa es muy picante.",
+     "wrong": [
+      "La salsa es muy picante la silla, la luz.",
+      "La salsa es muy picante el pan, gracias."
+     ],
+     "why": "Соус дуже гострий: la salsa es muy picante."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що гострий перець тут.",
+     "right": "La guindilla está aquí.",
+     "wrong": [
+      "La guindilla está aquí la silla y la luz.",
+      "La guindilla está aquí el pan y la cama."
+     ],
+     "why": "Гострий перець тут: la guindilla está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El picante",
+       "гостре"
+      ],
+      [
+       "Muy picante",
+       "дуже гостре"
+      ],
+      [
+       "Poco picante",
+       "не дуже гостре"
+      ],
+      [
+       "La guindilla",
+       "гострий перець"
+      ]
+     ],
+     "why": "Гостре, дуже гостре, не дуже гостре і гострий перець."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Muy picante» означає «дуже гостре».",
+     "answer": true,
+     "why": "Muy picante: дуже гостре."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай офіціанту.",
+     "dialogue": [
+      [
+       "Camarero",
+       "¿Lo quiere picante?"
+      ]
+     ],
+     "right": "Poco picante.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Офіціант питає про гостроту. Хочемо не дуже гостре: poco picante."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «гострий перець». Слово починається на g.",
+     "sentence": "Esta ___ pica mucho.",
+     "answers": [
+      "guindilla"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Гострий перець: guindilla, він сильно пече."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "A mí no me gusta [el picante|gracias|hola].",
+     "why": "A mí no me gusta el picante: мені не подобається гостре."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про гостре.",
+     "right": [
+      "El picante",
+      "Muy picante",
+      "La guindilla"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El picante, muy picante, la guindilla: гостре, дуже гостре, гострий перець."
+    }
+   ]
+  },
+  {
+   "title": "Олія й гостре: практика",
+   "goal": "Закріпити олію, оцет, заправку й гостре.",
+   "repeat": [
+    "El aceite de oliva",
+    "El aceite de girasol",
+    "El vinagre",
+    "El aliño",
+    "El picante",
+    "Muy picante",
+    "Poco picante",
+    "La guindilla"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El aceite de oliva",
+       "оливкова олія"
+      ],
+      [
+       "El aceite de girasol",
+       "соняшникова олія"
+      ],
+      [
+       "El vinagre",
+       "оцет"
+      ],
+      [
+       "El aliño",
+       "заправка"
+      ],
+      [
+       "Muy picante",
+       "дуже гостре"
+      ]
+     ],
+     "why": "Оливкова олія, соняшникова олія, оцет, заправка і дуже гостре."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Qué le echamos a la ensalada?",
+      "Pablo: Aceite de oliva y un poco de vinagre.",
+      "Marta: ¿Y picante?",
+      "Pablo: No, hoy sin picante."
+     ],
+     "why": "Спершу питання про салат, далі відповідь, питання про гостре й відмова."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El picante» означає «гостре».",
+     "answer": true,
+     "why": "El picante: гостре."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що заправка на столі.",
+     "right": "El aliño está en la mesa.",
+     "wrong": [
+      "El aliño está en la mesa la silla y la luz.",
+      "El aliño está en la mesa el pan y la cama."
+     ],
+     "why": "Заправка на столі: el aliño está en la mesa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «оливкова». Слово починається на o.",
+     "sentence": "El aceite de ___ es de España.",
+     "answers": [
+      "oliva"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Оливкова: oliva, олія з олив."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para los niños, [poco picante|gracias|hola].",
+     "why": "Para los niños, poco picante: для дітей не дуже гостре."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про олію й оцет.",
+     "right": [
+      "El aceite de oliva",
+      "El aceite de girasol",
+      "El vinagre"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El aceite de oliva, el aceite de girasol, el vinagre: оливкова олія, соняшникова олія, оцет."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що гострий перець у шафі.",
+     "right": "La guindilla está en el armario.",
+     "wrong": [
+      "La guindilla está en el armario la silla, la luz.",
+      "La guindilla está en el armario el pan, gracias."
+     ],
+     "why": "Гострий перець у шафі: la guindilla está en el armario."
+    }
+   ]
+  },
+  {
+   "title": "Смак",
+   "goal": "Сказати «смачний» і «прісний» та назвати смак і дрібку.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Sabroso",
+     "uk": "смачний",
+     "say": "сабросо",
+     "exCs": "La sopa está sabrosa.",
+     "exUk": "Суп смачний."
+    },
+    {
+     "cs": "Soso",
+     "uk": "прісний",
+     "say": "сосо",
+     "exCs": "La sopa está sosa.",
+     "exUk": "Суп прісний."
+    },
+    {
+     "cs": "El sabor",
+     "uk": "смак",
+     "say": "ель сабор",
+     "exCs": "El sabor es muy bueno.",
+     "exUk": "Смак дуже хороший."
+    },
+    {
+     "cs": "Una pizca",
+     "uk": "дрібка",
+     "say": "уна піска",
+     "exCs": "Una pizca de sal, por favor.",
+     "exUk": "Дрібку солі, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo está la sopa?"
+      ]
+     ],
+     "right": "Está sabrosa.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про суп. Він смачний: está sabrosa."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Sabroso",
+       "смачний"
+      ],
+      [
+       "Soso",
+       "прісний"
+      ],
+      [
+       "El sabor",
+       "смак"
+      ],
+      [
+       "Una pizca",
+       "дрібка"
+      ]
+     ],
+     "why": "Смачний, прісний, смак і дрібка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що суп смачний.",
+     "right": "La sopa está sabrosa.",
+     "wrong": [
+      "La sopa está sabrosa la silla y la luz.",
+      "La sopa está sabrosa el pan y la cama."
+     ],
+     "why": "Суп смачний: la sopa está sabrosa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Soso» означає «прісний».",
+     "answer": true,
+     "why": "Soso: без смаку, мало солі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що дрібка солі на тарілці.",
+     "right": "Una pizca de sal está en el plato.",
+     "wrong": [
+      "Una pizca de sal está en el plato la silla, la luz.",
+      "Una pizca de sal está en el plato el pan, gracias."
+     ],
+     "why": "Дрібка солі на тарілці: una pizca de sal está en el plato."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «смак». Слово починається на s.",
+     "sentence": "El ___ de la sopa es muy bueno.",
+     "answers": [
+      "sabor"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Смак: sabor, те, що відчуваємо в роті."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про смак.",
+     "right": [
+      "Sabroso",
+      "Soso",
+      "El sabor"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Sabroso, soso, el sabor: смачний, прісний, смак."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Falta sal. La sopa está [sosa|gracias|hola].",
+     "why": "Falta sal. La sopa está sosa: бракує солі, суп прісний."
+    }
+   ]
+  },
+  {
+   "title": "Сіль: додати й спробувати",
+   "goal": "Сказати «додати», «спробувати», «більше солі» і «без солі».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Echar",
+     "uk": "додати",
+     "say": "ечар",
+     "exCs": "Voy a echar sal.",
+     "exUk": "Додам сіль."
+    },
+    {
+     "cs": "Probar",
+     "uk": "спробувати",
+     "say": "пробар",
+     "exCs": "Quiero probar la sopa.",
+     "exUk": "Хочу спробувати суп."
+    },
+    {
+     "cs": "Más sal",
+     "uk": "більше солі",
+     "say": "мас саль",
+     "exCs": "Más sal, por favor.",
+     "exUk": "Більше солі, будь ласка."
+    },
+    {
+     "cs": "Sin sal",
+     "uk": "без солі",
+     "say": "сін саль",
+     "exCs": "La sopa va sin sal.",
+     "exUk": "Суп без солі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що додаси сіль.",
+     "right": "Voy a echar sal.",
+     "wrong": [
+      "Voy a echar sal la silla y la luz.",
+      "Voy a echar sal el pan y la cama."
+     ],
+     "why": "Додаємо сіль: voy a echar sal."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш спробувати суп.",
+     "right": "Quiero probar la sopa.",
+     "wrong": [
+      "Quiero probar la sopa la silla, la luz.",
+      "Quiero probar la sopa el pan, gracias."
+     ],
+     "why": "Хочемо спробувати суп: quiero probar la sopa."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Echar",
+       "додати"
+      ],
+      [
+       "Probar",
+       "спробувати"
+      ],
+      [
+       "Más sal",
+       "більше солі"
+      ],
+      [
+       "Sin sal",
+       "без солі"
+      ]
+     ],
+     "why": "Додати, спробувати, більше солі і без солі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Sin sal» означає «без солі».",
+     "answer": true,
+     "why": "Sin sal: без солі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Está bien de sal?"
+      ]
+     ],
+     "right": "Más sal, por favor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про сіль. Треба більше: más sal, por favor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «спробувати». Слово починається на p.",
+     "sentence": "Voy a ___ la sopa.",
+     "answers": [
+      "probar"
+     ],
+     "hint": "Шість літер.",
+     "why": "Спробувати: probar, перш ніж подавати."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Voy a [echar|gracias|hola] un poco de aceite.",
+     "why": "Voy a echar un poco de aceite: додам трохи олії."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про сіль у супі.",
+     "right": [
+      "Más sal",
+      "Sin sal",
+      "Una pizca"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Más sal, sin sal, una pizca: більше солі, без солі, дрібка."
+    }
+   ]
+  },
+  {
+   "title": "Суп: повідомлення",
+   "goal": "Прочитати повідомлення про суп, смак і сіль.",
+   "repeat": [
+    "Sabroso",
+    "Soso",
+    "El sabor",
+    "Una pizca",
+    "Echar",
+    "Probar",
+    "Más sal",
+    "Sin sal"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Estoy cocinando la sopa. Voy a probarla. Está un poco sosa. Voy a echar una pizca de sal.",
+     "question": "Чому Марта додасть сіль?",
+     "right": "Бо суп прісний",
+     "wrong": [
+      "Бо суп гарячий",
+      "Бо суп гострий"
+     ],
+     "why": "Está un poco sosa: суп трохи прісний, тож додаємо сіль."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Sabroso",
+       "смачний"
+      ],
+      [
+       "Soso",
+       "прісний"
+      ],
+      [
+       "El sabor",
+       "смак"
+      ],
+      [
+       "Más sal",
+       "більше солі"
+      ],
+      [
+       "Probar",
+       "спробувати"
+      ]
+     ],
+     "why": "Смачний, прісний, смак, більше солі і спробувати."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. ¡Qué sabor tan bueno! La sopa está sabrosa. Para mí, sin sal, por favor. Gracias.",
+     "question": "Що Пабло каже про суп?",
+     "right": "Що він смачний",
+     "wrong": [
+      "Що він прісний",
+      "Що він холодний"
+     ],
+     "why": "La sopa está sabrosa: суп смачний."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Una pizca» означає «дрібка».",
+     "answer": true,
+     "why": "Una pizca: дрібка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Quieres probar la sopa?"
+      ]
+     ],
+     "right": "Sí, tiene buen sabor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи спробуємо суп. Так: sí, tiene buen sabor."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що додаси дрібку солі.",
+     "right": "Voy a echar una pizca de sal.",
+     "wrong": [
+      "Voy a echar una pizca de sal la silla y la luz.",
+      "Voy a echar una pizca de sal el pan y la cama."
+     ],
+     "why": "Додаємо дрібку солі: voy a echar una pizca de sal."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Суп без солі». Почни зі слова «La».",
+     "sentence": "La sopa va sin sal",
+     "why": "Фраза: la sopa va sin sal."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero probar el [sabor|gracias|hola] de la salsa.",
+     "why": "Quiero probar el sabor de la salsa: хочу спробувати смак соусу."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про приготування.",
+     "right": [
+      "Echar",
+      "Probar",
+      "Más sal"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Echar, probar, más sal: додати, спробувати, більше солі."
+    }
+   ]
+  },
+  {
+   "title": "Спеції й соуси: повторення",
+   "goal": "Закріпити спеції, соуси, олію, гостре й смак.",
+   "repeat": [
+    "La pimienta",
+    "La mayonesa",
+    "El aceite de oliva",
+    "El vinagre",
+    "El picante",
+    "La guindilla",
+    "Sabroso",
+    "Probar"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La pimienta» означає «чорний перець».",
+     "answer": true,
+     "why": "La pimienta: чорний перець."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Соус чи спеція?",
+     "groups": {
+      "Соуси": [
+       "La mayonesa",
+       "El kétchup",
+       "La mostaza"
+      ],
+      "Спеції": [
+       "La pimienta",
+       "La canela",
+       "El orégano"
+      ]
+     },
+     "why": "La mayonesa, el kétchup, la mostaza: соуси. La pimienta, la canela, el orégano: спеції."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Para freír uso {aceite} de girasol.",
+      "La salsa es muy {picante}.",
+      "El {aliño} es de aceite de oliva."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Aceite, picante, aliño. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El aceite de oliva",
+       "оливкова олія"
+      ],
+      [
+       "El vinagre",
+       "оцет"
+      ],
+      [
+       "El picante",
+       "гостре"
+      ],
+      [
+       "La guindilla",
+       "гострий перець"
+      ],
+      [
+       "Sabroso",
+       "смачний"
+      ]
+     ],
+     "why": "Оливкова олія, оцет, гостре, гострий перець і смачний."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що хочеш спробувати соус.",
+     "right": "Quiero probar la salsa.",
+     "wrong": [
+      "Quiero probar la salsa la silla y la luz.",
+      "Quiero probar la salsa el pan y la cama."
+     ],
+     "why": "Хочемо спробувати соус: quiero probar la salsa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «чорний перець». Слово починається на p.",
+     "sentence": "La sopa lleva sal y ___.",
+     "answers": [
+      "pimienta"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Чорний перець: pimienta, спеція до супу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué te parece la salsa?"
+      ]
+     ],
+     "right": "Muy sabrosa, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про соус. Він смачний: muy sabrosa, gracias."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про приправи.",
+     "right": [
+      "La pimienta",
+      "La canela",
+      "El pimentón"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La pimienta, la canela, el pimentón: чорний перець, кориця, паприка."
+    }
+   ]
+  }
+ ]
+}
