@@ -108,3 +108,6 @@ frigorifico
 router
 tranvia
 app
+cinturon
+rapido
+taxi

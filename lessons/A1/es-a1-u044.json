@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u044",
+ "lessons": [
+  {
+   "title": "Виклик таксі",
+   "goal": "Сказати «викликати таксі», «стоянка таксі», «таксист» і «таксометр».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Llamar a un taxi",
+     "uk": "викликати таксі",
+     "say": "ямар а ун таксі",
+     "exCs": "Voy a llamar a un taxi.",
+     "exUk": "Викличу таксі."
+    },
+    {
+     "cs": "La parada de taxis",
+     "uk": "стоянка таксі",
+     "say": "ла парада де таксіс",
+     "exCs": "La parada de taxis está aquí.",
+     "exUk": "Стоянка таксі тут."
+    },
+    {
+     "cs": "El taxista",
+     "uk": "таксист",
+     "say": "ель таксіста",
+     "exCs": "El taxista está aquí.",
+     "exUk": "Таксист тут."
+    },
+    {
+     "cs": "El taxímetro",
+     "uk": "таксометр",
+     "say": "ель таксіметро",
+     "exCs": "El taxímetro está aquí.",
+     "exUk": "Таксометр тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що таксист тут.",
+     "right": "El taxista está aquí.",
+     "wrong": [
+      "El taxista está aquí la silla y la luz.",
+      "El taxista está aquí el pan y la cama."
+     ],
+     "why": "Таксист тут: el taxista está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Llamar a un taxi",
+       "викликати таксі"
+      ],
+      [
+       "La parada de taxis",
+       "стоянка таксі"
+      ],
+      [
+       "El taxista",
+       "таксист"
+      ],
+      [
+       "El taxímetro",
+       "таксометр"
+      ]
+     ],
+     "why": "Викликати таксі, стоянка таксі, таксист і таксометр."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що викличеш таксі.",
+     "right": "Voy a llamar a un taxi.",
+     "wrong": [
+      "Voy a llamar a un taxi la silla, la luz.",
+      "Voy a llamar a un taxi el pan, gracias."
+     ],
+     "why": "Викличу таксі: voy a llamar a un taxi."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El taxímetro» означає «таксометр».",
+     "answer": true,
+     "why": "El taxímetro: лічильник, який рахує ціну поїздки."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo vamos a casa?"
+      ]
+     ],
+     "right": "En taxi.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, як ви їдете додому. На таксі: en taxi."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «таксист». Слово починається на t.",
+     "sentence": "El ___ está en la parada.",
+     "answers": [
+      "taxista"
+     ],
+     "hint": "Сім літер.",
+     "why": "Таксист: taxista."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La parada de taxis está [cerca|gracias|hola].",
+     "why": "La parada de taxis está cerca: стоянка таксі близько."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про таксі.",
+     "right": [
+      "La parada de taxis",
+      "El taxista",
+      "El taxímetro"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "La parada de taxis, el taxista, el taxímetro: стоянка, таксист, таксометр."
+    }
+   ]
+  },
+  {
+   "title": "Куди їхати",
+   "goal": "Сказати «їхати в аеропорт», «за цією адресою», «швидко» й «повільно».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Ir al aeropuerto",
+     "uk": "їхати в аеропорт",
+     "say": "ір аль аеропуерто",
+     "exCs": "Quiero ir al aeropuerto.",
+     "exUk": "Хочу їхати в аеропорт."
+    },
+    {
+     "cs": "Ir a esta dirección",
+     "uk": "їхати за цією адресою",
+     "say": "ір а еста дірексьйон",
+     "exCs": "Quiero ir a esta dirección.",
+     "exUk": "Хочу їхати за цією адресою."
+    },
+    {
+     "cs": "Rápido",
+     "uk": "швидко",
+     "say": "рапідо",
+     "exCs": "Voy tarde, ¿puede ir rápido?",
+     "exUk": "Я запізнююсь, можна швидко?"
+    },
+    {
+     "cs": "Despacio",
+     "uk": "повільно",
+     "say": "деспасьйо",
+     "exCs": "Más despacio, por favor.",
+     "exUk": "Повільніше, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Ir al aeropuerto",
+       "їхати в аеропорт"
+      ],
+      [
+       "Ir a esta dirección",
+       "їхати за цією адресою"
+      ],
+      [
+       "Rápido",
+       "швидко"
+      ],
+      [
+       "Despacio",
+       "повільно"
+      ]
+     ],
+     "why": "Їхати в аеропорт, за цією адресою, швидко й повільно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що хочеш їхати в аеропорт.",
+     "right": "Quiero ir al aeropuerto.",
+     "wrong": [
+      "Quiero ir al aeropuerto la silla y la luz.",
+      "Quiero ir al aeropuerto el pan y la cama."
+     ],
+     "why": "Хочу їхати в аеропорт: quiero ir al aeropuerto."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що хочеш їхати за цією адресою.",
+     "right": "Quiero ir a esta dirección.",
+     "wrong": [
+      "Quiero ir a esta dirección la silla, la luz.",
+      "Quiero ir a esta dirección el pan, gracias."
+     ],
+     "why": "Хочу їхати за цією адресою: quiero ir a esta dirección."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай таксисту.",
+     "dialogue": [
+      [
+       "Таксист",
+       "¿Adónde va?"
+      ]
+     ],
+     "right": "Al aeropuerto.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Таксист питає, куди їдете. В аеропорт: al aeropuerto."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Despacio» означає «повільно».",
+     "answer": true,
+     "why": "Despacio: не швидко."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «швидко». Слово починається на r.",
+     "sentence": "Voy tarde, ¿puede ir más ___?",
+     "answers": [
+      "rapido"
+     ],
+     "hint": "Шість літер.",
+     "why": "Швидко: rápido."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про поїздку.",
+     "right": [
+      "Ir al aeropuerto",
+      "Ir a esta dirección",
+      "Rápido"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Ir al aeropuerto, ir a esta dirección, rápido: в аеропорт, за адресою, швидко."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Más [despacio|gracias|hola], por favor.",
+     "why": "Más despacio, por favor: повільніше, будь ласка."
+    }
+   ]
+  },
+  {
+   "title": "Таксі: практика",
+   "goal": "Закріпити виклик таксі, напрямок і швидкість.",
+   "repeat": [
+    "Llamar a un taxi",
+    "La parada de taxis",
+    "El taxista",
+    "El taxímetro",
+    "Ir al aeropuerto",
+    "Ir a esta dirección",
+    "Rápido",
+    "Despacio"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Ir a esta dirección» означає «їхати за цією адресою».",
+     "answer": true,
+     "why": "Ir a esta dirección: їхати за адресою, яку показуєш."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Buenas tardes. Quiero ir al aeropuerto.",
+      "Taxista: Muy bien. ¿Voy rápido?",
+      "Pablo: No, más despacio, por favor.",
+      "Taxista: Vale, sin problema."
+     ],
+     "why": "Пабло каже, що їде в аеропорт, таксист питає про швидкість, Пабло просить повільніше, таксист погоджується."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Llamar a un taxi",
+       "викликати таксі"
+      ],
+      [
+       "La parada de taxis",
+       "стоянка таксі"
+      ],
+      [
+       "El taxista",
+       "таксист"
+      ],
+      [
+       "El taxímetro",
+       "таксометр"
+      ],
+      [
+       "Ir al aeropuerto",
+       "їхати в аеропорт"
+      ]
+     ],
+     "why": "Викликати таксі, стоянка таксі, таксист, таксометр і їхати в аеропорт."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що таксі швидке.",
+     "right": "El taxi es rápido.",
+     "wrong": [
+      "El taxi es rápido la silla y la luz.",
+      "El taxi es rápido el pan y la cama."
+     ],
+     "why": "Таксі швидке: el taxi es rápido."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «таксі». Слово починається на t.",
+     "sentence": "Llamo a un ___ por teléfono.",
+     "answers": [
+      "taxi"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Таксі: taxi."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En la [parada de taxis|gracias|hola] hay dos taxis.",
+     "why": "En la parada de taxis hay dos taxis: на стоянці таксі є два таксі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти просиш їхати повільніше.",
+     "right": "¿Puede ir más despacio?",
+     "wrong": [
+      "¿Puede ir más despacio la silla, la luz.",
+      "¿Puede ir más despacio el pan, gracias."
+     ],
+     "why": "Прошу повільніше: ¿puede ir más despacio?"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про поїздку.",
+     "right": [
+      "El taxímetro",
+      "Ir al aeropuerto",
+      "Despacio"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El taxímetro, ir al aeropuerto, despacio: таксометр, в аеропорт, повільно."
+    }
+   ]
+  },
+  {
+   "title": "Сісти в таксі",
+   "goal": "Сказати «сісти в таксі», «багажник», «відкрити багажник» й «пристебнути ремінь».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Subir al taxi",
+     "uk": "сісти в таксі",
+     "say": "субір аль таксі",
+     "exCs": "Voy a subir al taxi.",
+     "exUk": "Сяду в таксі."
+    },
+    {
+     "cs": "El maletero",
+     "uk": "багажник",
+     "say": "ель малетеро",
+     "exCs": "El maletero está aquí.",
+     "exUk": "Багажник тут."
+    },
+    {
+     "cs": "Abrir el maletero",
+     "uk": "відкрити багажник",
+     "say": "абрір ель малетеро",
+     "exCs": "Voy a abrir el maletero.",
+     "exUk": "Відкрию багажник."
+    },
+    {
+     "cs": "Abrocharse el cinturón",
+     "uk": "пристебнути ремінь",
+     "say": "аброчарсе ель сінтурон",
+     "exCs": "Hay que abrocharse el cinturón.",
+     "exUk": "Треба пристебнути ремінь."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сядеш у таксі.",
+     "right": "Voy a subir al taxi.",
+     "wrong": [
+      "Voy a subir al taxi la silla, la luz.",
+      "Voy a subir al taxi el pan, gracias."
+     ],
+     "why": "Сяду в таксі: voy a subir al taxi."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Subir al taxi",
+       "сісти в таксі"
+      ],
+      [
+       "El maletero",
+       "багажник"
+      ],
+      [
+       "Abrir el maletero",
+       "відкрити багажник"
+      ],
+      [
+       "Abrocharse el cinturón",
+       "пристебнути ремінь"
+      ]
+     ],
+     "why": "Сісти в таксі, багажник, відкрити багажник і пристебнути ремінь."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що багажник тут.",
+     "right": "El maletero está aquí.",
+     "wrong": [
+      "El maletero está aquí la silla y la luz.",
+      "El maletero está aquí el pan y la cama."
+     ],
+     "why": "Багажник тут: el maletero está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El maletero» означає «багажник».",
+     "answer": true,
+     "why": "El maletero: місце для валіз у машині."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай таксисту.",
+     "dialogue": [
+      [
+       "Таксист",
+       "¿Abro el maletero?"
+      ]
+     ],
+     "right": "Sí, por favor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Таксист питає про багажник. Так, будь ласка: sí, por favor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «багажник». Слово починається на m.",
+     "sentence": "Pongo la maleta en el ___.",
+     "answers": [
+      "maletero"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Багажник: maletero."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про машину.",
+     "right": [
+      "El maletero",
+      "Subir al taxi",
+      "Abrir el maletero"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El maletero, subir al taxi, abrir el maletero: багажник, сісти в таксі, відкрити багажник."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hay que [abrocharse el cinturón|gracias|hola].",
+     "why": "Hay que abrocharse el cinturón: треба пристебнути ремінь."
+    }
+   ]
+  },
+  {
+   "title": "У дорозі",
+   "goal": "Сказати «багато транспорту», «затор», «встигнути» й «зелене світло».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Hay mucho tráfico",
+     "uk": "багато транспорту",
+     "say": "ай мучо трафіко",
+     "exCs": "Hay mucho tráfico.",
+     "exUk": "Багато транспорту."
+    },
+    {
+     "cs": "El atasco",
+     "uk": "затор",
+     "say": "ель атаско",
+     "exCs": "Hay un atasco en la avenida.",
+     "exUk": "На проспекті затор."
+    },
+    {
+     "cs": "Llegar a tiempo",
+     "uk": "встигнути",
+     "say": "йегар а тьємпо",
+     "exCs": "Quiero llegar a tiempo.",
+     "exUk": "Хочу встигнути."
+    },
+    {
+     "cs": "La luz verde",
+     "uk": "зелене світло",
+     "say": "ла лус берде",
+     "exCs": "La luz verde está aquí.",
+     "exUk": "Зелене світло тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La luz verde» означає «зелене світло».",
+     "answer": true,
+     "why": "La luz verde: можна їхати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що встигнеш.",
+     "right": "Voy a llegar a tiempo.",
+     "wrong": [
+      "Voy a llegar a tiempo la silla y la luz.",
+      "Voy a llegar a tiempo el pan y la cama."
+     ],
+     "why": "Встигну: voy a llegar a tiempo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Hay mucho tráfico",
+       "багато транспорту"
+      ],
+      [
+       "El atasco",
+       "затор"
+      ],
+      [
+       "Llegar a tiempo",
+       "встигнути"
+      ],
+      [
+       "La luz verde",
+       "зелене світло"
+      ]
+     ],
+     "why": "Багато транспорту, затор, встигнути й зелене світло."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що багато транспорту.",
+     "right": "Hay mucho tráfico.",
+     "wrong": [
+      "Hay mucho tráfico la silla, la luz.",
+      "Hay mucho tráfico el pan, gracias."
+     ],
+     "why": "Багато транспорту: hay mucho tráfico."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Llegamos a tiempo?"
+      ]
+     ],
+     "right": "Creo que sí.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи ви встигнете. Думаю, так: creo que sí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «затор». Слово починається на a.",
+     "sentence": "Hoy hay un ___ en la avenida.",
+     "answers": [
+      "atasco"
+     ],
+     "hint": "Шість літер.",
+     "why": "Затор: atasco."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дорогу.",
+     "right": [
+      "El atasco",
+      "La luz verde",
+      "Hay mucho tráfico"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El atasco, la luz verde, hay mucho tráfico: затор, зелене світло, багато транспорту."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Con la [luz verde|gracias|hola] podemos seguir.",
+     "why": "Con la luz verde podemos seguir: на зелене світло можна їхати."
+    }
+   ]
+  },
+  {
+   "title": "Салон і дорога: практика",
+   "goal": "Закріпити посадку в таксі й дорогу.",
+   "repeat": [
+    "Subir al taxi",
+    "El maletero",
+    "Abrir el maletero",
+    "Abrocharse el cinturón",
+    "Hay mucho tráfico",
+    "El atasco",
+    "Llegar a tiempo",
+    "La luz verde"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Subir al taxi",
+       "сісти в таксі"
+      ],
+      [
+       "El maletero",
+       "багажник"
+      ],
+      [
+       "Hay mucho tráfico",
+       "багато транспорту"
+      ],
+      [
+       "El atasco",
+       "затор"
+      ],
+      [
+       "La luz verde",
+       "зелене світло"
+      ]
+     ],
+     "why": "Сісти в таксі, багажник, багато транспорту, затор і зелене світло."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Pablo, hay mucho tráfico.",
+      "Pablo: ¿Llegamos a tiempo?",
+      "Marta: Sí, mira, ya hay luz verde.",
+      "Pablo: Vale, vamos."
+     ],
+     "why": "Марта каже про транспорт, Пабло питає, чи встигнуть, Марта показує зелене світло, він погоджується."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Abrir el maletero» означає «відкрити багажник».",
+     "answer": true,
+     "why": "Abrir el maletero: відкрити місце для валіз."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що багажник відкритий.",
+     "right": "El maletero está abierto.",
+     "wrong": [
+      "El maletero está abierto la silla y la luz.",
+      "El maletero está abierto el pan y la cama."
+     ],
+     "why": "Багажник відкритий: el maletero está abierto."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ремінь». Слово починається на c.",
+     "sentence": "Me abrocho el ___.",
+     "answers": [
+      "cinturon"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Ремінь: cinturón."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero [llegar a tiempo|gracias|hola] al aeropuerto.",
+     "why": "Quiero llegar a tiempo al aeropuerto: хочу встигнути в аеропорт."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про таксі.",
+     "right": [
+      "Abrocharse el cinturón",
+      "Abrir el maletero",
+      "Subir al taxi"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Abrocharse el cinturón, abrir el maletero, subir al taxi: пристебнути ремінь, відкрити багажник, сісти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що на проспекті затор.",
+     "right": "Hay un atasco en la avenida.",
+     "wrong": [
+      "Hay un atasco en la avenida la silla, la luz.",
+      "Hay un atasco en la avenida el pan, gracias."
+     ],
+     "why": "На проспекті затор: hay un atasco en la avenida."
+    }
+   ]
+  },
+  {
+   "title": "Зупинка",
+   "goal": "Сказати «зупинитися тут», «зачекати хвилину», «зачинити двері» й «вийти з таксі».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Parar aquí",
+     "uk": "зупинитися тут",
+     "say": "парар акі",
+     "exCs": "Quiero parar aquí.",
+     "exUk": "Хочу зупинитися тут."
+    },
+    {
+     "cs": "Esperar un momento",
+     "uk": "зачекати хвилину",
+     "say": "есперар ун моменто",
+     "exCs": "Voy a esperar un momento.",
+     "exUk": "Зачекаю хвилину."
+    },
+    {
+     "cs": "Cerrar la puerta",
+     "uk": "зачинити двері",
+     "say": "серрар ла пуерта",
+     "exCs": "Voy a cerrar la puerta.",
+     "exUk": "Зачиню двері."
+    },
+    {
+     "cs": "Bajar del taxi",
+     "uk": "вийти з таксі",
+     "say": "бахар дель таксі",
+     "exCs": "Voy a bajar del taxi.",
+     "exUk": "Вийду з таксі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай таксисту.",
+     "dialogue": [
+      [
+       "Таксист",
+       "¿Paro aquí?"
+      ]
+     ],
+     "right": "Sí, aquí está bien.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Таксист питає, чи зупинитися. Так, тут добре: sí, aquí está bien."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Parar aquí",
+       "зупинитися тут"
+      ],
+      [
+       "Esperar un momento",
+       "зачекати хвилину"
+      ],
+      [
+       "Cerrar la puerta",
+       "зачинити двері"
+      ],
+      [
+       "Bajar del taxi",
+       "вийти з таксі"
+      ]
+     ],
+     "why": "Зупинитися тут, зачекати хвилину, зачинити двері й вийти з таксі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що хочеш зупинитися тут.",
+     "right": "Quiero parar aquí.",
+     "wrong": [
+      "Quiero parar aquí la silla y la luz.",
+      "Quiero parar aquí el pan y la cama."
+     ],
+     "why": "Хочу зупинитися тут: quiero parar aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Bajar del taxi» означає «вийти з таксі».",
+     "answer": true,
+     "why": "Bajar del taxi: вийти з машини."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що зачекаєш хвилину.",
+     "right": "Voy a esperar un momento.",
+     "wrong": [
+      "Voy a esperar un momento la silla, la luz.",
+      "Voy a esperar un momento el pan, gracias."
+     ],
+     "why": "Зачекаю хвилину: voy a esperar un momento."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «двері». Слово починається на p.",
+     "sentence": "Voy a cerrar la ___ del taxi.",
+     "answers": [
+      "puerta"
+     ],
+     "hint": "Шість літер.",
+     "why": "Двері: puerta."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про зупинку.",
+     "right": [
+      "Parar aquí",
+      "Esperar un momento",
+      "Cerrar la puerta"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Parar aquí, esperar un momento, cerrar la puerta: зупинитися, зачекати, зачинити двері."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Voy a [bajar del taxi|gracias|hola] aquí.",
+     "why": "Voy a bajar del taxi aquí: вийду з таксі тут."
+    }
+   ]
+  },
+  {
+   "title": "Оплата поїздки",
+   "goal": "Сказати «поїздка», «доплата», «залишити чайові» й «залишити решту собі».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La carrera",
+     "uk": "поїздка",
+     "say": "ла каррера",
+     "exCs": "La carrera es corta.",
+     "exUk": "Поїздка коротка."
+    },
+    {
+     "cs": "El suplemento",
+     "uk": "доплата",
+     "say": "ель суплементо",
+     "exCs": "El suplemento está aquí.",
+     "exUk": "Доплата тут."
+    },
+    {
+     "cs": "Dejar propina",
+     "uk": "залишити чайові",
+     "say": "дехар пропіна",
+     "exCs": "Voy a dejar propina.",
+     "exUk": "Залишу чайові."
+    },
+    {
+     "cs": "Quedarse con el cambio",
+     "uk": "залишити решту собі",
+     "say": "кедарсе кон ель камбьо",
+     "exCs": "Puede quedarse con el cambio.",
+     "exUk": "Решту можна залишити собі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що залишиш чайові.",
+     "right": "Voy a dejar propina.",
+     "wrong": [
+      "Voy a dejar propina la silla y la luz.",
+      "Voy a dejar propina el pan y la cama."
+     ],
+     "why": "Залишу чайові: voy a dejar propina."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш таксистові, що решту можна залишити собі.",
+     "right": "Puede quedarse con el cambio.",
+     "wrong": [
+      "Puede quedarse con el cambio la silla, la luz.",
+      "Puede quedarse con el cambio el pan, gracias."
+     ],
+     "why": "Решту можна залишити собі: puede quedarse con el cambio."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La carrera",
+       "поїздка"
+      ],
+      [
+       "El suplemento",
+       "доплата"
+      ],
+      [
+       "Dejar propina",
+       "залишити чайові"
+      ],
+      [
+       "Quedarse con el cambio",
+       "залишити решту собі"
+      ]
+     ],
+     "why": "Поїздка, доплата, залишити чайові й залишити решту собі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El suplemento» означає «доплата».",
+     "answer": true,
+     "why": "El suplemento: додаткова плата, наприклад за багаж."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай таксисту.",
+     "dialogue": [
+      [
+       "Таксист",
+       "¿Quiere el recibo?"
+      ]
+     ],
+     "right": "Sí, por favor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Таксист питає про чек. Так, будь ласка: sí, por favor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «доплата». Слово починається на s.",
+     "sentence": "Hay un ___ por la maleta.",
+     "answers": [
+      "suplemento"
+     ],
+     "hint": "Десять літер.",
+     "why": "Доплата: suplemento."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Esta [carrera|gracias|hola] es larga.",
+     "why": "Esta carrera es larga: ця поїздка довга."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про оплату.",
+     "right": [
+      "La carrera",
+      "El suplemento",
+      "Dejar propina"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "La carrera, el suplemento, dejar propina: поїздка, доплата, чайові."
+    }
+   ]
+  },
+  {
+   "title": "Таксі: повідомлення",
+   "goal": "Прочитати повідомлення про поїздку на таксі.",
+   "repeat": [
+    "Parar aquí",
+    "Esperar un momento",
+    "Cerrar la puerta",
+    "Bajar del taxi",
+    "La carrera",
+    "El suplemento",
+    "Dejar propina",
+    "Quedarse con el cambio"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Marta, voy en taxi al aeropuerto. Hay mucho tráfico, pero creo que llego a tiempo.",
+     "question": "Куди їде Пабло?",
+     "right": "В аеропорт",
+     "wrong": [
+      "На вокзал",
+      "До банку"
+     ],
+     "why": "Voy en taxi al aeropuerto: їду на таксі в аеропорт."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Parar aquí",
+       "зупинитися тут"
+      ],
+      [
+       "Esperar un momento",
+       "зачекати хвилину"
+      ],
+      [
+       "Cerrar la puerta",
+       "зачинити двері"
+      ],
+      [
+       "La carrera",
+       "поїздка"
+      ],
+      [
+       "El suplemento",
+       "доплата"
+      ]
+     ],
+     "why": "Зупинитися тут, зачекати хвилину, зачинити двері, поїздка й доплата."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Vale. Cuando llegues, no olvides cerrar la puerta y bajar del taxi con calma.",
+     "question": "Що Марта радить зробити на виході?",
+     "right": "Зачинити двері",
+     "wrong": [
+      "Піти пішки",
+      "Купити квиток"
+     ],
+     "why": "Cerrar la puerta: зачинити двері."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Esperar un momento» означає «зачекати хвилину».",
+     "answer": true,
+     "why": "Esperar un momento: трохи зачекати."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай таксисту.",
+     "dialogue": [
+      [
+       "Таксист",
+       "¿Le espero?"
+      ]
+     ],
+     "right": "No, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Таксист питає, чи чекати. Ні, дякую: no, gracias."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що таксі вже тут.",
+     "right": "El taxi ya está aquí.",
+     "wrong": [
+      "El taxi ya está aquí la silla y la luz.",
+      "El taxi ya está aquí el pan y la cama."
+     ],
+     "why": "Таксі вже тут: el taxi ya está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Поїздка коротка». Почни зі слова «La».",
+     "sentence": "La carrera es corta",
+     "why": "Фраза: la carrera es corta."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Puedes [dejar propina|gracias|hola].",
+     "why": "Puedes dejar propina: можна залишити чайові."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про оплату.",
+     "right": [
+      "Quedarse con el cambio",
+      "Dejar propina",
+      "La carrera"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Quedarse con el cambio, dejar propina, la carrera: залишити решту, чайові, поїздка."
+    }
+   ]
+  },
+  {
+   "title": "Таксі: повторення",
+   "goal": "Закріпити виклик, поїздку й оплату.",
+   "repeat": [
+    "Llamar a un taxi",
+    "El taxista",
+    "Ir al aeropuerto",
+    "Subir al taxi",
+    "El atasco",
+    "Parar aquí",
+    "La carrera",
+    "Dejar propina"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Llamar a un taxi» означає «викликати таксі».",
+     "answer": true,
+     "why": "Llamar a un taxi: подзвонити й замовити машину."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Поїздка чи оплата?",
+     "groups": {
+      "Поїздка": [
+       "Ir al aeropuerto",
+       "Subir al taxi",
+       "Parar aquí"
+      ],
+      "Оплата": [
+       "Dejar propina",
+       "El suplemento",
+       "Quedarse con el cambio"
+      ]
+     },
+     "why": "В аеропорт, сісти, зупинитися: поїздка. Чайові, доплата, решта: оплата."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Voy a {llamar} a un taxi.",
+      "Hay mucho {tráfico} en la avenida.",
+      "Quiero {parar} aquí, por favor."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Llamar, tráfico, parar. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Llamar a un taxi",
+       "викликати таксі"
+      ],
+      [
+       "El taxista",
+       "таксист"
+      ],
+      [
+       "Subir al taxi",
+       "сісти в таксі"
+      ],
+      [
+       "El atasco",
+       "затор"
+      ],
+      [
+       "La carrera",
+       "поїздка"
+      ]
+     ],
+     "why": "Викликати таксі, таксист, сісти в таксі, затор і поїздка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що таксист чекає.",
+     "right": "El taxista espera aquí.",
+     "wrong": [
+      "El taxista espera aquí la silla y la luz.",
+      "El taxista espera aquí el pan y la cama."
+     ],
+     "why": "Таксист чекає: el taxista espera aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «чайові». Слово починається на p.",
+     "sentence": "Dejo una ___ al taxista.",
+     "answers": [
+      "propina"
+     ],
+     "hint": "Сім літер.",
+     "why": "Чайові: propina."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай таксисту.",
+     "dialogue": [
+      [
+       "Таксист",
+       "¿Dónde paro?"
+      ]
+     ],
+     "right": "Aquí, por favor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Таксист питає, де зупинитися. Тут, будь ласка: aquí, por favor."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про поїздку.",
+     "right": [
+      "Llamar a un taxi",
+      "Subir al taxi",
+      "Ir al aeropuerto"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Llamar a un taxi, subir al taxi, ir al aeropuerto: викликати, сісти, їхати в аеропорт."
+    }
+   ]
+  }
+ ]
+}
