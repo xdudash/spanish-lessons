@@ -5,3 +5,4 @@ croissant
 ticket
 Ticket
 bano
+miercoles

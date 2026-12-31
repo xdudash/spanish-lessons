@@ -1,0 +1,1315 @@
+{
+ "id": "es-a0-u009",
+ "lessons": [
+  {
+   "title": "Котра година?",
+   "goal": "Спитати, котра година, і зрозуміти відповідь від першої до третьої.",
+   "repeat": [
+    "Perdone",
+    "Hola",
+    "Por favor",
+    "Hasta mañana"
+   ],
+   "words": [
+    {
+     "cs": "Qué hora es",
+     "uk": "котра година",
+     "say": "ке ора ес",
+     "exCs": "Perdone, ¿qué hora es?",
+     "exUk": "Перепрошую, котра година?"
+    },
+    {
+     "cs": "Es la una",
+     "uk": "перша година",
+     "say": "ес ла уна",
+     "exCs": "Es la una, gracias.",
+     "exUk": "Перша година, дякую."
+    },
+    {
+     "cs": "Son las dos",
+     "uk": "друга година",
+     "say": "сон лас дос",
+     "exCs": "Son las dos.",
+     "exUk": "Друга година."
+    },
+    {
+     "cs": "Son las tres",
+     "uk": "третя година",
+     "say": "сон лас трес",
+     "exCs": "Son las tres.",
+     "exUk": "Третя година."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш у перехожого, котра година.",
+     "right": "Perdone, ¿qué hora es?",
+     "wrong": [
+      "Perdone, ¿qué es hora?",
+      "Perdone, ¿cuánto es?"
+     ],
+     "why": "Питаємо про час: ¿Qué hora es?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Qué hora es",
+       "котра година"
+      ],
+      [
+       "Es la una",
+       "перша година"
+      ],
+      [
+       "Son las dos",
+       "друга година"
+      ],
+      [
+       "Son las tres",
+       "третя година"
+      ]
+     ],
+     "why": "Чотири фрази про час."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Годинник показує 2:00. Що скажеш?",
+     "right": "Son las dos.",
+     "wrong": [
+      "Es la una.",
+      "Son las tres."
+     ],
+     "why": "Друга година: Son las dos."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Es la una» означає «перша година».",
+     "answer": true,
+     "why": "Es la una: перша година."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай перехожому.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Perdone, ¿qué hora es?"
+      ]
+     ],
+     "right": "Son las tres.",
+     "wrong": [
+      "Con tarjeta, por favor.",
+      "Hasta mañana, Pablo."
+     ],
+     "why": "Пабло питає про час. Відповідаємо: Son las tres."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «три». Слово починається на t.",
+     "sentence": "Son las ___.",
+     "answers": [
+      "tres"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Tres: три."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Es|Son|Hola] la una.",
+     "why": "Es la una: перша година. Для першої години кажемо Es."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Зараз третя година». Почни зі слова «Son».",
+     "sentence": "Son las tres.",
+     "why": "Спершу Son las, потім tres."
+    }
+   ]
+  },
+  {
+   "title": "Четверта, п’ята, шоста, сьома",
+   "goal": "Назвати час від четвертої до сьомої години.",
+   "repeat": [
+    "Es la una",
+    "Hasta mañana",
+    "Gracias",
+    "Por favor"
+   ],
+   "words": [
+    {
+     "cs": "Son las cuatro",
+     "uk": "четверта година",
+     "say": "сон лас куатро",
+     "exCs": "Son las cuatro.",
+     "exUk": "Четверта година."
+    },
+    {
+     "cs": "Son las cinco",
+     "uk": "п’ята година",
+     "say": "сон лас сінко",
+     "exCs": "Son las cinco.",
+     "exUk": "П’ята година."
+    },
+    {
+     "cs": "Son las seis",
+     "uk": "шоста година",
+     "say": "сон лас сейс",
+     "exCs": "Son las seis.",
+     "exUk": "Шоста година."
+    },
+    {
+     "cs": "Son las siete",
+     "uk": "сьома година",
+     "say": "сон лас сьєте",
+     "exCs": "Son las siete.",
+     "exUk": "Сьома година."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Son las cuatro",
+       "четверта година"
+      ],
+      [
+       "Son las cinco",
+       "п’ята година"
+      ],
+      [
+       "Son las seis",
+       "шоста година"
+      ],
+      [
+       "Son las siete",
+       "сьома година"
+      ]
+     ],
+     "why": "Чотири години."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Годинник показує 6:00. Що скажеш?",
+     "right": "Son las seis.",
+     "wrong": [
+      "Son las cinco.",
+      "Son las siete."
+     ],
+     "why": "Шоста година: Son las seis."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Son las siete» означає «шоста година».",
+     "answer": false,
+     "why": "Son las siete: сьома година. Шоста: son las seis."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué hora es?"
+      ]
+     ],
+     "right": "Son las cinco.",
+     "wrong": [
+      "Un café, por favor.",
+      "Hasta mañana, Marta."
+     ],
+     "why": "Марта питає про час. Відповідаємо: Son las cinco."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «шість». Слово починається на s.",
+     "sentence": "Son las ___.",
+     "answers": [
+      "seis"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Seis: шість."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Son las [siete|gracias|hola].",
+     "why": "Son las siete: сьома година."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази зі «Son las».",
+     "right": [
+      "Son las cuatro",
+      "Son las cinco",
+      "Son las seis"
+     ],
+     "wrong": [
+      "Es la una",
+      "Hasta mañana"
+     ],
+     "why": "Cuatro, cinco, seis: кажемо Son las. Для першої Es la una."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Зараз п’ята година». Почни зі слова «Son».",
+     "sentence": "Son las cinco.",
+     "why": "Спершу Son las, потім cinco."
+    }
+   ]
+  },
+  {
+   "title": "Котра година? Практика",
+   "goal": "Спитати про час і назвати години від першої до шостої.",
+   "repeat": [
+    "Qué hora es",
+    "Es la una",
+    "Son las dos",
+    "Son las tres",
+    "Son las cuatro",
+    "Son las cinco",
+    "Son las seis",
+    "Perdone"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Perdone, ¿qué hora es?",
+      "Marta: Son las cinco.",
+      "Pablo: Gracias.",
+      "Marta: De nada."
+     ],
+     "why": "Спершу питання, потім відповідь, а далі подяка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Годинник показує 1:00. Що скажеш?",
+     "right": "Es la una.",
+     "wrong": [
+      "Son las dos.",
+      "Son las tres."
+     ],
+     "why": "Перша година: Es la una."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Es la una",
+       "перша година"
+      ],
+      [
+       "Son las dos",
+       "друга година"
+      ],
+      [
+       "Son las tres",
+       "третя година"
+      ],
+      [
+       "Son las cuatro",
+       "четверта година"
+      ],
+      [
+       "Son las cinco",
+       "п’ята година"
+      ]
+     ],
+     "why": "Години з перших уроків."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Son las seis» означає «шоста година».",
+     "answer": true,
+     "why": "Son las seis: шоста година."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «чотири». Слово починається на c.",
+     "sentence": "Son las ___.",
+     "answers": [
+      "cuatro"
+     ],
+     "hint": "Шість літер.",
+     "why": "Cuatro: чотири."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿Qué [hora|gracias|hola] es?",
+     "why": "Qué hora es: котра година."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери години, що менші за три.",
+     "right": [
+      "Es la una",
+      "Son las dos"
+     ],
+     "wrong": [
+      "Son las cinco",
+      "Son las seis"
+     ],
+     "why": "Es la una й son las dos: менше за три."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, котра година.",
+     "right": "Perdone, ¿qué hora es?",
+     "wrong": [
+      "Perdone, ¿cuánto es?",
+      "Perdone, ¿dónde es?"
+     ],
+     "why": "Питаємо про час: ¿Qué hora es?"
+    }
+   ]
+  },
+  {
+   "title": "Пів, чверть, рівно",
+   "goal": "Сказати час: пів, чверть і «рівно».",
+   "repeat": [
+    "Son las dos",
+    "Son las tres",
+    "Son las cinco",
+    "Qué hora es"
+   ],
+   "words": [
+    {
+     "cs": "Y media",
+     "uk": "і пів",
+     "say": "і медіа",
+     "exCs": "Son las dos y media.",
+     "exUk": "Пів на третю."
+    },
+    {
+     "cs": "Y cuarto",
+     "uk": "і чверть",
+     "say": "і куарто",
+     "exCs": "Son las dos y cuarto.",
+     "exUk": "П’ятнадцять по другій."
+    },
+    {
+     "cs": "Menos cuarto",
+     "uk": "без чверті",
+     "say": "менос куарто",
+     "exCs": "Son las tres menos cuarto.",
+     "exUk": "Без чверті третя."
+    },
+    {
+     "cs": "En punto",
+     "uk": "рівно",
+     "say": "ен пунто",
+     "exCs": "Son las dos en punto.",
+     "exUk": "Рівно друга."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Годинник показує 3:30. Що скажеш?",
+     "right": "Son las tres y media.",
+     "wrong": [
+      "Son las tres y cuarto.",
+      "Son las tres en punto."
+     ],
+     "why": "Пів: y media."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Y media",
+       "і пів"
+      ],
+      [
+       "Y cuarto",
+       "і чверть"
+      ],
+      [
+       "Menos cuarto",
+       "без чверті"
+      ],
+      [
+       "En punto",
+       "рівно"
+      ]
+     ],
+     "why": "Чотири слова для хвилин."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«En punto» означає «рівно».",
+     "answer": true,
+     "why": "En punto: рівно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Зараз 5:15.",
+     "right": "Son las cinco y cuarto.",
+     "wrong": [
+      "Son las cinco y media.",
+      "Son las cinco menos cuarto."
+     ],
+     "why": "П’ятнадцять хвилин: y cuarto."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі. Зараз 2:30.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué hora es?"
+      ]
+     ],
+     "right": "Son las dos y media.",
+     "wrong": [
+      "Es un euro.",
+      "Hasta mañana, Marta."
+     ],
+     "why": "Марта питає про час. 2:30: son las dos y media."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «рівно». Слово починається на p.",
+     "sentence": "Son las dos en ___.",
+     "answers": [
+      "punto"
+     ],
+     "hint": "П’ять літер.",
+     "why": "En punto: рівно."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Son las cuatro [y|hola|gracias] cuarto.",
+     "why": "Son las cuatro y cuarto: п’ятнадцять по четвертій."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про чверть.",
+     "right": [
+      "Y cuarto",
+      "Menos cuarto"
+     ],
+     "wrong": [
+      "Y media",
+      "En punto"
+     ],
+     "why": "Y cuarto й menos cuarto: про чверть."
+    }
+   ]
+  },
+  {
+   "title": "О котрій?",
+   "goal": "Спитати, о котрій зустріч, і назвати годину.",
+   "repeat": [
+    "Qué hora es",
+    "Vale",
+    "Por favor",
+    "Hasta mañana"
+   ],
+   "words": [
+    {
+     "cs": "A qué hora",
+     "uk": "о котрій",
+     "say": "а ке ора",
+     "exCs": "¿A qué hora?",
+     "exUk": "О котрій?"
+    },
+    {
+     "cs": "A las ocho",
+     "uk": "о восьмій",
+     "say": "а лас очо",
+     "exCs": "A las ocho, por favor.",
+     "exUk": "О восьмій, будь ласка."
+    },
+    {
+     "cs": "A las diez",
+     "uk": "о десятій",
+     "say": "а лас дьєс",
+     "exCs": "A las diez.",
+     "exUk": "О десятій."
+    },
+    {
+     "cs": "A las doce",
+     "uk": "о дванадцятій",
+     "say": "а лас досе",
+     "exCs": "A las doce.",
+     "exUk": "О дванадцятій."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Подруга каже «A las ocho». Коли зустріч?",
+     "right": "О восьмій",
+     "wrong": [
+      "О десятій",
+      "О дванадцятій"
+     ],
+     "why": "A las ocho: о восьмій."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Подруга кличе тебе на каву. Ти питаєш: о котрій?",
+     "right": "¿A qué hora?",
+     "wrong": [
+      "¿Qué hora es?",
+      "¿Cuánto es?"
+     ],
+     "why": "О котрій: ¿A qué hora?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "A qué hora",
+       "о котрій"
+      ],
+      [
+       "A las ocho",
+       "о восьмій"
+      ],
+      [
+       "A las diez",
+       "о десятій"
+      ],
+      [
+       "A las doce",
+       "о дванадцятій"
+      ]
+     ],
+     "why": "Чотири фрази про час зустрічі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Hasta mañana. ¿A las diez?"
+      ]
+     ],
+     "right": "Vale, a las diez.",
+     "wrong": [
+      "Es un euro.",
+      "Hay pan, gracias."
+     ],
+     "why": "Марта пропонує десяту. Погоджуємось: Vale, a las diez."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«A las diez» означає «о десятій».",
+     "answer": true,
+     "why": "A las diez: о десятій."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вісім». Слово починається на o.",
+     "sentence": "A las ___.",
+     "answers": [
+      "ocho"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Ocho: вісім."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «О десятій, будь ласка». Почни зі слова «A».",
+     "sentence": "A las diez, por favor.",
+     "why": "Спершу a las diez, а в кінці por favor."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "A las [doce|gracias|hola].",
+     "why": "A las doce: о дванадцятій."
+    }
+   ]
+  },
+  {
+   "title": "Домовитися про час",
+   "goal": "Домовитися про час зустрічі: пів, чверть, рівно.",
+   "repeat": [
+    "Y media",
+    "Y cuarto",
+    "Menos cuarto",
+    "En punto",
+    "A las ocho",
+    "A las diez",
+    "A las doce",
+    "A qué hora"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Café mañana?",
+      "Pablo: Vale. ¿A qué hora?",
+      "Marta: A las ocho y media.",
+      "Pablo: Vale, a las ocho y media."
+     ],
+     "why": "Спершу пропозиція, потім питання «о котрій», а далі відповідь і згода."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Зараз 8:15.",
+     "right": "Son las ocho y cuarto.",
+     "wrong": [
+      "Son las ocho y media.",
+      "Son las ocho menos cuarto."
+     ],
+     "why": "П’ятнадцять по восьмій: y cuarto."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "A las ocho",
+       "о восьмій"
+      ],
+      [
+       "A las diez",
+       "о десятій"
+      ],
+      [
+       "Y media",
+       "і пів"
+      ],
+      [
+       "En punto",
+       "рівно"
+      ]
+     ],
+     "why": "Слова про час зустрічі."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Menos cuarto» означає «без чверті».",
+     "answer": true,
+     "why": "Menos cuarto: без чверті."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Подруга каже «A las doce en punto». Коли зустріч?",
+     "right": "О дванадцятій рівно",
+     "wrong": [
+      "О дванадцятій тридцять",
+      "О дванадцятій п’ятнадцять"
+     ],
+     "why": "En punto: рівно."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «пів». Слово починається на m.",
+     "sentence": "Son las dos y ___.",
+     "answers": [
+      "media"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Y media: і пів."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "A las diez [y|hola|gracias] cuarto.",
+     "why": "A las diez y cuarto: о п’ятнадцять по десятій."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про час зустрічі.",
+     "right": [
+      "A las ocho",
+      "A las diez",
+      "A las doce"
+     ],
+     "wrong": [
+      "Gracias",
+      "Hola"
+     ],
+     "why": "A las ocho, diez, doce: час зустрічі."
+    }
+   ]
+  },
+  {
+   "title": "Понеділок, вівторок, середа",
+   "goal": "Назвати перші три дні тижня й сказати, який сьогодні день.",
+   "repeat": [
+    "Hasta mañana",
+    "Gracias",
+    "Por favor",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Lunes",
+     "uk": "понеділок",
+     "say": "лунес",
+     "exCs": "Hoy es lunes.",
+     "exUk": "Сьогодні понеділок."
+    },
+    {
+     "cs": "Martes",
+     "uk": "вівторок",
+     "say": "мартес",
+     "exCs": "Hoy es martes.",
+     "exUk": "Сьогодні вівторок."
+    },
+    {
+     "cs": "Miércoles",
+     "uk": "середа",
+     "say": "мьєркулес",
+     "exCs": "Hoy es miércoles.",
+     "exUk": "Сьогодні середа."
+    },
+    {
+     "cs": "Hoy es lunes",
+     "uk": "сьогодні понеділок",
+     "say": "ой ес лунес",
+     "exCs": "Hoy es lunes, gracias.",
+     "exUk": "Сьогодні понеділок, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Lunes",
+       "понеділок"
+      ],
+      [
+       "Martes",
+       "вівторок"
+      ],
+      [
+       "Miércoles",
+       "середа"
+      ],
+      [
+       "Hoy es lunes",
+       "сьогодні понеділок"
+      ]
+     ],
+     "why": "Три дні й одна фраза."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке слово означає «середа»?",
+     "right": "Miércoles",
+     "wrong": [
+      "Lunes",
+      "Martes"
+     ],
+     "why": "Середа: miércoles."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Martes» означає «понеділок».",
+     "answer": false,
+     "why": "Martes: вівторок. Понеділок: lunes."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Сьогодні вівторок. Ти кажеш про це подрузі.",
+     "right": "Hoy es martes.",
+     "wrong": [
+      "Hoy es lunes.",
+      "Hoy es miércoles."
+     ],
+     "why": "Вівторок: martes."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі. Сьогодні понеділок.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué día es hoy?"
+      ]
+     ],
+     "right": "Hoy es lunes.",
+     "wrong": [
+      "Un café, por favor.",
+      "Hasta mañana, Marta."
+     ],
+     "why": "Марта питає, який сьогодні день. Відповідаємо: Hoy es lunes."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «понеділок». Слово починається на l.",
+     "sentence": "Hoy es ___.",
+     "answers": [
+      "lunes"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Lunes: понеділок."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hoy es [miércoles|gracias|hola].",
+     "why": "Hoy es miércoles: сьогодні середа."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери дні тижня.",
+     "right": [
+      "Lunes",
+      "Martes",
+      "Miércoles"
+     ],
+     "wrong": [
+      "Café",
+      "Gracias"
+     ],
+     "why": "Lunes, martes, miércoles: дні тижня."
+    }
+   ]
+  },
+  {
+   "title": "Четвер, п’ятниця, вихідні",
+   "goal": "Назвати останні дні тижня й попрощатися до понеділка.",
+   "repeat": [
+    "Lunes",
+    "Hoy es lunes",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Jueves",
+     "uk": "четвер",
+     "say": "хуевес",
+     "exCs": "Hoy es jueves.",
+     "exUk": "Сьогодні четвер."
+    },
+    {
+     "cs": "Viernes",
+     "uk": "п’ятниця",
+     "say": "бьєрнес",
+     "exCs": "Hoy es viernes.",
+     "exUk": "Сьогодні п’ятниця."
+    },
+    {
+     "cs": "Sábado",
+     "uk": "субота",
+     "say": "сабадо",
+     "exCs": "Hoy es sábado.",
+     "exUk": "Сьогодні субота."
+    },
+    {
+     "cs": "Domingo",
+     "uk": "неділя",
+     "say": "домінго",
+     "exCs": "Hoy es domingo.",
+     "exUk": "Сьогодні неділя."
+    },
+    {
+     "cs": "Hasta el lunes",
+     "uk": "до понеділка",
+     "say": "аста ель лунес",
+     "exCs": "Adiós. Hasta el lunes.",
+     "exUk": "До побачення. До понеділка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "У п’ятницю ти прощаєшся з подругою до понеділка.",
+     "right": "Hasta el lunes.",
+     "wrong": [
+      "Hasta el viernes.",
+      "Hasta ahora."
+     ],
+     "why": "До понеділка: hasta el lunes."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Jueves",
+       "четвер"
+      ],
+      [
+       "Viernes",
+       "п’ятниця"
+      ],
+      [
+       "Sábado",
+       "субота"
+      ],
+      [
+       "Domingo",
+       "неділя"
+      ],
+      [
+       "Hasta el lunes",
+       "до понеділка"
+      ]
+     ],
+     "why": "Чотири дні й одна фраза."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Яке слово означає «п’ятниця»?",
+     "right": "Viernes",
+     "wrong": [
+      "Jueves",
+      "Sábado"
+     ],
+     "why": "П’ятниця: viernes."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Domingo» означає «неділя».",
+     "answer": true,
+     "why": "Domingo: неділя."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі. Сьогодні субота.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué día es hoy?"
+      ]
+     ],
+     "right": "Hoy es sábado.",
+     "wrong": [
+      "Hoy es lunes.",
+      "Son las dos."
+     ],
+     "why": "Сьогодні субота: Hoy es sábado."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери вихідні.",
+     "right": [
+      "Sábado",
+      "Domingo"
+     ],
+     "wrong": [
+      "Lunes",
+      "Viernes"
+     ],
+     "why": "Вихідні: sábado й domingo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «четвер». Слово починається на j.",
+     "sentence": "Hoy es ___.",
+     "answers": [
+      "jueves"
+     ],
+     "hint": "Шість літер.",
+     "why": "Jueves: четвер."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hasta el [lunes|gracias|hola].",
+     "why": "Hasta el lunes: до понеділка."
+    }
+   ]
+  },
+  {
+   "title": "Розклад і повідомлення",
+   "goal": "Прочитати розклад кафе й повідомлення про зустріч.",
+   "repeat": [
+    "Lunes",
+    "Martes",
+    "Sábado",
+    "Domingo",
+    "A las diez",
+    "Qué hora es",
+    "Hasta el lunes",
+    "Y media"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_schedule",
+     "instruction": "Подивись на розклад кафе.",
+     "title": "Café: horario",
+     "rows": [
+      [
+       "Lunes",
+       "8:00-14:00"
+      ],
+      [
+       "Martes",
+       "Cerrado"
+      ],
+      [
+       "Miércoles",
+       "8:00-14:00"
+      ],
+      [
+       "Jueves",
+       "8:00-12:00"
+      ]
+     ],
+     "question": "Ти вільний лише після 13:00. Коли йти?",
+     "right": "у понеділок або середу",
+     "wrong": [
+      "у вівторок",
+      "у четвер"
+     ],
+     "why": "Після 13:00 кафе працює в lunes і miércoles. Martes закрито, jueves до 12:00."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Café mañana a las ocho y media. ¿Vale? Hasta mañana.",
+     "question": "О котрій кава?",
+     "right": "о 8:30",
+     "wrong": [
+      "о 8:00",
+      "о 9:30"
+     ],
+     "why": "A las ocho y media: о пів на дев’яту, тобто 8:30."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, котра година.",
+     "right": "Perdone, ¿qué hora es?",
+     "wrong": [
+      "Perdone, ¿cuánto es?",
+      "Perdone, ¿dónde está la hora?"
+     ],
+     "why": "Питаємо про час: ¿Qué hora es?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Hasta el lunes» кажуть, коли прощаються до понеділка.",
+     "answer": true,
+     "why": "Hasta el lunes: до понеділка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Jueves",
+       "четвер"
+      ],
+      [
+       "Viernes",
+       "п’ятниця"
+      ],
+      [
+       "Sábado",
+       "субота"
+      ],
+      [
+       "Domingo",
+       "неділя"
+      ]
+     ],
+     "why": "Чотири останні дні тижня."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Café mañana a las diez?"
+      ]
+     ],
+     "right": "Vale, a las diez.",
+     "wrong": [
+      "Son las dos.",
+      "Es un euro."
+     ],
+     "why": "Марта пропонує десяту. Погоджуємось: Vale, a las diez."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «п’ятниця». Слово починається на v.",
+     "sentence": "Hoy es ___.",
+     "answers": [
+      "viernes"
+     ],
+     "hint": "Сім літер.",
+     "why": "Viernes: п’ятниця."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Son las dos y [media|gracias|hola].",
+     "why": "Son las dos y media: пів на третю."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Сьогодні вівторок». Почни зі слова «Hoy».",
+     "sentence": "Hoy es martes.",
+     "why": "Спершу Hoy es, потім martes."
+    }
+   ]
+  },
+  {
+   "title": "Час і дні тижня",
+   "goal": "Закріпити години, хвилини й дні тижня.",
+   "repeat": [
+    "Qué hora es",
+    "Son las dos",
+    "Es la una",
+    "Y media",
+    "En punto",
+    "A las ocho",
+    "Lunes",
+    "Sábado"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Son las dos» й «es la una» кажуть про час.",
+     "answer": true,
+     "why": "Son las dos й es la una: час."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Година чи день?",
+     "groups": {
+      "Година": [
+       "Son las dos",
+       "Y media",
+       "En punto"
+      ],
+      "День": [
+       "Lunes",
+       "Sábado",
+       "Hoy es martes"
+      ]
+     },
+     "why": "Son las, y media, en punto: година. Lunes, sábado, martes: день."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "¿Qué {hora} es?",
+      "Hoy es {viernes}.",
+      "A las {ocho}."
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Hora, viernes, ocho. Gracias тут не підходить."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Зараз 9:30.",
+     "right": "Son las nueve y media.",
+     "wrong": [
+      "Son las nueve y cuarto.",
+      "Son las nueve en punto."
+     ],
+     "why": "Пів: y media."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Подруга каже «Hasta el lunes». Коли ви побачитесь?",
+     "right": "У понеділок",
+     "wrong": [
+      "У п’ятницю",
+      "У неділю"
+     ],
+     "why": "Hasta el lunes: до понеділка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай перехожому.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Perdone, ¿qué hora es?"
+      ]
+     ],
+     "right": "Son las diez en punto.",
+     "wrong": [
+      "Hoy es lunes.",
+      "Con tarjeta, gracias."
+     ],
+     "why": "Пабло питає про час. Відповідаємо: Son las diez en punto."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вівторок». Слово починається на m.",
+     "sentence": "Hoy es ___.",
+     "answers": [
+      "martes"
+     ],
+     "hint": "Шість літер.",
+     "why": "Martes: вівторок."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Lunes",
+       "понеділок"
+      ],
+      [
+       "Jueves",
+       "четвер"
+      ],
+      [
+       "Domingo",
+       "неділя"
+      ],
+      [
+       "A las doce",
+       "о дванадцятій"
+      ]
+     ],
+     "why": "Дні тижня й одна фраза про час."
+    }
+   ]
+  }
+ ]
+}
