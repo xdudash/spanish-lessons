@@ -1,0 +1,1341 @@
+{
+ "id": "es-a0-u012",
+ "lessons": [
+  {
+   "title": "Моя адреса",
+   "goal": "Назвати свою адресу: будинок, поверх, двері.",
+   "repeat": [
+    "Calle",
+    "Hola",
+    "Perdone",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "La dirección",
+     "uk": "адреса",
+     "say": "ла дірексьйон",
+     "exCs": "La dirección está aquí.",
+     "exUk": "Адреса тут."
+    },
+    {
+     "cs": "El piso",
+     "uk": "поверх",
+     "say": "ель пісо",
+     "exCs": "El piso es el tres.",
+     "exUk": "Поверх третій."
+    },
+    {
+     "cs": "La puerta",
+     "uk": "двері",
+     "say": "ла пуерта",
+     "exCs": "La puerta es la B.",
+     "exUk": "Двері Б."
+    },
+    {
+     "cs": "Mi dirección es",
+     "uk": "моя адреса",
+     "say": "мі дірексьйон ес",
+     "exCs": "Mi dirección es calle Sol, número doce.",
+     "exUk": "Моя адреса: вулиця Сол, номер дванадцять."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти називаєш свою адресу в пошті.",
+     "right": "Mi dirección es calle Sol, número doce.",
+     "wrong": [
+      "Mi billete es calle Sol, número doce.",
+      "Mi hora es calle Sol, número doce."
+     ],
+     "why": "Свою адресу: Mi dirección es."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La dirección",
+       "адреса"
+      ],
+      [
+       "El piso",
+       "поверх"
+      ],
+      [
+       "La puerta",
+       "двері"
+      ],
+      [
+       "Mi dirección es",
+       "моя адреса"
+      ]
+     ],
+     "why": "Чотири слова про адресу."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти живеш на третьому поверсі. Що скажеш?",
+     "right": "El piso tres.",
+     "wrong": [
+      "El billete tres.",
+      "La parada tres."
+     ],
+     "why": "Поверх: el piso."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La puerta» означає «двері».",
+     "answer": true,
+     "why": "La puerta: двері."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай працівниці пошти.",
+     "dialogue": [
+      [
+       "Empleada",
+       "Perdone, ¿cuál es su dirección?"
+      ]
+     ],
+     "right": "Calle Sol, número doce.",
+     "wrong": [
+      "Son las doce.",
+      "Hasta mañana."
+     ],
+     "why": "Працівниця питає адресу. Відповідаємо: Calle Sol, número doce."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «поверх». Слово починається на p.",
+     "sentence": "El ___ es el tres.",
+     "answers": [
+      "piso"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Piso: поверх."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi [dirección|gracias|hola] es calle Sol.",
+     "why": "Mi dirección es: моя адреса."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про адресу.",
+     "right": [
+      "La dirección",
+      "El piso",
+      "La puerta"
+     ],
+     "wrong": [
+      "Un billete",
+      "Hasta el lunes"
+     ],
+     "why": "Dirección, piso, puerta: про адресу."
+    }
+   ]
+  },
+  {
+   "title": "Місто й індекс",
+   "goal": "Назвати місто й поштовий індекс.",
+   "repeat": [
+    "Perdone",
+    "Aquí",
+    "Cerca",
+    "Plaza"
+   ],
+   "words": [
+    {
+     "cs": "La ciudad",
+     "uk": "місто",
+     "say": "ла сьюдад",
+     "exCs": "La ciudad es grande.",
+     "exUk": "Місто велике."
+    },
+    {
+     "cs": "El código postal",
+     "uk": "поштовий індекс",
+     "say": "ель кодіго постал",
+     "exCs": "El código postal es el uno, dos, tres.",
+     "exUk": "Індекс один, два, три."
+    },
+    {
+     "cs": "Vivo aquí",
+     "uk": "я живу тут",
+     "say": "віво акі",
+     "exCs": "Vivo aquí, en la calle Sol.",
+     "exUk": "Я живу тут, на вулиці Сол."
+    },
+    {
+     "cs": "Dónde vive",
+     "uk": "де ви живете",
+     "say": "донде віве",
+     "exCs": "Perdone, ¿dónde vive?",
+     "exUk": "Перепрошую, де ви живете?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La ciudad",
+       "місто"
+      ],
+      [
+       "El código postal",
+       "поштовий індекс"
+      ],
+      [
+       "Vivo aquí",
+       "я живу тут"
+      ],
+      [
+       "Dónde vive",
+       "де ви живете"
+      ]
+     ],
+     "why": "Чотири фрази про місце життя."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Сусідка питає, де ти живеш. Скажи: я живу тут.",
+     "right": "Vivo aquí, en la calle Sol.",
+     "wrong": [
+      "Vivo billete, en la calle Sol.",
+      "Vivo hora, en la calle Sol."
+     ],
+     "why": "Я живу тут: Vivo aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш сусіда на «ви», де він живе. Що скажеш?",
+     "right": "Perdone, ¿dónde vive?",
+     "wrong": [
+      "Perdone, ¿dónde es?",
+      "Perdone, ¿qué hora vive?"
+     ],
+     "why": "Де ви живете: ¿Dónde vive?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El código postal» означає «номер телефону».",
+     "answer": false,
+     "why": "El código postal: поштовий індекс."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідові.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿Dónde vive?"
+      ]
+     ],
+     "right": "Vivo aquí, cerca de la plaza.",
+     "wrong": [
+      "Son las tres.",
+      "Dos billetes, por favor."
+     ],
+     "why": "Пабло питає, де ти живеш. Відповідаємо: Vivo aquí, cerca de la plaza."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «місто». Слово починається на c.",
+     "sentence": "La ___ es grande.",
+     "answers": [
+      "ciudad"
+     ],
+     "hint": "Шість літер.",
+     "why": "Ciudad: місто."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El código [postal|gracias|hola] es el uno.",
+     "why": "El código postal: поштовий індекс."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про місце життя.",
+     "right": [
+      "La ciudad",
+      "Vivo aquí",
+      "Dónde vive"
+     ],
+     "wrong": [
+      "Un billete",
+      "Con leche"
+     ],
+     "why": "Ciudad, vivo aquí, dónde vive: про місце життя."
+    }
+   ]
+  },
+  {
+   "title": "Адреса: практика",
+   "goal": "Спитати й назвати адресу, місто та індекс.",
+   "repeat": [
+    "La dirección",
+    "El piso",
+    "La puerta",
+    "Mi dirección es",
+    "La ciudad",
+    "El código postal",
+    "Vivo aquí",
+    "Perdone"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Empleada: Perdone, ¿cuál es su dirección?",
+      "Pablo: Calle Sol, número doce.",
+      "Empleada: ¿Y la ciudad?",
+      "Pablo: Vivo aquí, en la ciudad."
+     ],
+     "why": "Спершу питання про адресу, потім відповідь, а далі питання про місто."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La dirección",
+       "адреса"
+      ],
+      [
+       "El piso",
+       "поверх"
+      ],
+      [
+       "La puerta",
+       "двері"
+      ],
+      [
+       "La ciudad",
+       "місто"
+      ],
+      [
+       "El código postal",
+       "поштовий індекс"
+      ]
+     ],
+     "why": "Слова про адресу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти називаєш свою адресу.",
+     "right": "Mi dirección es calle Sol, número doce.",
+     "wrong": [
+      "Mi puerta es calle Sol, número doce.",
+      "Mi piso es calle Sol, número doce."
+     ],
+     "why": "Свою адресу: Mi dirección es."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Vivo aquí» означає «я живу тут».",
+     "answer": true,
+     "why": "Vivo aquí: я живу тут."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Працівниця питає, на якому ти поверсі. Що скажеш?",
+     "right": "En el piso tres.",
+     "wrong": [
+      "En la puerta tres.",
+      "En el código tres."
+     ],
+     "why": "Поверх: el piso."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про адресу.",
+     "right": [
+      "La dirección",
+      "La ciudad",
+      "El código postal"
+     ],
+     "wrong": [
+      "Un billete",
+      "Con leche"
+     ],
+     "why": "Dirección, ciudad, código postal: про адресу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «двері». Слово починається на p.",
+     "sentence": "La ___ es la B.",
+     "answers": [
+      "puerta"
+     ],
+     "hint": "Шість літер.",
+     "why": "Puerta: двері."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Vivo [aquí|gracias|hola].",
+     "why": "Vivo aquí: я живу тут."
+    }
+   ]
+  },
+  {
+   "title": "На пошті",
+   "goal": "Купити конверт і марку й сказати, що хочеш надіслати.",
+   "repeat": [
+    "Por favor",
+    "Un billete",
+    "Dos billetes",
+    "Hasta mañana"
+   ],
+   "words": [
+    {
+     "cs": "Correos",
+     "uk": "пошта",
+     "say": "коррейос",
+     "exCs": "Correos está cerca.",
+     "exUk": "Пошта близько."
+    },
+    {
+     "cs": "Un sobre",
+     "uk": "конверт",
+     "say": "ун собре",
+     "exCs": "Un sobre, por favor.",
+     "exUk": "Конверт, будь ласка."
+    },
+    {
+     "cs": "Un sello",
+     "uk": "марка",
+     "say": "ун сейо",
+     "exCs": "Un sello, por favor.",
+     "exUk": "Марку, будь ласка."
+    },
+    {
+     "cs": "Quiero enviar",
+     "uk": "я хочу надіслати",
+     "say": "кьєро енвіар",
+     "exCs": "Quiero enviar una carta.",
+     "exUk": "Я хочу надіслати листа."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти на пошті. Що попросиш для листа?",
+     "right": "Un sobre y un sello, por favor.",
+     "wrong": [
+      "Un billete y un café, por favor.",
+      "Dos billetes y un café, por favor."
+     ],
+     "why": "Для листа: un sobre y un sello."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Correos",
+       "пошта"
+      ],
+      [
+       "Un sobre",
+       "конверт"
+      ],
+      [
+       "Un sello",
+       "марка"
+      ],
+      [
+       "Quiero enviar",
+       "я хочу надіслати"
+      ]
+     ],
+     "why": "Чотири слова про пошту."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш надіслати листа.",
+     "right": "Quiero enviar una carta.",
+     "wrong": [
+      "Quiero enviar una parada.",
+      "Quiero enviar una hora."
+     ],
+     "why": "Хочу надіслати: Quiero enviar."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Un sello» означає «конверт».",
+     "answer": false,
+     "why": "Un sello: марка. Конверт: un sobre."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай працівниці пошти.",
+     "dialogue": [
+      [
+       "Empleada",
+       "¿Qué desea?"
+      ]
+     ],
+     "right": "Un sello, por favor.",
+     "wrong": [
+      "Son las dos.",
+      "Hasta mañana."
+     ],
+     "why": "Працівниця питає, що потрібно. Відповідаємо: Un sello, por favor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «марка». Слово починається на s.",
+     "sentence": "Un ___, por favor.",
+     "answers": [
+      "sello"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Sello: марка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Correos|Gracias|Hola] está cerca.",
+     "why": "Correos: пошта."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про пошту.",
+     "right": [
+      "Correos",
+      "Un sobre",
+      "Un sello"
+     ],
+     "wrong": [
+      "La parada",
+      "Un billete"
+     ],
+     "why": "Correos, sobre, sello: про пошту."
+    }
+   ]
+  },
+  {
+   "title": "Надіслати посилку",
+   "goal": "Спитати, скільки йде посилка, і заповнити відправника й одержувача.",
+   "repeat": [
+    "Un paquete",
+    "Por favor",
+    "Son las tres",
+    "Con leche"
+   ],
+   "words": [
+    {
+     "cs": "Enviar",
+     "uk": "надсилати",
+     "say": "енвіар",
+     "exCs": "Quiero enviar un paquete.",
+     "exUk": "Я хочу надіслати посилку."
+    },
+    {
+     "cs": "El remitente",
+     "uk": "відправник",
+     "say": "ель ремітенте",
+     "exCs": "El remitente soy yo.",
+     "exUk": "Відправник це я."
+    },
+    {
+     "cs": "El destinatario",
+     "uk": "одержувач",
+     "say": "ель дестінатаріо",
+     "exCs": "El destinatario es Marta.",
+     "exUk": "Одержувач це Марта."
+    },
+    {
+     "cs": "Cuánto tarda",
+     "uk": "скільки це йде",
+     "say": "куанто тарда",
+     "exCs": "¿Cuánto tarda el paquete?",
+     "exUk": "Скільки йде посилка?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Хто пише посилку? Ти надсилаєш. Хто ти?",
+     "right": "El remitente",
+     "wrong": [
+      "El destinatario",
+      "El sello"
+     ],
+     "why": "Той, хто надсилає: el remitente."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Enviar",
+       "надсилати"
+      ],
+      [
+       "El remitente",
+       "відправник"
+      ],
+      [
+       "El destinatario",
+       "одержувач"
+      ],
+      [
+       "Cuánto tarda",
+       "скільки це йде"
+      ]
+     ],
+     "why": "Чотири слова про посилку."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, скільки йде посилка. Ви на «ви».",
+     "right": "¿Cuánto tarda el paquete?",
+     "wrong": [
+      "¿Cuánto es el paquete hora?",
+      "¿Dónde tarda el paquete?"
+     ],
+     "why": "Скільки йде: ¿Cuánto tarda?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El destinatario» — це той, хто отримує посилку.",
+     "answer": true,
+     "why": "El destinatario: одержувач."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай працівниці пошти.",
+     "dialogue": [
+      [
+       "Empleada",
+       "¿Quién es el destinatario?"
+      ]
+     ],
+     "right": "Es mi amiga Marta.",
+     "wrong": [
+      "Son las tres.",
+      "Un sobre, por favor."
+     ],
+     "why": "Працівниця питає, хто одержувач. Відповідаємо: Es mi amiga Marta."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «надсилати». Слово починається на e.",
+     "sentence": "Quiero ___ un paquete.",
+     "answers": [
+      "enviar"
+     ],
+     "hint": "Шість літер.",
+     "why": "Enviar: надсилати."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про посилку.",
+     "right": [
+      "Enviar",
+      "El remitente",
+      "El destinatario"
+     ],
+     "wrong": [
+      "La parada",
+      "Con leche"
+     ],
+     "why": "Enviar, remitente, destinatario: про посилку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [remitente|gracias|hola] soy yo.",
+     "why": "El remitente: відправник."
+    }
+   ]
+  },
+  {
+   "title": "Пошта: практика",
+   "goal": "Надіслати лист і посилку на пошті.",
+   "repeat": [
+    "Correos",
+    "Un sobre",
+    "Un sello",
+    "Quiero enviar",
+    "Enviar",
+    "El remitente",
+    "El destinatario",
+    "Cuánto tarda"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Quiero enviar un paquete.",
+      "Empleada: ¿Quién es el destinatario?",
+      "Pablo: Es mi amiga Marta.",
+      "Empleada: Vale. Son cinco euros."
+     ],
+     "why": "Спершу прохання, потім питання про одержувача, а далі відповідь і ціна."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш надіслати листа. Що візьмеш?",
+     "right": "Un sobre y un sello",
+     "wrong": [
+      "Un billete y un andén",
+      "Un café y una bolsa"
+     ],
+     "why": "Для листа: un sobre y un sello."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Correos",
+       "пошта"
+      ],
+      [
+       "Enviar",
+       "надсилати"
+      ],
+      [
+       "El remitente",
+       "відправник"
+      ],
+      [
+       "El destinatario",
+       "одержувач"
+      ],
+      [
+       "Cuánto tarda",
+       "скільки це йде"
+      ]
+     ],
+     "why": "Слова про пошту."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш знати, скільки йде лист. Ви на «ви».",
+     "right": "¿Cuánto tarda la carta?",
+     "wrong": [
+      "¿Cuánto es la carta hora?",
+      "¿Dónde tarda la carta?"
+     ],
+     "why": "Скільки йде: ¿Cuánto tarda?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Quiero enviar» означає «я хочу надіслати».",
+     "answer": true,
+     "why": "Quiero enviar: я хочу надіслати."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «конверт». Слово починається на s.",
+     "sentence": "Un ___, por favor.",
+     "answers": [
+      "sobre"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Sobre: конверт."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази для пошти.",
+     "right": [
+      "Un sobre",
+      "Un sello",
+      "Quiero enviar"
+     ],
+     "wrong": [
+      "La parada",
+      "Hasta el lunes"
+     ],
+     "why": "Sobre, sello, quiero enviar: для пошти."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero [enviar|gracias|hola] una carta.",
+     "why": "Quiero enviar: я хочу надіслати."
+    }
+   ]
+  },
+  {
+   "title": "Поштова скринька",
+   "goal": "Знайти скриньку й дзвінок біля під’їзду.",
+   "repeat": [
+    "Al lado",
+    "Allí",
+    "Perdone",
+    "Son las tres"
+   ],
+   "words": [
+    {
+     "cs": "El buzón",
+     "uk": "поштова скринька",
+     "say": "ель бусон",
+     "exCs": "El buzón está allí.",
+     "exUk": "Скринька там."
+    },
+    {
+     "cs": "El portal",
+     "uk": "під’їзд",
+     "say": "ель портал",
+     "exCs": "El portal está al lado.",
+     "exUk": "Під’їзд поруч."
+    },
+    {
+     "cs": "El timbre",
+     "uk": "дзвінок у двері",
+     "say": "ель тімбре",
+     "exCs": "El timbre es el tres.",
+     "exUk": "Дзвінок третій."
+    },
+    {
+     "cs": "Está en el buzón",
+     "uk": "це у скриньці",
+     "say": "ест ен ель бусон",
+     "exCs": "La carta está en el buzón.",
+     "exUk": "Лист у скриньці."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти шукаєш поштову скриньку. Ви на «ви».",
+     "right": "Perdone, ¿dónde está el buzón?",
+     "wrong": [
+      "Perdone, ¿dónde está el sello hora?",
+      "Perdone, ¿cuánto es el buzón?"
+     ],
+     "why": "Де скринька: ¿Dónde está el buzón?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El buzón",
+       "поштова скринька"
+      ],
+      [
+       "El portal",
+       "під’їзд"
+      ],
+      [
+       "El timbre",
+       "дзвінок у двері"
+      ],
+      [
+       "Está en el buzón",
+       "це у скриньці"
+      ]
+     ],
+     "why": "Чотири фрази про під’їзд."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Сусід каже «Está en el buzón». Де лист?",
+     "right": "У скриньці",
+     "wrong": [
+      "У під’їзді",
+      "На платформі"
+     ],
+     "why": "Está en el buzón: у скриньці."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідові.",
+     "dialogue": [
+      [
+       "Pablo",
+       "Perdone, ¿dónde está el buzón?"
+      ]
+     ],
+     "right": "Está en el portal, al lado.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta mañana."
+     ],
+     "why": "Пабло питає, де скринька. Відповідаємо: Está en el portal, al lado."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El portal» означає «під’їзд».",
+     "answer": true,
+     "why": "El portal: під’їзд."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «під’їзд». Слово починається на p.",
+     "sentence": "El ___ está allí.",
+     "answers": [
+      "portal"
+     ],
+     "hint": "Шість літер.",
+     "why": "Portal: під’їзд."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про під’їзд.",
+     "right": [
+      "El buzón",
+      "El portal",
+      "El timbre"
+     ],
+     "wrong": [
+      "Un sello",
+      "Con leche"
+     ],
+     "why": "Buzón, portal, timbre: про під’їзд."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [timbre|gracias|hola] es el tres.",
+     "why": "El timbre: дзвінок у двері."
+    }
+   ]
+  },
+  {
+   "title": "Як це пишеться?",
+   "goal": "Продиктувати адресу по літерах.",
+   "repeat": [
+    "Perdone",
+    "Por favor",
+    "Cómo se escribe",
+    "Un billete"
+   ],
+   "words": [
+    {
+     "cs": "Letra por letra",
+     "uk": "літера за літерою",
+     "say": "летра пор летра",
+     "exCs": "Perdone, ¿letra por letra?",
+     "exUk": "Перепрошую, літера за літерою?"
+    },
+    {
+     "cs": "Con ese",
+     "uk": "з літерою s",
+     "say": "кон есе",
+     "exCs": "Sol se escribe con ese.",
+     "exUk": "Sol пишеться з літерою s."
+    },
+    {
+     "cs": "Con hache",
+     "uk": "з літерою h",
+     "say": "кон аче",
+     "exCs": "Hola se escribe con hache.",
+     "exUk": "Hola пишеться з літерою h."
+    },
+    {
+     "cs": "Se escribe así",
+     "uk": "пишеться так",
+     "say": "се ескрібе асі",
+     "exCs": "Se escribe así.",
+     "exUk": "Пишеться так."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Слово «Sol» починається на s. Що скажеш?",
+     "right": "Se escribe con ese.",
+     "wrong": [
+      "Se escribe con hora.",
+      "Se escribe con billete."
+     ],
+     "why": "Літера s: con ese."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Letra por letra",
+       "літера за літерою"
+      ],
+      [
+       "Con ese",
+       "з літерою s"
+      ],
+      [
+       "Con hache",
+       "з літерою h"
+      ],
+      [
+       "Se escribe así",
+       "пишеться так"
+      ]
+     ],
+     "why": "Чотири фрази для диктування."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш продиктувати по літерах. Ви на «ви».",
+     "right": "Perdone, ¿letra por letra?",
+     "wrong": [
+      "Perdone, ¿cuánto por letra?",
+      "Perdone, ¿hora por letra?"
+     ],
+     "why": "Просимо по літерах: ¿Letra por letra?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Con hache» означає «з літерою h».",
+     "answer": true,
+     "why": "Con hache: з літерою h."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши назву літери h. Слово починається на h.",
+     "sentence": "Con ___.",
+     "answers": [
+      "hache"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Con hache: з літерою h."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай працівниці пошти.",
+     "dialogue": [
+      [
+       "Empleada",
+       "¿Cómo se escribe su calle?"
+      ]
+     ],
+     "right": "Se escribe así: S, O, L.",
+     "wrong": [
+      "Son las tres.",
+      "Un sello, por favor."
+     ],
+     "why": "Працівниця питає, як пишеться вулиця. Відповідаємо: Se escribe así."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Letra por [letra|gracias|hola].",
+     "why": "Letra por letra: літера за літерою."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази для диктування.",
+     "right": [
+      "Letra por letra",
+      "Con ese",
+      "Con hache"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Letra por letra, con ese, con hache: для диктування."
+    }
+   ]
+  },
+  {
+   "title": "Картка адреси й повідомлення",
+   "goal": "Прочитати адресу на картці й повідомлення від пошти.",
+   "repeat": [
+    "La dirección",
+    "El piso",
+    "La puerta",
+    "La ciudad",
+    "El código postal",
+    "Un paquete",
+    "Gracias",
+    "Correos"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Подивись на картку адреси.",
+     "title": "Dirección",
+     "fields": [
+      [
+       "Calle",
+       "Calle Sol"
+      ],
+      [
+       "Número",
+       "12"
+      ],
+      [
+       "Piso",
+       "3"
+      ],
+      [
+       "Puerta",
+       "B"
+      ],
+      [
+       "Ciudad",
+       "Valencia"
+      ],
+      [
+       "Código postal",
+       "12345"
+      ]
+     ],
+     "question": "На якому поверсі ця адреса?",
+     "right": "На третьому",
+     "wrong": [
+      "На дванадцятому",
+      "На другому"
+     ],
+     "why": "Piso: 3. Дванадцять це номер будинку."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Correos",
+     "body": "Hola. Su paquete está en el portal. Piso 3, puerta B. Gracias.",
+     "question": "Де лежить посилка?",
+     "right": "У під’їзді",
+     "wrong": [
+      "У поштовій скриньці",
+      "У кафе"
+     ],
+     "why": "Su paquete está en el portal: посилка в під’їзді."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти називаєш адресу на пошті.",
+     "right": "Mi dirección es calle Sol, número doce.",
+     "wrong": [
+      "Mi billete es calle Sol, número doce.",
+      "Mi hora es calle Sol, número doce."
+     ],
+     "why": "Свою адресу: Mi dirección es."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El código postal» — це поштовий індекс міста.",
+     "answer": true,
+     "why": "El código postal: поштовий індекс."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Un sobre",
+       "конверт"
+      ],
+      [
+       "Un sello",
+       "марка"
+      ],
+      [
+       "El buzón",
+       "поштова скринька"
+      ],
+      [
+       "El portal",
+       "під’їзд"
+      ]
+     ],
+     "why": "Слова про пошту."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай працівниці пошти.",
+     "dialogue": [
+      [
+       "Empleada",
+       "¿Cuál es el código postal?"
+      ]
+     ],
+     "right": "Es el uno, dos, tres, cuatro, cinco.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta mañana."
+     ],
+     "why": "Працівниця питає індекс. Відповідаємо цифрами: Es el uno, dos, tres, cuatro, cinco."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Я хочу надіслати посилку». Почни зі слова «Quiero».",
+     "sentence": "Quiero enviar un paquete",
+     "why": "Спершу quiero enviar, потім un paquete."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Vivo en la [ciudad|gracias|hola].",
+     "why": "La ciudad: місто."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про адресу.",
+     "right": [
+      "La dirección",
+      "El piso",
+      "La puerta"
+     ],
+     "wrong": [
+      "Un sello",
+      "Correos"
+     ],
+     "why": "Dirección, piso, puerta: про адресу."
+    }
+   ]
+  },
+  {
+   "title": "Адреса й пошта",
+   "goal": "Закріпити слова про адресу, пошту й диктування.",
+   "repeat": [
+    "La dirección",
+    "El piso",
+    "Correos",
+    "Un sello",
+    "El buzón",
+    "Letra por letra",
+    "Otra vez",
+    "Quiero enviar"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El remitente» і «el destinatario» — слова про посилку.",
+     "answer": true,
+     "why": "Remitente й destinatario: слова про посилку."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Адреса чи пошта?",
+     "groups": {
+      "Адреса": [
+       "La dirección",
+       "El piso",
+       "La puerta"
+      ],
+      "Пошта": [
+       "Un sobre",
+       "Un sello",
+       "El remitente"
+      ]
+     },
+     "why": "Dirección, piso, puerta: адреса. Sobre, sello, remitente: пошта."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "La {dirección} está aquí.",
+      "Un {sello}, por favor.",
+      "¿Cómo se {escribe}?"
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Dirección, sello, escribe. Gracias тут не підходить."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш, щоб повторили продиктовану адресу. Ви на «ви».",
+     "right": "Otra vez, por favor.",
+     "wrong": [
+      "Otro billete, por favor.",
+      "Otra hora, por favor."
+     ],
+     "why": "Ще раз: Otra vez, por favor."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти біля Correos і шукаєш скриньку. Що скажеш?",
+     "right": "Perdone, ¿dónde está el buzón?",
+     "wrong": [
+      "Perdone, ¿dónde está el sello?",
+      "Perdone, ¿dónde está el piso?"
+     ],
+     "why": "Де скринька: ¿Dónde está el buzón?"
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай працівниці пошти.",
+     "dialogue": [
+      [
+       "Empleada",
+       "¿Qué desea?"
+      ]
+     ],
+     "right": "Quiero enviar una carta.",
+     "wrong": [
+      "Son las dos.",
+      "Hoy es lunes."
+     ],
+     "why": "Працівниця питає, що потрібно. Відповідаємо: Quiero enviar una carta."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «надсилати». Слово починається на e.",
+     "sentence": "Quiero ___ una carta.",
+     "answers": [
+      "enviar"
+     ],
+     "hint": "Шість літер.",
+     "why": "Enviar: надсилати."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La ciudad",
+       "місто"
+      ],
+      [
+       "El código postal",
+       "поштовий індекс"
+      ],
+      [
+       "Cuánto tarda",
+       "скільки це йде"
+      ],
+      [
+       "Letra por letra",
+       "літера за літерою"
+      ]
+     ],
+     "why": "Слова про адресу й пошту."
+    }
+   ]
+  }
+ ]
+}
