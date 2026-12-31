@@ -1,0 +1,1315 @@
+{
+ "id": "es-a0-u022",
+ "lessons": [
+  {
+   "title": "Хто це?",
+   "goal": "Спитати, хто це й хто дзвонить, і відповісти: це я.",
+   "repeat": [
+    "Perdone",
+    "Un momento",
+    "Hasta el lunes"
+   ],
+   "words": [
+    {
+     "cs": "Quién es",
+     "uk": "хто це",
+     "say": "к’єн ес",
+     "exCs": "Perdone, ¿quién es?",
+     "exUk": "Вибачте, хто це?"
+    },
+    {
+     "cs": "Soy yo",
+     "uk": "це я",
+     "say": "сой йо",
+     "exCs": "Soy yo, Pablo.",
+     "exUk": "Це я, Пабло."
+    },
+    {
+     "cs": "Quién llama",
+     "uk": "хто дзвонить",
+     "say": "к’єн йяма",
+     "exCs": "¿Quién llama, por favor?",
+     "exUk": "Хто дзвонить, будь ласка?"
+    },
+    {
+     "cs": "Con quién",
+     "uk": "з ким",
+     "say": "кон к’єн",
+     "exCs": "¿Con quién vives?",
+     "exUk": "З ким ти живеш?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Хтось стукає у двері. Ти питаєш, хто це. Ви на «ви».",
+     "right": "Perdone, ¿quién es?",
+     "wrong": [
+      "Perdone, ¿quién es la llave?",
+      "Perdone, ¿quién es la cama?"
+     ],
+     "why": "Хто це: ¿Quién es?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Quién es",
+       "хто це"
+      ],
+      [
+       "Soy yo",
+       "це я"
+      ],
+      [
+       "Quién llama",
+       "хто дзвонить"
+      ],
+      [
+       "Con quién",
+       "з ким"
+      ]
+     ],
+     "why": "Чотири слова про людей."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти береш слухавку й питаєш, хто дзвонить.",
+     "right": "¿Quién llama?",
+     "wrong": [
+      "¿Qué llama?",
+      "¿Dónde llama?"
+     ],
+     "why": "Хто дзвонить: ¿Quién llama?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Soy yo» означає «це я».",
+     "answer": true,
+     "why": "Soy yo: це я."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "Un momento. ¿Quién es?"
+      ]
+     ],
+     "right": "Soy yo, Pablo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусідка питає, хто це. Відповідаємо: Soy yo, Pablo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «хто». Слово починається на q.",
+     "sentence": "¿___ llama, por favor?",
+     "answers": [
+      "quien"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Хто: quién."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Soy yo|Gracias|Hola], Pablo.",
+     "why": "Soy yo: це я."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери питання про людей.",
+     "right": [
+      "¿Quién es?",
+      "¿Quién llama?",
+      "¿Con quién?"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Quién es, quién llama, con quién: про людей."
+    }
+   ]
+  },
+  {
+   "title": "Що це?",
+   "goal": "Спитати, що це за річ, що шукає людина й для чого це.",
+   "repeat": [
+    "Necesito ayuda",
+    "Perdone",
+    "Quiero"
+   ],
+   "words": [
+    {
+     "cs": "Qué es",
+     "uk": "що це",
+     "say": "ке ес",
+     "exCs": "¿Qué es esto?",
+     "exUk": "Що це?"
+    },
+    {
+     "cs": "Qué busca",
+     "uk": "що ви шукаєте",
+     "say": "ке буска",
+     "exCs": "Perdone, ¿qué busca?",
+     "exUk": "Вибачте, що ви шукаєте?"
+    },
+    {
+     "cs": "Qué necesita",
+     "uk": "що вам потрібно",
+     "say": "ке несесіта",
+     "exCs": "¿Qué necesita?",
+     "exUk": "Що вам потрібно?"
+    },
+    {
+     "cs": "Para qué",
+     "uk": "для чого",
+     "say": "пара ке",
+     "exCs": "¿Para qué es?",
+     "exUk": "Для чого це?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Qué es",
+       "що це"
+      ],
+      [
+       "Qué busca",
+       "що ви шукаєте"
+      ],
+      [
+       "Qué necesita",
+       "що вам потрібно"
+      ],
+      [
+       "Para qué",
+       "для чого"
+      ]
+     ],
+     "why": "Чотири слова про речі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти бачиш незнайому річ і питаєш, що це.",
+     "right": "¿Qué es esto?",
+     "wrong": [
+      "¿Quién es esto?",
+      "¿Dónde es esto?"
+     ],
+     "why": "Що це: ¿Qué es?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш клієнта, що йому потрібно. Ви на «ви».",
+     "right": "Perdone, ¿qué necesita?",
+     "wrong": [
+      "Perdone, ¿quién necesita?",
+      "Perdone, ¿dónde necesita?"
+     ],
+     "why": "Що потрібно: ¿Qué necesita?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Para qué» означає «для чого».",
+     "answer": true,
+     "why": "Para qué: для чого."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "Hola. ¿Qué busca?"
+      ]
+     ],
+     "right": "Necesito ayuda.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, що ти шукаєш. Відповідаємо: Necesito ayuda."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «хочу». Слово починається на q.",
+     "sentence": "___ una camiseta.",
+     "answers": [
+      "quiero"
+     ],
+     "hint": "Шість літер.",
+     "why": "Хочу: quiero."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери питання про речі.",
+     "right": [
+      "¿Qué es?",
+      "¿Qué busca?",
+      "¿Para qué?"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Qué es, qué busca, para qué: про речі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿[Para qué|Gracias|Hola] es?",
+     "why": "Para qué: для чого."
+    }
+   ]
+  },
+  {
+   "title": "Хто й що: практика",
+   "goal": "Ставити питання про людей і речі.",
+   "repeat": [
+    "Quién es",
+    "Soy yo",
+    "Quién llama",
+    "Con quién",
+    "Qué es",
+    "Qué busca",
+    "Qué necesita",
+    "Para qué"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Con quién» означає «з ким».",
+     "answer": true,
+     "why": "Con quién: з ким."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Quién llama?",
+      "Pablo: Soy yo, Pablo.",
+      "Marta: ¿Qué necesita?",
+      "Pablo: Necesito ayuda."
+     ],
+     "why": "Спершу питання, хто дзвонить, відповідь, далі що потрібно й відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "¿Quién es?",
+       "хто це"
+      ],
+      [
+       "Soy yo",
+       "це я"
+      ],
+      [
+       "¿Qué es?",
+       "що це"
+      ],
+      [
+       "¿Qué busca?",
+       "що ви шукаєте"
+      ],
+      [
+       "¿Para qué?",
+       "для чого"
+      ]
+     ],
+     "why": "Слова про людей і речі."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, з ким живе сусід. Ви на «ви».",
+     "right": "Perdone, ¿con quién vive?",
+     "wrong": [
+      "Perdone, ¿qué vive?",
+      "Perdone, ¿dónde vive?"
+     ],
+     "why": "З ким живе: ¿Con quién vive?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «що». Слово починається на q.",
+     "sentence": "¿___ es esto?",
+     "answers": [
+      "que"
+     ],
+     "hint": "Три літери.",
+     "why": "Що: слово qué, воно коротке."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, [¿qué busca?|gracias|hola]",
+     "why": "Qué busca: що ви шукаєте."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, для чого це.",
+     "right": "¿Para qué es?",
+     "wrong": [
+      "¿Quién es?",
+      "¿Dónde es?"
+     ],
+     "why": "Для чого: ¿Para qué es?"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери питання про людей і речі.",
+     "right": [
+      "¿Quién es?",
+      "¿Qué es?",
+      "¿Con quién?"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Хто це, що це, з ким: питання про людей і речі."
+    }
+   ]
+  },
+  {
+   "title": "Де й коли?",
+   "goal": "Спитати, де хтось працює й коли щось відкривається або закривається.",
+   "repeat": [
+    "Hoy trabajo",
+    "Hasta el lunes",
+    "A qué hora"
+   ],
+   "words": [
+    {
+     "cs": "Dónde trabajas",
+     "uk": "де ти працюєш",
+     "say": "донде трабахас",
+     "exCs": "¿Dónde trabajas ahora?",
+     "exUk": "Де ти зараз працюєш?"
+    },
+    {
+     "cs": "Cuándo",
+     "uk": "коли",
+     "say": "куандо",
+     "exCs": "¿Cuándo vuelves?",
+     "exUk": "Коли повернешся?"
+    },
+    {
+     "cs": "Cuándo abre",
+     "uk": "коли відкривається",
+     "say": "куандо абре",
+     "exCs": "¿Cuándo abre la farmacia?",
+     "exUk": "Коли відкривається аптека?"
+    },
+    {
+     "cs": "Cuándo cierra",
+     "uk": "коли закривається",
+     "say": "куандо с’єрра",
+     "exCs": "¿Cuándo cierra la farmacia?",
+     "exUk": "Коли закривається аптека?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Cuándo cierra» означає «коли закривається».",
+     "answer": true,
+     "why": "Cuándo cierra: коли закривається."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш друга, де він працює.",
+     "right": "¿Dónde trabajas?",
+     "wrong": [
+      "¿Quién trabajas?",
+      "¿Qué trabajas?"
+     ],
+     "why": "Де працює: ¿Dónde trabajas?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Dónde trabajas",
+       "де ти працюєш"
+      ],
+      [
+       "Cuándo",
+       "коли"
+      ],
+      [
+       "Cuándo abre",
+       "коли відкривається"
+      ],
+      [
+       "Cuándo cierra",
+       "коли закривається"
+      ]
+     ],
+     "why": "Чотири слова про місце й час."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, коли відкривається аптека. Ви на «ви».",
+     "right": "Perdone, ¿cuándo abre la farmacia?",
+     "wrong": [
+      "Perdone, ¿dónde abre la farmacia?",
+      "Perdone, ¿quién abre la farmacia?"
+     ],
+     "why": "Коли відкривається: ¿Cuándo abre?"
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde trabajas?"
+      ]
+     ],
+     "right": "Hoy trabajo aquí.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де ти працюєш. Відповідаємо: Hoy trabajo aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «коли». Слово починається на c.",
+     "sentence": "¿___ abre la farmacia?",
+     "answers": [
+      "cuando"
+     ],
+     "hint": "Шість літер.",
+     "why": "Коли: cuándo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери питання про місце й час.",
+     "right": [
+      "¿Dónde trabajas?",
+      "¿Cuándo?",
+      "¿Cuándo abre?"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Де, коли, коли відкривається: про місце й час."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿[A qué hora|Gracias|Hola] cierra?",
+     "why": "A qué hora: о котрій."
+    }
+   ]
+  },
+  {
+   "title": "Скільки?",
+   "goal": "Спитати, скільки дітей, скільки часу й до коли.",
+   "repeat": [
+    "Tengo dos hijos",
+    "Cuánto cuesta",
+    "Tiene tres años",
+    "Cuántos años tiene"
+   ],
+   "words": [
+    {
+     "cs": "Cuántos",
+     "uk": "скільки",
+     "say": "куантос",
+     "exCs": "¿Cuántos son?",
+     "exUk": "Скільки їх?"
+    },
+    {
+     "cs": "Cuánto tiempo",
+     "uk": "скільки часу",
+     "say": "куанто тьємпо",
+     "exCs": "¿Cuánto tiempo tarda?",
+     "exUk": "Скільки часу це триває?"
+    },
+    {
+     "cs": "Cuántos hijos",
+     "uk": "скільки дітей",
+     "say": "куантос іхос",
+     "exCs": "¿Cuántos hijos tiene?",
+     "exUk": "Скільки у вас дітей?"
+    },
+    {
+     "cs": "Hasta cuándo",
+     "uk": "до коли",
+     "say": "аста куандо",
+     "exCs": "¿Hasta cuándo abre?",
+     "exUk": "До котрої відчинено?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, скільки часу це триває. Ви на «ви».",
+     "right": "Perdone, ¿cuánto tiempo tarda?",
+     "wrong": [
+      "Perdone, ¿quién tiempo tarda?",
+      "Perdone, ¿dónde tiempo tarda?"
+     ],
+     "why": "Скільки часу: ¿Cuánto tiempo?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Cuántos",
+       "скільки"
+      ],
+      [
+       "Cuánto tiempo",
+       "скільки часу"
+      ],
+      [
+       "Cuántos hijos",
+       "скільки дітей"
+      ],
+      [
+       "Hasta cuándo",
+       "до коли"
+      ]
+     ],
+     "why": "Чотири слова про кількість."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш про вік дитини. Ви на «ви».",
+     "right": "¿Cuántos años tiene?",
+     "wrong": [
+      "¿Quién años tiene?",
+      "¿Dónde años tiene?"
+     ],
+     "why": "Скільки років: ¿Cuántos años tiene?"
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідові.",
+     "dialogue": [
+      [
+       "Vecino",
+       "¿Cuántos hijos tiene?"
+      ]
+     ],
+     "right": "Tengo dos hijos.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусід питає про дітей. Відповідаємо: Tengo dos hijos."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Hasta cuándo» означає «до коли».",
+     "answer": true,
+     "why": "Hasta cuándo: до коли."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «скільки». Слово починається на c.",
+     "sentence": "¿___ cuesta?",
+     "answers": [
+      "cuanto"
+     ],
+     "hint": "Шість літер.",
+     "why": "Скільки: cuánto."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери питання про кількість.",
+     "right": [
+      "¿Cuántos?",
+      "¿Cuánto tiempo?",
+      "¿Cuánto cuesta?"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Cuántos, cuánto tiempo, cuánto cuesta: про кількість."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi hijo [tiene tres años|gracias|hola].",
+     "why": "Tiene tres años: йому три роки."
+    }
+   ]
+  },
+  {
+   "title": "Де, коли, скільки: практика",
+   "goal": "Ставити питання про місце, час і кількість.",
+   "repeat": [
+    "Dónde trabajas",
+    "Cuándo",
+    "Cuándo abre",
+    "Cuándo cierra",
+    "Cuántos",
+    "Cuánto tiempo",
+    "Cuántos hijos",
+    "Hasta cuándo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "¿Dónde trabajas?",
+       "де ти працюєш"
+      ],
+      [
+       "¿Cuándo cierra?",
+       "коли закривається"
+      ],
+      [
+       "¿Cuántos hijos?",
+       "скільки дітей"
+      ],
+      [
+       "¿Cuánto tiempo?",
+       "скільки часу"
+      ],
+      [
+       "¿Hasta cuándo?",
+       "до коли"
+      ]
+     ],
+     "why": "Слова про місце, час і кількість."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Perdone, ¿cuándo abre?",
+      "Vendedor: A las ocho.",
+      "Pablo: ¿Y hasta cuándo?",
+      "Vendedor: Hasta las tres."
+     ],
+     "why": "Спершу питання, коли відкривається, відповідь, далі питання до коли й відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Cuántos» означає «скільки».",
+     "answer": true,
+     "why": "Cuántos: скільки."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, коли аптека відкривається. Ви на «ви».",
+     "right": "Perdone, ¿cuándo abre?",
+     "wrong": [
+      "Perdone, ¿quién abre?",
+      "Perdone, ¿dónde abre?"
+     ],
+     "why": "Коли відкривається: ¿Cuándo abre?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «де». Слово починається на d.",
+     "sentence": "¿___ trabajas?",
+     "answers": [
+      "donde"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Де: dónde."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿[Cuántos hijos|Gracias|Hola] tiene?",
+     "why": "Cuántos hijos: скільки дітей."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери питання про час.",
+     "right": [
+      "¿Cuándo?",
+      "¿Cuándo abre?",
+      "¿Hasta cuándo?"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Cuándo, cuándo abre, hasta cuándo: про час."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, скільки часу це триває.",
+     "right": "¿Cuánto tiempo?",
+     "wrong": [
+      "¿Quién tiempo?",
+      "¿Dónde tiempo?"
+     ],
+     "why": "Скільки часу: ¿Cuánto tiempo?"
+    }
+   ]
+  },
+  {
+   "title": "Чому?",
+   "goal": "Спитати чому й відповісти: тому що.",
+   "repeat": [
+    "Tengo prisa",
+    "No sé",
+    "Perdone"
+   ],
+   "words": [
+    {
+     "cs": "Por qué",
+     "uk": "чому",
+     "say": "пор ке",
+     "exCs": "¿Por qué no vienes?",
+     "exUk": "Чому ти не йдеш?"
+    },
+    {
+     "cs": "Porque",
+     "uk": "тому що",
+     "say": "порке",
+     "exCs": "Porque tengo prisa.",
+     "exUk": "Бо я поспішаю."
+    },
+    {
+     "cs": "No sé por qué",
+     "uk": "не знаю чому",
+     "say": "но се пор ке",
+     "exCs": "No sé por qué.",
+     "exUk": "Не знаю чому."
+    },
+    {
+     "cs": "Para qué sirve",
+     "uk": "для чого це потрібно",
+     "say": "пара ке сірбе",
+     "exCs": "¿Para qué sirve?",
+     "exUk": "Для чого це потрібно?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що не йдеш, бо поспішаєш.",
+     "right": "Porque tengo prisa.",
+     "wrong": [
+      "Porque tengo la silla.",
+      "Porque tengo la luz."
+     ],
+     "why": "Бо поспішаю: Porque tengo prisa."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Por qué",
+       "чому"
+      ],
+      [
+       "Porque",
+       "тому що"
+      ],
+      [
+       "No sé por qué",
+       "не знаю чому"
+      ],
+      [
+       "Para qué sirve",
+       "для чого це потрібно"
+      ]
+     ],
+     "why": "Чотири слова про причину."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш незнайомого, чому він не йде. Ви на «ви».",
+     "right": "Perdone, ¿por qué no viene?",
+     "wrong": [
+      "Perdone, ¿quién no viene?",
+      "Perdone, ¿dónde no viene?"
+     ],
+     "why": "Чому: ¿Por qué?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Porque» означає «тому що».",
+     "answer": true,
+     "why": "Porque: тому що."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Por qué está cerrado?"
+      ]
+     ],
+     "right": "No sé por qué.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чому закрито. Відповідаємо: No sé por qué."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово після «por». Слово починається на q.",
+     "sentence": "¿Por ___ no vienes?",
+     "answers": [
+      "que"
+     ],
+     "hint": "Три літери.",
+     "why": "Чому: por qué."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про причину.",
+     "right": [
+      "Por qué",
+      "Porque",
+      "No sé por qué"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Por qué, porque, no sé por qué: про причину."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿[Para qué sirve|Gracias|Hola]?",
+     "why": "Para qué sirve: для чого це потрібно."
+    }
+   ]
+  },
+  {
+   "title": "Чиє це?",
+   "goal": "Спитати, чиє це, і сказати: моє, твоє, для тебе.",
+   "repeat": [
+    "El bolso",
+    "El móvil",
+    "Perdone"
+   ],
+   "words": [
+    {
+     "cs": "De quién es",
+     "uk": "чиє це",
+     "say": "де к’єн ес",
+     "exCs": "¿De quién es el bolso?",
+     "exUk": "Чия це сумка?"
+    },
+    {
+     "cs": "Es mío",
+     "uk": "це моє",
+     "say": "ес міо",
+     "exCs": "Es mío, gracias.",
+     "exUk": "Це моє, дякую."
+    },
+    {
+     "cs": "Es tuyo",
+     "uk": "це твоє",
+     "say": "ес туйо",
+     "exCs": "El móvil es tuyo.",
+     "exUk": "Телефон твій."
+    },
+    {
+     "cs": "Es para ti",
+     "uk": "це для тебе",
+     "say": "ес пара ті",
+     "exCs": "Es para ti, Marta.",
+     "exUk": "Це для тебе, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "De quién es",
+       "чиє це"
+      ],
+      [
+       "Es mío",
+       "це моє"
+      ],
+      [
+       "Es tuyo",
+       "це твоє"
+      ],
+      [
+       "Es para ti",
+       "це для тебе"
+      ]
+     ],
+     "why": "Чотири фрази про належність."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти знаходиш чужу сумку й питаєш, чия вона. Ви на «ви».",
+     "right": "Perdone, ¿de quién es el bolso?",
+     "wrong": [
+      "Perdone, ¿quién es el bolso?",
+      "Perdone, ¿dónde es el bolso?"
+     ],
+     "why": "Чия сумка: ¿De quién es el bolso?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що телефон твій.",
+     "right": "El móvil es mío.",
+     "wrong": [
+      "El móvil es la silla.",
+      "El móvil es la luz."
+     ],
+     "why": "Телефон мій: El móvil es mío."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿De quién es?"
+      ]
+     ],
+     "right": "Es mío.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чиє це. Відповідаємо: Es mío."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Es para ti» означає «це для тебе».",
+     "answer": true,
+     "why": "Es para ti: це для тебе."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «твоє». Слово починається на t.",
+     "sentence": "El móvil es ___.",
+     "answers": [
+      "tuyo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Твоє: tuyo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про належність.",
+     "right": [
+      "De quién es",
+      "Es mío",
+      "Es tuyo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Чиє це, це моє, це твоє: фрази про належність."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Es para ti|Gracias|Hola], Marta.",
+     "why": "Es para ti: це для тебе."
+    }
+   ]
+  },
+  {
+   "title": "Питання: повідомлення",
+   "goal": "Прочитати повідомлення з питаннями про причину й належність.",
+   "repeat": [
+    "Por qué",
+    "Porque",
+    "No sé por qué",
+    "Para qué sirve",
+    "De quién es",
+    "Es mío",
+    "Es tuyo",
+    "Es para ti"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. ¿De quién es el móvil? No sé por qué está aquí. ¿Es tuyo?",
+     "question": "Що питає Марта?",
+     "right": "Чий це телефон",
+     "wrong": [
+      "Куди пішов Пабло з телефоном",
+      "Скільки коштує новий телефон"
+     ],
+     "why": "¿De quién es el móvil?: чий це телефон."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Por qué",
+       "чому"
+      ],
+      [
+       "Porque",
+       "тому що"
+      ],
+      [
+       "No sé por qué",
+       "не знаю чому"
+      ],
+      [
+       "De quién es",
+       "чиє це"
+      ],
+      [
+       "Es mío",
+       "це моє"
+      ]
+     ],
+     "why": "Слова про причину й належність."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Jefe",
+     "body": "Hola. Hoy no puedo venir. Porque tengo prisa. Es para ti: el uniforme está aquí.",
+     "question": "Чому начальник не прийде?",
+     "right": "Бо поспішає",
+     "wrong": [
+      "Бо він захворів сьогодні",
+      "Бо магазин уже закрився"
+     ],
+     "why": "Porque tengo prisa: бо поспішаю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Para qué sirve» означає «для чого це потрібно».",
+     "answer": true,
+     "why": "Para qué sirve: для чого це потрібно."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Este es el móvil. ¿De quién es?"
+      ]
+     ],
+     "right": "Es tuyo, Marta.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про телефон. Відповідаємо: Es tuyo, Marta."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти даєш подарунок подрузі. Що скажеш?",
+     "right": "Es para ti.",
+     "wrong": [
+      "Es para la silla.",
+      "Es para la luz."
+     ],
+     "why": "Подарунок: Es para ti."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Це моє, дякую». Почни зі слова «Es».",
+     "sentence": "Es mío gracias",
+     "why": "Спершу es mío, потім gracias."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "¿[Por qué|Gracias|Hola] no vienes?",
+     "why": "Por qué: чому."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про причину й належність.",
+     "right": [
+      "Porque",
+      "Es tuyo",
+      "Es para ti"
+     ],
+     "wrong": [
+      "La parada",
+      "Un billete"
+     ],
+     "why": "Бо, це твоє, це для тебе: фрази про причину й належність."
+    }
+   ]
+  },
+  {
+   "title": "Хто, що, де, коли: практика",
+   "goal": "Закріпити питальні слова й відповіді.",
+   "repeat": [
+    "Quién es",
+    "Soy yo",
+    "Qué busca",
+    "Cuándo abre",
+    "Cuántos hijos",
+    "Por qué",
+    "Es mío",
+    "Es para ti"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Cuándo abre» означає «коли відкривається».",
+     "answer": true,
+     "why": "Cuándo abre: коли відкривається."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Запитання чи відповідь?",
+     "groups": {
+      "Запитання": [
+       "¿Quién es?",
+       "¿Qué busca?",
+       "¿Cuándo abre?"
+      ],
+      "Відповідь": [
+       "Soy yo",
+       "Es mío",
+       "Es para ti"
+      ]
+     },
+     "why": "Quién es, qué busca, cuándo abre: запитання. Soy yo, es mío, es para ti: відповіді."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "¿{Cuántos} hijos tiene?",
+      "¿{Por} qué no viene?",
+      "¿{Dónde} trabajas?"
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Cuántos, por, dónde. Gracias тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "¿Cuántos hijos?",
+       "скільки дітей"
+      ],
+      [
+       "¿Por qué?",
+       "чому"
+      ],
+      [
+       "¿Quién es?",
+       "хто це"
+      ],
+      [
+       "Es mío",
+       "це моє"
+      ]
+     ],
+     "why": "Слова про питання й відповіді."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, що шукає покупець. Ви на «ви».",
+     "right": "Perdone, ¿qué busca?",
+     "wrong": [
+      "Perdone, ¿quién busca?",
+      "Perdone, ¿dónde busca?"
+     ],
+     "why": "Що шукає: ¿Qué busca?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «з ким». Слово починається на q.",
+     "sentence": "¿Con ___ vives?",
+     "answers": [
+      "quien"
+     ],
+     "hint": "П’ять літер.",
+     "why": "З ким: con quién."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Quién es?"
+      ]
+     ],
+     "right": "Soy yo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, хто це. Відповідаємо: Soy yo."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти даєш подарунок подрузі.",
+     "right": "Es para ti.",
+     "wrong": [
+      "Es para la nevera.",
+      "Es para la cama."
+     ],
+     "why": "Подарунок: Es para ti."
+    }
+   ]
+  }
+ ]
+}
