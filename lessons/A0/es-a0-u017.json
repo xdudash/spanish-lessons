@@ -1,0 +1,1332 @@
+{
+ "id": "es-a0-u017",
+ "lessons": [
+  {
+   "title": "Мені погано, мені болить",
+   "goal": "Сказати, що тобі погано й що болить.",
+   "repeat": [
+    "Qué tal",
+    "Hasta el lunes",
+    "Son las tres"
+   ],
+   "words": [
+    {
+     "cs": "Me siento mal",
+     "uk": "мені погано",
+     "say": "ме сьєнто маль",
+     "exCs": "Hoy me siento mal.",
+     "exUk": "Сьогодні мені погано."
+    },
+    {
+     "cs": "Me duele",
+     "uk": "мені болить",
+     "say": "ме дуеле",
+     "exCs": "Me duele mucho.",
+     "exUk": "Мені дуже болить."
+    },
+    {
+     "cs": "El dolor",
+     "uk": "біль",
+     "say": "ель долор",
+     "exCs": "El dolor es fuerte.",
+     "exUk": "Біль сильний."
+    },
+    {
+     "cs": "Mucho dolor",
+     "uk": "сильний біль",
+     "say": "мучо долор",
+     "exCs": "Tengo mucho dolor.",
+     "exUk": "У мене сильний біль."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тобі погано.",
+     "right": "Me siento mal.",
+     "wrong": [
+      "Me siento luz.",
+      "Me siento llave."
+     ],
+     "why": "Мені погано: Me siento mal."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Me siento mal",
+       "мені погано"
+      ],
+      [
+       "Me duele",
+       "мені болить"
+      ],
+      [
+       "El dolor",
+       "біль"
+      ],
+      [
+       "Mucho dolor",
+       "сильний біль"
+      ]
+     ],
+     "why": "Чотири фрази про самопочуття."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Тобі дуже боляче. Що скажеш?",
+     "right": "Tengo mucho dolor.",
+     "wrong": [
+      "Tengo mucho ruido.",
+      "Tengo mucho sueldo."
+     ],
+     "why": "Дуже боляче: Tengo mucho dolor."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El dolor» означає «біль».",
+     "answer": true,
+     "why": "El dolor: біль."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué tal?"
+      ]
+     ],
+     "right": "Me siento mal, me duele.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Марта питає, як справи. Відповідаємо: Me siento mal, me duele."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «біль». Слово починається на d.",
+     "sentence": "Tengo ___.",
+     "answers": [
+      "dolor"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Dolor: біль."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Me duele|Gracias|Hola] mucho.",
+     "why": "Me duele: мені болить."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про самопочуття.",
+     "right": [
+      "Me siento mal",
+      "Me duele",
+      "El dolor"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Me siento mal, me duele, el dolor: про самопочуття."
+    }
+   ]
+  },
+  {
+   "title": "Що болить",
+   "goal": "Показати, що болить: голова, живіт, горло, спина.",
+   "repeat": [
+    "Me duele",
+    "Hasta el lunes",
+    "Perdone"
+   ],
+   "words": [
+    {
+     "cs": "La cabeza",
+     "uk": "голова",
+     "say": "ла кабеса",
+     "exCs": "Me duele la cabeza.",
+     "exUk": "Болить голова."
+    },
+    {
+     "cs": "El estómago",
+     "uk": "живіт",
+     "say": "ель естомаго",
+     "exCs": "Me duele el estómago.",
+     "exUk": "Болить живіт."
+    },
+    {
+     "cs": "La garganta",
+     "uk": "горло",
+     "say": "ла гарганта",
+     "exCs": "Me duele la garganta.",
+     "exUk": "Болить горло."
+    },
+    {
+     "cs": "La espalda",
+     "uk": "спина",
+     "say": "ла еспальда",
+     "exCs": "Me duele la espalda.",
+     "exUk": "Болить спина."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La cabeza",
+       "голова"
+      ],
+      [
+       "El estómago",
+       "живіт"
+      ],
+      [
+       "La garganta",
+       "горло"
+      ],
+      [
+       "La espalda",
+       "спина"
+      ]
+     ],
+     "why": "Чотири частини тіла."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що в тебе болить голова.",
+     "right": "Me duele la cabeza.",
+     "wrong": [
+      "Me duele la silla.",
+      "Me duele la nevera."
+     ],
+     "why": "Болить голова: Me duele la cabeza."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У тебе болить живіт. Що скажеш?",
+     "right": "Me duele el estómago.",
+     "wrong": [
+      "Me duele el balcón.",
+      "Me duele la luz."
+     ],
+     "why": "Болить живіт: Me duele el estómago."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La garganta» означає «горло».",
+     "answer": true,
+     "why": "La garganta: горло."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай лікарці.",
+     "dialogue": [
+      [
+       "Médica",
+       "Perdone, ¿qué le duele?"
+      ]
+     ],
+     "right": "Me duele la espalda.",
+     "wrong": [
+      "Son las dos.",
+      "Hasta el lunes."
+     ],
+     "why": "Лікарка питає, що болить. Відповідаємо: Me duele la espalda."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «голова». Слово починається на c.",
+     "sentence": "Me duele la ___.",
+     "answers": [
+      "cabeza"
+     ],
+     "hint": "Шість літер.",
+     "why": "Cabeza: голова."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери частини тіла.",
+     "right": [
+      "La cabeza",
+      "La garganta",
+      "La espalda"
+     ],
+     "wrong": [
+      "La silla",
+      "La puerta"
+     ],
+     "why": "Cabeza, garganta, espalda: частини тіла."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Me duele [el estómago|gracias|hola].",
+     "why": "El estómago: живіт."
+    }
+   ]
+  },
+  {
+   "title": "Біль: практика",
+   "goal": "Розповісти лікареві, що й як болить.",
+   "repeat": [
+    "Me siento mal",
+    "Me duele",
+    "El dolor",
+    "Mucho dolor",
+    "La cabeza",
+    "El estómago",
+    "La garganta",
+    "La espalda"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La espalda» означає «спина».",
+     "answer": true,
+     "why": "La espalda: спина."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Médico: ¿Qué le pasa?",
+      "Pablo: Me siento mal.",
+      "Médico: ¿Qué le duele?",
+      "Pablo: Me duele la espalda."
+     ],
+     "why": "Спершу питання лікаря, потім відповідь, далі питання про біль і відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La cabeza",
+       "голова"
+      ],
+      [
+       "El estómago",
+       "живіт"
+      ],
+      [
+       "La garganta",
+       "горло"
+      ],
+      [
+       "El dolor",
+       "біль"
+      ],
+      [
+       "Mucho dolor",
+       "сильний біль"
+      ]
+     ],
+     "why": "Слова про біль."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш лікареві, що в тебе сильний біль.",
+     "right": "Tengo mucho dolor, por favor.",
+     "wrong": [
+      "Tengo mucha cama, por favor.",
+      "Tengo mucha ducha, por favor."
+     ],
+     "why": "Сильний біль: Tengo mucho dolor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «горло». Слово починається на g.",
+     "sentence": "Me duele la ___.",
+     "answers": [
+      "garganta"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Garganta: горло."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Me duele [la cabeza|gracias|hola].",
+     "why": "La cabeza: голова."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти не можеш стояти: болить спина. Що скажеш?",
+     "right": "Me duele la espalda.",
+     "wrong": [
+      "Me duele la parada.",
+      "Me duele la hora."
+     ],
+     "why": "Болить спина: Me duele la espalda."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про біль.",
+     "right": [
+      "Me duele",
+      "El dolor",
+      "La cabeza"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Me duele, el dolor, la cabeza: про біль."
+    }
+   ]
+  },
+  {
+   "title": "Температура, кашель, холодно, жарко",
+   "goal": "Сказати, що в тебе температура чи кашель.",
+   "repeat": [
+    "Me duele",
+    "Hasta el lunes",
+    "Son las tres"
+   ],
+   "words": [
+    {
+     "cs": "Tengo fiebre",
+     "uk": "маю температуру",
+     "say": "тенго фьєбре",
+     "exCs": "Tengo fiebre desde hoy.",
+     "exUk": "Маю температуру з сьогодні."
+    },
+    {
+     "cs": "Tengo tos",
+     "uk": "маю кашель",
+     "say": "тенго тос",
+     "exCs": "Tengo tos y me duele.",
+     "exUk": "Маю кашель і болить."
+    },
+    {
+     "cs": "Tengo frío",
+     "uk": "мені холодно",
+     "say": "тенго фріо",
+     "exCs": "Tengo frío aquí.",
+     "exUk": "Мені тут холодно."
+    },
+    {
+     "cs": "Tengo calor",
+     "uk": "мені жарко",
+     "say": "тенго калор",
+     "exCs": "Tengo calor hoy.",
+     "exUk": "Мені сьогодні жарко."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "У тебе кашель. Що скажеш?",
+     "right": "Tengo tos.",
+     "wrong": [
+      "Tengo ducha.",
+      "Tengo silla."
+     ],
+     "why": "Кашель: Tengo tos."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що в тебе температура.",
+     "right": "Tengo fiebre.",
+     "wrong": [
+      "Tengo llave.",
+      "Tengo luz."
+     ],
+     "why": "Температура: Tengo fiebre."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Tengo fiebre",
+       "маю температуру"
+      ],
+      [
+       "Tengo tos",
+       "маю кашель"
+      ],
+      [
+       "Tengo frío",
+       "мені холодно"
+      ],
+      [
+       "Tengo calor",
+       "мені жарко"
+      ]
+     ],
+     "why": "Чотири фрази про самопочуття."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Tengo frío» означає «мені холодно».",
+     "answer": true,
+     "why": "Tengo frío: мені холодно."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай лікарці.",
+     "dialogue": [
+      [
+       "Médica",
+       "¿Tiene fiebre?"
+      ]
+     ],
+     "right": "Sí, tengo fiebre y me duele la cabeza.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Лікарка питає про температуру. Відповідаємо: Sí, tengo fiebre y me duele la cabeza."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кашель». Слово починається на t.",
+     "sentence": "Tengo ___.",
+     "answers": [
+      "tos"
+     ],
+     "hint": "Три літери.",
+     "why": "Tos: кашель."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про самопочуття.",
+     "right": [
+      "Tengo frío",
+      "Tengo calor",
+      "Tengo tos"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Frío, calor, tos: про самопочуття."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Tengo [calor|gracias|hola].",
+     "why": "Tengo calor: мені жарко."
+    }
+   ]
+  },
+  {
+   "title": "Лікар, медсестра, швидка",
+   "goal": "Спитати, де лікар чи невідкладна допомога.",
+   "repeat": [
+    "Perdone",
+    "Me siento mal",
+    "Por favor"
+   ],
+   "words": [
+    {
+     "cs": "El médico",
+     "uk": "лікар",
+     "say": "ель медіко",
+     "exCs": "El médico está aquí.",
+     "exUk": "Лікар тут."
+    },
+    {
+     "cs": "La enfermera",
+     "uk": "медсестра",
+     "say": "ла енфермера",
+     "exCs": "La enfermera está allí.",
+     "exUk": "Медсестра там."
+    },
+    {
+     "cs": "Urgencias",
+     "uk": "невідкладна допомога",
+     "say": "урхенсіас",
+     "exCs": "Urgencias está cerca.",
+     "exUk": "Невідкладна допомога поруч."
+    },
+    {
+     "cs": "La ambulancia",
+     "uk": "швидка",
+     "say": "ла амбуласія",
+     "exCs": "La ambulancia llega ya.",
+     "exUk": "Швидка вже їде."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La enfermera» означає «медсестра».",
+     "answer": true,
+     "why": "La enfermera: медсестра."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, де лікар. Ви на «ви».",
+     "right": "Perdone, ¿dónde está el médico?",
+     "wrong": [
+      "Perdone, ¿dónde está la nevera?",
+      "Perdone, ¿dónde está la hora?"
+     ],
+     "why": "Де лікар: ¿Dónde está el médico?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El médico",
+       "лікар"
+      ],
+      [
+       "La enfermera",
+       "медсестра"
+      ],
+      [
+       "Urgencias",
+       "невідкладна допомога"
+      ],
+      [
+       "La ambulancia",
+       "швидка"
+      ]
+     ],
+     "why": "Чотири слова про лікарню."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш відділення невідкладної допомоги.",
+     "right": "¿Dónde está urgencias?",
+     "wrong": [
+      "¿Dónde está la ducha?",
+      "¿Dónde está la llave?"
+     ],
+     "why": "Невідкладна допомога: ¿Dónde está urgencias?"
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай медсестрі.",
+     "dialogue": [
+      [
+       "Enfermera",
+       "¿Qué le pasa?"
+      ]
+     ],
+     "right": "Me siento mal. ¿Dónde está el médico?",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Медсестра питає, що сталося. Відповідаємо: Me siento mal. ¿Dónde está el médico?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «швидка». Слово починається на a.",
+     "sentence": "Una ___, por favor.",
+     "answers": [
+      "ambulancia"
+     ],
+     "hint": "Десять літер.",
+     "why": "Ambulancia: швидка."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про лікарню.",
+     "right": [
+      "El médico",
+      "La enfermera",
+      "Urgencias"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Médico, enfermera, urgencias: про лікарню."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Voy a [urgencias|gracias|hola].",
+     "why": "Urgencias: невідкладна допомога."
+    }
+   ]
+  },
+  {
+   "title": "Здоров’я: практика",
+   "goal": "Розповісти медсестрі, як ти почуваєшся.",
+   "repeat": [
+    "Tengo fiebre",
+    "Tengo tos",
+    "Tengo frío",
+    "Tengo calor",
+    "El médico",
+    "La enfermera",
+    "Urgencias",
+    "La ambulancia"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Tengo tos",
+       "маю кашель"
+      ],
+      [
+       "Tengo frío",
+       "мені холодно"
+      ],
+      [
+       "El médico",
+       "лікар"
+      ],
+      [
+       "La enfermera",
+       "медсестра"
+      ],
+      [
+       "Urgencias",
+       "невідкладна допомога"
+      ]
+     ],
+     "why": "Слова про здоров’я."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Enfermera: ¿Tiene fiebre?",
+      "Pablo: Sí, tengo fiebre.",
+      "Enfermera: ¿Tiene tos?",
+      "Pablo: No, pero tengo calor."
+     ],
+     "why": "Спершу питання про температуру, потім відповідь, далі питання про кашель і відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La ambulancia» означає «швидка».",
+     "answer": true,
+     "why": "La ambulancia: швидка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тобі холодно.",
+     "right": "Tengo frío.",
+     "wrong": [
+      "Tengo silla.",
+      "Tengo cama."
+     ],
+     "why": "Мені холодно: Tengo frío."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «температура». Слово починається на f.",
+     "sentence": "Tengo ___ y me duele la cabeza.",
+     "answers": [
+      "fiebre"
+     ],
+     "hint": "Шість літер.",
+     "why": "Fiebre: температура."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Estoy en [urgencias|gracias|hola].",
+     "why": "Urgencias: невідкладна допомога."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про самопочуття.",
+     "right": [
+      "Tengo fiebre",
+      "Tengo calor",
+      "Tengo tos"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Fiebre, calor, tos: про самопочуття."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, де медсестра. Ви на «ви».",
+     "right": "Perdone, ¿dónde está la enfermera?",
+     "wrong": [
+      "Perdone, ¿dónde está la parada?",
+      "Perdone, ¿dónde está la edad?"
+     ],
+     "why": "Де медсестра: ¿Dónde está la enfermera?"
+    }
+   ]
+  },
+  {
+   "title": "Терміново: потрібен лікар",
+   "goal": "Попросити лікаря чи швидку, коли дуже погано.",
+   "repeat": [
+    "Por favor",
+    "Hasta el lunes",
+    "Son las tres"
+   ],
+   "words": [
+    {
+     "cs": "Necesito un médico",
+     "uk": "мені потрібен лікар",
+     "say": "несесіто ун медіко",
+     "exCs": "Necesito un médico ya.",
+     "exUk": "Мені потрібен лікар зараз."
+    },
+    {
+     "cs": "Llame a una ambulancia",
+     "uk": "викличте швидку",
+     "say": "їяме а уна амбуласія",
+     "exCs": "Llame a una ambulancia, por favor.",
+     "exUk": "Викличте швидку, будь ласка."
+    },
+    {
+     "cs": "Es urgente",
+     "uk": "це терміново",
+     "say": "ес урхенте",
+     "exCs": "Es urgente, por favor.",
+     "exUk": "Це терміново, будь ласка."
+    },
+    {
+     "cs": "Me duele aquí",
+     "uk": "болить тут",
+     "say": "ме дуеле акі",
+     "exCs": "Me duele aquí mucho.",
+     "exUk": "Тут дуже болить."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Es urgente» означає «це терміново».",
+     "answer": true,
+     "why": "Es urgente: це терміново."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Necesito un médico",
+       "мені потрібен лікар"
+      ],
+      [
+       "Llame a una ambulancia",
+       "викличте швидку"
+      ],
+      [
+       "Es urgente",
+       "це терміново"
+      ],
+      [
+       "Me duele aquí",
+       "болить тут"
+      ]
+     ],
+     "why": "Чотири фрази у важкій ситуації."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Тобі потрібен лікар. Ви на «ви».",
+     "right": "Necesito un médico, por favor.",
+     "wrong": [
+      "Necesito una silla, por favor.",
+      "Necesito una ducha, por favor."
+     ],
+     "why": "Потрібен лікар: Necesito un médico."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Комусь дуже погано. Що скажеш людям поруч?",
+     "right": "Llame a una ambulancia, por favor.",
+     "wrong": [
+      "Llame a una nevera, por favor.",
+      "Llame a una silla, por favor."
+     ],
+     "why": "Швидка: Llame a una ambulancia."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай медсестрі.",
+     "dialogue": [
+      [
+       "Enfermera",
+       "¿Dónde le duele?"
+      ]
+     ],
+     "right": "Me duele aquí.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Медсестра питає, де болить. Відповідаємо: Me duele aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «терміново». Слово починається на u.",
+     "sentence": "Es ___.",
+     "answers": [
+      "urgente"
+     ],
+     "hint": "Сім літер.",
+     "why": "Urgente: терміново."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази у важкій ситуації.",
+     "right": [
+      "Necesito un médico",
+      "Llame a una ambulancia",
+      "Es urgente"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Лікар, швидка, терміново: у важкій ситуації."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Llame|Gracias|Hola] a una ambulancia.",
+     "why": "Llame: викличте."
+    }
+   ]
+  },
+  {
+   "title": "В аптеці",
+   "goal": "Розуміти слова в аптеці: таблетка, рецепт, ліки.",
+   "repeat": [
+    "Por favor",
+    "Cuánto es",
+    "Hasta el lunes",
+    "Me siento mal"
+   ],
+   "words": [
+    {
+     "cs": "La pastilla",
+     "uk": "таблетка",
+     "say": "ла пастійя",
+     "exCs": "La pastilla está aquí.",
+     "exUk": "Таблетка тут."
+    },
+    {
+     "cs": "La receta",
+     "uk": "рецепт",
+     "say": "ла рісета",
+     "exCs": "Tengo la receta.",
+     "exUk": "У мене є рецепт."
+    },
+    {
+     "cs": "La medicina",
+     "uk": "ліки",
+     "say": "ла медісіна",
+     "exCs": "La medicina está aquí.",
+     "exUk": "Ліки тут."
+    },
+    {
+     "cs": "Desde ayer",
+     "uk": "з учора",
+     "say": "десде аєр",
+     "exCs": "Tengo tos desde ayer.",
+     "exUk": "Маю кашель з учора."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La pastilla",
+       "таблетка"
+      ],
+      [
+       "La receta",
+       "рецепт"
+      ],
+      [
+       "La medicina",
+       "ліки"
+      ],
+      [
+       "Desde ayer",
+       "з учора"
+      ]
+     ],
+     "why": "Чотири слова в аптеці."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У лікаря в тебе є рецепт. Що скажеш в аптеці?",
+     "right": "Tengo la receta, por favor.",
+     "wrong": [
+      "Tengo la silla, por favor.",
+      "Tengo la luz, por favor."
+     ],
+     "why": "Є рецепт: Tengo la receta."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La pastilla» означає «таблетка».",
+     "answer": true,
+     "why": "La pastilla: таблетка."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «рецепт». Слово починається на r.",
+     "sentence": "Tengo la ___.",
+     "answers": [
+      "receta"
+     ],
+     "hint": "Шість літер.",
+     "why": "Receta: рецепт."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай аптекарці.",
+     "dialogue": [
+      [
+       "Farmacéutica",
+       "Aquí tiene la medicina."
+      ]
+     ],
+     "right": "Gracias. ¿Cuánto es?",
+     "wrong": [
+      "Son las dos.",
+      "Hasta el lunes."
+     ],
+     "why": "Аптекарка дає ліки. Відповідаємо: Gracias. ¿Cuánto es?"
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Me duele [desde ayer|gracias|hola].",
+     "why": "Desde ayer: з учора."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тобі погано з учора.",
+     "right": "Me siento mal desde ayer.",
+     "wrong": [
+      "Me siento mal desde la luz.",
+      "Me siento mal desde la llave."
+     ],
+     "why": "Погано з учора: Me siento mal desde ayer."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова в аптеці.",
+     "right": [
+      "La pastilla",
+      "La receta",
+      "La medicina"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Pastilla, receta, medicina: в аптеці."
+    }
+   ]
+  },
+  {
+   "title": "Графік лікаря й повідомлення",
+   "goal": "Прочитати графік лікаря й повідомлення про самопочуття.",
+   "repeat": [
+    "Me siento mal",
+    "Necesito un médico",
+    "Es urgente",
+    "Llame a una ambulancia",
+    "Me duele aquí",
+    "Desde ayer",
+    "La receta",
+    "La pastilla"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_schedule",
+     "instruction": "Подивись на графік і дай відповідь.",
+     "title": "Horario del médico",
+     "rows": [
+      [
+       "Lunes",
+       "9:00-14:00"
+      ],
+      [
+       "Martes",
+       "9:00-14:00"
+      ],
+      [
+       "Miércoles",
+       "16:00-20:00"
+      ],
+      [
+       "Jueves",
+       "Cerrado"
+      ],
+      [
+       "Viernes",
+       "9:00-14:00"
+      ]
+     ],
+     "question": "Коли в лікаря закрито?",
+     "right": "Четвер",
+     "wrong": [
+      "Середа ввечері",
+      "Понеділок зранку"
+     ],
+     "why": "Cerrado: закрито. Це четвер."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Me siento mal desde ayer. Tengo fiebre y me duele la cabeza. Necesito un médico. Es urgente.",
+     "question": "Що потрібно Марті?",
+     "right": "Лікар",
+     "wrong": [
+      "Нова ручка та формуляр",
+      "Ксерокопія паспорта"
+     ],
+     "why": "Necesito un médico: Марті потрібен лікар."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тобі терміново потрібен лікар.",
+     "right": "Necesito un médico, es urgente.",
+     "wrong": [
+      "Necesito una luz, es urgente.",
+      "Necesito una silla, es urgente."
+     ],
+     "why": "Терміново лікар: Necesito un médico."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Llame a una ambulancia» означає «викличте швидку».",
+     "answer": true,
+     "why": "Llame a una ambulancia: викличте швидку."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La receta",
+       "рецепт"
+      ],
+      [
+       "La pastilla",
+       "таблетка"
+      ],
+      [
+       "Me duele aquí",
+       "болить тут"
+      ],
+      [
+       "Tengo fiebre",
+       "маю температуру"
+      ]
+     ],
+     "why": "Слова й фрази про здоров’я."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай медсестрі.",
+     "dialogue": [
+      [
+       "Enfermera",
+       "¿Qué le pasa?"
+      ]
+     ],
+     "right": "Tengo fiebre desde ayer.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Медсестра питає, що сталося. Відповідаємо: Tengo fiebre desde ayer."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Мені болить голова». Почни зі слова «Me».",
+     "sentence": "Me duele la cabeza",
+     "why": "Спершу me duele, потім la cabeza."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Tengo|Gracias|Hola] fiebre desde ayer.",
+     "why": "Tengo fiebre: маю температуру."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про здоров’я.",
+     "right": [
+      "Es urgente",
+      "Me duele aquí",
+      "Necesito un médico"
+     ],
+     "wrong": [
+      "La parada",
+      "Un billete"
+     ],
+     "why": "Es urgente, me duele aquí, necesito un médico: про здоров’я."
+    }
+   ]
+  },
+  {
+   "title": "Біль і лікарня: практика",
+   "goal": "Закріпити слова про біль, лікаря й аптеку.",
+   "repeat": [
+    "Tengo calor",
+    "Tengo fiebre",
+    "La garganta",
+    "El estómago",
+    "La ambulancia",
+    "Urgencias",
+    "La medicina",
+    "El dolor"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Tengo calor» означає «мені жарко».",
+     "answer": true,
+     "why": "Tengo calor: мені жарко."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Що болить чи лікарня?",
+     "groups": {
+      "Болить": [
+       "La cabeza",
+       "La espalda",
+       "La garganta"
+      ],
+      "Лікарня": [
+       "La enfermera",
+       "La ambulancia",
+       "Urgencias"
+      ]
+     },
+     "why": "Cabeza, espalda, garganta: болить. Enfermera, ambulancia, urgencias: лікарня."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Tengo {fiebre} y tengo tos.",
+      "Me duele el {estómago}.",
+      "Necesito la {medicina}."
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Fiebre, estómago, medicina. Gracias тут не підходить."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Лікар питає, чи сильний біль. Біль сильний. Що скажеш?",
+     "right": "Sí, el dolor es fuerte.",
+     "wrong": [
+      "Sí, el ruido es fuerte.",
+      "Sí, el precio es fuerte."
+     ],
+     "why": "Біль сильний: el dolor es fuerte."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тобі жарко.",
+     "right": "Tengo calor.",
+     "wrong": [
+      "Tengo luz.",
+      "Tengo llave."
+     ],
+     "why": "Мені жарко: Tengo calor."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай лікареві.",
+     "dialogue": [
+      [
+       "Médico",
+       "¿Qué le pasa?"
+      ]
+     ],
+     "right": "Me siento mal, tengo fiebre.",
+     "wrong": [
+      "Son las dos.",
+      "Hoy es lunes."
+     ],
+     "why": "Лікар питає, що сталося. Відповідаємо: Me siento mal, tengo fiebre."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «таблетка». Слово починається на p.",
+     "sentence": "Una ___, por favor.",
+     "answers": [
+      "pastilla"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Pastilla: таблетка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La ambulancia",
+       "швидка"
+      ],
+      [
+       "Urgencias",
+       "невідкладна допомога"
+      ],
+      [
+       "El dolor",
+       "біль"
+      ],
+      [
+       "La medicina",
+       "ліки"
+      ]
+     ],
+     "why": "Слова про здоров’я."
+    }
+   ]
+  }
+ ]
+}
