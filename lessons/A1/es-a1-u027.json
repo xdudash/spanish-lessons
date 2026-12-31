@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u027",
+ "lessons": [
+  {
+   "title": "Хліб і батон",
+   "goal": "Назвати батон і цільнозерновий хліб та спитати, чи хліб щойно спечений.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La barra",
+     "uk": "батон",
+     "say": "ла барра",
+     "exCs": "La barra está aquí.",
+     "exUk": "Батон тут."
+    },
+    {
+     "cs": "El pan integral",
+     "uk": "цільнозерновий хліб",
+     "say": "ель пан інтеграль",
+     "exCs": "El pan integral está aquí.",
+     "exUk": "Цільнозерновий хліб тут."
+    },
+    {
+     "cs": "Una rebanada",
+     "uk": "скибка",
+     "say": "уна ребанада",
+     "exCs": "Una rebanada, por favor.",
+     "exUk": "Скибку, будь ласка."
+    },
+    {
+     "cs": "¿Está recién hecho?",
+     "uk": "воно щойно спечене?",
+     "say": "еста ресієн ечо",
+     "exCs": "¿Está recién hecho, señor?",
+     "exUk": "Воно щойно спечене, пане?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що батон тут.",
+     "right": "La barra está aquí.",
+     "wrong": [
+      "La barra está aquí la silla y la luz.",
+      "La barra está aquí el pan y la cama."
+     ],
+     "why": "Батон тут: la barra está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La barra",
+       "батон"
+      ],
+      [
+       "El pan integral",
+       "цільнозерновий хліб"
+      ],
+      [
+       "Una rebanada",
+       "скибка"
+      ],
+      [
+       "¿Está recién hecho?",
+       "воно щойно спечене?"
+      ]
+     ],
+     "why": "Батон, цільнозерновий хліб, скибка і питання «воно щойно спечене?»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що цільнозерновий хліб на столі.",
+     "right": "El pan integral está en la mesa.",
+     "wrong": [
+      "El pan integral está en la mesa la silla, la luz.",
+      "El pan integral está en la mesa el pan, gracias."
+     ],
+     "why": "Цільнозерновий хліб на столі: el pan integral está en la mesa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Una rebanada» означає «скибка».",
+     "answer": true,
+     "why": "Una rebanada: скибка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "Aquí tiene el pan."
+      ]
+     ],
+     "right": "¿Está recién hecho?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Питаємо, чи хліб щойно спечений: ¿está recién hecho?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «батон». Слово починається на b.",
+     "sentence": "Una ___ de pan, por favor.",
+     "answers": [
+      "barra"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Батон: barra, довгий хліб."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Compro [la barra|gracias|hola] en la panadería.",
+     "why": "Compro la barra en la panadería: купую батон у пекарні."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про хліб.",
+     "right": [
+      "La barra",
+      "El pan integral",
+      "Una rebanada"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La barra, el pan integral, una rebanada: батон, цільнозерновий хліб, скибка."
+    }
+   ]
+  },
+  {
+   "title": "Булочки й чурос",
+   "goal": "Назвати булочку, круасан, чурос і булочку з шоколадом.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El bollo",
+     "uk": "булочка",
+     "say": "ель бойо",
+     "exCs": "El bollo está aquí.",
+     "exUk": "Булочка тут."
+    },
+    {
+     "cs": "El cruasán",
+     "uk": "круасан",
+     "say": "ель круасан",
+     "exCs": "El cruasán está aquí.",
+     "exUk": "Круасан тут."
+    },
+    {
+     "cs": "El churro",
+     "uk": "чурос",
+     "say": "ель чурро",
+     "exCs": "El churro está aquí.",
+     "exUk": "Чурос тут."
+    },
+    {
+     "cs": "La napolitana",
+     "uk": "булочка з шоколадом",
+     "say": "ла наполітана",
+     "exCs": "La napolitana está aquí.",
+     "exUk": "Булочка з шоколадом тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El bollo",
+       "булочка"
+      ],
+      [
+       "El cruasán",
+       "круасан"
+      ],
+      [
+       "El churro",
+       "чурос"
+      ],
+      [
+       "La napolitana",
+       "булочка з шоколадом"
+      ]
+     ],
+     "why": "Булочка, круасан, чурос і булочка з шоколадом."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що круасан тут.",
+     "right": "El cruasán está aquí.",
+     "wrong": [
+      "El cruasán está aquí la silla y la luz.",
+      "El cruasán está aquí el pan y la cama."
+     ],
+     "why": "Круасан тут: el cruasán está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що чурос на тарілці.",
+     "right": "El churro está en el plato.",
+     "wrong": [
+      "El churro está en el plato la silla, la luz.",
+      "El churro está en el plato el pan, gracias."
+     ],
+     "why": "Чурос на тарілці: el churro está en el plato."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Qué quiere?"
+      ]
+     ],
+     "right": "Un cruasán, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, що хочемо. Круасан: un cruasán, gracias."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La napolitana» означає «булочка з шоколадом».",
+     "answer": true,
+     "why": "La napolitana: булочка з шоколадом."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «чурос». Слово починається на c.",
+     "sentence": "Un ___ con chocolate.",
+     "answers": [
+      "churro"
+     ],
+     "hint": "Шість літер.",
+     "why": "Чурос: churro, смажена солодка паличка."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про випічку.",
+     "right": [
+      "El bollo",
+      "El cruasán",
+      "La napolitana"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El bollo, el cruasán, la napolitana: булочка, круасан, булочка з шоколадом."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Desayuno [el bollo|gracias|hola] con café.",
+     "why": "Desayuno el bollo con café: снідаю булочкою з кавою."
+    }
+   ]
+  },
+  {
+   "title": "Хліб і випічка: практика",
+   "goal": "Закріпити батон, хліб, булочки, круасан і чурос.",
+   "repeat": [
+    "La barra",
+    "El pan integral",
+    "Una rebanada",
+    "¿Está recién hecho?",
+    "El bollo",
+    "El cruasán",
+    "El churro",
+    "La napolitana"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«¿Está recién hecho?» означає «воно щойно спечене?».",
+     "answer": true,
+     "why": "¿Está recién hecho?: воно щойно спечене?"
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Ana: Buenos días. Una barra, por favor.",
+      "Vendedor: Aquí tiene la barra. ¿Algo más?",
+      "Ana: Sí, un cruasán y un churro.",
+      "Vendedor: Muy bien, gracias."
+     ],
+     "why": "Спершу вітання й прохання, далі питання продавця, відповідь і подяка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La barra",
+       "батон"
+      ],
+      [
+       "El pan integral",
+       "цільнозерновий хліб"
+      ],
+      [
+       "El bollo",
+       "булочка"
+      ],
+      [
+       "El cruasán",
+       "круасан"
+      ],
+      [
+       "El churro",
+       "чурос"
+      ]
+     ],
+     "why": "Батон, цільнозерновий хліб, булочка, круасан, чурос."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що булочка з шоколадом тут.",
+     "right": "La napolitana está aquí.",
+     "wrong": [
+      "La napolitana está aquí la silla y la luz.",
+      "La napolitana está aquí el pan y la cama."
+     ],
+     "why": "Булочка з шоколадом тут: la napolitana está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «скибка». Слово починається на r.",
+     "sentence": "Quiero una ___ de pan.",
+     "answers": [
+      "rebanada"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Скибка: rebanada, тонкий шматок хліба."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Compro [el pan integral|gracias|hola] en la panadería.",
+     "why": "Compro el pan integral en la panadería: купую цільнозерновий хліб у пекарні."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що скибка на столі.",
+     "right": "Una rebanada está en la mesa.",
+     "wrong": [
+      "Una rebanada está en la mesa la silla, la luz.",
+      "Una rebanada está en la mesa el pan, gracias."
+     ],
+     "why": "Скибка на столі: una rebanada está en la mesa."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про хліб і випічку.",
+     "right": [
+      "La barra",
+      "El bollo",
+      "El churro"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La barra, el bollo, el churro: батон, булочка, чурос."
+    }
+   ]
+  },
+  {
+   "title": "Печиво, тістечко, шоколад",
+   "goal": "Назвати печиво, тістечко, шоколад і цукерки.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Las galletas",
+     "uk": "печиво",
+     "say": "лас гальєтас",
+     "exCs": "Las galletas están aquí.",
+     "exUk": "Печиво тут."
+    },
+    {
+     "cs": "El pastel",
+     "uk": "тістечко",
+     "say": "ель пастель",
+     "exCs": "El pastel está aquí.",
+     "exUk": "Тістечко тут."
+    },
+    {
+     "cs": "El chocolate",
+     "uk": "шоколад",
+     "say": "ель чоколате",
+     "exCs": "El chocolate está aquí.",
+     "exUk": "Шоколад тут."
+    },
+    {
+     "cs": "Los caramelos",
+     "uk": "цукерки",
+     "say": "лос карамелос",
+     "exCs": "Los caramelos están aquí.",
+     "exUk": "Цукерки тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Las galletas» означає «печиво».",
+     "answer": true,
+     "why": "Las galletas: печиво."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що цукерки тут.",
+     "right": "Los caramelos están aquí.",
+     "wrong": [
+      "Los caramelos están aquí la silla y la luz.",
+      "Los caramelos están aquí el pan y la cama."
+     ],
+     "why": "Цукерки тут: los caramelos están aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Las galletas",
+       "печиво"
+      ],
+      [
+       "El pastel",
+       "тістечко"
+      ],
+      [
+       "El chocolate",
+       "шоколад"
+      ],
+      [
+       "Los caramelos",
+       "цукерки"
+      ]
+     ],
+     "why": "Печиво, тістечко, шоколад і цукерки."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що тістечко на столі.",
+     "right": "El pastel está en la mesa.",
+     "wrong": [
+      "El pastel está en la mesa la silla, la luz.",
+      "El pastel está en la mesa el pan, gracias."
+     ],
+     "why": "Тістечко на столі: el pastel está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué compramos de postre?"
+      ]
+     ],
+     "right": "El pastel, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що купимо на десерт. Тістечко: el pastel."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «печиво». Слово починається на g.",
+     "sentence": "Un paquete de ___.",
+     "answers": [
+      "galletas"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Печиво: galletas, його їдять із чаєм."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери солодощі.",
+     "right": [
+      "Las galletas",
+      "El pastel",
+      "Los caramelos"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Las galletas, el pastel, los caramelos: печиво, тістечко, цукерки."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Me gusta [el chocolate|gracias|hola] con leche.",
+     "why": "Me gusta el chocolate con leche: люблю молочний шоколад."
+    }
+   ]
+  },
+  {
+   "title": "Борошно, мед, тісто",
+   "goal": "Назвати борошно, мед, тісто й бісквіт.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La harina",
+     "uk": "борошно",
+     "say": "ла арина",
+     "exCs": "La harina está aquí.",
+     "exUk": "Борошно тут."
+    },
+    {
+     "cs": "La miel",
+     "uk": "мед",
+     "say": "ла м’єль",
+     "exCs": "La miel está aquí.",
+     "exUk": "Мед тут."
+    },
+    {
+     "cs": "La masa",
+     "uk": "тісто",
+     "say": "ла маса",
+     "exCs": "La masa está aquí.",
+     "exUk": "Тісто тут."
+    },
+    {
+     "cs": "El bizcocho",
+     "uk": "бісквіт",
+     "say": "ель бісчоко",
+     "exCs": "El bizcocho está aquí.",
+     "exUk": "Бісквіт тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що борошно на столі.",
+     "right": "La harina está en la mesa.",
+     "wrong": [
+      "La harina está en la mesa la silla, la luz.",
+      "La harina está en la mesa el pan, gracias."
+     ],
+     "why": "Борошно на столі: la harina está en la mesa."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тісто тут.",
+     "right": "La masa está aquí.",
+     "wrong": [
+      "La masa está aquí la silla y la luz.",
+      "La masa está aquí el pan y la cama."
+     ],
+     "why": "Тісто тут: la masa está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La harina",
+       "борошно"
+      ],
+      [
+       "La miel",
+       "мед"
+      ],
+      [
+       "La masa",
+       "тісто"
+      ],
+      [
+       "El bizcocho",
+       "бісквіт"
+      ]
+     ],
+     "why": "Борошно, мед, тісто і бісквіт."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La miel» означає «мед».",
+     "answer": true,
+     "why": "La miel: мед."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué ponemos en el bizcocho?"
+      ]
+     ],
+     "right": "Harina y azúcar.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що кладемо в бісквіт. Борошно й цукор: harina y azúcar."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «борошно». Слово починається на h.",
+     "sentence": "La ___ es de trigo.",
+     "answers": [
+      "harina"
+     ],
+     "hint": "Шість літер.",
+     "why": "Борошно: harina, з нього роблять хліб."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pongo [la miel|gracias|hola] en el té.",
+     "why": "Pongo la miel en el té: кладу мед у чай."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про випікання.",
+     "right": [
+      "La harina",
+      "La miel",
+      "La masa"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La harina, la miel, la masa: борошно, мед, тісто."
+    }
+   ]
+  },
+  {
+   "title": "Солодощі: практика",
+   "goal": "Закріпити печиво, тістечко, шоколад, борошно, мед і тісто.",
+   "repeat": [
+    "Las galletas",
+    "El pastel",
+    "El chocolate",
+    "Los caramelos",
+    "La harina",
+    "La miel",
+    "La masa",
+    "El bizcocho"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La harina",
+       "борошно"
+      ],
+      [
+       "La miel",
+       "мед"
+      ],
+      [
+       "La masa",
+       "тісто"
+      ],
+      [
+       "El bizcocho",
+       "бісквіт"
+      ],
+      [
+       "El chocolate",
+       "шоколад"
+      ]
+     ],
+     "why": "Борошно, мед, тісто, бісквіт, шоколад."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Hola, Marta. ¿Hacemos un bizcocho?",
+      "Marta: Sí. Necesito harina y miel.",
+      "Pablo: Aquí tienes. ¿Quieres chocolate?",
+      "Marta: Sí, pero primero la masa."
+     ],
+     "why": "Спершу вітання й питання, далі відповідь, нове питання й відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La harina» означає «борошно».",
+     "answer": true,
+     "why": "La harina: борошно."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що мед тут.",
+     "right": "La miel está aquí.",
+     "wrong": [
+      "La miel está aquí la silla y la luz.",
+      "La miel está aquí el pan y la cama."
+     ],
+     "why": "Мед тут: la miel está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «тісто». Слово починається на m.",
+     "sentence": "La ___ va en el horno.",
+     "answers": [
+      "masa"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Тісто: masa, його печуть у духовці."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Las [galletas|gracias|hola] son dulces.",
+     "why": "Las galletas son dulces: печиво солодке."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери солодощі.",
+     "right": [
+      "El pastel",
+      "El chocolate",
+      "Los caramelos"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El pastel, el chocolate, los caramelos: тістечко, шоколад, цукерки."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що цукерки на тарілці.",
+     "right": "Los caramelos están en el plato.",
+     "wrong": [
+      "Los caramelos están en el plato la silla, la luz.",
+      "Los caramelos están en el plato el pan, gracias."
+     ],
+     "why": "Цукерки на тарілці: los caramelos están en el plato."
+    }
+   ]
+  },
+  {
+   "title": "Який буває хліб",
+   "goal": "Сказати, що хліб м’який, черствий або хрусткий.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Tierno",
+     "uk": "м’який",
+     "say": "тьєрно",
+     "exCs": "El pan está tierno.",
+     "exUk": "Хліб м’який."
+    },
+    {
+     "cs": "Duro",
+     "uk": "черствий",
+     "say": "дуро",
+     "exCs": "El pan está duro.",
+     "exUk": "Хліб черствий."
+    },
+    {
+     "cs": "Crujiente",
+     "uk": "хрусткий",
+     "say": "крухьєнте",
+     "exCs": "La tostada está crujiente.",
+     "exUk": "Тост хрусткий."
+    },
+    {
+     "cs": "El pan de molde",
+     "uk": "хліб для тостів",
+     "say": "ель пан де мольде",
+     "exCs": "El pan de molde está aquí.",
+     "exUk": "Хліб для тостів тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Cómo quiere el pan?"
+      ]
+     ],
+     "right": "Tierno, por favor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, який хліб. М’який: tierno."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Tierno",
+       "м’який"
+      ],
+      [
+       "Duro",
+       "черствий"
+      ],
+      [
+       "Crujiente",
+       "хрусткий"
+      ],
+      [
+       "El pan de molde",
+       "хліб для тостів"
+      ]
+     ],
+     "why": "М’який, черствий, хрусткий і хліб для тостів."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що хліб для тостів тут.",
+     "right": "El pan de molde está aquí.",
+     "wrong": [
+      "El pan de molde está aquí la silla y la luz.",
+      "El pan de molde está aquí el pan y la cama."
+     ],
+     "why": "Хліб для тостів тут: el pan de molde está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Crujiente» означає «хрусткий».",
+     "answer": true,
+     "why": "Crujiente: хрусткий."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що черствий хліб на столі.",
+     "right": "El pan duro está en la mesa.",
+     "wrong": [
+      "El pan duro está en la mesa la silla, la luz.",
+      "El pan duro está en la mesa el pan, gracias."
+     ],
+     "why": "Черствий хліб на столі: el pan duro está en la mesa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «черствий». Слово починається на d.",
+     "sentence": "Ayer el pan estaba ___.",
+     "answers": [
+      "duro"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Черствий: duro, твердий старий хліб."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери, яким буває хліб.",
+     "right": [
+      "Tierno",
+      "Duro",
+      "Crujiente"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Tierno, duro, crujiente: м’який, черствий, хрусткий."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La tostada está [crujiente|gracias|hola].",
+     "why": "La tostada está crujiente: тост хрусткий."
+    }
+   ]
+  },
+  {
+   "title": "Скоринка, м’якуш, бубличок",
+   "goal": "Назвати скоринку, м’якуш і бубличок та сказати «дуже солодке».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La corteza",
+     "uk": "скоринка",
+     "say": "ла кортеса",
+     "exCs": "La corteza está aquí.",
+     "exUk": "Скоринка тут."
+    },
+    {
+     "cs": "La miga",
+     "uk": "м’якуш",
+     "say": "ла міга",
+     "exCs": "La miga está aquí.",
+     "exUk": "М’якуш тут."
+    },
+    {
+     "cs": "La rosquilla",
+     "uk": "бубличок",
+     "say": "ла роскільья",
+     "exCs": "La rosquilla está aquí.",
+     "exUk": "Бубличок тут."
+    },
+    {
+     "cs": "Muy dulce",
+     "uk": "дуже солодке",
+     "say": "муй дульсе",
+     "exCs": "Esto está muy dulce.",
+     "exUk": "Це дуже солодке."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що скоринка тут.",
+     "right": "La corteza está aquí.",
+     "wrong": [
+      "La corteza está aquí la silla y la luz.",
+      "La corteza está aquí el pan y la cama."
+     ],
+     "why": "Скоринка тут: la corteza está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що м’якуш на тарілці.",
+     "right": "La miga está en el plato.",
+     "wrong": [
+      "La miga está en el plato la silla, la luz.",
+      "La miga está en el plato el pan, gracias."
+     ],
+     "why": "М’якуш на тарілці: la miga está en el plato."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La corteza",
+       "скоринка"
+      ],
+      [
+       "La miga",
+       "м’якуш"
+      ],
+      [
+       "La rosquilla",
+       "бубличок"
+      ],
+      [
+       "Muy dulce",
+       "дуже солодке"
+      ]
+     ],
+     "why": "Скоринка, м’якуш, бубличок і слова «дуже солодке»."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La miga» означає «м’якуш».",
+     "answer": true,
+     "why": "La miga: м’якуш."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo está el pastel?"
+      ]
+     ],
+     "right": "Muy dulce.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про тістечко. Воно дуже солодке: muy dulce."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «скоринка». Слово починається на c.",
+     "sentence": "La ___ del pan es crujiente.",
+     "answers": [
+      "corteza"
+     ],
+     "hint": "Сім літер.",
+     "why": "Скоринка: corteza, твердий верх хліба."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Me gusta [la rosquilla|gracias|hola] con azúcar.",
+     "why": "Me gusta la rosquilla con azúcar: люблю бубличок з цукром."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про хліб і випічку.",
+     "right": [
+      "La corteza",
+      "La miga",
+      "La rosquilla"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La corteza, la miga, la rosquilla: скоринка, м’якуш, бубличок."
+    }
+   ]
+  },
+  {
+   "title": "Хліб і солодке: повідомлення",
+   "goal": "Прочитати повідомлення про хліб і солодку випічку.",
+   "repeat": [
+    "La corteza",
+    "La miga",
+    "La rosquilla",
+    "Muy dulce",
+    "Tierno",
+    "Duro",
+    "Crujiente",
+    "El pan de molde"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Estoy en la panadería. El pan de molde está tierno. La corteza está crujiente. Compro una barra.",
+     "question": "Яка скоринка?",
+     "right": "Хрустка",
+     "wrong": [
+      "Черства",
+      "Солодка"
+     ],
+     "why": "La corteza está crujiente: скоринка хрустка."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La corteza",
+       "скоринка"
+      ],
+      [
+       "La miga",
+       "м’якуш"
+      ],
+      [
+       "La rosquilla",
+       "бубличок"
+      ],
+      [
+       "El pan de molde",
+       "хліб для тостів"
+      ],
+      [
+       "Muy dulce",
+       "дуже солодке"
+      ]
+     ],
+     "why": "Скоринка, м’якуш, бубличок, хліб для тостів, дуже солодке."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Compro la rosquilla. Es muy dulce. Ayer el pan estaba duro. Hoy la miga está bien.",
+     "question": "Що купує Пабло?",
+     "right": "Бубличок",
+     "wrong": [
+      "Печиво",
+      "Тістечко"
+     ],
+     "why": "Compro la rosquilla: купую бубличок."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Duro» означає «черствий».",
+     "answer": true,
+     "why": "Duro: черствий."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Qué tal el pan?"
+      ]
+     ],
+     "right": "Está crujiente.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає про хліб. Він хрусткий: está crujiente."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що бубличок тут.",
+     "right": "La rosquilla está aquí.",
+     "wrong": [
+      "La rosquilla está aquí la silla y la luz.",
+      "La rosquilla está aquí el pan y la cama."
+     ],
+     "why": "Бубличок тут: la rosquilla está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Це дуже солодке». Почни зі слова «Esto».",
+     "sentence": "Esto está muy dulce",
+     "why": "Фраза: esto está muy dulce."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El pan está [tierno|gracias|hola].",
+     "why": "El pan está tierno: хліб м’який."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про хліб і випічку.",
+     "right": [
+      "La miga",
+      "El pan de molde",
+      "La rosquilla"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La miga, el pan de molde, la rosquilla: м’якуш, хліб для тостів, бубличок."
+    }
+   ]
+  },
+  {
+   "title": "Хліб і солодощі: повторення",
+   "goal": "Закріпити хліб, випічку, солодощі й слова про смак.",
+   "repeat": [
+    "La barra",
+    "Una rebanada",
+    "¿Está recién hecho?",
+    "El cruasán",
+    "Las galletas",
+    "La harina",
+    "El bizcocho",
+    "Tierno"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La barra» означає «батон».",
+     "answer": true,
+     "why": "La barra: батон."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Хліб чи солодке?",
+     "groups": {
+      "Хліб": [
+       "La barra",
+       "El pan integral",
+       "El pan de molde"
+      ],
+      "Солодке": [
+       "Los caramelos",
+       "El chocolate",
+       "La miel"
+      ]
+     },
+     "why": "La barra, el pan integral, el pan de molde: хліб. Los caramelos, el chocolate, la miel: солодке."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Pongo la {miel} en el pan.",
+      "Hago el pastel con {harina}.",
+      "En la panadería compro una {barra}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Miel, harina, barra. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El bizcocho",
+       "бісквіт"
+      ],
+      [
+       "La harina",
+       "борошно"
+      ],
+      [
+       "Tierno",
+       "м’який"
+      ],
+      [
+       "El cruasán",
+       "круасан"
+      ],
+      [
+       "Una rebanada",
+       "скибка"
+      ]
+     ],
+     "why": "Бісквіт, борошно, м’який, круасан, скибка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що бісквіт тут.",
+     "right": "El bizcocho está aquí.",
+     "wrong": [
+      "El bizcocho está aquí la silla y la luz.",
+      "El bizcocho está aquí el pan y la cama."
+     ],
+     "why": "Бісквіт тут: el bizcocho está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «борошно». Слово починається на h.",
+     "sentence": "Para el pan necesito ___.",
+     "answers": [
+      "harina"
+     ],
+     "hint": "Шість літер.",
+     "why": "Борошно: harina, з нього печуть хліб."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Mira, compro este pan."
+      ]
+     ],
+     "right": "¿Está recién hecho?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта купує хліб. Питаємо, чи він щойно спечений: ¿está recién hecho?"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери випічку й солодощі.",
+     "right": [
+      "Las galletas",
+      "El cruasán",
+      "El bizcocho"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Las galletas, el cruasán, el bizcocho: печиво, круасан, бісквіт."
+    }
+   ]
+  }
+ ]
+}
