@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u017",
+ "lessons": [
+  {
+   "title": "Сніданок, кава, тост",
+   "goal": "Назвати сніданок, каву й тост та побажати смачного.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El desayuno",
+     "uk": "сніданок",
+     "say": "ель десайуно",
+     "exCs": "El desayuno está aquí.",
+     "exUk": "Сніданок тут."
+    },
+    {
+     "cs": "El café",
+     "uk": "кава",
+     "say": "ель кафе",
+     "exCs": "El café está aquí.",
+     "exUk": "Кава тут."
+    },
+    {
+     "cs": "La tostada",
+     "uk": "тост",
+     "say": "ла тостада",
+     "exCs": "La tostada está aquí.",
+     "exUk": "Тост тут."
+    },
+    {
+     "cs": "Buen provecho",
+     "uk": "смачного",
+     "say": "буен провечо",
+     "exCs": "Buen provecho, Marta.",
+     "exUk": "Смачного, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що сніданок тут.",
+     "right": "El desayuno está aquí.",
+     "wrong": [
+      "El desayuno está aquí la silla y la luz.",
+      "El desayuno está aquí el pan y la cama."
+     ],
+     "why": "Сніданок тут: el desayuno está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El desayuno",
+       "сніданок"
+      ],
+      [
+       "El café",
+       "кава"
+      ],
+      [
+       "La tostada",
+       "тост"
+      ],
+      [
+       "Buen provecho",
+       "смачного"
+      ]
+     ],
+     "why": "Сніданок, кава, тост і побажання «смачного»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кава на столі.",
+     "right": "El café está en la mesa.",
+     "wrong": [
+      "El café está en la mesa la silla, la luz.",
+      "El café está en la mesa el pan, gracias."
+     ],
+     "why": "Кава на столі: el café está en la mesa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La tostada» означає «тост».",
+     "answer": true,
+     "why": "La tostada: тост."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Voy a desayunar."
+      ]
+     ],
+     "right": "Buen provecho.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта сідає їсти. Кажемо: buen provecho."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сніданок». Слово починається на d.",
+     "sentence": "El ___ está en la mesa.",
+     "answers": [
+      "desayuno"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Сніданок: desayuno, ранкова їжа."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Por la mañana bebo [café|gracias|hola].",
+     "why": "Por la mañana bebo café: уранці п’ю каву."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про сніданок.",
+     "right": [
+      "El desayuno",
+      "El café",
+      "La tostada"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El desayuno, el café, la tostada: сніданок, кава, тост."
+    }
+   ]
+  },
+  {
+   "title": "Масло, джем, йогурт",
+   "goal": "Назвати масло, джем і йогурт та спитати «хочеш ще?».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La mantequilla",
+     "uk": "масло",
+     "say": "ла мантекілья",
+     "exCs": "La mantequilla está aquí.",
+     "exUk": "Масло тут."
+    },
+    {
+     "cs": "La mermelada",
+     "uk": "джем",
+     "say": "ла мермелада",
+     "exCs": "La mermelada está aquí.",
+     "exUk": "Джем тут."
+    },
+    {
+     "cs": "El yogur",
+     "uk": "йогурт",
+     "say": "ель йогур",
+     "exCs": "El yogur está aquí.",
+     "exUk": "Йогурт тут."
+    },
+    {
+     "cs": "¿Quieres más?",
+     "uk": "хочеш ще?",
+     "say": "кьєрес мас",
+     "exCs": "¿Quieres más, Marta?",
+     "exUk": "Хочеш ще, Марто?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La mantequilla",
+       "масло"
+      ],
+      [
+       "La mermelada",
+       "джем"
+      ],
+      [
+       "El yogur",
+       "йогурт"
+      ],
+      [
+       "¿Quieres más?",
+       "хочеш ще?"
+      ]
+     ],
+     "why": "Масло, джем, йогурт і питання «хочеш ще?»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що масло тут.",
+     "right": "La mantequilla está aquí.",
+     "wrong": [
+      "La mantequilla está aquí la silla y la luz.",
+      "La mantequilla está aquí el pan y la cama."
+     ],
+     "why": "Масло тут: la mantequilla está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що джем на тості.",
+     "right": "La mermelada está en la tostada.",
+     "wrong": [
+      "La mermelada está en la tostada la silla, la luz.",
+      "La mermelada está en la tostada el pan, gracias."
+     ],
+     "why": "Джем на тості: la mermelada está en la tostada."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Quieres más?"
+      ]
+     ],
+     "right": "Sí, un poco.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта пропонує ще. Відповідаємо: sí, un poco."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El yogur» означає «йогурт».",
+     "answer": true,
+     "why": "El yogur: йогурт."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «масло». Слово починається на m.",
+     "sentence": "La ___ está en la mesa.",
+     "answers": [
+      "mantequilla"
+     ],
+     "hint": "Одинадцять літер.",
+     "why": "Масло: mantequilla, його мажуть на хліб."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про сніданок.",
+     "right": [
+      "La mantequilla",
+      "La mermelada",
+      "El yogur"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La mantequilla, la mermelada, el yogur: масло, джем, йогурт."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero la tostada con [mermelada|gracias|hola].",
+     "why": "Quiero la tostada con mermelada: хочу тост із джемом."
+    }
+   ]
+  },
+  {
+   "title": "Сніданок: практика",
+   "goal": "Закріпити сніданок, каву, тост, масло, джем і йогурт.",
+   "repeat": [
+    "El desayuno",
+    "El café",
+    "La tostada",
+    "Buen provecho",
+    "La mantequilla",
+    "La mermelada",
+    "El yogur",
+    "¿Quieres más?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La mermelada» означає «джем».",
+     "answer": true,
+     "why": "La mermelada: джем."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Hola, Pablo. Aquí tienes el desayuno.",
+      "Pablo: Gracias. ¿Hay mermelada?",
+      "Marta: Sí, aquí está. ¿Quieres más?",
+      "Pablo: Sí, un poco. Buen provecho."
+     ],
+     "why": "Спершу вітання й сніданок, далі питання про джем, відповідь і побажання."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El desayuno",
+       "сніданок"
+      ],
+      [
+       "El café",
+       "кава"
+      ],
+      [
+       "La tostada",
+       "тост"
+      ],
+      [
+       "La mantequilla",
+       "масло"
+      ],
+      [
+       "El yogur",
+       "йогурт"
+      ]
+     ],
+     "why": "Сніданок, кава, тост, масло, йогурт."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що йогурт тут.",
+     "right": "El yogur está aquí.",
+     "wrong": [
+      "El yogur está aquí la silla y la luz.",
+      "El yogur está aquí el pan y la cama."
+     ],
+     "why": "Йогурт тут: el yogur está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «тост». Слово починається на t.",
+     "sentence": "La ___ está en la mesa.",
+     "answers": [
+      "tostada"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Тост: tostada, смажений хліб."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [café|gracias|hola] está en la mesa.",
+     "why": "El café está en la mesa: кава на столі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що масло на тості.",
+     "right": "La mantequilla está en la tostada.",
+     "wrong": [
+      "La mantequilla está en la tostada la silla, la luz.",
+      "La mantequilla está en la tostada el pan, gracias."
+     ],
+     "why": "Масло на тості: la mantequilla está en la tostada."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про сніданок.",
+     "right": [
+      "El café",
+      "La mermelada",
+      "La tostada"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El café, la mermelada, la tostada: кава, джем, тост."
+    }
+   ]
+  },
+  {
+   "title": "Яйце, печиво, цукор",
+   "goal": "Назвати яйце, печиво й цукор та сказати «гаряче».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El huevo",
+     "uk": "яйце",
+     "say": "ель уево",
+     "exCs": "El huevo está aquí.",
+     "exUk": "Яйце тут."
+    },
+    {
+     "cs": "La galleta",
+     "uk": "печиво",
+     "say": "ла гальєта",
+     "exCs": "La galleta está aquí.",
+     "exUk": "Печиво тут."
+    },
+    {
+     "cs": "El azúcar",
+     "uk": "цукор",
+     "say": "ель асукар",
+     "exCs": "El azúcar está aquí.",
+     "exUk": "Цукор тут."
+    },
+    {
+     "cs": "Está caliente",
+     "uk": "гаряче",
+     "say": "ест кальєнте",
+     "exCs": "El café está caliente.",
+     "exUk": "Кава гаряча."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La galleta» означає «печиво».",
+     "answer": true,
+     "why": "La galleta: печиво."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що яйце тут.",
+     "right": "El huevo está aquí.",
+     "wrong": [
+      "El huevo está aquí la silla y la luz.",
+      "El huevo está aquí el pan y la cama."
+     ],
+     "why": "Яйце тут: el huevo está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El huevo",
+       "яйце"
+      ],
+      [
+       "La galleta",
+       "печиво"
+      ],
+      [
+       "El azúcar",
+       "цукор"
+      ],
+      [
+       "Está caliente",
+       "гаряче"
+      ]
+     ],
+     "why": "Яйце, печиво, цукор і слова «гаряче»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що цукор у каві.",
+     "right": "El azúcar está en el café.",
+     "wrong": [
+      "El azúcar está en el café la silla, la luz.",
+      "El azúcar está en el café el pan, gracias."
+     ],
+     "why": "Цукор у каві: el azúcar está en el café."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Cuidado con el café."
+      ]
+     ],
+     "right": "Está caliente.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта попереджає про каву. Відповідаємо: está caliente."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «яйце». Слово починається на h.",
+     "sentence": "El ___ está aquí.",
+     "answers": [
+      "huevo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Яйце: huevo, його варять на сніданок."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про сніданок.",
+     "right": [
+      "El huevo",
+      "La galleta",
+      "El azúcar"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El huevo, la galleta, el azúcar: яйце, печиво, цукор."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [huevo|gracias|hola] está caliente.",
+     "why": "El huevo está caliente: яйце гаряче."
+    }
+   ]
+  },
+  {
+   "title": "Тарілка, ложка, виделка",
+   "goal": "Назвати тарілку, ложку й виделку та попросити передати сіль.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El plato",
+     "uk": "тарілка",
+     "say": "ель плато",
+     "exCs": "El plato está aquí.",
+     "exUk": "Тарілка тут."
+    },
+    {
+     "cs": "La cuchara",
+     "uk": "ложка",
+     "say": "ла кучара",
+     "exCs": "La cuchara está aquí.",
+     "exUk": "Ложка тут."
+    },
+    {
+     "cs": "El tenedor",
+     "uk": "виделка",
+     "say": "ель тенедор",
+     "exCs": "El tenedor está aquí.",
+     "exUk": "Виделка тут."
+    },
+    {
+     "cs": "¿Me pasas la sal?",
+     "uk": "передаси сіль?",
+     "say": "ме пасас ла саль",
+     "exCs": "¿Me pasas la sal, Marta?",
+     "exUk": "Передаси сіль, Марто?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ложка в тарілці.",
+     "right": "La cuchara está en el plato.",
+     "wrong": [
+      "La cuchara está en el plato la silla, la luz.",
+      "La cuchara está en el plato el pan, gracias."
+     ],
+     "why": "Ложка в тарілці: la cuchara está en el plato."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тарілка тут.",
+     "right": "El plato está aquí.",
+     "wrong": [
+      "El plato está aquí la silla y la luz.",
+      "El plato está aquí el pan y la cama."
+     ],
+     "why": "Тарілка тут: el plato está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El plato",
+       "тарілка"
+      ],
+      [
+       "La cuchara",
+       "ложка"
+      ],
+      [
+       "El tenedor",
+       "виделка"
+      ],
+      [
+       "¿Me pasas la sal?",
+       "передаси сіль?"
+      ]
+     ],
+     "why": "Тарілка, ложка, виделка і прохання про сіль."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El tenedor» означає «виделка».",
+     "answer": true,
+     "why": "El tenedor: виделка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Me pasas la sal?"
+      ]
+     ],
+     "right": "Sí, toma.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта просить сіль. Відповідаємо: sí, toma."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Como la sopa con [la cuchara|gracias|hola].",
+     "why": "Como la sopa con la cuchara: їм суп ложкою."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ложка». Слово починається на c.",
+     "sentence": "La ___ está en el plato.",
+     "answers": [
+      "cuchara"
+     ],
+     "hint": "Сім літер.",
+     "why": "Ложка: cuchara, нею їдять суп."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про столові речі.",
+     "right": [
+      "El plato",
+      "La cuchara",
+      "El tenedor"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El plato, la cuchara, el tenedor: тарілка, ложка, виделка."
+    }
+   ]
+  },
+  {
+   "title": "Яйце й тарілка: практика",
+   "goal": "Закріпити яйце, печиво, цукор, тарілку, ложку й виделку.",
+   "repeat": [
+    "El huevo",
+    "La galleta",
+    "El azúcar",
+    "Está caliente",
+    "El plato",
+    "La cuchara",
+    "El tenedor",
+    "¿Me pasas la sal?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El huevo",
+       "яйце"
+      ],
+      [
+       "La galleta",
+       "печиво"
+      ],
+      [
+       "El azúcar",
+       "цукор"
+      ],
+      [
+       "El plato",
+       "тарілка"
+      ],
+      [
+       "La cuchara",
+       "ложка"
+      ]
+     ],
+     "why": "Яйце, печиво, цукор, тарілка, ложка."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Hola, Marta. ¿Hay huevo?",
+      "Marta: Sí, está caliente. ¿Quieres un poco?",
+      "Pablo: Sí. ¿Me pasas la sal?",
+      "Marta: Sí, toma. Buen provecho."
+     ],
+     "why": "Спершу вітання й питання про яйце, потім пропозиція, прохання про сіль і побажання."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Está caliente» означає «гаряче».",
+     "answer": true,
+     "why": "Está caliente: гаряче."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що виделка тут.",
+     "right": "El tenedor está aquí.",
+     "wrong": [
+      "El tenedor está aquí la silla y la luz.",
+      "El tenedor está aquí el pan y la cama."
+     ],
+     "why": "Виделка тут: el tenedor está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «тарілка». Слово починається на p.",
+     "sentence": "El ___ está en la mesa.",
+     "answers": [
+      "plato"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Тарілка: plato, на ній лежить їжа."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Marta dice: [¿Me pasas la sal?|Gracias|Hola].",
+     "why": "Марта просить передати сіль: ¿me pasas la sal?"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про столові речі.",
+     "right": [
+      "La cuchara",
+      "El tenedor",
+      "El plato"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La cuchara, el tenedor, el plato: ложка, виделка, тарілка."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що печиво на тарілці.",
+     "right": "La galleta está en el plato.",
+     "wrong": [
+      "La galleta está en el plato la silla, la luz.",
+      "La galleta está en el plato el pan, gracias."
+     ],
+     "why": "Печиво на тарілці: la galleta está en el plato."
+    }
+   ]
+  },
+  {
+   "title": "Ніж, серветка, бутерброд",
+   "goal": "Назвати ніж, серветку й бутерброд та запросити сісти.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El cuchillo",
+     "uk": "ніж",
+     "say": "ель кучільо",
+     "exCs": "El cuchillo está aquí.",
+     "exUk": "Ніж тут."
+    },
+    {
+     "cs": "La servilleta",
+     "uk": "серветка",
+     "say": "ла сервільєта",
+     "exCs": "La servilleta está aquí.",
+     "exUk": "Серветка тут."
+    },
+    {
+     "cs": "El bocadillo",
+     "uk": "бутерброд",
+     "say": "ель бокадільо",
+     "exCs": "El bocadillo está aquí.",
+     "exUk": "Бутерброд тут."
+    },
+    {
+     "cs": "Siéntate",
+     "uk": "сідай",
+     "say": "сьєнтате",
+     "exCs": "Siéntate, Marta.",
+     "exUk": "Сідай, Марто."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Hola, Pablo. Ya estoy aquí."
+      ]
+     ],
+     "right": "Siéntate.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта щойно прийшла. Кажемо: siéntate."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El cuchillo",
+       "ніж"
+      ],
+      [
+       "La servilleta",
+       "серветка"
+      ],
+      [
+       "El bocadillo",
+       "бутерброд"
+      ],
+      [
+       "Siéntate",
+       "сідай"
+      ]
+     ],
+     "why": "Ніж, серветка, бутерброд і слово «сідай»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ніж тут.",
+     "right": "El cuchillo está aquí.",
+     "wrong": [
+      "El cuchillo está aquí la silla y la luz.",
+      "El cuchillo está aquí el pan y la cama."
+     ],
+     "why": "Ніж тут: el cuchillo está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El bocadillo» означає «бутерброд».",
+     "answer": true,
+     "why": "El bocadillo: бутерброд."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що серветка на столі.",
+     "right": "La servilleta está en la mesa.",
+     "wrong": [
+      "La servilleta está en la mesa la silla, la luz.",
+      "La servilleta está en la mesa el pan, gracias."
+     ],
+     "why": "Серветка на столі: la servilleta está en la mesa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «серветка». Слово починається на s.",
+     "sentence": "La ___ está en la mesa.",
+     "answers": [
+      "servilleta"
+     ],
+     "hint": "Десять літер.",
+     "why": "Серветка: servilleta, нею витирають рот."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про столові речі.",
+     "right": [
+      "El cuchillo",
+      "La servilleta",
+      "El bocadillo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El cuchillo, la servilleta, el bocadillo: ніж, серветка, бутерброд."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Corto el pan con [el cuchillo|gracias|hola].",
+     "why": "Corto el pan con el cuchillo: ріжу хліб ножем."
+    }
+   ]
+  },
+  {
+   "title": "Круасан, кекс, пластівці",
+   "goal": "Назвати круасан, кекс і пластівці та попросити передати хліб.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El croissant",
+     "uk": "круасан",
+     "say": "ель круасан",
+     "exCs": "El croissant está aquí.",
+     "exUk": "Круасан тут."
+    },
+    {
+     "cs": "La magdalena",
+     "uk": "кекс",
+     "say": "ла магдалена",
+     "exCs": "La magdalena está aquí.",
+     "exUk": "Кекс тут."
+    },
+    {
+     "cs": "Los cereales",
+     "uk": "пластівці",
+     "say": "лос сереалес",
+     "exCs": "Los cereales están aquí.",
+     "exUk": "Пластівці тут."
+    },
+    {
+     "cs": "¿Me pasas el pan?",
+     "uk": "передаси хліб?",
+     "say": "ме пасас ель пан",
+     "exCs": "¿Me pasas el pan, Marta?",
+     "exUk": "Передаси хліб, Марто?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що круасан тут.",
+     "right": "El croissant está aquí.",
+     "wrong": [
+      "El croissant está aquí la silla y la luz.",
+      "El croissant está aquí el pan y la cama."
+     ],
+     "why": "Круасан тут: el croissant está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кекс на тарілці.",
+     "right": "La magdalena está en el plato.",
+     "wrong": [
+      "La magdalena está en el plato la silla, la luz.",
+      "La magdalena está en el plato el pan, gracias."
+     ],
+     "why": "Кекс на тарілці: la magdalena está en el plato."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El croissant",
+       "круасан"
+      ],
+      [
+       "La magdalena",
+       "кекс"
+      ],
+      [
+       "Los cereales",
+       "пластівці"
+      ],
+      [
+       "¿Me pasas el pan?",
+       "передаси хліб?"
+      ]
+     ],
+     "why": "Круасан, кекс, пластівці і прохання про хліб."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Los cereales» означає «пластівці».",
+     "answer": true,
+     "why": "Los cereales: пластівці."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Me pasas el pan?"
+      ]
+     ],
+     "right": "Sí, aquí tienes.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта просить хліб. Відповідаємо: sí, aquí tienes."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кекс». Слово починається на m.",
+     "sentence": "La ___ está en el plato.",
+     "answers": [
+      "magdalena"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Кекс: magdalena, солодка випічка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Desayuno [cereales|gracias|hola] con leche.",
+     "why": "Desayuno cereales con leche: снідаю пластівцями з молоком."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про сніданок.",
+     "right": [
+      "El croissant",
+      "La magdalena",
+      "Los cereales"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El croissant, la magdalena, los cereales: круасан, кекс, пластівці."
+    }
+   ]
+  },
+  {
+   "title": "Сніданок: повідомлення",
+   "goal": "Прочитати повідомлення про сніданок і прохання за столом.",
+   "repeat": [
+    "El huevo",
+    "La galleta",
+    "El plato",
+    "La cuchara",
+    "El tenedor",
+    "Siéntate",
+    "¿Me pasas el pan?",
+    "Está caliente"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Hoy hay desayuno en casa. Hay café, tostada y yogur. Siéntate. ¿Quieres más? Buen provecho.",
+     "question": "Що є на сніданок?",
+     "right": "Кава, тост і йогурт",
+     "wrong": [
+      "Суп і ніж",
+      "Пластівці й яйце"
+     ],
+     "why": "Hay café, tostada y yogur: кава, тост і йогурт."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El huevo",
+       "яйце"
+      ],
+      [
+       "La galleta",
+       "печиво"
+      ],
+      [
+       "El plato",
+       "тарілка"
+      ],
+      [
+       "La cuchara",
+       "ложка"
+      ],
+      [
+       "El tenedor",
+       "виделка"
+      ]
+     ],
+     "why": "Яйце, печиво, тарілка, ложка, виделка."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Gracias por el desayuno. Está caliente. ¿Me pasas la sal? Y el azúcar, por favor.",
+     "question": "Що просить Пабло?",
+     "right": "Сіль і цукор",
+     "wrong": [
+      "Ніж і ложку",
+      "Масло й джем"
+     ],
+     "why": "¿Me pasas la sal? Y el azúcar: Пабло просить сіль і цукор."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Siéntate» означає «сідай».",
+     "answer": true,
+     "why": "Siéntate: сідай."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde está la servilleta?"
+      ]
+     ],
+     "right": "Aquí está.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про серветку. Відповідаємо: aquí está."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що серветка тут.",
+     "right": "La servilleta está aquí.",
+     "wrong": [
+      "La servilleta está aquí la silla y la luz.",
+      "La servilleta está aquí el pan y la cama."
+     ],
+     "why": "Серветка тут: la servilleta está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Передаси сіль?». Почни зі слова «¿Me».",
+     "sentence": "¿Me pasas la sal",
+     "why": "Спершу ¿me pasas, потім la sal."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [bocadillo|gracias|hola] está en el plato.",
+     "why": "El bocadillo está en el plato: бутерброд на тарілці."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про сніданок.",
+     "right": [
+      "La magdalena",
+      "El croissant",
+      "El yogur"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La magdalena, el croissant, el yogur: кекс, круасан, йогурт."
+    }
+   ]
+  },
+  {
+   "title": "Сніданок: повторення",
+   "goal": "Закріпити їжу за сніданком і столові речі.",
+   "repeat": [
+    "El desayuno",
+    "Los cereales",
+    "La servilleta",
+    "La mermelada",
+    "El azúcar",
+    "La mantequilla",
+    "El cuchillo",
+    "El café"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Buen provecho» означає «смачного».",
+     "answer": true,
+     "why": "Buen provecho: смачного."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Їжа чи столові речі?",
+     "groups": {
+      "Їжа": [
+       "El huevo",
+       "La galleta",
+       "La tostada"
+      ],
+      "Столові речі": [
+       "El plato",
+       "La cuchara",
+       "El tenedor"
+      ]
+     },
+     "why": "El huevo, la galleta, la tostada: їжа. El plato, la cuchara, el tenedor: столові речі."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Pongo la {mantequilla} en la tostada.",
+      "Corto el bocadillo con el {cuchillo}.",
+      "El {café} está caliente."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Mantequilla, cuchillo, café. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El desayuno",
+       "сніданок"
+      ],
+      [
+       "Los cereales",
+       "пластівці"
+      ],
+      [
+       "La servilleta",
+       "серветка"
+      ],
+      [
+       "La mermelada",
+       "джем"
+      ],
+      [
+       "El azúcar",
+       "цукор"
+      ]
+     ],
+     "why": "Сніданок, пластівці, серветка, джем, цукор."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кекс тут.",
+     "right": "La magdalena está aquí.",
+     "wrong": [
+      "La magdalena está aquí la silla y la luz.",
+      "La magdalena está aquí el pan y la cama."
+     ],
+     "why": "Кекс тут: la magdalena está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «цукор». Слово починається на a.",
+     "sentence": "Quiero el ___ en el café.",
+     "answers": [
+      "azucar"
+     ],
+     "hint": "Шість літер.",
+     "why": "Цукор: azúcar, його кладуть у каву."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Quieres más café?"
+      ]
+     ],
+     "right": "Sí, un poco.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта пропонує ще кави. Відповідаємо: sí, un poco."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про столові речі.",
+     "right": [
+      "La servilleta",
+      "El cuchillo",
+      "La cuchara"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La servilleta, el cuchillo, la cuchara: серветка, ніж, ложка."
+    }
+   ]
+  }
+ ]
+}
