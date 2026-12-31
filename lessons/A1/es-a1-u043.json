@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u043",
+ "lessons": [
+  {
+   "title": "Прямо й повороти",
+   "goal": "Сказати «йти прямо», «повернути праворуч», «повернути ліворуч» і «вулицею вниз».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Seguir recto",
+     "uk": "йти прямо",
+     "say": "сегір ректо",
+     "exCs": "Voy a seguir recto.",
+     "exUk": "Піду прямо."
+    },
+    {
+     "cs": "Girar a la derecha",
+     "uk": "повернути праворуч",
+     "say": "хірар а ла дереча",
+     "exCs": "Voy a girar a la derecha.",
+     "exUk": "Поверну праворуч."
+    },
+    {
+     "cs": "Girar a la izquierda",
+     "uk": "повернути ліворуч",
+     "say": "хірар а ла іскьєрда",
+     "exCs": "Voy a girar a la izquierda.",
+     "exUk": "Поверну ліворуч."
+    },
+    {
+     "cs": "Calle abajo",
+     "uk": "вулицею вниз",
+     "say": "каєє абахо",
+     "exCs": "Voy calle abajo.",
+     "exUk": "Іду вулицею вниз."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що підеш прямо.",
+     "right": "Voy a seguir recto.",
+     "wrong": [
+      "Voy a seguir recto la silla y la luz.",
+      "Voy a seguir recto el pan y la cama."
+     ],
+     "why": "Піду прямо: voy a seguir recto."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Seguir recto",
+       "йти прямо"
+      ],
+      [
+       "Girar a la derecha",
+       "повернути праворуч"
+      ],
+      [
+       "Girar a la izquierda",
+       "повернути ліворуч"
+      ],
+      [
+       "Calle abajo",
+       "вулицею вниз"
+      ]
+     ],
+     "why": "Йти прямо, повернути праворуч, повернути ліворуч і вулицею вниз."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що йдеш вулицею вниз.",
+     "right": "Voy calle abajo.",
+     "wrong": [
+      "Voy calle abajo la silla, la luz.",
+      "Voy calle abajo el pan, gracias."
+     ],
+     "why": "Іду вулицею вниз: voy calle abajo."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Girar a la izquierda» означає «повернути ліворуч».",
+     "answer": true,
+     "why": "Girar a la izquierda: повернути ліворуч."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай перехожому.",
+     "dialogue": [
+      [
+       "Перехожий",
+       "¿Sigo recto?"
+      ]
+     ],
+     "right": "Sí, siga recto.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Перехожий питає, чи йти прямо. Так: sí, siga recto."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «праворуч». Слово починається на d.",
+     "sentence": "Giro a la ___.",
+     "answers": [
+      "derecha"
+     ],
+     "hint": "Сім літер.",
+     "why": "Праворуч: derecha."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Voy a [seguir recto|gracias|hola] hasta el semáforo.",
+     "why": "Voy a seguir recto hasta el semáforo: піду прямо до світлофора."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про напрямок.",
+     "right": [
+      "Seguir recto",
+      "Girar a la derecha",
+      "Girar a la izquierda"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Seguir recto, girar a la derecha, girar a la izquierda: прямо, праворуч, ліворуч."
+    }
+   ]
+  },
+  {
+   "title": "Перехрестя",
+   "goal": "Назвати перехрестя, розв’язку, пішохідний перехід і головну вулицю.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El cruce",
+     "uk": "перехрестя",
+     "say": "ель крусе",
+     "exCs": "El cruce está aquí.",
+     "exUk": "Перехрестя тут."
+    },
+    {
+     "cs": "La rotonda",
+     "uk": "кругова розв’язка",
+     "say": "ла ротонда",
+     "exCs": "La rotonda está cerca.",
+     "exUk": "Розв’язка близько."
+    },
+    {
+     "cs": "El paso de peatones",
+     "uk": "пішохідний перехід",
+     "say": "ель пасо де пеатонес",
+     "exCs": "El paso de peatones está aquí.",
+     "exUk": "Пішохідний перехід тут."
+    },
+    {
+     "cs": "La calle principal",
+     "uk": "головна вулиця",
+     "say": "ла каєє прінсіпаль",
+     "exCs": "La calle principal está cerca.",
+     "exUk": "Головна вулиця близько."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El cruce",
+       "перехрестя"
+      ],
+      [
+       "La rotonda",
+       "кругова розв’язка"
+      ],
+      [
+       "El paso de peatones",
+       "пішохідний перехід"
+      ],
+      [
+       "La calle principal",
+       "головна вулиця"
+      ]
+     ],
+     "why": "Перехрестя, кругова розв’язка, пішохідний перехід і головна вулиця."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що перехрестя тут.",
+     "right": "El cruce está aquí.",
+     "wrong": [
+      "El cruce está aquí la silla y la luz.",
+      "El cruce está aquí el pan y la cama."
+     ],
+     "why": "Перехрестя тут: el cruce está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що переходиш по пішохідному переходу.",
+     "right": "Cruzo por el paso de peatones.",
+     "wrong": [
+      "Cruzo por el paso de peatones la silla, la luz.",
+      "Cruzo por el paso de peatones el pan, gracias."
+     ],
+     "why": "Перехожу по переходу: cruzo por el paso de peatones."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde nos vemos?"
+      ]
+     ],
+     "right": "En el cruce.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де зустрітися. На перехресті: en el cruce."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La rotonda» означає «кругова розв’язка».",
+     "answer": true,
+     "why": "La rotonda: кругове перехрестя, де їдуть по колу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «розв’язка». Слово починається на r.",
+     "sentence": "Giro en la ___.",
+     "answers": [
+      "rotonda"
+     ],
+     "hint": "Сім літер.",
+     "why": "Кругова розв’язка: rotonda."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дорогу.",
+     "right": [
+      "El cruce",
+      "La rotonda",
+      "La calle principal"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El cruce, la rotonda, la calle principal: перехрестя, розв’язка, головна вулиця."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Sigo por la [calle principal|gracias|hola].",
+     "why": "Sigo por la calle principal: іду головною вулицею."
+    }
+   ]
+  },
+  {
+   "title": "Як пройти: практика",
+   "goal": "Закріпити напрямки, перехрестя й переходи.",
+   "repeat": [
+    "Seguir recto",
+    "Girar a la derecha",
+    "Girar a la izquierda",
+    "Calle abajo",
+    "El cruce",
+    "La rotonda",
+    "El paso de peatones",
+    "La calle principal"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Calle abajo» означає «вулицею вниз».",
+     "answer": true,
+     "why": "Calle abajo: вулицею вниз."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, ¿cómo voy al mercado?",
+      "Marta: Es fácil. Sigue recto hasta el cruce.",
+      "Pablo: Vale. ¿Y luego?",
+      "Marta: Gira a la derecha. Está cerca."
+     ],
+     "why": "Пабло питає дорогу, Марта каже прямо до перехрестя, він питає далі, вона радить повернути праворуч."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Seguir recto",
+       "йти прямо"
+      ],
+      [
+       "Girar a la derecha",
+       "повернути праворуч"
+      ],
+      [
+       "El cruce",
+       "перехрестя"
+      ],
+      [
+       "La rotonda",
+       "кругова розв’язка"
+      ],
+      [
+       "El paso de peatones",
+       "пішохідний перехід"
+      ]
+     ],
+     "why": "Йти прямо, повернути праворуч, перехрестя, розв’язка й пішохідний перехід."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що повернеш праворуч.",
+     "right": "Voy a girar a la derecha.",
+     "wrong": [
+      "Voy a girar a la derecha la silla y la luz.",
+      "Voy a girar a la derecha el pan y la cama."
+     ],
+     "why": "Поверну праворуч: voy a girar a la derecha."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «перехрестя». Слово починається на c.",
+     "sentence": "Giro a la derecha en el ___.",
+     "answers": [
+      "cruce"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Перехрестя: cruce."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Después de la rotonda [sigo recto|gracias|hola].",
+     "why": "Después de la rotonda sigo recto: після розв’язки йду прямо."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що підеш прямо до перехрестя.",
+     "right": "Voy a seguir recto hasta el cruce.",
+     "wrong": [
+      "Voy a seguir recto hasta el cruce la silla, la luz.",
+      "Voy a seguir recto hasta el cruce el pan, gracias."
+     ],
+     "why": "Піду прямо до перехрестя: voy a seguir recto hasta el cruce."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дорогу.",
+     "right": [
+      "La calle principal",
+      "El cruce",
+      "El paso de peatones"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "La calle principal, el cruce, el paso de peatones: головна вулиця, перехрестя, перехід."
+    }
+   ]
+  },
+  {
+   "title": "Перехід вулиці",
+   "goal": "Сказати «перейти вулицю», «тротуар», «міст» і «проспект».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Cruzar la calle",
+     "uk": "перейти вулицю",
+     "say": "крусар ла каєє",
+     "exCs": "Voy a cruzar la calle.",
+     "exUk": "Перейду вулицю."
+    },
+    {
+     "cs": "La acera",
+     "uk": "тротуар",
+     "say": "ла асера",
+     "exCs": "La acera está aquí.",
+     "exUk": "Тротуар тут."
+    },
+    {
+     "cs": "El puente",
+     "uk": "міст",
+     "say": "ель пуенте",
+     "exCs": "El puente está cerca.",
+     "exUk": "Міст близько."
+    },
+    {
+     "cs": "La avenida",
+     "uk": "проспект",
+     "say": "ла авеніда",
+     "exCs": "La avenida está cerca.",
+     "exUk": "Проспект близько."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що перейдеш вулицю.",
+     "right": "Voy a cruzar la calle.",
+     "wrong": [
+      "Voy a cruzar la calle la silla, la luz.",
+      "Voy a cruzar la calle el pan, gracias."
+     ],
+     "why": "Перейду вулицю: voy a cruzar la calle."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Cruzar la calle",
+       "перейти вулицю"
+      ],
+      [
+       "La acera",
+       "тротуар"
+      ],
+      [
+       "El puente",
+       "міст"
+      ],
+      [
+       "La avenida",
+       "проспект"
+      ]
+     ],
+     "why": "Перейти вулицю, тротуар, міст і проспект."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тротуар тут.",
+     "right": "La acera está aquí.",
+     "wrong": [
+      "La acera está aquí la silla y la luz.",
+      "La acera está aquí el pan y la cama."
+     ],
+     "why": "Тротуар тут: la acera está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El puente» означає «міст».",
+     "answer": true,
+     "why": "El puente: міст через річку чи дорогу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cruzamos por el puente?"
+      ]
+     ],
+     "right": "Sí, vamos.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про міст. Так, ходімо: sí, vamos."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «тротуар». Слово починається на a.",
+     "sentence": "Camino por la ___.",
+     "answers": [
+      "acera"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Тротуар: acera."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про вулиці міста.",
+     "right": [
+      "La acera",
+      "La avenida",
+      "El puente"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "La acera, la avenida, el puente: тротуар, проспект, міст."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Cruzo la [avenida|gracias|hola] con cuidado.",
+     "why": "Cruzo la avenida con cuidado: перетинаю проспект обережно."
+    }
+   ]
+  },
+  {
+   "title": "Орієнтири",
+   "goal": "Сказати «перед», «позаду», «між» і «в кінці вулиці».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Delante de",
+     "uk": "перед",
+     "say": "деланте де",
+     "exCs": "El banco está delante de la estación.",
+     "exUk": "Банк перед вокзалом."
+    },
+    {
+     "cs": "Detrás de",
+     "uk": "позаду",
+     "say": "детрас де",
+     "exCs": "La farmacia está detrás de la estación.",
+     "exUk": "Аптека позаду вокзалу."
+    },
+    {
+     "cs": "Entre",
+     "uk": "між",
+     "say": "ентре",
+     "exCs": "El banco está entre la farmacia y el parque.",
+     "exUk": "Банк між аптекою й парком."
+    },
+    {
+     "cs": "Al final de la calle",
+     "uk": "в кінці вулиці",
+     "say": "аль фінал де ла каєє",
+     "exCs": "El banco está al final de la calle.",
+     "exUk": "Банк у кінці вулиці."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Entre» означає «між».",
+     "answer": true,
+     "why": "Entre: між двома речами."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що банк перед вокзалом.",
+     "right": "El banco está delante de la estación.",
+     "wrong": [
+      "El banco está delante de la estación la silla y la luz.",
+      "El banco está delante de la estación el pan y la cama."
+     ],
+     "why": "Банк перед вокзалом: el banco está delante de la estación."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Delante de",
+       "перед"
+      ],
+      [
+       "Detrás de",
+       "позаду"
+      ],
+      [
+       "Entre",
+       "між"
+      ],
+      [
+       "Al final de la calle",
+       "в кінці вулиці"
+      ]
+     ],
+     "why": "Перед, позаду, між і в кінці вулиці."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що аптека позаду вокзалу.",
+     "right": "La farmacia está detrás de la estación.",
+     "wrong": [
+      "La farmacia está detrás de la estación la silla, la luz.",
+      "La farmacia está detrás de la estación el pan, gracias."
+     ],
+     "why": "Аптека позаду вокзалу: la farmacia está detrás de la estación."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай перехожому.",
+     "dialogue": [
+      [
+       "Перехожий",
+       "¿Dónde está el banco?"
+      ]
+     ],
+     "right": "Al final de la calle.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Перехожий питає про банк. У кінці вулиці: al final de la calle."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «між». Слово починається на e.",
+     "sentence": "El banco está ___ la farmacia y el parque.",
+     "answers": [
+      "entre"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Між: entre."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про місце.",
+     "right": [
+      "Delante de",
+      "Detrás de",
+      "Entre"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Delante de, detrás de, entre: перед, позаду, між."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La farmacia está [detrás de|gracias|hola] la estación.",
+     "why": "La farmacia está detrás de la estación: аптека позаду вокзалу."
+    }
+   ]
+  },
+  {
+   "title": "Орієнтири й перехід: практика",
+   "goal": "Закріпити перехід вулиці та орієнтири.",
+   "repeat": [
+    "Cruzar la calle",
+    "La acera",
+    "El puente",
+    "La avenida",
+    "Delante de",
+    "Detrás de",
+    "Entre",
+    "Al final de la calle"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Cruzar la calle",
+       "перейти вулицю"
+      ],
+      [
+       "La acera",
+       "тротуар"
+      ],
+      [
+       "El puente",
+       "міст"
+      ],
+      [
+       "La avenida",
+       "проспект"
+      ],
+      [
+       "Al final de la calle",
+       "в кінці вулиці"
+      ]
+     ],
+     "why": "Перейти вулицю, тротуар, міст, проспект і в кінці вулиці."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: Pablo, ¿dónde está el banco?",
+      "Pablo: Está al final de la calle.",
+      "Marta: ¿Cruzo por el puente?",
+      "Pablo: No, es más fácil por la avenida."
+     ],
+     "why": "Марта питає про банк, Пабло каже, що в кінці вулиці, вона питає про міст, він радить проспект."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Delante de» означає «перед».",
+     "answer": true,
+     "why": "Delante de: перед чимось."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що проспект далеко.",
+     "right": "La avenida está lejos.",
+     "wrong": [
+      "La avenida está lejos la silla y la luz.",
+      "La avenida está lejos el pan y la cama."
+     ],
+     "why": "Проспект далеко: la avenida está lejos."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «міст». Слово починається на p.",
+     "sentence": "Cruzo por el ___.",
+     "answers": [
+      "puente"
+     ],
+     "hint": "Шість літер.",
+     "why": "Міст: puente."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El parque está [entre|gracias|hola] el banco y la farmacia.",
+     "why": "El parque está entre el banco y la farmacia: парк між банком і аптекою."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про вулиці міста.",
+     "right": [
+      "La avenida",
+      "La acera",
+      "Cruzar la calle"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "La avenida, la acera, cruzar la calle: проспект, тротуар, перейти вулицю."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що банк позаду вокзалу.",
+     "right": "El banco está detrás de la estación.",
+     "wrong": [
+      "El banco está detrás de la estación la silla, la luz.",
+      "El banco está detrás de la estación el pan, gracias."
+     ],
+     "why": "Банк позаду вокзалу: el banco está detrás de la estación."
+    }
+   ]
+  },
+  {
+   "title": "Шлях і коротка дорога",
+   "goal": "Сказати «шлях», «коротка дорога», «розвернутися» й «повернутися назад».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El camino",
+     "uk": "шлях",
+     "say": "ель каміно",
+     "exCs": "El camino es largo.",
+     "exUk": "Шлях довгий."
+    },
+    {
+     "cs": "El atajo",
+     "uk": "коротка дорога",
+     "say": "ель атахо",
+     "exCs": "Hay un atajo.",
+     "exUk": "Є коротка дорога."
+    },
+    {
+     "cs": "Dar la vuelta",
+     "uk": "розвернутися",
+     "say": "дар ла буельта",
+     "exCs": "Voy a dar la vuelta.",
+     "exUk": "Розвернуся."
+    },
+    {
+     "cs": "Volver atrás",
+     "uk": "повернутися назад",
+     "say": "болбер атрас",
+     "exCs": "Voy a volver atrás.",
+     "exUk": "Повернуся назад."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай перехожому.",
+     "dialogue": [
+      [
+       "Перехожий",
+       "¿Es este el camino al mercado?"
+      ]
+     ],
+     "right": "No, vuelva atrás.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Перехожий питає про шлях до ринку. Ні, треба йти назад: no, vuelva atrás."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El camino",
+       "шлях"
+      ],
+      [
+       "El atajo",
+       "коротка дорога"
+      ],
+      [
+       "Dar la vuelta",
+       "розвернутися"
+      ],
+      [
+       "Volver atrás",
+       "повернутися назад"
+      ]
+     ],
+     "why": "Шлях, коротка дорога, розвернутися й повернутися назад."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що шлях довгий.",
+     "right": "El camino es largo.",
+     "wrong": [
+      "El camino es largo la silla y la luz.",
+      "El camino es largo el pan y la cama."
+     ],
+     "why": "Шлях довгий: el camino es largo."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Volver atrás» означає «повернутися назад».",
+     "answer": true,
+     "why": "Volver atrás: піти назад, звідки прийшов."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що є коротка дорога.",
+     "right": "Hay un atajo.",
+     "wrong": [
+      "Hay un atajo la silla, la luz.",
+      "Hay un atajo el pan, gracias."
+     ],
+     "why": "Є коротка дорога: hay un atajo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «коротка дорога». Слово починається на a.",
+     "sentence": "Voy por el ___ para llegar antes.",
+     "answers": [
+      "atajo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Коротка дорога: atajo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про шлях.",
+     "right": [
+      "El camino",
+      "El atajo",
+      "Dar la vuelta"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "El camino, el atajo, dar la vuelta: шлях, коротка дорога, розвернутися."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Voy a [dar la vuelta|gracias|hola] aquí.",
+     "why": "Voy a dar la vuelta aquí: розвернуся тут."
+    }
+   ]
+  },
+  {
+   "title": "Знак і підйом",
+   "goal": "Спитати «як дійти до вокзалу?» і сказати «знак», «підйом».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "¿Cómo llego a la estación?",
+     "uk": "як дійти до вокзалу?",
+     "say": "комо йєго а ла естасьйон",
+     "exCs": "Perdone, ¿cómo llego a la estación?",
+     "exUk": "Перепрошую, як дійти до вокзалу?"
+    },
+    {
+     "cs": "La señal",
+     "uk": "знак",
+     "say": "ла сеньяль",
+     "exCs": "La señal está aquí.",
+     "exUk": "Знак тут."
+    },
+    {
+     "cs": "La cuesta",
+     "uk": "підйом",
+     "say": "ла куеста",
+     "exCs": "La cuesta es larga.",
+     "exUk": "Підйом довгий."
+    },
+    {
+     "cs": "Subir la cuesta",
+     "uk": "підніматися схилом",
+     "say": "субір ла куеста",
+     "exCs": "Voy a subir la cuesta.",
+     "exUk": "Піднімуся схилом."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що знак тут.",
+     "right": "La señal está aquí.",
+     "wrong": [
+      "La señal está aquí la silla y la luz.",
+      "La señal está aquí el pan y la cama."
+     ],
+     "why": "Знак тут: la señal está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, як дійти до вокзалу.",
+     "right": "Perdone, ¿cómo llego a la estación?",
+     "wrong": [
+      "Perdone, ¿dónde está la cama?",
+      "Perdone, ¿tiene pan?"
+     ],
+     "why": "Питаю дорогу: perdone, ¿cómo llego a la estación?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "¿Cómo llego a la estación?",
+       "як дійти до вокзалу?"
+      ],
+      [
+       "La señal",
+       "знак"
+      ],
+      [
+       "La cuesta",
+       "підйом"
+      ],
+      [
+       "Subir la cuesta",
+       "підніматися схилом"
+      ]
+     ],
+     "why": "Як дійти до вокзалу, знак, підйом і підніматися схилом."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La cuesta» означає «підйом».",
+     "answer": true,
+     "why": "La cuesta: дорога вгору."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай перехожому.",
+     "dialogue": [
+      [
+       "Перехожий",
+       "¿Adónde va?"
+      ]
+     ],
+     "right": "A la estación.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Перехожий питає, куди ти йдеш. На вокзал: a la estación."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «підйом». Слово починається на c.",
+     "sentence": "Subo la ___ despacio.",
+     "answers": [
+      "cuesta"
+     ],
+     "hint": "Шість літер.",
+     "why": "Підйом: cuesta."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para llegar a la estación hay que [subir la cuesta|gracias|hola].",
+     "why": "Para llegar a la estación hay que subir la cuesta: щоб дійти до вокзалу, треба піднятися схилом."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дорогу.",
+     "right": [
+      "La señal",
+      "La cuesta",
+      "Subir la cuesta"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "La señal, la cuesta, subir la cuesta: знак, підйом, підніматися схилом."
+    }
+   ]
+  },
+  {
+   "title": "Як пройти: повідомлення",
+   "goal": "Прочитати повідомлення про дорогу до вокзалу.",
+   "repeat": [
+    "El camino",
+    "El atajo",
+    "Dar la vuelta",
+    "Volver atrás",
+    "¿Cómo llego a la estación?",
+    "La señal",
+    "La cuesta",
+    "Subir la cuesta"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Marta, estoy en la avenida. ¿Cómo llego a la estación? No veo la señal.",
+     "question": "Що шукає Пабло?",
+     "right": "Вокзал",
+     "wrong": [
+      "Аптеку",
+      "Школу"
+     ],
+     "why": "¿Cómo llego a la estación?: як дійти до вокзалу."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El camino",
+       "шлях"
+      ],
+      [
+       "El atajo",
+       "коротка дорога"
+      ],
+      [
+       "Dar la vuelta",
+       "розвернутися"
+      ],
+      [
+       "La señal",
+       "знак"
+      ],
+      [
+       "Subir la cuesta",
+       "підніматися схилом"
+      ]
+     ],
+     "why": "Шлях, коротка дорога, розвернутися, знак і підніматися схилом."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Fácil. Hay un atajo, pero tienes que subir la cuesta. Si no, vuelve atrás y toma el camino largo.",
+     "question": "Що треба зробити на короткій дорозі?",
+     "right": "Піднятися на пагорб",
+     "wrong": [
+      "Повернути назад",
+      "Перейти міст"
+     ],
+     "why": "Hay un atajo, pero hay que subir la cuesta: коротка дорога, але треба піднятися."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Dar la vuelta» означає «розвернутися».",
+     "answer": true,
+     "why": "Dar la vuelta: розвернутися на місці."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde estás?"
+      ]
+     ],
+     "right": "En la cuesta.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де ти. На підйомі: en la cuesta."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що шлях короткий.",
+     "right": "El camino es corto.",
+     "wrong": [
+      "El camino es corto la silla y la luz.",
+      "El camino es corto el pan y la cama."
+     ],
+     "why": "Шлях короткий: el camino es corto."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Дорога в кінці вулиці». Почни зі слова «El».",
+     "sentence": "El camino está al final de la calle",
+     "why": "Фраза: el camino está al final de la calle."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Aquí no hay salida: voy a [volver atrás|gracias|hola].",
+     "why": "Aquí no hay salida: voy a volver atrás: тут немає виходу, повернуся назад."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дорогу.",
+     "right": [
+      "La cuesta",
+      "La señal",
+      "El atajo"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "La cuesta, la señal, el atajo: підйом, знак, коротка дорога."
+    }
+   ]
+  },
+  {
+   "title": "Як пройти: повторення",
+   "goal": "Закріпити напрямки, орієнтири й шлях.",
+   "repeat": [
+    "Seguir recto",
+    "El cruce",
+    "Cruzar la calle",
+    "Delante de",
+    "Al final de la calle",
+    "El atajo",
+    "La señal",
+    "Subir la cuesta"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Seguir recto» означає «йти прямо».",
+     "answer": true,
+     "why": "Seguir recto: йти прямо."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Напрямок чи місце?",
+     "groups": {
+      "Напрямок": [
+       "Seguir recto",
+       "Girar a la derecha",
+       "Girar a la izquierda"
+      ],
+      "Місце": [
+       "La rotonda",
+       "El puente",
+       "La acera"
+      ]
+     },
+     "why": "Прямо, праворуч, ліворуч: напрямок. Розв’язка, міст, тротуар: місце."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Voy por el {atajo} para llegar antes.",
+      "Giro a la {derecha} en el cruce.",
+      "La {señal} está en la calle."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Atajo, derecha, señal. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El cruce",
+       "перехрестя"
+      ],
+      [
+       "Cruzar la calle",
+       "перейти вулицю"
+      ],
+      [
+       "Delante de",
+       "перед"
+      ],
+      [
+       "Al final de la calle",
+       "в кінці вулиці"
+      ],
+      [
+       "Subir la cuesta",
+       "підніматися схилом"
+      ]
+     ],
+     "why": "Перехрестя, перейти вулицю, перед, в кінці вулиці і підніматися схилом."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що повернеш ліворуч.",
+     "right": "Voy a girar a la izquierda.",
+     "wrong": [
+      "Voy a girar a la izquierda la silla y la luz.",
+      "Voy a girar a la izquierda el pan y la cama."
+     ],
+     "why": "Поверну ліворуч: voy a girar a la izquierda."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «проспект». Слово починається на a.",
+     "sentence": "Camino por la ___ hasta el banco.",
+     "answers": [
+      "avenida"
+     ],
+     "hint": "Сім літер.",
+     "why": "Проспект: avenida."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай перехожому.",
+     "dialogue": [
+      [
+       "Перехожий",
+       "¿Dónde está el banco?"
+      ]
+     ],
+     "right": "Delante del parque.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Перехожий питає про банк. Перед парком: delante del parque."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про шлях.",
+     "right": [
+      "Seguir recto",
+      "El atajo",
+      "La señal"
+     ],
+     "wrong": [
+      "El pan",
+      "La cama"
+     ],
+     "why": "Seguir recto, el atajo, la señal: прямо, коротка дорога, знак."
+    }
+   ]
+  }
+ ]
+}
