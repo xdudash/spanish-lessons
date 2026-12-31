@@ -92,3 +92,6 @@ kétchup
 banera
 champu
 jabon
+fregona
+lejia
+limpiacristales

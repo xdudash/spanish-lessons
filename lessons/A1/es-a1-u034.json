@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u034",
+ "lessons": [
+  {
+   "title": "Інвентар для прибирання",
+   "goal": "Назвати мітлу, швабру, відро й пилосос.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La escoba",
+     "uk": "мітла",
+     "say": "ла ескоба",
+     "exCs": "La escoba está aquí.",
+     "exUk": "Мітла тут."
+    },
+    {
+     "cs": "La fregona",
+     "uk": "швабра",
+     "say": "ла фрегона",
+     "exCs": "La fregona está aquí.",
+     "exUk": "Швабра тут."
+    },
+    {
+     "cs": "El cubo",
+     "uk": "відро",
+     "say": "ель кубо",
+     "exCs": "El cubo está aquí.",
+     "exUk": "Відро тут."
+    },
+    {
+     "cs": "La aspiradora",
+     "uk": "пилосос",
+     "say": "ла аспірадора",
+     "exCs": "La aspiradora está aquí.",
+     "exUk": "Пилосос тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що мітла тут.",
+     "right": "La escoba está aquí.",
+     "wrong": [
+      "La escoba está aquí la silla y la luz.",
+      "La escoba está aquí el pan y la cama."
+     ],
+     "why": "Мітла тут: la escoba está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La escoba",
+       "мітла"
+      ],
+      [
+       "La fregona",
+       "швабра"
+      ],
+      [
+       "El cubo",
+       "відро"
+      ],
+      [
+       "La aspiradora",
+       "пилосос"
+      ]
+     ],
+     "why": "Мітла, швабра, відро і пилосос."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що відро на кухні.",
+     "right": "El cubo está en la cocina.",
+     "wrong": [
+      "El cubo está en la cocina la silla, la luz.",
+      "El cubo está en la cocina el pan, gracias."
+     ],
+     "why": "Відро на кухні: el cubo está en la cocina."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La fregona» означає «швабра».",
+     "answer": true,
+     "why": "La fregona: швабра для миття підлоги."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué necesitas?"
+      ]
+     ],
+     "right": "Una escoba, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що потрібно. Потрібна мітла: una escoba, gracias."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «пилосос». Слово починається на a.",
+     "sentence": "Paso la ___ por el salón.",
+     "answers": [
+      "aspiradora"
+     ],
+     "hint": "Десять літер.",
+     "why": "Пилосос: aspiradora, ним чистимо килим."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Lleno el [cubo|gracias|hola] de agua.",
+     "why": "Lleno el cubo de agua: наповнюю відро водою."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери речі для прибирання.",
+     "right": [
+      "La escoba",
+      "La fregona",
+      "La aspiradora"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La escoba, la fregona, la aspiradora: мітла, швабра, пилосос."
+    }
+   ]
+  },
+  {
+   "title": "Підмітати й пилососити",
+   "goal": "Сказати «підмітати», «мити підлогу», «пилососити» і «витирати пил».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Barrer",
+     "uk": "підмітати",
+     "say": "барер",
+     "exCs": "Voy a barrer el salón.",
+     "exUk": "Піду підмітати в залі."
+    },
+    {
+     "cs": "Fregar",
+     "uk": "мити підлогу",
+     "say": "фрегар",
+     "exCs": "Voy a fregar el suelo.",
+     "exUk": "Піду мити підлогу."
+    },
+    {
+     "cs": "Aspirar",
+     "uk": "пилососити",
+     "say": "аспірар",
+     "exCs": "Voy a aspirar el salón.",
+     "exUk": "Піду пилососити в залі."
+    },
+    {
+     "cs": "Quitar el polvo",
+     "uk": "витирати пил",
+     "say": "кітар ель польбо",
+     "exCs": "Voy a quitar el polvo.",
+     "exUk": "Піду витирати пил."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Barrer",
+       "підмітати"
+      ],
+      [
+       "Fregar",
+       "мити підлогу"
+      ],
+      [
+       "Aspirar",
+       "пилососити"
+      ],
+      [
+       "Quitar el polvo",
+       "витирати пил"
+      ]
+     ],
+     "why": "Підмітати, мити підлогу, пилососити і витирати пил."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що підеш підмітати.",
+     "right": "Voy a barrer.",
+     "wrong": [
+      "Voy a barrer la silla y la luz.",
+      "Voy a barrer el pan y la cama."
+     ],
+     "why": "Піду підмітати: voy a barrer."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що підеш витирати пил у залі.",
+     "right": "Voy a quitar el polvo del salón.",
+     "wrong": [
+      "Voy a quitar el polvo del salón la silla, la luz.",
+      "Voy a quitar el polvo del salón el pan, gracias."
+     ],
+     "why": "Піду витирати пил у залі: voy a quitar el polvo del salón."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué haces hoy?"
+      ]
+     ],
+     "right": "Voy a barrer.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що робимо сьогодні. Підмітаємо: voy a barrer."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Fregar» означає «мити підлогу».",
+     "answer": true,
+     "why": "Fregar el suelo: мити підлогу."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «підмітати». Слово починається на b.",
+     "sentence": "Hoy toca ___ el salón.",
+     "answers": [
+      "barrer"
+     ],
+     "hint": "Шість літер.",
+     "why": "Підмітати: barrer, мітлою."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери дії для прибирання.",
+     "right": [
+      "Barrer",
+      "Fregar",
+      "Aspirar"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Barrer, fregar, aspirar: підмітати, мити підлогу, пилососити."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Antes de la visita voy a [aspirar|gracias|hola].",
+     "why": "Antes de la visita voy a aspirar: перед гостями піду пилососити."
+    }
+   ]
+  },
+  {
+   "title": "Прибирання: практика",
+   "goal": "Закріпити інвентар і дії для прибирання.",
+   "repeat": [
+    "La escoba",
+    "La fregona",
+    "El cubo",
+    "La aspiradora",
+    "Barrer",
+    "Fregar",
+    "Aspirar",
+    "Quitar el polvo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Quitar el polvo» означає «витирати пил».",
+     "answer": true,
+     "why": "Quitar el polvo: витирати пил."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, ¿dónde está la escoba?",
+      "Marta: Está en la cocina, detrás de la puerta.",
+      "Pablo: Voy a barrer el salón.",
+      "Marta: Vale. Luego paso la fregona."
+     ],
+     "why": "Спершу питання про мітлу, далі відповідь, план Пабло й фінал."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La escoba",
+       "мітла"
+      ],
+      [
+       "La fregona",
+       "швабра"
+      ],
+      [
+       "El cubo",
+       "відро"
+      ],
+      [
+       "La aspiradora",
+       "пилосос"
+      ],
+      [
+       "Barrer",
+       "підмітати"
+      ]
+     ],
+     "why": "Мітла, швабра, відро, пилосос і підмітати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що відро у ванній.",
+     "right": "El cubo está en el baño.",
+     "wrong": [
+      "El cubo está en el baño la silla y la luz.",
+      "El cubo está en el baño el pan y la cama."
+     ],
+     "why": "Відро у ванній: el cubo está en el baño."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «мити підлогу». Слово починається на f.",
+     "sentence": "Voy a ___ el suelo.",
+     "answers": [
+      "fregar"
+     ],
+     "hint": "Шість літер.",
+     "why": "Мити підлогу: fregar."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para limpiar el suelo uso [la fregona|gracias|hola].",
+     "why": "Para limpiar el suelo uso la fregona: підлогу мию шваброю."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що підеш пилососити.",
+     "right": "Voy a aspirar el salón.",
+     "wrong": [
+      "Voy a aspirar el salón la silla, la luz.",
+      "Voy a aspirar el salón el pan, gracias."
+     ],
+     "why": "Піду пилососити: voy a aspirar el salón."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери дії для прибирання.",
+     "right": [
+      "Fregar",
+      "Aspirar",
+      "Quitar el polvo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Fregar, aspirar, quitar el polvo: мити підлогу, пилососити, витирати пил."
+    }
+   ]
+  },
+  {
+   "title": "Ліжко й прасування",
+   "goal": "Сказати «застеляти ліжко» й «прасувати» та назвати праску й прання.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Hacer la cama",
+     "uk": "застеляти ліжко",
+     "say": "асер ла кама",
+     "exCs": "Voy a hacer la cama.",
+     "exUk": "Піду застелю ліжко."
+    },
+    {
+     "cs": "Planchar",
+     "uk": "прасувати",
+     "say": "планчар",
+     "exCs": "Voy a planchar la camisa.",
+     "exUk": "Піду випрасую сорочку."
+    },
+    {
+     "cs": "La plancha",
+     "uk": "праска",
+     "say": "ла планча",
+     "exCs": "La plancha está aquí.",
+     "exUk": "Праска тут."
+    },
+    {
+     "cs": "La colada",
+     "uk": "прання",
+     "say": "ла колада",
+     "exCs": "La colada está aquí.",
+     "exUk": "Прання тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Planchar» означає «прасувати».",
+     "answer": true,
+     "why": "Planchar: прасувати одяг."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що праска тут.",
+     "right": "La plancha está aquí.",
+     "wrong": [
+      "La plancha está aquí la silla y la luz.",
+      "La plancha está aquí el pan y la cama."
+     ],
+     "why": "Праска тут: la plancha está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Hacer la cama",
+       "застеляти ліжко"
+      ],
+      [
+       "Planchar",
+       "прасувати"
+      ],
+      [
+       "La plancha",
+       "праска"
+      ],
+      [
+       "La colada",
+       "прання"
+      ]
+     ],
+     "why": "Застеляти ліжко, прасувати, праска і прання."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що праска на столі.",
+     "right": "La plancha está en la mesa.",
+     "wrong": [
+      "La plancha está en la mesa la silla, la luz.",
+      "La plancha está en la mesa el pan, gracias."
+     ],
+     "why": "Праска на столі: la plancha está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué haces ahora?"
+      ]
+     ],
+     "right": "Voy a hacer la cama.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що робимо зараз. Застеляємо ліжко: voy a hacer la cama."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «праска». Слово починається на p.",
+     "sentence": "Para planchar necesito la ___.",
+     "answers": [
+      "plancha"
+     ],
+     "hint": "Сім літер.",
+     "why": "Праска: plancha, нею прасують."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про домашні справи.",
+     "right": [
+      "Hacer la cama",
+      "Planchar",
+      "La colada"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Hacer la cama, planchar, la colada: застеляти ліжко, прасувати, прання."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mañana tengo que [planchar|gracias|hola] la camisa.",
+     "why": "Mañana tengo que planchar la camisa: завтра треба випрасувати сорочку."
+    }
+   ]
+  },
+  {
+   "title": "Прання",
+   "goal": "Назвати пральну машину, пральний засіб, ополіскувач і сказати «ставити прання».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La lavadora",
+     "uk": "пральна машина",
+     "say": "ла лабадора",
+     "exCs": "La lavadora está en la cocina.",
+     "exUk": "Пральна машина на кухні."
+    },
+    {
+     "cs": "Poner la lavadora",
+     "uk": "ставити прання",
+     "say": "понер ла лабадора",
+     "exCs": "Voy a poner la lavadora.",
+     "exUk": "Піду поставлю прання."
+    },
+    {
+     "cs": "El detergente",
+     "uk": "пральний засіб",
+     "say": "ель детерхенте",
+     "exCs": "El detergente está aquí.",
+     "exUk": "Пральний засіб тут."
+    },
+    {
+     "cs": "El suavizante",
+     "uk": "ополіскувач",
+     "say": "ель суабісанте",
+     "exCs": "El suavizante está aquí.",
+     "exUk": "Ополіскувач тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що пральний засіб у шафі.",
+     "right": "El detergente está en el armario.",
+     "wrong": [
+      "El detergente está en el armario la silla, la luz.",
+      "El detergente está en el armario el pan, gracias."
+     ],
+     "why": "Пральний засіб у шафі: el detergente está en el armario."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що пральна машина тут.",
+     "right": "La lavadora está aquí.",
+     "wrong": [
+      "La lavadora está aquí la silla y la luz.",
+      "La lavadora está aquí el pan y la cama."
+     ],
+     "why": "Пральна машина тут: la lavadora está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La lavadora",
+       "пральна машина"
+      ],
+      [
+       "Poner la lavadora",
+       "ставити прання"
+      ],
+      [
+       "El detergente",
+       "пральний засіб"
+      ],
+      [
+       "El suavizante",
+       "ополіскувач"
+      ]
+     ],
+     "why": "Пральна машина, ставити прання, пральний засіб і ополіскувач."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El suavizante» означає «ополіскувач».",
+     "answer": true,
+     "why": "El suavizante: ополіскувач для білизни."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué vas a hacer?"
+      ]
+     ],
+     "right": "Poner la lavadora.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що робимо. Ставимо прання: poner la lavadora."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «пральна машина». Слово починається на l.",
+     "sentence": "Pongo la ropa en la ___.",
+     "answers": [
+      "lavadora"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Пральна машина: lavadora."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Primero echo el [detergente|gracias|hola].",
+     "why": "Primero echo el detergente: спершу сиплю пральний засіб."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про прання.",
+     "right": [
+      "La lavadora",
+      "El detergente",
+      "El suavizante"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La lavadora, el detergente, el suavizante: пральна машина, пральний засіб, ополіскувач."
+    }
+   ]
+  },
+  {
+   "title": "Прання й прасування: практика",
+   "goal": "Закріпити прання, прасування й домашні справи.",
+   "repeat": [
+    "Hacer la cama",
+    "Planchar",
+    "La plancha",
+    "La colada",
+    "La lavadora",
+    "Poner la lavadora",
+    "El detergente",
+    "El suavizante"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Hacer la cama",
+       "застеляти ліжко"
+      ],
+      [
+       "Planchar",
+       "прасувати"
+      ],
+      [
+       "La plancha",
+       "праска"
+      ],
+      [
+       "La colada",
+       "прання"
+      ],
+      [
+       "Poner la lavadora",
+       "ставити прання"
+      ]
+     ],
+     "why": "Застеляти ліжко, прасувати, праска, прання і ставити прання."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, ¿puedes poner la lavadora?",
+      "Marta: Sí. ¿Dónde está el detergente?",
+      "Pablo: En el armario, al lado de la plancha.",
+      "Marta: Perfecto. Luego hago la cama."
+     ],
+     "why": "Спершу прохання, далі питання про засіб, відповідь і фінал."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La plancha» означає «праска».",
+     "answer": true,
+     "why": "La plancha: праска."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ополіскувач у ванній.",
+     "right": "El suavizante está en el baño.",
+     "wrong": [
+      "El suavizante está en el baño la silla y la luz.",
+      "El suavizante está en el baño el pan y la cama."
+     ],
+     "why": "Ополіскувач у ванній: el suavizante está en el baño."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «прасувати». Слово починається на p.",
+     "sentence": "Hoy me toca ___ la camisa.",
+     "answers": [
+      "planchar"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Прасувати: planchar."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para lavar la ropa uso [el detergente|gracias|hola].",
+     "why": "Para lavar la ropa uso el detergente: щоб випрати одяг, беру пральний засіб."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про прання й прасування.",
+     "right": [
+      "La lavadora",
+      "La plancha",
+      "El suavizante"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La lavadora, la plancha, el suavizante: пральна машина, праска, ополіскувач."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що праска в залі.",
+     "right": "La plancha está en el salón.",
+     "wrong": [
+      "La plancha está en el salón la silla, la luz.",
+      "La plancha está en el salón el pan, gracias."
+     ],
+     "why": "Праска в залі: la plancha está en el salón."
+    }
+   ]
+  },
+  {
+   "title": "Сміття",
+   "goal": "Сказати «виносити сміття» й «здавати на переробку» та назвати контейнер і пакет.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Sacar la basura",
+     "uk": "виносити сміття",
+     "say": "сакар ла басура",
+     "exCs": "Voy a sacar la basura.",
+     "exUk": "Піду винесу сміття."
+    },
+    {
+     "cs": "El contenedor",
+     "uk": "контейнер",
+     "say": "ель контенедор",
+     "exCs": "El contenedor está aquí.",
+     "exUk": "Контейнер тут."
+    },
+    {
+     "cs": "Reciclar",
+     "uk": "здавати на переробку",
+     "say": "ресіклар",
+     "exCs": "Vamos a reciclar el papel.",
+     "exUk": "Здамо папір на переробку."
+    },
+    {
+     "cs": "La bolsa de basura",
+     "uk": "пакет для сміття",
+     "say": "ла больса де басура",
+     "exCs": "La bolsa de basura está llena.",
+     "exUk": "Пакет для сміття повний."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Puedes sacar la basura?"
+      ]
+     ],
+     "right": "Sí, ahora mismo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта просить винести сміття. Відповідаємо: sí, ahora mismo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Sacar la basura",
+       "виносити сміття"
+      ],
+      [
+       "El contenedor",
+       "контейнер"
+      ],
+      [
+       "Reciclar",
+       "здавати на переробку"
+      ],
+      [
+       "La bolsa de basura",
+       "пакет для сміття"
+      ]
+     ],
+     "why": "Виносити сміття, контейнер, здавати на переробку і пакет для сміття."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що контейнер тут.",
+     "right": "El contenedor está aquí.",
+     "wrong": [
+      "El contenedor está aquí la silla y la luz.",
+      "El contenedor está aquí el pan y la cama."
+     ],
+     "why": "Контейнер тут: el contenedor está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La bolsa de basura» означає «пакет для сміття».",
+     "answer": true,
+     "why": "La bolsa de basura: пакет для сміття."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що контейнер біля дому.",
+     "right": "El contenedor está cerca de casa.",
+     "wrong": [
+      "El contenedor está cerca de casa la silla, la luz.",
+      "El contenedor está cerca de casa el pan, gracias."
+     ],
+     "why": "Контейнер біля дому: el contenedor está cerca de casa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «контейнер». Слово починається на c.",
+     "sentence": "La basura va al ___.",
+     "answers": [
+      "contenedor"
+     ],
+     "hint": "Десять літер.",
+     "why": "Контейнер: contenedor, туди йде сміття."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про сміття.",
+     "right": [
+      "Sacar la basura",
+      "El contenedor",
+      "La bolsa de basura"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Sacar la basura, el contenedor, la bolsa de basura: виносити сміття, контейнер, пакет."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Vamos a [reciclar|gracias|hola] el cartón.",
+     "why": "Vamos a reciclar el cartón: здамо картон на переробку."
+    }
+   ]
+  },
+  {
+   "title": "Провітрювання й чистота",
+   "goal": "Сказати «провітрювати» й назвати серветку, відбілювач і засіб для скла.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Ventilar",
+     "uk": "провітрювати",
+     "say": "бентілар",
+     "exCs": "Hay que ventilar la casa.",
+     "exUk": "Треба провітрити дім."
+    },
+    {
+     "cs": "La bayeta",
+     "uk": "серветка",
+     "say": "ла байета",
+     "exCs": "La bayeta está aquí.",
+     "exUk": "Серветка тут."
+    },
+    {
+     "cs": "La lejía",
+     "uk": "відбілювач",
+     "say": "ла лехія",
+     "exCs": "La lejía está en el armario.",
+     "exUk": "Відбілювач у шафі."
+    },
+    {
+     "cs": "El limpiacristales",
+     "uk": "засіб для скла",
+     "say": "ель лімпьякрісталес",
+     "exCs": "El limpiacristales está aquí.",
+     "exUk": "Засіб для скла тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що серветка тут.",
+     "right": "La bayeta está aquí.",
+     "wrong": [
+      "La bayeta está aquí la silla y la luz.",
+      "La bayeta está aquí el pan y la cama."
+     ],
+     "why": "Серветка тут: la bayeta está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що відбілювач у шафі.",
+     "right": "La lejía está en el armario.",
+     "wrong": [
+      "La lejía está en el armario la silla, la luz.",
+      "La lejía está en el armario el pan, gracias."
+     ],
+     "why": "Відбілювач у шафі: la lejía está en el armario."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Ventilar",
+       "провітрювати"
+      ],
+      [
+       "La bayeta",
+       "серветка"
+      ],
+      [
+       "La lejía",
+       "відбілювач"
+      ],
+      [
+       "El limpiacristales",
+       "засіб для скла"
+      ]
+     ],
+     "why": "Провітрювати, серветка, відбілювач і засіб для скла."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Ventilar» означає «провітрювати».",
+     "answer": true,
+     "why": "Ventilar: провітрювати кімнату."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Abrimos la ventana?"
+      ]
+     ],
+     "right": "Sí, hay que ventilar.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про вікно. Так, треба провітрити: sí, hay que ventilar."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «відбілювач». Слово починається на l.",
+     "sentence": "Para el baño uso ___.",
+     "answers": [
+      "lejia"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Відбілювач: lejía, ним чистять ванну."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para las ventanas uso [el limpiacristales|gracias|hola].",
+     "why": "Para las ventanas uso el limpiacristales: вікна мию засобом для скла."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери речі для чистоти.",
+     "right": [
+      "La lejía",
+      "La bayeta",
+      "El limpiacristales"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La lejía, la bayeta, el limpiacristales: відбілювач, серветка, засіб для скла."
+    }
+   ]
+  },
+  {
+   "title": "Прибирання: повідомлення",
+   "goal": "Прочитати повідомлення про прибирання вдома.",
+   "repeat": [
+    "Sacar la basura",
+    "El contenedor",
+    "Reciclar",
+    "La bolsa de basura",
+    "Ventilar",
+    "La bayeta",
+    "La lejía",
+    "El limpiacristales"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Hoy limpiamos la casa. Yo voy a ventilar y a usar la bayeta. ¿Puedes sacar la basura?",
+     "question": "Що Марта просить Пабло?",
+     "right": "Винести сміття",
+     "wrong": [
+      "Купити пилосос",
+      "Помити вікна"
+     ],
+     "why": "¿Puedes sacar la basura?: прохання винести сміття."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El contenedor",
+       "контейнер"
+      ],
+      [
+       "La bolsa de basura",
+       "пакет для сміття"
+      ],
+      [
+       "El limpiacristales",
+       "засіб для скла"
+      ],
+      [
+       "Reciclar",
+       "здавати на переробку"
+      ],
+      [
+       "La lejía",
+       "відбілювач"
+      ]
+     ],
+     "why": "Контейнер, пакет для сміття, засіб для скла, здавати на переробку і відбілювач."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Vale, Marta. Ya lo hago. Ah, y la lejía se ha acabado. Compro también un limpiacristales.",
+     "question": "Чого більше немає?",
+     "right": "Відбілювача",
+     "wrong": [
+      "Пилососа",
+      "Праски"
+     ],
+     "why": "La lejía se ha acabado: відбілювач закінчився."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El limpiacristales» означає «засіб для скла».",
+     "answer": true,
+     "why": "El limpiacristales: засіб для миття скла."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué hacemos con el cartón?"
+      ]
+     ],
+     "right": "Reciclar, claro.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про картон. Здаємо на переробку: reciclar, claro."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що серветка у ванній.",
+     "right": "La bayeta está en el baño.",
+     "wrong": [
+      "La bayeta está en el baño la silla y la luz.",
+      "La bayeta está en el baño el pan y la cama."
+     ],
+     "why": "Серветка у ванній: la bayeta está en el baño."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Піду винесу сміття». Почни зі слова «Voy».",
+     "sentence": "Voy a sacar la basura",
+     "why": "Фраза: voy a sacar la basura."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hoy compro [el limpiacristales|gracias|hola] y lejía.",
+     "why": "Hoy compro el limpiacristales y lejía: сьогодні куплю засіб для скла й відбілювач."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери дії вдома.",
+     "right": [
+      "Sacar la basura",
+      "Ventilar",
+      "Reciclar"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Sacar la basura, ventilar, reciclar: виносити сміття, провітрювати, здавати на переробку."
+    }
+   ]
+  },
+  {
+   "title": "Прибирання: повторення",
+   "goal": "Закріпити інвентар, прання й сміття.",
+   "repeat": [
+    "La escoba",
+    "La fregona",
+    "La plancha",
+    "La lavadora",
+    "El detergente",
+    "Sacar la basura",
+    "La lejía",
+    "Fregar"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La escoba» означає «мітла».",
+     "answer": true,
+     "why": "La escoba: мітла."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Прибирання чи прання?",
+     "groups": {
+      "Прибирання": [
+       "La fregona",
+       "La aspiradora",
+       "La escoba"
+      ],
+      "Прання": [
+       "La lavadora",
+       "El detergente",
+       "El suavizante"
+      ]
+     },
+     "why": "Швабра, пилосос, мітла: прибирання. Пральна машина, засіб, ополіскувач: прання."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Paso la {aspiradora} por el salón.",
+      "Uso {detergente} en la lavadora.",
+      "Llevo la basura al {contenedor}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Aspiradora, detergente, contenedor. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La plancha",
+       "праска"
+      ],
+      [
+       "La lavadora",
+       "пральна машина"
+      ],
+      [
+       "Sacar la basura",
+       "виносити сміття"
+      ],
+      [
+       "Fregar",
+       "мити підлогу"
+      ],
+      [
+       "El detergente",
+       "пральний засіб"
+      ]
+     ],
+     "why": "Праска, пральна машина, виносити сміття, мити підлогу і пральний засіб."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що швабра у ванній.",
+     "right": "La fregona está en el baño.",
+     "wrong": [
+      "La fregona está en el baño la silla y la luz.",
+      "La fregona está en el baño el pan y la cama."
+     ],
+     "why": "Швабра у ванній: la fregona está en el baño."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «мітла». Слово починається на e.",
+     "sentence": "Barro el suelo con la ___.",
+     "answers": [
+      "escoba"
+     ],
+     "hint": "Шість літер.",
+     "why": "Мітла: escoba, нею підмітають."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué necesitas para el baño?"
+      ]
+     ],
+     "right": "La lejía, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що потрібно для ванної. Відбілювач: la lejía, gracias."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про підлогу.",
+     "right": [
+      "La aspiradora",
+      "Fregar",
+      "La fregona"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La aspiradora, fregar, la fregona: пилосос, мити підлогу, швабра."
+    }
+   ]
+  }
+ ]
+}
