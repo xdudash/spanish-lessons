@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u010",
+ "lessons": [
+  {
+   "title": "Дерево, річка, гора",
+   "goal": "Назвати дерево, річку й гору та сказати «як гарно».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El árbol",
+     "uk": "дерево",
+     "say": "ель арболь",
+     "exCs": "El árbol está aquí.",
+     "exUk": "Дерево тут."
+    },
+    {
+     "cs": "El río",
+     "uk": "річка",
+     "say": "ель ріо",
+     "exCs": "El río está aquí.",
+     "exUk": "Річка тут."
+    },
+    {
+     "cs": "La montaña",
+     "uk": "гора",
+     "say": "ла монтанья",
+     "exCs": "La montaña está aquí.",
+     "exUk": "Гора тут."
+    },
+    {
+     "cs": "Qué bonito",
+     "uk": "як гарно",
+     "say": "ке боніто",
+     "exCs": "Qué bonito, gracias.",
+     "exUk": "Як гарно, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що дерево велике.",
+     "right": "El árbol es grande.",
+     "wrong": [
+      "El árbol es grande la silla y la luz.",
+      "El árbol es grande el pan y la cama."
+     ],
+     "why": "Дерево велике: el árbol es grande."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El árbol",
+       "дерево"
+      ],
+      [
+       "El río",
+       "річка"
+      ],
+      [
+       "La montaña",
+       "гора"
+      ],
+      [
+       "Qué bonito",
+       "як гарно"
+      ]
+     ],
+     "why": "Дерево, річка, гора й вигук «як гарно»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що річка тут.",
+     "right": "El río está aquí.",
+     "wrong": [
+      "El río está aquí la silla, la luz.",
+      "El río está aquí el pan, gracias."
+     ],
+     "why": "Річка тут: el río está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La montaña» означає «гора».",
+     "answer": true,
+     "why": "La montaña: гора."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué te parece?"
+      ]
+     ],
+     "right": "Qué bonito.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що ти думаєш про краєвид. Відповідаємо: qué bonito."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «гора». Слово починається на m.",
+     "sentence": "La ___ es grande.",
+     "answers": [
+      "montana"
+     ],
+     "hint": "Сім літер.",
+     "why": "Гора: montaña."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El río [es bonito|gracias|hola].",
+     "why": "El río es bonito: річка гарна."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери природу.",
+     "right": [
+      "El árbol",
+      "El río",
+      "La montaña"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El árbol, el río, la montaña: дерево, річка, гора."
+    }
+   ]
+  },
+  {
+   "title": "Ліс, море, пляж",
+   "goal": "Назвати ліс, море й пляж та запропонувати піти на пляж.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El bosque",
+     "uk": "ліс",
+     "say": "ель боске",
+     "exCs": "El bosque está aquí.",
+     "exUk": "Ліс тут."
+    },
+    {
+     "cs": "El mar",
+     "uk": "море",
+     "say": "ель мар",
+     "exCs": "El mar está aquí.",
+     "exUk": "Море тут."
+    },
+    {
+     "cs": "La playa",
+     "uk": "пляж",
+     "say": "ла плая",
+     "exCs": "La playa está aquí.",
+     "exUk": "Пляж тут."
+    },
+    {
+     "cs": "Vamos a la playa",
+     "uk": "ходімо на пляж",
+     "say": "бамос а ла плая",
+     "exCs": "Vamos a la playa, gracias.",
+     "exUk": "Ходімо на пляж, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El bosque",
+       "ліс"
+      ],
+      [
+       "El mar",
+       "море"
+      ],
+      [
+       "La playa",
+       "пляж"
+      ],
+      [
+       "Vamos a la playa",
+       "ходімо на пляж"
+      ]
+     ],
+     "why": "Ліс, море, пляж і фраза про пляж."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що море велике.",
+     "right": "El mar es grande.",
+     "wrong": [
+      "El mar es grande la silla y la luz.",
+      "El mar es grande el pan y la cama."
+     ],
+     "why": "Море велике: el mar es grande."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що ліс тут.",
+     "right": "El bosque está aquí.",
+     "wrong": [
+      "El bosque está aquí la silla, la luz.",
+      "El bosque está aquí el pan, gracias."
+     ],
+     "why": "Ліс тут: el bosque está aquí."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай другу.",
+     "dialogue": [
+      [
+       "Amigo",
+       "¿Adónde vamos?"
+      ]
+     ],
+     "right": "Vamos a la playa.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Друг питає, куди ви йдете. Відповідаємо: vamos a la playa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La playa» означає «пляж».",
+     "answer": true,
+     "why": "La playa: пляж."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ліс». Слово починається на b.",
+     "sentence": "El ___ está aquí.",
+     "answers": [
+      "bosque"
+     ],
+     "hint": "Шість літер.",
+     "why": "Ліс: bosque."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери природу.",
+     "right": [
+      "El bosque",
+      "El mar",
+      "La playa"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El bosque, el mar, la playa: ліс, море, пляж."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[La playa|Gracias|Hola] está cerca.",
+     "why": "La playa está cerca: пляж поруч."
+    }
+   ]
+  },
+  {
+   "title": "Природа: практика",
+   "goal": "Закріпити дерево, річку, гору, ліс, море й пляж.",
+   "repeat": [
+    "El árbol",
+    "El río",
+    "La montaña",
+    "Qué bonito",
+    "El bosque",
+    "El mar",
+    "La playa",
+    "Vamos a la playa"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El bosque» означає «ліс».",
+     "answer": true,
+     "why": "El bosque: ліс."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Adónde vamos?",
+      "Pablo: Vamos a la playa.",
+      "Marta: ¿Y el bosque?",
+      "Pablo: Está cerca."
+     ],
+     "why": "Спершу питання, куди йдемо, і відповідь, далі питання про ліс і відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El árbol",
+       "дерево"
+      ],
+      [
+       "El río",
+       "річка"
+      ],
+      [
+       "La montaña",
+       "гора"
+      ],
+      [
+       "El bosque",
+       "ліс"
+      ],
+      [
+       "El mar",
+       "море"
+      ]
+     ],
+     "why": "Дерево, річка, гора, ліс, море."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тут дуже гарно.",
+     "right": "Qué bonito.",
+     "wrong": [
+      "Qué bonito la silla y la luz.",
+      "Qué bonito el pan y la cama."
+     ],
+     "why": "Дуже гарно: qué bonito."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «річка». Слово починається на r.",
+     "sentence": "El ___ está cerca.",
+     "answers": [
+      "rio"
+     ],
+     "hint": "Три літери.",
+     "why": "Річка: río."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El árbol [es grande|gracias|hola].",
+     "why": "El árbol es grande: дерево велике."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що пляж поруч.",
+     "right": "La playa está cerca.",
+     "wrong": [
+      "La playa está cerca la silla, la luz.",
+      "La playa está cerca el pan, gracias."
+     ],
+     "why": "Пляж поруч: la playa está cerca."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери природу.",
+     "right": [
+      "El árbol",
+      "El mar",
+      "El río"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El árbol, el mar, el río: дерево, море, річка."
+    }
+   ]
+  },
+  {
+   "title": "Озеро, квітка, сонце",
+   "goal": "Назвати озеро, квітку й сонце та сказати, що тут є річка.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El lago",
+     "uk": "озеро",
+     "say": "ель лаго",
+     "exCs": "El lago está aquí.",
+     "exUk": "Озеро тут."
+    },
+    {
+     "cs": "La flor",
+     "uk": "квітка",
+     "say": "ла флор",
+     "exCs": "La flor está aquí.",
+     "exUk": "Квітка тут."
+    },
+    {
+     "cs": "El sol",
+     "uk": "сонце",
+     "say": "ель соль",
+     "exCs": "El sol está aquí.",
+     "exUk": "Сонце тут."
+    },
+    {
+     "cs": "Hay un río",
+     "uk": "є річка",
+     "say": "ай ун ріо",
+     "exCs": "Hay un río, gracias.",
+     "exUk": "Є річка, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La flor» означає «квітка».",
+     "answer": true,
+     "why": "La flor: квітка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що озеро тут.",
+     "right": "El lago está aquí.",
+     "wrong": [
+      "El lago está aquí la silla y la luz.",
+      "El lago está aquí el pan y la cama."
+     ],
+     "why": "Озеро тут: el lago está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El lago",
+       "озеро"
+      ],
+      [
+       "La flor",
+       "квітка"
+      ],
+      [
+       "El sol",
+       "сонце"
+      ],
+      [
+       "Hay un río",
+       "є річка"
+      ]
+     ],
+     "why": "Озеро, квітка, сонце і фраза про річку."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що тут є річка.",
+     "right": "Hay un río aquí.",
+     "wrong": [
+      "Hay un río aquí la silla, la luz.",
+      "Hay un río aquí el pan, gracias."
+     ],
+     "why": "Тут є річка: hay un río aquí."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай гостю.",
+     "dialogue": [
+      [
+       "Invitado",
+       "¿Qué hay aquí?"
+      ]
+     ],
+     "right": "Hay un río.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Гість питає, що тут є. Відповідаємо: hay un río."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сонце». Слово починається на s.",
+     "sentence": "El ___ está aquí.",
+     "answers": [
+      "sol"
+     ],
+     "hint": "Три літери.",
+     "why": "Сонце: sol."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери природу.",
+     "right": [
+      "El lago",
+      "La flor",
+      "El sol"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El lago, la flor, el sol: озеро, квітка, сонце."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El lago|Gracias|Hola] es bonito.",
+     "why": "El lago es bonito: озеро гарне."
+    }
+   ]
+  },
+  {
+   "title": "Місяць, небо, хмара",
+   "goal": "Назвати місяць, небо й хмару та сказати, що дерево дуже високе.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La luna",
+     "uk": "місяць",
+     "say": "ла луна",
+     "exCs": "La luna está aquí.",
+     "exUk": "Місяць тут."
+    },
+    {
+     "cs": "El cielo",
+     "uk": "небо",
+     "say": "ель сьєло",
+     "exCs": "El cielo está aquí.",
+     "exUk": "Небо тут."
+    },
+    {
+     "cs": "La nube",
+     "uk": "хмара",
+     "say": "ла нубе",
+     "exCs": "La nube está aquí.",
+     "exUk": "Хмара тут."
+    },
+    {
+     "cs": "Es muy alto",
+     "uk": "дуже високий",
+     "say": "ес муй альто",
+     "exCs": "El árbol es muy alto.",
+     "exUk": "Дерево дуже високе."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що місяць у небі.",
+     "right": "La luna está en el cielo.",
+     "wrong": [
+      "La luna está en el cielo la silla, la luz.",
+      "La luna está en el cielo el pan, gracias."
+     ],
+     "why": "Місяць у небі: la luna está en el cielo."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що дерево дуже високе.",
+     "right": "El árbol es muy alto.",
+     "wrong": [
+      "El árbol es muy alto la silla y la luz.",
+      "El árbol es muy alto el pan y la cama."
+     ],
+     "why": "Дерево дуже високе: el árbol es muy alto."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La luna",
+       "місяць"
+      ],
+      [
+       "El cielo",
+       "небо"
+      ],
+      [
+       "La nube",
+       "хмара"
+      ],
+      [
+       "Es muy alto",
+       "дуже високий"
+      ]
+     ],
+     "why": "Місяць, небо, хмара і фраза про висоту."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La nube» означає «хмара».",
+     "answer": true,
+     "why": "La nube: хмара."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo es el árbol?"
+      ]
+     ],
+     "right": "Es muy alto.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про дерево. Відповідаємо: es muy alto."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[La nube|Gracias|Hola] está en el cielo.",
+     "why": "La nube está en el cielo: хмара в небі."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «небо». Слово починається на c.",
+     "sentence": "La luna está en el ___.",
+     "answers": [
+      "cielo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Небо: cielo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери природу.",
+     "right": [
+      "La luna",
+      "El cielo",
+      "La nube"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La luna, el cielo, la nube: місяць, небо, хмара."
+    }
+   ]
+  },
+  {
+   "title": "Природа: ще практика",
+   "goal": "Закріпити озеро, квітку, сонце, місяць і небо.",
+   "repeat": [
+    "El lago",
+    "La flor",
+    "El sol",
+    "Hay un río",
+    "La luna",
+    "El cielo",
+    "La nube",
+    "Es muy alto"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El lago",
+       "озеро"
+      ],
+      [
+       "La flor",
+       "квітка"
+      ],
+      [
+       "El sol",
+       "сонце"
+      ],
+      [
+       "La luna",
+       "місяць"
+      ],
+      [
+       "El cielo",
+       "небо"
+      ]
+     ],
+     "why": "Озеро, квітка, сонце, місяць, небо."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Invitado: ¿Qué hay aquí?",
+      "Marta: Hay un río.",
+      "Invitado: ¿Cómo es el árbol?",
+      "Marta: Es muy alto."
+     ],
+     "why": "Спершу питання, що тут є, і відповідь, далі питання про дерево і відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El sol» означає «сонце».",
+     "answer": true,
+     "why": "El sol: сонце."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що хмара в небі.",
+     "right": "La nube está en el cielo.",
+     "wrong": [
+      "La nube está en el cielo la silla y la luz.",
+      "La nube está en el cielo el pan y la cama."
+     ],
+     "why": "Хмара в небі: la nube está en el cielo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «квітка». Слово починається на f.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "flor"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Квітка: flor."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El lago [es bonito|gracias|hola].",
+     "why": "El lago es bonito: озеро гарне."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери природу.",
+     "right": [
+      "El lago",
+      "El sol",
+      "La luna"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El lago, el sol, la luna: озеро, сонце, місяць."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що квітка тут.",
+     "right": "La flor está aquí.",
+     "wrong": [
+      "La flor está aquí la silla, la luz.",
+      "La flor está aquí el pan, gracias."
+     ],
+     "why": "Квітка тут: la flor está aquí."
+    }
+   ]
+  },
+  {
+   "title": "Сніг, трава, поле",
+   "goal": "Назвати сніг, траву й поле та сказати, що любиш море.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La nieve",
+     "uk": "сніг",
+     "say": "ла ньєве",
+     "exCs": "La nieve está aquí.",
+     "exUk": "Сніг тут."
+    },
+    {
+     "cs": "La hierba",
+     "uk": "трава",
+     "say": "ла єрба",
+     "exCs": "La hierba está aquí.",
+     "exUk": "Трава тут."
+    },
+    {
+     "cs": "El campo",
+     "uk": "поле",
+     "say": "ель кампо",
+     "exCs": "El campo está aquí.",
+     "exUk": "Поле тут."
+    },
+    {
+     "cs": "Me gusta el mar",
+     "uk": "мені подобається море",
+     "say": "ме густа ель мар",
+     "exCs": "Me gusta el mar, gracias.",
+     "exUk": "Мені подобається море, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай другу.",
+     "dialogue": [
+      [
+       "Amigo",
+       "¿Te gusta el mar?"
+      ]
+     ],
+     "right": "Me gusta el mar.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Друг питає, чи тобі подобається море. Відповідаємо: me gusta el mar."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тобі подобається море.",
+     "right": "Me gusta el mar.",
+     "wrong": [
+      "Me gusta el mar la silla y la luz.",
+      "Me gusta el mar el pan y la cama."
+     ],
+     "why": "Мені подобається море: me gusta el mar."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La nieve",
+       "сніг"
+      ],
+      [
+       "La hierba",
+       "трава"
+      ],
+      [
+       "El campo",
+       "поле"
+      ],
+      [
+       "Me gusta el mar",
+       "мені подобається море"
+      ]
+     ],
+     "why": "Сніг, трава, поле і фраза про море."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La nieve» означає «сніг».",
+     "answer": true,
+     "why": "La nieve: сніг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що трава в полі.",
+     "right": "La hierba está en el campo.",
+     "wrong": [
+      "La hierba está en el campo la silla, la luz.",
+      "La hierba está en el campo el pan, gracias."
+     ],
+     "why": "Трава в полі: la hierba está en el campo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сніг». Слово починається на n.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "nieve"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Сніг: nieve."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери природу.",
+     "right": [
+      "La nieve",
+      "La hierba",
+      "El campo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La nieve, la hierba, el campo: сніг, трава, поле."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[La hierba|Gracias|Hola] está en el campo.",
+     "why": "La hierba está en el campo: трава в полі."
+    }
+   ]
+  },
+  {
+   "title": "Острів, камінь, повітря",
+   "goal": "Назвати острів, камінь і повітря та сказати, що щось далеко від моря.",
+   "repeat": [
+    "La hierba",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La isla",
+     "uk": "острів",
+     "say": "ла ісла",
+     "exCs": "La isla está aquí.",
+     "exUk": "Острів тут."
+    },
+    {
+     "cs": "La piedra",
+     "uk": "камінь",
+     "say": "ла пьєдра",
+     "exCs": "La piedra está aquí.",
+     "exUk": "Камінь тут."
+    },
+    {
+     "cs": "El aire",
+     "uk": "повітря",
+     "say": "ель айре",
+     "exCs": "El aire está aquí.",
+     "exUk": "Повітря тут."
+    },
+    {
+     "cs": "Está lejos del mar",
+     "uk": "воно далеко від моря",
+     "say": "еста лехос дель мар",
+     "exCs": "Está lejos del mar, gracias.",
+     "exUk": "Воно далеко від моря, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що озеро далеко від моря.",
+     "right": "El lago está lejos del mar.",
+     "wrong": [
+      "El lago está lejos del mar la silla y la luz.",
+      "El lago está lejos del mar el pan y la cama."
+     ],
+     "why": "Озеро далеко від моря: el lago está lejos del mar."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що камінь на траві.",
+     "right": "La piedra está en la hierba.",
+     "wrong": [
+      "La piedra está en la hierba la silla, la luz.",
+      "La piedra está en la hierba el pan, gracias."
+     ],
+     "why": "Камінь на траві: la piedra está en la hierba."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La isla",
+       "острів"
+      ],
+      [
+       "La piedra",
+       "камінь"
+      ],
+      [
+       "El aire",
+       "повітря"
+      ],
+      [
+       "Está lejos del mar",
+       "воно далеко від моря"
+      ]
+     ],
+     "why": "Острів, камінь, повітря і фраза про море."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La isla» означає «острів».",
+     "answer": true,
+     "why": "La isla: острів."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай туристу.",
+     "dialogue": [
+      [
+       "Turista",
+       "¿Dónde está el lago?"
+      ]
+     ],
+     "right": "Está lejos del mar.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Турист питає, де озеро. Відповідаємо: está lejos del mar."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «острів». Слово починається на i.",
+     "sentence": "La ___ está en el mar.",
+     "answers": [
+      "isla"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Острів: isla."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[El aire|Gracias|Hola] está aquí.",
+     "why": "El aire está aquí: повітря тут."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери природу.",
+     "right": [
+      "La isla",
+      "La piedra",
+      "El aire"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La isla, la piedra, el aire: острів, камінь, повітря."
+    }
+   ]
+  },
+  {
+   "title": "Природа: повідомлення",
+   "goal": "Прочитати повідомлення про пляж, гори й озеро.",
+   "repeat": [
+    "La playa",
+    "El mar",
+    "El cielo",
+    "La montaña",
+    "Qué bonito",
+    "El lago",
+    "El río",
+    "El árbol"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Estoy en la playa. El mar es grande y el cielo es muy bonito. Qué bonito.",
+     "question": "Де Марта?",
+     "right": "На пляжі",
+     "wrong": [
+      "У лісі біля річки",
+      "На горі біля озера"
+     ],
+     "why": "Estoy en la playa: Марта на пляжі."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El lago",
+       "озеро"
+      ],
+      [
+       "El río",
+       "річка"
+      ],
+      [
+       "El árbol",
+       "дерево"
+      ],
+      [
+       "El sol",
+       "сонце"
+      ],
+      [
+       "La flor",
+       "квітка"
+      ]
+     ],
+     "why": "Озеро, річка, дерево, сонце, квітка."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Juan",
+     "body": "Buenos días. Vamos a la montaña. Hay un lago y un bosque. Qué bonito.",
+     "question": "Що є в горах?",
+     "right": "Озеро й ліс",
+     "wrong": [
+      "Річка і великий парк",
+      "Пляж і морський острів"
+     ],
+     "why": "Hay un lago y un bosque: є озеро й ліс."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El cielo» означає «небо».",
+     "answer": true,
+     "why": "El cielo: небо."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Adónde vamos?"
+      ]
+     ],
+     "right": "Vamos a la playa.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, куди ви йдете. Відповідаємо: vamos a la playa."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що гора велика.",
+     "right": "La montaña es grande.",
+     "wrong": [
+      "La montaña es grande la silla y la luz.",
+      "La montaña es grande el pan y la cama."
+     ],
+     "why": "Гора велика: la montaña es grande."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Море велике». Почни зі слова «El».",
+     "sentence": "El mar es grande",
+     "why": "Спершу el mar, потім es grande."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La playa [está cerca|gracias|hola].",
+     "why": "La playa está cerca: пляж поруч."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери природу.",
+     "right": [
+      "El mar",
+      "La playa",
+      "El cielo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El mar, la playa, el cielo: море, пляж, небо."
+    }
+   ]
+  },
+  {
+   "title": "Природа: повторення",
+   "goal": "Закріпити воду, землю й небо та фрази про природу.",
+   "repeat": [
+    "La montaña",
+    "El mar",
+    "El río",
+    "El lago",
+    "El campo",
+    "El árbol",
+    "La isla",
+    "La piedra"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Es muy alto» означає «дуже високий».",
+     "answer": true,
+     "why": "Es muy alto: дуже високий."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Вода чи земля?",
+     "groups": {
+      "Вода": [
+       "El mar",
+       "El río",
+       "El lago"
+      ],
+      "Земля": [
+       "La montaña",
+       "El campo",
+       "El bosque"
+      ]
+     },
+     "why": "El mar, el río, el lago: вода. La montaña, el campo, el bosque: земля."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Vamos a la {playa}.",
+      "El {sol} está en el cielo.",
+      "Pablo {trabaja} en el campo."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Playa, sol, trabaja. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La nieve",
+       "сніг"
+      ],
+      [
+       "La hierba",
+       "трава"
+      ],
+      [
+       "El campo",
+       "поле"
+      ],
+      [
+       "La isla",
+       "острів"
+      ],
+      [
+       "La piedra",
+       "камінь"
+      ]
+     ],
+     "why": "Сніг, трава, поле, острів, камінь."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що дерево далеко.",
+     "right": "El árbol está lejos.",
+     "wrong": [
+      "El árbol está lejos la silla y la luz.",
+      "El árbol está lejos el pan y la cama."
+     ],
+     "why": "Дерево далеко: el árbol está lejos."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дерево». Слово починається на a.",
+     "sentence": "El ___ es muy alto.",
+     "answers": [
+      "arbol"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Дерево: árbol."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué te parece el mar?"
+      ]
+     ],
+     "right": "Qué bonito.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що ти думаєш про море. Відповідаємо: qué bonito."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери природу.",
+     "right": [
+      "La nieve",
+      "La isla",
+      "La piedra"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La nieve, la isla, la piedra: сніг, острів, камінь."
+    }
+   ]
+  }
+ ]
+}

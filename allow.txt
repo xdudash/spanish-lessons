@@ -27,3 +27,5 @@ pajaro
 azucar
 sofa
 albanil
+arbol
+montana
