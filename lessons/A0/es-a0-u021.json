@@ -1,0 +1,1335 @@
+{
+ "id": "es-a0-u021",
+ "lessons": [
+  {
+   "title": "Хочу",
+   "goal": "Сказати, що хочеш піти, відпочити, поговорити або не хочеш.",
+   "repeat": [
+    "Quiero",
+    "Perdone",
+    "Hoy trabajo"
+   ],
+   "words": [
+    {
+     "cs": "Quiero ir",
+     "uk": "хочу піти",
+     "say": "к’єро ір",
+     "exCs": "Quiero ir a casa.",
+     "exUk": "Хочу піти додому."
+    },
+    {
+     "cs": "Quiero descansar",
+     "uk": "хочу відпочити",
+     "say": "к’єро дескансар",
+     "exCs": "Hoy quiero descansar.",
+     "exUk": "Сьогодні хочу відпочити."
+    },
+    {
+     "cs": "Quiero hablar",
+     "uk": "хочу поговорити",
+     "say": "к’єро аблар",
+     "exCs": "Quiero hablar con mi jefe.",
+     "exUk": "Хочу поговорити з начальником."
+    },
+    {
+     "cs": "No quiero",
+     "uk": "не хочу",
+     "say": "но к’єро",
+     "exCs": "No quiero café, gracias.",
+     "exUk": "Не хочу кави, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти втомився й просиш відпочити. Ви на «ви».",
+     "right": "Perdone, quiero descansar.",
+     "wrong": [
+      "Perdone, quiero una nevera.",
+      "Perdone, quiero una cama."
+     ],
+     "why": "Хочу відпочити: Quiero descansar."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Quiero ir",
+       "хочу піти"
+      ],
+      [
+       "Quiero descansar",
+       "хочу відпочити"
+      ],
+      [
+       "Quiero hablar",
+       "хочу поговорити"
+      ],
+      [
+       "No quiero",
+       "не хочу"
+      ]
+     ],
+     "why": "Чотири фрази про бажання."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Тобі пропонують ще каву, а ти не хочеш.",
+     "right": "No quiero, gracias.",
+     "wrong": [
+      "No quiero la silla, gracias.",
+      "No quiero la luz, gracias."
+     ],
+     "why": "Відмовляємо: No quiero, gracias."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Quiero ir» означає «хочу піти».",
+     "answer": true,
+     "why": "Quiero ir: хочу піти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай начальникові.",
+     "dialogue": [
+      [
+       "Jefe",
+       "Hoy trabajo contigo. ¿Qué quieres?"
+      ]
+     ],
+     "right": "Quiero hablar.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Начальник питає, чого ти хочеш. Відповідаємо: Quiero hablar."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «хочу». Слово починається на q.",
+     "sentence": "___ ir a casa.",
+     "answers": [
+      "quiero"
+     ],
+     "hint": "Шість літер.",
+     "why": "Хочу: quiero."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Quiero hablar|Gracias|Hola] con mi jefe.",
+     "why": "Quiero hablar: хочу поговорити."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про бажання.",
+     "right": [
+      "Quiero ir",
+      "Quiero descansar",
+      "No quiero"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Quiero ir, quiero descansar, no quiero: про бажання."
+    }
+   ]
+  },
+  {
+   "title": "Можу",
+   "goal": "Сказати, що можеш прийти чи заплатити, і спитати, чи можна увійти.",
+   "repeat": [
+    "Puedo llamar",
+    "Hasta el lunes",
+    "Perdone"
+   ],
+   "words": [
+    {
+     "cs": "Puedo venir",
+     "uk": "можу прийти",
+     "say": "пуедо бенір",
+     "exCs": "Mañana puedo venir.",
+     "exUk": "Завтра можу прийти."
+    },
+    {
+     "cs": "No puedo hoy",
+     "uk": "сьогодні не можу",
+     "say": "но пуедо ой",
+     "exCs": "No puedo hoy, lo siento.",
+     "exUk": "Сьогодні не можу, вибачте."
+    },
+    {
+     "cs": "¿Puedo pasar?",
+     "uk": "можна увійти",
+     "say": "пуедо пасар",
+     "exCs": "Perdone, ¿puedo pasar?",
+     "exUk": "Вибачте, можна увійти?"
+    },
+    {
+     "cs": "Puedo pagar",
+     "uk": "можу заплатити",
+     "say": "пуедо пагар",
+     "exCs": "Puedo pagar hoy.",
+     "exUk": "Можу заплатити сьогодні."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Puedo venir",
+       "можу прийти"
+      ],
+      [
+       "No puedo hoy",
+       "сьогодні не можу"
+      ],
+      [
+       "¿Puedo pasar?",
+       "можна увійти"
+      ],
+      [
+       "Puedo pagar",
+       "можу заплатити"
+      ]
+     ],
+     "why": "Чотири фрази про «можу»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти стукаєш у двері кабінету й питаєш, чи можна увійти. Ви на «ви».",
+     "right": "Perdone, ¿puedo pasar?",
+     "wrong": [
+      "Perdone, ¿puedo una llave?",
+      "Perdone, ¿puedo una cama?"
+     ],
+     "why": "Просимо дозволу: ¿Puedo pasar?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що сьогодні не можеш.",
+     "right": "No puedo hoy, lo siento.",
+     "wrong": [
+      "No puedo la nevera, lo siento.",
+      "No puedo la silla, lo siento."
+     ],
+     "why": "Сьогодні не можу: No puedo hoy."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Puedo venir» означає «можу прийти».",
+     "answer": true,
+     "why": "Puedo venir: можу прийти."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Puedes venir mañana?"
+      ]
+     ],
+     "right": "Sí, puedo venir.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи можеш прийти. Відповідаємо: Sí, puedo venir."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «можу». Слово починається на p.",
+     "sentence": "___ pagar hoy.",
+     "answers": [
+      "puedo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Можу: puedo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази, коли можеш.",
+     "right": [
+      "Puedo venir",
+      "¿Puedo pasar?",
+      "Puedo pagar"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Venir, pasar, pagar: про «можу»."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Puedo llamar|Gracias|Hola] a mi jefe.",
+     "why": "Puedo llamar: можу подзвонити."
+    }
+   ]
+  },
+  {
+   "title": "Хочу й можу: практика",
+   "goal": "Сказати, що хочеш і що можеш.",
+   "repeat": [
+    "Quiero ir",
+    "Quiero descansar",
+    "Quiero hablar",
+    "No quiero",
+    "Puedo venir",
+    "No puedo hoy",
+    "¿Puedo pasar?",
+    "Puedo pagar"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«No puedo hoy» означає «сьогодні не можу».",
+     "answer": true,
+     "why": "No puedo hoy: сьогодні не можу."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Perdone, ¿puedo pasar?",
+      "Jefe: Sí. ¿Qué quiere?",
+      "Pablo: Quiero hablar.",
+      "Jefe: No puedo hoy. Mañana, sí."
+     ],
+     "why": "Спершу Пабло просить увійти, начальник питає, далі відповідь і відмова на сьогодні."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Quiero ir",
+       "хочу піти"
+      ],
+      [
+       "Quiero descansar",
+       "хочу відпочити"
+      ],
+      [
+       "No quiero",
+       "не хочу"
+      ],
+      [
+       "Puedo venir",
+       "можу прийти"
+      ],
+      [
+       "Puedo pagar",
+       "можу заплатити"
+      ]
+     ],
+     "why": "Слова про бажання й можливості."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти хочеш піти додому. Що скажеш? Ви на «ви».",
+     "right": "Perdone, quiero ir a casa.",
+     "wrong": [
+      "Perdone, quiero ir a la nevera.",
+      "Perdone, quiero ir a la silla."
+     ],
+     "why": "Хочу піти: Quiero ir."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «заплатити». Слово починається на p.",
+     "sentence": "Puedo ___ hoy.",
+     "answers": [
+      "pagar"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Заплатити: pagar."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hoy [puedo venir|gracias|hola].",
+     "why": "Puedo venir: можу прийти."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти не хочеш каву. Що скажеш?",
+     "right": "No quiero café, gracias.",
+     "wrong": [
+      "No quiero la silla, gracias.",
+      "No quiero la luz, gracias."
+     ],
+     "why": "Відмовляємо: No quiero café."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про бажання й можливості.",
+     "right": [
+      "Quiero ir",
+      "Puedo venir",
+      "Puedo pagar"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Хочу піти, можу прийти, можу заплатити: три фрази про бажання й можливості."
+    }
+   ]
+  },
+  {
+   "title": "Мушу",
+   "goal": "Сказати, що мусиш піти чи заплатити, і що треба поспати.",
+   "repeat": [
+    "Tengo que trabajar",
+    "Hoy trabajo",
+    "Son las tres"
+   ],
+   "words": [
+    {
+     "cs": "Tengo que ir",
+     "uk": "мушу піти",
+     "say": "тенго ке ір",
+     "exCs": "Tengo que ir a casa.",
+     "exUk": "Мушу піти додому."
+    },
+    {
+     "cs": "Tengo que pagar",
+     "uk": "мушу заплатити",
+     "say": "тенго ке пагар",
+     "exCs": "Tengo que pagar hoy.",
+     "exUk": "Мушу заплатити сьогодні."
+    },
+    {
+     "cs": "Tengo que irme",
+     "uk": "мені пора",
+     "say": "тенго ке ірме",
+     "exCs": "Perdone, tengo que irme.",
+     "exUk": "Вибачте, мені пора."
+    },
+    {
+     "cs": "Necesito dormir",
+     "uk": "мені треба поспати",
+     "say": "несесіто дормір",
+     "exCs": "Necesito dormir un poco.",
+     "exUk": "Мені треба трохи поспати."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Necesito dormir» означає «мені треба поспати».",
+     "answer": true,
+     "why": "Necesito dormir: мені треба поспати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти прощаєшся: тобі пора. Ви на «ви».",
+     "right": "Perdone, tengo que irme.",
+     "wrong": [
+      "Perdone, tengo que una llave.",
+      "Perdone, tengo que una cama."
+     ],
+     "why": "Пора йти: Tengo que irme."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Tengo que ir",
+       "мушу піти"
+      ],
+      [
+       "Tengo que pagar",
+       "мушу заплатити"
+      ],
+      [
+       "Tengo que irme",
+       "мені пора"
+      ],
+      [
+       "Necesito dormir",
+       "мені треба поспати"
+      ]
+     ],
+     "why": "Чотири фрази про «мушу»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що мусиш заплатити.",
+     "right": "Tengo que pagar.",
+     "wrong": [
+      "Tengo que la nevera.",
+      "Tengo que la silla."
+     ],
+     "why": "Мушу заплатити: Tengo que pagar."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай начальникові.",
+     "dialogue": [
+      [
+       "Jefe",
+       "Hoy trabajo hasta las tres. ¿Y tú?"
+      ]
+     ],
+     "right": "Tengo que trabajar.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Начальник питає про твій день. Відповідаємо: Tengo que trabajar."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «піти». Слово починається на i.",
+     "sentence": "Tengo que ___ a casa.",
+     "answers": [
+      "ir"
+     ],
+     "hint": "Дві літери.",
+     "why": "Піти: слово ir, воно коротке."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про «мушу».",
+     "right": [
+      "Tengo que ir",
+      "Tengo que pagar",
+      "Necesito dormir"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Tengo que ir, tengo que pagar, necesito dormir: фрази про «мушу»."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, [tengo que irme|gracias|hola].",
+     "why": "Tengo que irme: мені пора."
+    }
+   ]
+  },
+  {
+   "title": "Часу немає",
+   "goal": "Сказати, що поспішаєш або немає часу, і попросити пізніше.",
+   "repeat": [
+    "Un momento",
+    "Perdone",
+    "Hasta el lunes"
+   ],
+   "words": [
+    {
+     "cs": "Tengo prisa",
+     "uk": "я поспішаю",
+     "say": "тенго пріса",
+     "exCs": "Tengo prisa hoy.",
+     "exUk": "Сьогодні я поспішаю."
+    },
+    {
+     "cs": "No tengo tiempo",
+     "uk": "не маю часу",
+     "say": "но тенго тьємпо",
+     "exCs": "Hoy no tengo tiempo.",
+     "exUk": "Сьогодні не маю часу."
+    },
+    {
+     "cs": "Ahora no",
+     "uk": "зараз ні",
+     "say": "ахора но",
+     "exCs": "Ahora no, gracias.",
+     "exUk": "Зараз ні, дякую."
+    },
+    {
+     "cs": "Más tarde",
+     "uk": "пізніше",
+     "say": "мас тарде",
+     "exCs": "Más tarde, por favor.",
+     "exUk": "Пізніше, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Тебе кличуть поговорити, але ти поспішаєш. Ви на «ви».",
+     "right": "Perdone, tengo prisa.",
+     "wrong": [
+      "Perdone, tengo una llave.",
+      "Perdone, tengo una cama."
+     ],
+     "why": "Поспішаю: Tengo prisa."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Tengo prisa",
+       "я поспішаю"
+      ],
+      [
+       "No tengo tiempo",
+       "не маю часу"
+      ],
+      [
+       "Ahora no",
+       "зараз ні"
+      ],
+      [
+       "Más tarde",
+       "пізніше"
+      ]
+     ],
+     "why": "Чотири фрази про час."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що в тебе немає часу.",
+     "right": "No tengo tiempo.",
+     "wrong": [
+      "No tengo la silla.",
+      "No tengo la nevera."
+     ],
+     "why": "Немає часу: No tengo tiempo."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Puedes hablar ahora?"
+      ]
+     ],
+     "right": "Ahora no. Más tarde.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи можеш говорити. Відповідаємо: Ahora no. Más tarde."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Ahora no» означає «зараз ні».",
+     "answer": true,
+     "why": "Ahora no: зараз ні."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «пізніше». Слово починається на t.",
+     "sentence": "Más ___.",
+     "answers": [
+      "tarde"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Пізніше: más tarde."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про час.",
+     "right": [
+      "Tengo prisa",
+      "No tengo tiempo",
+      "Más tarde"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Prisa, tiempo, tarde: про час."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Un momento|Gracias|Hola], tengo prisa.",
+     "why": "Un momento: хвилинку."
+    }
+   ]
+  },
+  {
+   "title": "Мушу й часу немає: практика",
+   "goal": "Сказати, що мусиш йти й що немає часу.",
+   "repeat": [
+    "Tengo que ir",
+    "Tengo que pagar",
+    "Tengo que irme",
+    "Necesito dormir",
+    "Tengo prisa",
+    "No tengo tiempo",
+    "Ahora no",
+    "Más tarde"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Tengo que ir",
+       "мушу піти"
+      ],
+      [
+       "Tengo que pagar",
+       "мушу заплатити"
+      ],
+      [
+       "Necesito dormir",
+       "мені треба поспати"
+      ],
+      [
+       "Tengo prisa",
+       "я поспішаю"
+      ],
+      [
+       "No tengo tiempo",
+       "не маю часу"
+      ]
+     ],
+     "why": "Слова про «мушу» й час."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Puedes hablar ahora?",
+      "Pablo: Ahora no. Tengo prisa.",
+      "Marta: ¿Más tarde?",
+      "Pablo: Sí. Tengo que irme."
+     ],
+     "why": "Спершу питання, відмова зараз, далі пропозиція пізніше й згода."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Más tarde» означає «пізніше».",
+     "answer": true,
+     "why": "Más tarde: пізніше."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тобі треба поспати.",
+     "right": "Necesito dormir.",
+     "wrong": [
+      "Necesito una nevera.",
+      "Necesito una silla."
+     ],
+     "why": "Треба поспати: Necesito dormir."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «заплатити». Слово починається на p.",
+     "sentence": "Tengo que ___ ahora.",
+     "answers": [
+      "pagar"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Заплатити: pagar."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Perdone, [no tengo tiempo|gracias|hola].",
+     "why": "No tengo tiempo: не маю часу."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про час.",
+     "right": [
+      "Tengo prisa",
+      "Ahora no",
+      "Más tarde"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Prisa, ahora no, más tarde: про час."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що мусиш піти.",
+     "right": "Tengo que ir.",
+     "wrong": [
+      "Tengo que la luz.",
+      "Tengo que la silla."
+     ],
+     "why": "Мушу піти: Tengo que ir."
+    }
+   ]
+  },
+  {
+   "title": "Втомився",
+   "goal": "Сказати, що хочеш спати, що втомився або втомилася, і попросити перерву.",
+   "repeat": [
+    "Tengo frío",
+    "Tengo calor",
+    "Perdone"
+   ],
+   "words": [
+    {
+     "cs": "Tengo sueño",
+     "uk": "хочу спати",
+     "say": "тенго суеньо",
+     "exCs": "Hoy tengo sueño.",
+     "exUk": "Сьогодні хочу спати."
+    },
+    {
+     "cs": "Estoy cansado",
+     "uk": "я втомився",
+     "say": "естой кансадо",
+     "exCs": "Hoy estoy cansado.",
+     "exUk": "Сьогодні я втомився."
+    },
+    {
+     "cs": "Estoy cansada",
+     "uk": "я втомилась",
+     "say": "естой кансада",
+     "exCs": "Hoy estoy cansada.",
+     "exUk": "Сьогодні я втомилась."
+    },
+    {
+     "cs": "Un descanso",
+     "uk": "перерва",
+     "say": "ун дескансо",
+     "exCs": "Un descanso, por favor.",
+     "exUk": "Перерву, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Марта втомилася. Що скаже Марта?",
+     "right": "Estoy cansada.",
+     "wrong": [
+      "Estoy en la parada.",
+      "Estoy en la puerta."
+     ],
+     "why": "Марта втомилася: Estoy cansada."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Tengo sueño",
+       "хочу спати"
+      ],
+      [
+       "Estoy cansado",
+       "я втомився"
+      ],
+      [
+       "Estoy cansada",
+       "я втомилась"
+      ],
+      [
+       "Un descanso",
+       "перерва"
+      ]
+     ],
+     "why": "Чотири слова про втому."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти на роботі й хочеш спати. Ви на «ви».",
+     "right": "Perdone, tengo sueño.",
+     "wrong": [
+      "Perdone, tengo una llave.",
+      "Perdone, tengo una cama."
+     ],
+     "why": "Хочу спати: Tengo sueño."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Un descanso» означає «перерва».",
+     "answer": true,
+     "why": "Un descanso: перерва."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай начальникові.",
+     "dialogue": [
+      [
+       "Jefe",
+       "Perdone, ¿está cansado?"
+      ]
+     ],
+     "right": "Sí, estoy cansado.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Начальник питає, чи ти втомився. Відповідаємо: Sí, estoy cansado."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «втомилася». Слово починається на c.",
+     "sentence": "Estoy ___.",
+     "answers": [
+      "cansada"
+     ],
+     "hint": "Сім літер.",
+     "why": "Втомилася: cansada."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери, як ти почуваєшся.",
+     "right": [
+      "Tengo sueño",
+      "Estoy cansado",
+      "Tengo frío"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Sueño, cansado, frío: про самопочуття."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Tengo calor y tengo [sueño|gracias|hola].",
+     "why": "Sueño: сон."
+    }
+   ]
+  },
+  {
+   "title": "Плани на день",
+   "goal": "Розповісти, куди йдеш: додому, купити, до лікаря.",
+   "repeat": [
+    "Hoy trabajo",
+    "Perdone",
+    "Hasta el lunes"
+   ],
+   "words": [
+    {
+     "cs": "Voy a casa",
+     "uk": "іду додому",
+     "say": "бой а каса",
+     "exCs": "Hoy voy a casa.",
+     "exUk": "Сьогодні йду додому."
+    },
+    {
+     "cs": "Voy a comprar",
+     "uk": "піду купити",
+     "say": "бой а компрар",
+     "exCs": "Voy a comprar pan.",
+     "exUk": "Піду куплю хліб."
+    },
+    {
+     "cs": "Voy al médico",
+     "uk": "іду до лікаря",
+     "say": "бой аль медіко",
+     "exCs": "Hoy voy al médico.",
+     "exUk": "Сьогодні йду до лікаря."
+    },
+    {
+     "cs": "Después",
+     "uk": "потім",
+     "say": "деспуес",
+     "exCs": "Después voy a casa.",
+     "exUk": "Потім іду додому."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Voy a casa",
+       "іду додому"
+      ],
+      [
+       "Voy a comprar",
+       "піду купити"
+      ],
+      [
+       "Voy al médico",
+       "іду до лікаря"
+      ],
+      [
+       "Después",
+       "потім"
+      ]
+     ],
+     "why": "Чотири слова про плани."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Тебе питають, куди ти. Ти кажеш, що йдеш додому.",
+     "right": "Voy a casa.",
+     "wrong": [
+      "Voy a la nevera.",
+      "Voy a la silla."
+     ],
+     "why": "Іду додому: Voy a casa."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що йдеш до лікаря. Ви на «ви».",
+     "right": "Perdone, voy al médico.",
+     "wrong": [
+      "Perdone, voy a la nevera.",
+      "Perdone, voy a la silla."
+     ],
+     "why": "До лікаря: Voy al médico."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Trabajas hoy?"
+      ]
+     ],
+     "right": "Hoy trabajo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи ти працюєш. Відповідаємо: Hoy trabajo."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Después» означає «потім».",
+     "answer": true,
+     "why": "Después: потім."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «купити». Слово починається на c.",
+     "sentence": "Voy a ___ pan.",
+     "answers": [
+      "comprar"
+     ],
+     "hint": "Сім літер.",
+     "why": "Купити: comprar."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про плани.",
+     "right": [
+      "Voy a casa",
+      "Voy a comprar",
+      "Voy al médico"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Voy a casa, comprar, al médico: про плани."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hoy trabajo y [después|gracias|hola] voy a casa.",
+     "why": "Después: потім."
+    }
+   ]
+  },
+  {
+   "title": "Мій тиждень: повідомлення",
+   "goal": "Прочитати графік тижня й повідомлення від начальника.",
+   "repeat": [
+    "Tengo sueño",
+    "Estoy cansado",
+    "Estoy cansada",
+    "Un descanso",
+    "Voy a casa",
+    "Voy a comprar",
+    "Voy al médico",
+    "Después"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Jefe",
+     "body": "Hola. Hoy trabajo hasta las tres. Después voy a casa. Estoy cansado.",
+     "question": "Що робитиме начальник після роботи?",
+     "right": "Піде додому",
+     "wrong": [
+      "Піде до лікаря",
+      "Піде купувати хліб"
+     ],
+     "why": "Después voy a casa: потім іду додому."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Tengo sueño",
+       "хочу спати"
+      ],
+      [
+       "Estoy cansado",
+       "я втомився"
+      ],
+      [
+       "Estoy cansada",
+       "я втомилась"
+      ],
+      [
+       "Un descanso",
+       "перерва"
+      ],
+      [
+       "Después",
+       "потім"
+      ]
+     ],
+     "why": "Слова про втому й плани."
+    },
+    {
+     "type": "real_schedule",
+     "instruction": "Подивись на графік і дай відповідь.",
+     "title": "Mi semana",
+     "rows": [
+      [
+       "Lunes",
+       "Trabajo"
+      ],
+      [
+       "Martes",
+       "Voy al médico"
+      ],
+      [
+       "Miércoles",
+       "Un descanso"
+      ],
+      [
+       "Jueves",
+       "Trabajo"
+      ],
+      [
+       "Viernes",
+       "Voy a comprar"
+      ]
+     ],
+     "question": "Коли я йду до лікаря?",
+     "right": "У вівторок",
+     "wrong": [
+      "У середу, коли перерва",
+      "У п’ятницю, коли купувати"
+     ],
+     "why": "Martes: Voy al médico. Це вівторок."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти йдеш додому після роботи. Що скажеш?",
+     "right": "Después voy a casa.",
+     "wrong": [
+      "Después voy a la nevera.",
+      "Después voy a la silla."
+     ],
+     "why": "Потім додому: Después voy a casa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Voy al médico» означає «іду до лікаря».",
+     "answer": true,
+     "why": "Voy al médico: іду до лікаря."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай начальникові.",
+     "dialogue": [
+      [
+       "Jefe",
+       "Perdone, ¿está cansada?"
+      ]
+     ],
+     "right": "Sí, estoy cansada.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Начальник питає про втому. Відповідаємо: Sí, estoy cansada."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Сьогодні я йду купувати». Почни зі слова «Hoy».",
+     "sentence": "Hoy voy a comprar",
+     "why": "Спершу hoy, потім voy a comprar."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Un descanso|Gracias|Hola], por favor.",
+     "why": "Un descanso: перерва."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про плани й втому.",
+     "right": [
+      "Voy a casa",
+      "Tengo sueño",
+      "Estoy cansada"
+     ],
+     "wrong": [
+      "La parada",
+      "Un billete"
+     ],
+     "why": "Іду додому, хочу спати, втомилась: фрази про плани й втому."
+    }
+   ]
+  },
+  {
+   "title": "Хочу, можу, мушу: практика",
+   "goal": "Закріпити фрази про бажання, можливості й обов’язки.",
+   "repeat": [
+    "Quiero ir",
+    "No puedo hoy",
+    "Tengo que irme",
+    "Tengo prisa",
+    "Más tarde",
+    "Estoy cansado",
+    "Voy a casa",
+    "Después"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Tengo prisa» означає «я поспішаю».",
+     "answer": true,
+     "why": "Tengo prisa: я поспішаю."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Хочу чи мушу?",
+     "groups": {
+      "Хочу": [
+       "Quiero ir",
+       "Quiero hablar",
+       "Quiero descansar"
+      ],
+      "Мушу": [
+       "Tengo que irme",
+       "Tengo que pagar",
+       "Tengo que ir"
+      ]
+     },
+     "why": "Quiero: хочу. Tengo que: мушу."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Hoy no {puedo} venir.",
+      "Estoy {cansado} y voy a casa.",
+      "Tengo {sueño} hoy."
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Puedo, cansado, sueño. Gracias тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "No puedo hoy",
+       "сьогодні не можу"
+      ],
+      [
+       "Más tarde",
+       "пізніше"
+      ],
+      [
+       "Después",
+       "потім"
+      ],
+      [
+       "Tengo prisa",
+       "я поспішаю"
+      ]
+     ],
+     "why": "Слова про час і можливості."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти втомився й кажеш: я втомився.",
+     "right": "Estoy cansado.",
+     "wrong": [
+      "Estoy en la nevera.",
+      "Estoy en la silla."
+     ],
+     "why": "Втомився: Estoy cansado."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «хочу». Слово починається на q.",
+     "sentence": "Hoy ___ ir al parque.",
+     "answers": [
+      "quiero"
+     ],
+     "hint": "Шість літер.",
+     "why": "Хочу: quiero."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Puedes venir hoy?"
+      ]
+     ],
+     "right": "No puedo hoy.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, чи можеш прийти. Відповідаємо: No puedo hoy."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що йдеш додому. Що скажеш?",
+     "right": "Voy a casa.",
+     "wrong": [
+      "Voy a la luz.",
+      "Voy a la cama."
+     ],
+     "why": "Іду додому: Voy a casa."
+    }
+   ]
+  }
+ ]
+}
