@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u026",
+ "lessons": [
+  {
+   "title": "Вершки, домашній сир, свіжий сир",
+   "goal": "Назвати вершки й м’які сири та спитати про термін.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La nata",
+     "uk": "вершки",
+     "say": "ла ната",
+     "exCs": "La nata está aquí.",
+     "exUk": "Вершки тут."
+    },
+    {
+     "cs": "El requesón",
+     "uk": "домашній сир",
+     "say": "ель рекесон",
+     "exCs": "El requesón está aquí.",
+     "exUk": "Домашній сир тут."
+    },
+    {
+     "cs": "El queso fresco",
+     "uk": "свіжий сир",
+     "say": "ель кесо фреско",
+     "exCs": "El queso fresco está aquí.",
+     "exUk": "Свіжий сир тут."
+    },
+    {
+     "cs": "¿Cuándo caduca?",
+     "uk": "коли спливає термін?",
+     "say": "куандо кадука",
+     "exCs": "¿Cuándo caduca, señor?",
+     "exUk": "Коли спливає термін, пане?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що вершки тут.",
+     "right": "La nata está aquí.",
+     "wrong": [
+      "La nata está aquí la silla y la luz.",
+      "La nata está aquí el pan y la cama."
+     ],
+     "why": "Вершки тут: la nata está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La nata",
+       "вершки"
+      ],
+      [
+       "El requesón",
+       "домашній сир"
+      ],
+      [
+       "El queso fresco",
+       "свіжий сир"
+      ],
+      [
+       "¿Cuándo caduca?",
+       "коли спливає термін?"
+      ]
+     ],
+     "why": "Вершки, домашній сир, свіжий сир і питання про термін."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що домашній сир на столі.",
+     "right": "El requesón está en la mesa.",
+     "wrong": [
+      "El requesón está en la mesa la silla, la luz.",
+      "El requesón está en la mesa el pan, gracias."
+     ],
+     "why": "Домашній сир на столі: el requesón está en la mesa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El queso fresco» означає «свіжий сир».",
+     "answer": true,
+     "why": "El queso fresco: свіжий сир."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "Aquí tiene el queso fresco."
+      ]
+     ],
+     "right": "¿Cuándo caduca?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Питаємо про термін: ¿cuándo caduca?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «домашній сир». Слово починається на r.",
+     "sentence": "El ___ es blanco y blando.",
+     "answers": [
+      "requeson"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Домашній сир: requesón, білий і м’який."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Compro [el queso fresco|gracias|hola] en la tienda.",
+     "why": "Compro el queso fresco en la tienda: купую свіжий сир у крамниці."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про молочне.",
+     "right": [
+      "La nata",
+      "El requesón",
+      "El queso fresco"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La nata, el requesón, el queso fresco: вершки, домашній сир, свіжий сир."
+    }
+   ]
+  },
+  {
+   "title": "Молоко: ціле й знежирене",
+   "goal": "Назвати ціле й знежирене молоко та сказати «без лактози».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La leche entera",
+     "uk": "ціле молоко",
+     "say": "ла лече ентера",
+     "exCs": "La leche entera está aquí.",
+     "exUk": "Ціле молоко тут."
+    },
+    {
+     "cs": "La leche desnatada",
+     "uk": "знежирене молоко",
+     "say": "ла лече деснатада",
+     "exCs": "La leche desnatada está aquí.",
+     "exUk": "Знежирене молоко тут."
+    },
+    {
+     "cs": "Sin lactosa",
+     "uk": "без лактози",
+     "say": "сін лактоса",
+     "exCs": "Sin lactosa, por favor.",
+     "exUk": "Без лактози, будь ласка."
+    },
+    {
+     "cs": "Un litro",
+     "uk": "літр",
+     "say": "ун літро",
+     "exCs": "Un litro, gracias.",
+     "exUk": "Літр, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La leche entera",
+       "ціле молоко"
+      ],
+      [
+       "La leche desnatada",
+       "знежирене молоко"
+      ],
+      [
+       "Sin lactosa",
+       "без лактози"
+      ],
+      [
+       "Un litro",
+       "літр"
+      ]
+     ],
+     "why": "Ціле молоко, знежирене, «без лактози» і літр."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ціле молоко тут.",
+     "right": "La leche entera está aquí.",
+     "wrong": [
+      "La leche entera está aquí la silla y la luz.",
+      "La leche entera está aquí el pan y la cama."
+     ],
+     "why": "Ціле молоко тут: la leche entera está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що знежирене молоко на столі.",
+     "right": "La leche desnatada está en la mesa.",
+     "wrong": [
+      "La leche desnatada está en la mesa la silla, la luz.",
+      "La leche desnatada está en la mesa el pan, gracias."
+     ],
+     "why": "Знежирене молоко на столі: la leche desnatada está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Cuánta leche quiere?"
+      ]
+     ],
+     "right": "Un litro.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, скільки молока. Літр: un litro."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Sin lactosa» означає «без лактози».",
+     "answer": true,
+     "why": "Sin lactosa: без лактози."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «літр». Слово починається на l.",
+     "sentence": "Un ___ de leche, gracias.",
+     "answers": [
+      "litro"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Літр: litro, так міряють молоко."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про молоко.",
+     "right": [
+      "La leche entera",
+      "La leche desnatada",
+      "Un litro"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La leche entera, la leche desnatada, un litro: ціле молоко, знежирене, літр."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Quiero la leche [sin lactosa|gracias|hola].",
+     "why": "Quiero la leche sin lactosa: хочу молоко без лактози."
+    }
+   ]
+  },
+  {
+   "title": "Молочне: практика",
+   "goal": "Закріпити вершки, м’які сири, молоко й питання про термін.",
+   "repeat": [
+    "La nata",
+    "El requesón",
+    "El queso fresco",
+    "¿Cuándo caduca?",
+    "La leche entera",
+    "La leche desnatada",
+    "Sin lactosa",
+    "Un litro"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Sin lactosa» означає «з лактозою».",
+     "answer": false,
+     "why": "Sin lactosa: без лактози."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Ana: Buenos días. Quiero leche, por favor.",
+      "Vendedor: ¿Entera o desnatada?",
+      "Ana: Desnatada, sin lactosa.",
+      "Vendedor: Aquí tiene. ¿Algo más?"
+     ],
+     "why": "Спершу вітання й прохання, далі питання про вид молока, відповідь і фраза продавця."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La nata",
+       "вершки"
+      ],
+      [
+       "El requesón",
+       "домашній сир"
+      ],
+      [
+       "El queso fresco",
+       "свіжий сир"
+      ],
+      [
+       "La leche entera",
+       "ціле молоко"
+      ],
+      [
+       "La leche desnatada",
+       "знежирене молоко"
+      ]
+     ],
+     "why": "Вершки, домашній сир, свіжий сир, ціле й знежирене молоко."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що домашній сир тут.",
+     "right": "El requesón está aquí.",
+     "wrong": [
+      "El requesón está aquí la silla y la luz.",
+      "El requesón está aquí el pan y la cama."
+     ],
+     "why": "Домашній сир тут: el requesón está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вершки». Слово починається на n.",
+     "sentence": "Pongo ___ en el café.",
+     "answers": [
+      "nata"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Вершки: nata, їх додають у каву."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Ana pregunta la fecha: [¿Cuándo caduca?|Adiós|Buenos días].",
+     "why": "Ана питає про термін: ¿cuándo caduca?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що літр молока на столі.",
+     "right": "Un litro está en la mesa.",
+     "wrong": [
+      "Un litro está en la mesa la silla, la luz.",
+      "Un litro está en la mesa el pan, gracias."
+     ],
+     "why": "Літр на столі: un litro está en la mesa."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про молочне.",
+     "right": [
+      "La nata",
+      "La leche entera",
+      "El queso fresco"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La nata, la leche entera, el queso fresco: вершки, ціле молоко, свіжий сир."
+    }
+   ]
+  },
+  {
+   "title": "Сир: витриманий і козячий",
+   "goal": "Назвати витриманий і козячий сир та попросити скибочками.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El queso curado",
+     "uk": "витриманий сир",
+     "say": "ель кесо курадо",
+     "exCs": "El queso curado está aquí.",
+     "exUk": "Витриманий сир тут."
+    },
+    {
+     "cs": "El queso de cabra",
+     "uk": "козячий сир",
+     "say": "ель кесо де кабра",
+     "exCs": "El queso de cabra está aquí.",
+     "exUk": "Козячий сир тут."
+    },
+    {
+     "cs": "Una loncha",
+     "uk": "скибочка",
+     "say": "уна лонча",
+     "exCs": "Una loncha, por favor.",
+     "exUk": "Скибочку, будь ласка."
+    },
+    {
+     "cs": "En lonchas",
+     "uk": "скибочками",
+     "say": "ен лончас",
+     "exCs": "En lonchas, por favor.",
+     "exUk": "Скибочками, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Una loncha» означає «скибочка».",
+     "answer": true,
+     "why": "Una loncha: скибочка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що витриманий сир тут.",
+     "right": "El queso curado está aquí.",
+     "wrong": [
+      "El queso curado está aquí la silla y la luz.",
+      "El queso curado está aquí el pan y la cama."
+     ],
+     "why": "Витриманий сир тут: el queso curado está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El queso curado",
+       "витриманий сир"
+      ],
+      [
+       "El queso de cabra",
+       "козячий сир"
+      ],
+      [
+       "Una loncha",
+       "скибочка"
+      ],
+      [
+       "En lonchas",
+       "скибочками"
+      ]
+     ],
+     "why": "Витриманий і козячий сир, скибочка й слова «скибочками»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що козячий сир на тарілці.",
+     "right": "El queso de cabra está en el plato.",
+     "wrong": [
+      "El queso de cabra está en el plato la silla, la luz.",
+      "El queso de cabra está en el plato el pan, gracias."
+     ],
+     "why": "Козячий сир на тарілці: el queso de cabra está en el plato."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Cómo quiere el queso?"
+      ]
+     ],
+     "right": "En lonchas.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, як нарізати. Скибочками: en lonchas."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «скибочка». Слово починається на l.",
+     "sentence": "Una ___ de queso en el pan.",
+     "answers": [
+      "loncha"
+     ],
+     "hint": "Шість літер.",
+     "why": "Скибочка: loncha, тонкий шматок сиру."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про сир.",
+     "right": [
+      "El queso curado",
+      "El queso de cabra",
+      "Una loncha"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El queso curado, el queso de cabra, una loncha: витриманий сир, козячий сир, скибочка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pongo [una loncha|gracias|hola] en el pan.",
+     "why": "Pongo una loncha en el pan: кладу скибочку на хліб."
+    }
+   ]
+  },
+  {
+   "title": "Яйця: білок, жовток, десяток",
+   "goal": "Назвати білок і жовток та купити десяток яєць.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La clara",
+     "uk": "білок",
+     "say": "ла клара",
+     "exCs": "La clara está aquí.",
+     "exUk": "Білок тут."
+    },
+    {
+     "cs": "La yema",
+     "uk": "жовток",
+     "say": "ла йема",
+     "exCs": "La yema está aquí.",
+     "exUk": "Жовток тут."
+    },
+    {
+     "cs": "Una docena",
+     "uk": "десяток",
+     "say": "уна досена",
+     "exCs": "Una docena, gracias.",
+     "exUk": "Десяток, дякую."
+    },
+    {
+     "cs": "El cartón",
+     "uk": "картонна коробка",
+     "say": "ель картон",
+     "exCs": "El cartón está aquí.",
+     "exUk": "Коробка тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що жовток на тарілці.",
+     "right": "La yema está en el plato.",
+     "wrong": [
+      "La yema está en el plato la silla, la luz.",
+      "La yema está en el plato el pan, gracias."
+     ],
+     "why": "Жовток на тарілці: la yema está en el plato."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що білок тут.",
+     "right": "La clara está aquí.",
+     "wrong": [
+      "La clara está aquí la silla y la luz.",
+      "La clara está aquí el pan y la cama."
+     ],
+     "why": "Білок тут: la clara está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La clara",
+       "білок"
+      ],
+      [
+       "La yema",
+       "жовток"
+      ],
+      [
+       "Una docena",
+       "десяток"
+      ],
+      [
+       "El cartón",
+       "картонна коробка"
+      ]
+     ],
+     "why": "Білок, жовток, десяток і картонна коробка."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Una docena» означає «дванадцять штук».",
+     "answer": true,
+     "why": "Una docena: дванадцять штук."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Cuántos huevos quiere?"
+      ]
+     ],
+     "right": "Una docena.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, скільки яєць. Десяток: una docena."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «жовток». Слово починається на y.",
+     "sentence": "La ___ es amarilla.",
+     "answers": [
+      "yema"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Жовток: yema, жовта частина яйця."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Los huevos vienen en [el cartón|gracias|hola].",
+     "why": "Los huevos vienen en el cartón: яйця лежать у коробці."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про яйця.",
+     "right": [
+      "La clara",
+      "La yema",
+      "Una docena"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La clara, la yema, una docena: білок, жовток, десяток."
+    }
+   ]
+  },
+  {
+   "title": "Сир і яйця: практика",
+   "goal": "Закріпити сири, скибочки, білок, жовток і десяток.",
+   "repeat": [
+    "El queso curado",
+    "El queso de cabra",
+    "Una loncha",
+    "En lonchas",
+    "La clara",
+    "La yema",
+    "Una docena",
+    "El cartón"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El queso curado",
+       "витриманий сир"
+      ],
+      [
+       "Una loncha",
+       "скибочка"
+      ],
+      [
+       "La clara",
+       "білок"
+      ],
+      [
+       "La yema",
+       "жовток"
+      ],
+      [
+       "El cartón",
+       "картонна коробка"
+      ]
+     ],
+     "why": "Витриманий сир, скибочка, білок, жовток, коробка."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Hola. Quiero el queso de cabra.",
+      "Vendedor: ¿Cómo lo quiere?",
+      "Pablo: En lonchas, por favor.",
+      "Vendedor: Aquí tiene. ¿Algo más?"
+     ],
+     "why": "Спершу вітання й прохання, далі питання, відповідь і фраза продавця."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«En lonchas» означає «скибочками».",
+     "answer": true,
+     "why": "En lonchas: скибочками."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що скибочка тут.",
+     "right": "La loncha está aquí.",
+     "wrong": [
+      "La loncha está aquí la silla y la luz.",
+      "La loncha está aquí el pan y la cama."
+     ],
+     "why": "Скибочка тут: la loncha está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «білок». Слово починається на c.",
+     "sentence": "La ___ es blanca.",
+     "answers": [
+      "clara"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Білок: clara, біла частина яйця."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Compro [una docena|gracias|hola] de huevos.",
+     "why": "Compro una docena de huevos: купую десяток яєць."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про сир і яйця.",
+     "right": [
+      "El queso curado",
+      "La yema",
+      "La clara"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El queso curado, la yema, la clara: витриманий сир, жовток, білок."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що коробка на столі.",
+     "right": "El cartón está en la mesa.",
+     "wrong": [
+      "El cartón está en la mesa la silla, la luz.",
+      "El cartón está en la mesa el pan, gracias."
+     ],
+     "why": "Коробка на столі: el cartón está en la mesa."
+    }
+   ]
+  },
+  {
+   "title": "Упаковка й термін",
+   "goal": "Назвати упаковку й банку та сказати, що продукт прострочений.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El envase",
+     "uk": "упаковка",
+     "say": "ель енвасе",
+     "exCs": "El envase está aquí.",
+     "exUk": "Упаковка тут."
+    },
+    {
+     "cs": "La fecha de caducidad",
+     "uk": "термін придатності",
+     "say": "ла феча де кадукідад",
+     "exCs": "La fecha de caducidad está aquí.",
+     "exUk": "Термін придатності тут."
+    },
+    {
+     "cs": "Está caducado",
+     "uk": "прострочено",
+     "say": "еста кадукадо",
+     "exCs": "Está caducado, señor.",
+     "exUk": "Прострочено, пане."
+    },
+    {
+     "cs": "El tarro",
+     "uk": "банка",
+     "say": "ель тарро",
+     "exCs": "El tarro está aquí.",
+     "exUk": "Банка тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "Este yogur no es bueno."
+      ]
+     ],
+     "right": "Está caducado.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець каже, що йогурт не хороший. Він прострочений: está caducado."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El envase",
+       "упаковка"
+      ],
+      [
+       "La fecha de caducidad",
+       "термін придатності"
+      ],
+      [
+       "Está caducado",
+       "прострочено"
+      ],
+      [
+       "El tarro",
+       "банка"
+      ]
+     ],
+     "why": "Упаковка, термін придатності, «прострочено» і банка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що упаковка тут.",
+     "right": "El envase está aquí.",
+     "wrong": [
+      "El envase está aquí la silla y la luz.",
+      "El envase está aquí el pan y la cama."
+     ],
+     "why": "Упаковка тут: el envase está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Está caducado» означає «прострочено».",
+     "answer": true,
+     "why": "Está caducado: прострочено."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що банка на столі.",
+     "right": "El tarro está en la mesa.",
+     "wrong": [
+      "El tarro está en la mesa la silla, la luz.",
+      "El tarro está en la mesa el pan, gracias."
+     ],
+     "why": "Банка на столі: el tarro está en la mesa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «упаковка». Слово починається на e.",
+     "sentence": "El ___ es de plástico.",
+     "answers": [
+      "envase"
+     ],
+     "hint": "Шість літер.",
+     "why": "Упаковка: envase, у ній лежить їжа."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про упаковку.",
+     "right": [
+      "El envase",
+      "El tarro",
+      "La fecha de caducidad"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El envase, el tarro, la fecha de caducidad: упаковка, банка, термін придатності."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Miro [la fecha de caducidad|gracias|hola] en el envase.",
+     "why": "Miro la fecha de caducidad en el envase: дивлюся термін на упаковці."
+    }
+   ]
+  },
+  {
+   "title": "Пачки, шматки, тертий сир",
+   "goal": "Назвати пачку, стаканчик і шматок та попросити тертий сир.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El brik",
+     "uk": "картонна пачка",
+     "say": "ель брік",
+     "exCs": "El brik está aquí.",
+     "exUk": "Пачка тут."
+    },
+    {
+     "cs": "La tarrina",
+     "uk": "стаканчик",
+     "say": "ла таррина",
+     "exCs": "La tarrina está aquí.",
+     "exUk": "Стаканчик тут."
+    },
+    {
+     "cs": "Un trozo",
+     "uk": "шматок",
+     "say": "ун тросо",
+     "exCs": "Un trozo, gracias.",
+     "exUk": "Шматок, дякую."
+    },
+    {
+     "cs": "El queso rallado",
+     "uk": "тертий сир",
+     "say": "ель кесо раядо",
+     "exCs": "El queso rallado, por favor.",
+     "exUk": "Тертий сир, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що пачка тут.",
+     "right": "El brik está aquí.",
+     "wrong": [
+      "El brik está aquí la silla y la luz.",
+      "El brik está aquí el pan y la cama."
+     ],
+     "why": "Пачка тут: el brik está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що стаканчик на столі.",
+     "right": "La tarrina está en la mesa.",
+     "wrong": [
+      "La tarrina está en la mesa la silla, la luz.",
+      "La tarrina está en la mesa el pan, gracias."
+     ],
+     "why": "Стаканчик на столі: la tarrina está en la mesa."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El brik",
+       "картонна пачка"
+      ],
+      [
+       "La tarrina",
+       "стаканчик"
+      ],
+      [
+       "Un trozo",
+       "шматок"
+      ],
+      [
+       "El queso rallado",
+       "тертий сир"
+      ]
+     ],
+     "why": "Пачка, стаканчик, шматок і тертий сир."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Un trozo» означає «шматок».",
+     "answer": true,
+     "why": "Un trozo: шматок."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Cuánto queso quiere?"
+      ]
+     ],
+     "right": "Un trozo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, скільки сиру. Шматок: un trozo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «шматок». Слово починається на t.",
+     "sentence": "Quiero un ___ de queso.",
+     "answers": [
+      "trozo"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Шматок: trozo, частина сиру."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pongo [el queso rallado|gracias|hola] en la pasta.",
+     "why": "Pongo el queso rallado en la pasta: кладу тертий сир у пасту."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про упаковку.",
+     "right": [
+      "El brik",
+      "La tarrina",
+      "El queso rallado"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El brik, la tarrina, el queso rallado: пачка, стаканчик, тертий сир."
+    }
+   ]
+  },
+  {
+   "title": "Молочне: повідомлення",
+   "goal": "Прочитати повідомлення про покупки молочного в магазині.",
+   "repeat": [
+    "El envase",
+    "La fecha de caducidad",
+    "Está caducado",
+    "El tarro",
+    "El brik",
+    "La tarrina",
+    "Un trozo",
+    "El queso rallado"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Estoy en el súper. Miro la fecha de caducidad del yogur. Está caducado. Compro la tarrina de nata.",
+     "question": "Що не так із йогуртом?",
+     "right": "Він прострочений",
+     "wrong": [
+      "Він холодний",
+      "Він без лактози"
+     ],
+     "why": "Está caducado: прострочено."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El envase",
+       "упаковка"
+      ],
+      [
+       "La fecha de caducidad",
+       "термін придатності"
+      ],
+      [
+       "El tarro",
+       "банка"
+      ],
+      [
+       "El brik",
+       "картонна пачка"
+      ],
+      [
+       "La tarrina",
+       "стаканчик"
+      ]
+     ],
+     "why": "Упаковка, термін придатності, банка, пачка, стаканчик."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Quiero un trozo de queso. Y el queso rallado para la pasta. La leche está en el brik. El tarro de nata es grande.",
+     "question": "Що Пабло кладе в пасту?",
+     "right": "Тертий сир",
+     "wrong": [
+      "Вершки",
+      "Козячий сир"
+     ],
+     "why": "El queso rallado: тертий сир."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El brik» означає «картонна пачка».",
+     "answer": true,
+     "why": "El brik: картонна пачка."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Quiere el queso entero?"
+      ]
+     ],
+     "right": "Un trozo, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає про цілий сир. Беремо шматок: un trozo, gracias."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що стаканчик тут.",
+     "right": "La tarrina está aquí.",
+     "wrong": [
+      "La tarrina está aquí la silla y la luz.",
+      "La tarrina está aquí el pan y la cama."
+     ],
+     "why": "Стаканчик тут: la tarrina está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «термін придатності». Почни зі слова «La».",
+     "sentence": "La fecha de caducidad",
+     "why": "Фраза: la fecha de caducidad."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [envase|gracias|hola] es de plástico.",
+     "why": "El envase es de plástico: упаковка пластикова."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про упаковку.",
+     "right": [
+      "El tarro",
+      "El brik",
+      "La tarrina"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El tarro, el brik, la tarrina: банка, пачка, стаканчик."
+    }
+   ]
+  },
+  {
+   "title": "Молочне й сир: повторення",
+   "goal": "Закріпити молочне, сири, яйця й упаковку.",
+   "repeat": [
+    "La nata",
+    "El queso fresco",
+    "La leche desnatada",
+    "Un litro",
+    "El queso curado",
+    "La clara",
+    "El envase",
+    "¿Cuándo caduca?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La nata» означає «вершки».",
+     "answer": true,
+     "why": "La nata: вершки."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Молоко чи сир?",
+     "groups": {
+      "Молоко й вершки": [
+       "La nata",
+       "La leche entera",
+       "El yogur"
+      ],
+      "Сир": [
+       "El queso curado",
+       "El queso fresco",
+       "El queso de cabra"
+      ]
+     },
+     "why": "La nata, la leche entera, el yogur: молочне. El queso curado, el queso fresco, el queso de cabra: сир."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Pongo la {nata} en el café.",
+      "Quiero un {litro} de leche.",
+      "Miro la fecha en el {envase}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Nata, litro, envase. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La leche desnatada",
+       "знежирене молоко"
+      ],
+      [
+       "Un litro",
+       "літр"
+      ],
+      [
+       "El queso fresco",
+       "свіжий сир"
+      ],
+      [
+       "La clara",
+       "білок"
+      ],
+      [
+       "El envase",
+       "упаковка"
+      ]
+     ],
+     "why": "Знежирене молоко, літр, свіжий сир, білок, упаковка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що знежирене молоко тут.",
+     "right": "La leche desnatada está aquí.",
+     "wrong": [
+      "La leche desnatada está aquí la silla y la luz.",
+      "La leche desnatada está aquí el pan y la cama."
+     ],
+     "why": "Знежирене молоко тут: la leche desnatada está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вершки». Слово починається на n.",
+     "sentence": "En el postre hay ___.",
+     "answers": [
+      "nata"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Вершки: nata, їх кладуть у десерт."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Mira, compro esta leche."
+      ]
+     ],
+     "right": "¿Cuándo caduca?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта показує молоко. Питаємо про термін: ¿cuándo caduca?"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери молочні продукти.",
+     "right": [
+      "La nata",
+      "El queso fresco",
+      "La leche desnatada"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La nata, el queso fresco, la leche desnatada: вершки, свіжий сир, знежирене молоко."
+    }
+   ]
+  }
+ ]
+}
