@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u037",
+ "lessons": [
+  {
+   "title": "Кімнати й зони будинку",
+   "goal": "Назвати їдальню, вхід, терасу й гараж.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El comedor",
+     "uk": "їдальня",
+     "say": "ель комедор",
+     "exCs": "El comedor está aquí.",
+     "exUk": "Їдальня тут."
+    },
+    {
+     "cs": "La entrada",
+     "uk": "вхід",
+     "say": "ла ентрада",
+     "exCs": "La entrada está aquí.",
+     "exUk": "Вхід тут."
+    },
+    {
+     "cs": "La terraza",
+     "uk": "тераса",
+     "say": "ла терраса",
+     "exCs": "La terraza está aquí.",
+     "exUk": "Тераса тут."
+    },
+    {
+     "cs": "El garaje",
+     "uk": "гараж",
+     "say": "ель гарахе",
+     "exCs": "El garaje está cerca.",
+     "exUk": "Гараж близько."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що їдальня тут.",
+     "right": "El comedor está aquí.",
+     "wrong": [
+      "El comedor está aquí la silla y la luz.",
+      "El comedor está aquí el pan y la cama."
+     ],
+     "why": "Їдальня тут: el comedor está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El comedor",
+       "їдальня"
+      ],
+      [
+       "La entrada",
+       "вхід"
+      ],
+      [
+       "La terraza",
+       "тераса"
+      ],
+      [
+       "El garaje",
+       "гараж"
+      ]
+     ],
+     "why": "Їдальня, вхід, тераса і гараж."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що гараж біля дому.",
+     "right": "El garaje está cerca de casa.",
+     "wrong": [
+      "El garaje está cerca de casa la silla, la luz.",
+      "El garaje está cerca de casa el pan, gracias."
+     ],
+     "why": "Гараж біля дому: el garaje está cerca de casa."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La terraza» означає «тераса».",
+     "answer": true,
+     "why": "La terraza: тераса, де сидять надворі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde estás?"
+      ]
+     ],
+     "right": "En la terraza.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де ти. На терасі: en la terraza."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «гараж». Слово починається на g.",
+     "sentence": "Dejo el coche en el ___.",
+     "answers": [
+      "garaje"
+     ],
+     "hint": "Шість літер.",
+     "why": "Гараж: garaje, там стоїть машина."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Cenamos en [el comedor|gracias|hola].",
+     "why": "Cenamos en el comedor: вечеряємо в їдальні."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери частини будинку.",
+     "right": [
+      "El comedor",
+      "La entrada",
+      "La terraza"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El comedor, la entrada, la terraza: їдальня, вхід, тераса."
+    }
+   ]
+  },
+  {
+   "title": "Підвал і мансарда",
+   "goal": "Назвати комірку, підвал, мансарду й комору.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El trastero",
+     "uk": "комірка",
+     "say": "ель трастеро",
+     "exCs": "El trastero está aquí.",
+     "exUk": "Комірка тут."
+    },
+    {
+     "cs": "El sótano",
+     "uk": "підвал",
+     "say": "ель сотано",
+     "exCs": "El sótano está abajo.",
+     "exUk": "Підвал внизу."
+    },
+    {
+     "cs": "La buhardilla",
+     "uk": "мансарда",
+     "say": "ла буардійя",
+     "exCs": "La buhardilla está arriba.",
+     "exUk": "Мансарда нагорі."
+    },
+    {
+     "cs": "La despensa",
+     "uk": "комора",
+     "say": "ла деспенса",
+     "exCs": "La despensa está en la cocina.",
+     "exUk": "Комора на кухні."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El trastero",
+       "комірка"
+      ],
+      [
+       "El sótano",
+       "підвал"
+      ],
+      [
+       "La buhardilla",
+       "мансарда"
+      ],
+      [
+       "La despensa",
+       "комора"
+      ]
+     ],
+     "why": "Комірка, підвал, мансарда і комора."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що підвал тут.",
+     "right": "El sótano está aquí.",
+     "wrong": [
+      "El sótano está aquí la silla y la luz.",
+      "El sótano está aquí el pan y la cama."
+     ],
+     "why": "Підвал тут: el sótano está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що комора на кухні.",
+     "right": "La despensa está en la cocina.",
+     "wrong": [
+      "La despensa está en la cocina la silla, la luz.",
+      "La despensa está en la cocina el pan, gracias."
+     ],
+     "why": "Комора на кухні: la despensa está en la cocina."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde guardas las cajas?"
+      ]
+     ],
+     "right": "En el trastero.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про коробки. У коморі: en el trastero."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El trastero» означає «комірка».",
+     "answer": true,
+     "why": "El trastero: комірка для старих речей."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «мансарда». Слово починається на b.",
+     "sentence": "Vivo en la ___ del edificio.",
+     "answers": [
+      "buhardilla"
+     ],
+     "hint": "Десять літер.",
+     "why": "Мансарда: buhardilla, кімната під дахом."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери частини будинку.",
+     "right": [
+      "El sótano",
+      "La buhardilla",
+      "La despensa"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El sótano, la buhardilla, la despensa: підвал, мансарда, комора."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Guardo las maletas en [el trastero|gracias|hola].",
+     "why": "Guardo las maletas en el trastero: валізи тримаю в комірці."
+    }
+   ]
+  },
+  {
+   "title": "Будинок: практика",
+   "goal": "Закріпити назви частин будинку.",
+   "repeat": [
+    "El comedor",
+    "La entrada",
+    "La terraza",
+    "El garaje",
+    "El trastero",
+    "El sótano",
+    "La buhardilla",
+    "La despensa"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La buhardilla» означає «мансарда».",
+     "answer": true,
+     "why": "La buhardilla: мансарда під дахом."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, ¿dónde está el garaje?",
+      "Marta: Abajo, junto al sótano.",
+      "Pablo: ¿Y la entrada?",
+      "Marta: Al lado de la terraza."
+     ],
+     "why": "Спершу питання про гараж, далі відповідь, питання про вхід і фінал."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El comedor",
+       "їдальня"
+      ],
+      [
+       "La entrada",
+       "вхід"
+      ],
+      [
+       "La terraza",
+       "тераса"
+      ],
+      [
+       "El garaje",
+       "гараж"
+      ],
+      [
+       "El trastero",
+       "комірка"
+      ]
+     ],
+     "why": "Їдальня, вхід, тераса, гараж і комірка."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що комора тут.",
+     "right": "La despensa está aquí.",
+     "wrong": [
+      "La despensa está aquí la silla y la luz.",
+      "La despensa está aquí el pan y la cama."
+     ],
+     "why": "Комора тут: la despensa está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «підвал». Слово починається на s.",
+     "sentence": "Guardo el vino en el ___.",
+     "answers": [
+      "sotano"
+     ],
+     "hint": "Шість літер.",
+     "why": "Підвал: sótano, внизу під будинком."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Tomo el sol en [la terraza|gracias|hola].",
+     "why": "Tomo el sol en la terraza: засмагаю на терасі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що підвал під будинком.",
+     "right": "El sótano está debajo de la casa.",
+     "wrong": [
+      "El sótano está debajo de la casa la silla, la luz.",
+      "El sótano está debajo de la casa el pan, gracias."
+     ],
+     "why": "Підвал під будинком: el sótano está debajo de la casa."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери частини будинку.",
+     "right": [
+      "El garaje",
+      "El trastero",
+      "La despensa"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El garaje, el trastero, la despensa: гараж, комірка, комора."
+    }
+   ]
+  },
+  {
+   "title": "Поверхи й дах",
+   "goal": "Назвати поверхи, верхній поверх і дах-терасу.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La planta baja",
+     "uk": "перший поверх",
+     "say": "ла планта баха",
+     "exCs": "Estoy en la planta baja.",
+     "exUk": "Я на першому поверсі."
+    },
+    {
+     "cs": "El primer piso",
+     "uk": "другий поверх",
+     "say": "ель прімер пісо",
+     "exCs": "Vivo en el primer piso.",
+     "exUk": "Живу на другому поверсі."
+    },
+    {
+     "cs": "El ático",
+     "uk": "верхній поверх із терасою",
+     "say": "ель атіко",
+     "exCs": "Vivo en el ático.",
+     "exUk": "Живу на верхньому поверсі."
+    },
+    {
+     "cs": "La azotea",
+     "uk": "дах-тераса",
+     "say": "ла асотеа",
+     "exCs": "La azotea está arriba.",
+     "exUk": "Дах-тераса нагорі."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La azotea» означає «дах-тераса».",
+     "answer": true,
+     "why": "La azotea: плоский дах, де можна бувати."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ти на першому поверсі.",
+     "right": "Estoy en la planta baja.",
+     "wrong": [
+      "Estoy en la planta baja la silla y la luz.",
+      "Estoy en la planta baja el pan y la cama."
+     ],
+     "why": "Я на першому поверсі: estoy en la planta baja."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La planta baja",
+       "перший поверх"
+      ],
+      [
+       "El primer piso",
+       "другий поверх"
+      ],
+      [
+       "El ático",
+       "верхній поверх із терасою"
+      ],
+      [
+       "La azotea",
+       "дах-тераса"
+      ]
+     ],
+     "why": "Перший поверх, другий поверх, верхній поверх із терасою і дах-тераса."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що живеш на другому поверсі.",
+     "right": "Vivo en el primer piso.",
+     "wrong": [
+      "Vivo en el primer piso la silla, la luz.",
+      "Vivo en el primer piso el pan, gracias."
+     ],
+     "why": "Живу на другому поверсі: vivo en el primer piso."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde vives?"
+      ]
+     ],
+     "right": "En el primer piso.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де ти живеш. На другому поверсі: en el primer piso."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дах-тераса». Слово починається на a.",
+     "sentence": "Tendemos la ropa en la ___.",
+     "answers": [
+      "azotea"
+     ],
+     "hint": "Шість літер.",
+     "why": "Дах-тераса: azotea."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери поверхи.",
+     "right": [
+      "La planta baja",
+      "El primer piso",
+      "El ático"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La planta baja, el primer piso, el ático: перший поверх, другий поверх, верхній поверх."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Vivo en [el ático|gracias|hola].",
+     "why": "Vivo en el ático: живу на верхньому поверсі."
+    }
+   ]
+  },
+  {
+   "title": "Двір, сад і кабінет",
+   "goal": "Назвати двір, сад, кабінет і гардеробну.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El patio",
+     "uk": "двір",
+     "say": "ель патіо",
+     "exCs": "El patio está aquí.",
+     "exUk": "Двір тут."
+    },
+    {
+     "cs": "El jardín",
+     "uk": "сад",
+     "say": "ель хардін",
+     "exCs": "El jardín está aquí.",
+     "exUk": "Сад тут."
+    },
+    {
+     "cs": "El estudio",
+     "uk": "кабінет",
+     "say": "ель естудіо",
+     "exCs": "El estudio está aquí.",
+     "exUk": "Кабінет тут."
+    },
+    {
+     "cs": "El vestidor",
+     "uk": "гардеробна",
+     "say": "ель бестідор",
+     "exCs": "El vestidor está aquí.",
+     "exUk": "Гардеробна тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кабінет біля залу.",
+     "right": "El estudio está cerca del salón.",
+     "wrong": [
+      "El estudio está cerca del salón la silla, la luz.",
+      "El estudio está cerca del salón el pan, gracias."
+     ],
+     "why": "Кабінет біля залу: el estudio está cerca del salón."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що двір тут.",
+     "right": "El patio está aquí.",
+     "wrong": [
+      "El patio está aquí la silla y la luz.",
+      "El patio está aquí el pan y la cama."
+     ],
+     "why": "Двір тут: el patio está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El patio",
+       "двір"
+      ],
+      [
+       "El jardín",
+       "сад"
+      ],
+      [
+       "El estudio",
+       "кабінет"
+      ],
+      [
+       "El vestidor",
+       "гардеробна"
+      ]
+     ],
+     "why": "Двір, сад, кабінет і гардеробна."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El vestidor» означає «гардеробна».",
+     "answer": true,
+     "why": "El vestidor: маленька кімната для одягу."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde juegan los niños?"
+      ]
+     ],
+     "right": "En el jardín.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де граються діти. У саду: en el jardín."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «гардеробна». Слово починається на v.",
+     "sentence": "La ropa está en el ___.",
+     "answers": [
+      "vestidor"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Гардеробна: vestidor."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Trabajo en [el estudio|gracias|hola].",
+     "why": "Trabajo en el estudio: працюю в кабінеті."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери частини будинку.",
+     "right": [
+      "El patio",
+      "El jardín",
+      "El estudio"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El patio, el jardín, el estudio: двір, сад, кабінет."
+    }
+   ]
+  },
+  {
+   "title": "Поверхи й двір: практика",
+   "goal": "Закріпити поверхи, двір, сад і кабінет.",
+   "repeat": [
+    "La planta baja",
+    "El primer piso",
+    "El ático",
+    "La azotea",
+    "El patio",
+    "El jardín",
+    "El estudio",
+    "El vestidor"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El patio",
+       "двір"
+      ],
+      [
+       "El jardín",
+       "сад"
+      ],
+      [
+       "El estudio",
+       "кабінет"
+      ],
+      [
+       "El vestidor",
+       "гардеробна"
+      ],
+      [
+       "La planta baja",
+       "перший поверх"
+      ]
+     ],
+     "why": "Двір, сад, кабінет, гардеробна і перший поверх."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Marta, ¿vives en el ático?",
+      "Marta: No, vivo en el primer piso.",
+      "Pablo: ¿Y hay jardín o patio?",
+      "Marta: Hay un patio y una azotea."
+     ],
+     "why": "Спершу питання про верхній поверх, далі відповідь, питання про двір і фінал."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La planta baja» означає «перший поверх».",
+     "answer": true,
+     "why": "La planta baja: перший поверх, на рівні вулиці."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що гардеробна тут.",
+     "right": "El vestidor está aquí.",
+     "wrong": [
+      "El vestidor está aquí la silla y la luz.",
+      "El vestidor está aquí el pan y la cama."
+     ],
+     "why": "Гардеробна тут: el vestidor está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «сад». Слово починається на j.",
+     "sentence": "Los niños juegan en el ___.",
+     "answers": [
+      "jardin"
+     ],
+     "hint": "Шість літер.",
+     "why": "Сад: jardín."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Dejo la bici en [el patio|gracias|hola].",
+     "why": "Dejo la bici en el patio: велосипед залишаю у дворі."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери частини будинку.",
+     "right": [
+      "El ático",
+      "La azotea",
+      "La planta baja"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El ático, la azotea, la planta baja: верхній поверх, дах-тераса, перший поверх."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що білизна на даху-терасі.",
+     "right": "La ropa está en la azotea.",
+     "wrong": [
+      "La ropa está en la azotea la silla, la luz.",
+      "La ropa está en la azotea el pan, gracias."
+     ],
+     "why": "Білизна на даху-терасі: la ropa está en la azotea."
+    }
+   ]
+  },
+  {
+   "title": "Світло, простір і шум",
+   "goal": "Сказати «просторий», «світлий», «темний» і «дуже галасливий».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Amplio",
+     "uk": "просторий",
+     "say": "амплійо",
+     "exCs": "El salón es amplio.",
+     "exUk": "Зал просторий."
+    },
+    {
+     "cs": "Luminoso",
+     "uk": "світлий",
+     "say": "луміносо",
+     "exCs": "El comedor es luminoso.",
+     "exUk": "Їдальня світла."
+    },
+    {
+     "cs": "Oscuro",
+     "uk": "темний",
+     "say": "оскуро",
+     "exCs": "El trastero es oscuro.",
+     "exUk": "Комірка темна."
+    },
+    {
+     "cs": "Muy ruidoso",
+     "uk": "дуже галасливий",
+     "say": "муй руйдосо",
+     "exCs": "El patio es muy ruidoso.",
+     "exUk": "Двір дуже галасливий."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo es el trastero?"
+      ]
+     ],
+     "right": "Es muy oscuro.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про комірку. Вона дуже темна: es muy oscuro."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Amplio",
+       "просторий"
+      ],
+      [
+       "Luminoso",
+       "світлий"
+      ],
+      [
+       "Oscuro",
+       "темний"
+      ],
+      [
+       "Muy ruidoso",
+       "дуже галасливий"
+      ]
+     ],
+     "why": "Просторий, світлий, темний і дуже галасливий."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що зал просторий.",
+     "right": "El salón es amplio.",
+     "wrong": [
+      "El salón es amplio la silla y la luz.",
+      "El salón es amplio el pan y la cama."
+     ],
+     "why": "Зал просторий: el salón es amplio."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Muy ruidoso» означає «дуже галасливий».",
+     "answer": true,
+     "why": "Muy ruidoso: де дуже багато шуму."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що їдальня світла.",
+     "right": "El comedor es luminoso.",
+     "wrong": [
+      "El comedor es luminoso la silla, la luz.",
+      "El comedor es luminoso el pan, gracias."
+     ],
+     "why": "Їдальня світла: el comedor es luminoso."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «галасливий». Слово починається на r.",
+     "sentence": "El patio es muy ___.",
+     "answers": [
+      "ruidoso"
+     ],
+     "hint": "Сім літер.",
+     "why": "Галасливий: ruidoso."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про приміщення.",
+     "right": [
+      "Amplio",
+      "Luminoso",
+      "Oscuro"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Amplio, luminoso, oscuro: просторий, світлий, темний."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Me gusta un salón [amplio|gracias|hola].",
+     "why": "Me gusta un salón amplio: мені подобається просторий зал."
+    }
+   ]
+  },
+  {
+   "title": "Де і який розмір",
+   "goal": "Сказати «в кінці», «всередині», «ззовні» і «маленький».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Al fondo",
+     "uk": "в кінці",
+     "say": "аль фондо",
+     "exCs": "El baño está al fondo.",
+     "exUk": "Ванна в кінці."
+    },
+    {
+     "cs": "Dentro",
+     "uk": "всередині",
+     "say": "дентро",
+     "exCs": "El gato está dentro.",
+     "exUk": "Кіт всередині."
+    },
+    {
+     "cs": "Fuera",
+     "uk": "ззовні",
+     "say": "фуера",
+     "exCs": "El gato está fuera.",
+     "exUk": "Кіт ззовні."
+    },
+    {
+     "cs": "Pequeño",
+     "uk": "маленький",
+     "say": "пекеньо",
+     "exCs": "El trastero es pequeño.",
+     "exUk": "Комірка маленька."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ванна в кінці коридору.",
+     "right": "El baño está al fondo del pasillo.",
+     "wrong": [
+      "El baño está al fondo del pasillo la silla y la luz.",
+      "El baño está al fondo del pasillo el pan y la cama."
+     ],
+     "why": "Ванна в кінці коридору: el baño está al fondo del pasillo."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кіт всередині.",
+     "right": "El gato está dentro.",
+     "wrong": [
+      "El gato está dentro la silla, la luz.",
+      "El gato está dentro el pan, gracias."
+     ],
+     "why": "Кіт всередині: el gato está dentro."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Al fondo",
+       "в кінці"
+      ],
+      [
+       "Dentro",
+       "всередині"
+      ],
+      [
+       "Fuera",
+       "ззовні"
+      ],
+      [
+       "Pequeño",
+       "маленький"
+      ]
+     ],
+     "why": "В кінці, всередині, ззовні і маленький."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Fuera» означає «ззовні».",
+     "answer": true,
+     "why": "Fuera: ззовні, надворі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde está el garaje?"
+      ]
+     ],
+     "right": "Fuera, en la calle.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про гараж. Він ззовні, на вулиці: fuera, en la calle."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «маленький». Слово починається на p.",
+     "sentence": "El trastero es muy ___.",
+     "answers": [
+      "pequeno"
+     ],
+     "hint": "Сім літер.",
+     "why": "Маленький: pequeño."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Los niños juegan [fuera|gracias|hola].",
+     "why": "Los niños juegan fuera: діти граються надворі."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про розташування й розмір.",
+     "right": [
+      "Dentro",
+      "Fuera",
+      "Pequeño"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Dentro, fuera, pequeño: всередині, ззовні, маленький."
+    }
+   ]
+  },
+  {
+   "title": "Будинок: повідомлення",
+   "goal": "Прочитати повідомлення про нову квартиру.",
+   "repeat": [
+    "Amplio",
+    "Luminoso",
+    "Oscuro",
+    "Muy ruidoso",
+    "Al fondo",
+    "Dentro",
+    "Fuera",
+    "Pequeño"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. El piso nuevo es amplio y luminoso. Al fondo hay un trastero pequeño y oscuro.",
+     "question": "Що Марта каже про квартиру?",
+     "right": "Вона простора й світла",
+     "wrong": [
+      "Вона маленька й темна",
+      "Вона дорога й галаслива"
+     ],
+     "why": "El piso es amplio y luminoso: квартира простора й світла."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Muy ruidoso",
+       "дуже галасливий"
+      ],
+      [
+       "Fuera",
+       "ззовні"
+      ],
+      [
+       "Dentro",
+       "всередині"
+      ],
+      [
+       "Al fondo",
+       "в кінці"
+      ],
+      [
+       "Pequeño",
+       "маленький"
+      ]
+     ],
+     "why": "Дуже галасливий, ззовні, всередині, в кінці і маленький."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Genial. Aquí fuera hay mucho ruido, pero dentro de casa está tranquilo.",
+     "question": "Що Пабло каже про свій дім?",
+     "right": "Ззовні шумно, всередині тихо",
+     "wrong": [
+      "Всередині шумно, ззовні тихо",
+      "Скрізь тихо"
+     ],
+     "why": "Fuera hay ruido, dentro está tranquilo: ззовні шум, всередині тихо."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Luminoso» означає «світлий».",
+     "answer": true,
+     "why": "Luminoso: де багато світла."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cómo es tu salón?"
+      ]
+     ],
+     "right": "Amplio y luminoso.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про твій зал. Він просторий і світлий: amplio y luminoso."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що комірка темна.",
+     "right": "El trastero es oscuro.",
+     "wrong": [
+      "El trastero es oscuro la silla y la luz.",
+      "El trastero es oscuro el pan y la cama."
+     ],
+     "why": "Комірка темна: el trastero es oscuro."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Двір дуже галасливий». Почни зі слова «El».",
+     "sentence": "El patio es muy ruidoso",
+     "why": "Фраза: el patio es muy ruidoso."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi piso es [amplio|gracias|hola].",
+     "why": "Mi piso es amplio: моя квартира простора."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про приміщення.",
+     "right": [
+      "Oscuro",
+      "Muy ruidoso",
+      "Pequeño"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Oscuro, muy ruidoso, pequeño: темний, дуже галасливий, маленький."
+    }
+   ]
+  },
+  {
+   "title": "Будинок: повторення",
+   "goal": "Закріпити частини будинку, поверхи й описи.",
+   "repeat": [
+    "El comedor",
+    "La terraza",
+    "El trastero",
+    "La planta baja",
+    "El estudio",
+    "El jardín",
+    "Amplio",
+    "Fuera"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El comedor» означає «їдальня».",
+     "answer": true,
+     "why": "El comedor: їдальня."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Усередині чи надворі?",
+     "groups": {
+      "Усередині": [
+       "El comedor",
+       "El estudio",
+       "El trastero"
+      ],
+      "Надворі": [
+       "La terraza",
+       "El jardín",
+       "El patio"
+      ]
+     },
+     "why": "Їдальня, кабінет, комірка: всередині. Тераса, сад, двір: надворі."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Dejo el coche en el {garaje}.",
+      "Tendemos la ropa en la {azotea}.",
+      "Mi piso es {luminoso} y fresco."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Garaje, azotea, luminoso. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La planta baja",
+       "перший поверх"
+      ],
+      [
+       "El estudio",
+       "кабінет"
+      ],
+      [
+       "Amplio",
+       "просторий"
+      ],
+      [
+       "Fuera",
+       "ззовні"
+      ],
+      [
+       "El jardín",
+       "сад"
+      ]
+     ],
+     "why": "Перший поверх, кабінет, просторий, ззовні і сад."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що їдальня біля тераси.",
+     "right": "El comedor está cerca de la terraza.",
+     "wrong": [
+      "El comedor está cerca de la terraza la silla y la luz.",
+      "El comedor está cerca de la terraza el pan y la cama."
+     ],
+     "why": "Їдальня біля тераси: el comedor está cerca de la terraza."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «комірка». Слово починається на t.",
+     "sentence": "Guardo las cajas en el ___.",
+     "answers": [
+      "trastero"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Комірка: trastero."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Dónde ponemos las plantas?"
+      ]
+     ],
+     "right": "En la terraza.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, де поставити рослини. На терасі: en la terraza."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери частини будинку.",
+     "right": [
+      "El trastero",
+      "El estudio",
+      "El comedor"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El trastero, el estudio, el comedor: комірка, кабінет, їдальня."
+    }
+   ]
+  }
+ ]
+}

@@ -100,3 +100,6 @@ lavanderia
 tintoreria
 colchon
 estanteria
+jardin
+pequeno
+sotano
