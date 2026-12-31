@@ -40,3 +40,7 @@ leccion
 Папка
 флан
 Флан
+brócoli
+calabacin
+calabacín
+champiñón

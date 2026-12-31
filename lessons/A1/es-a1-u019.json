@@ -1,0 +1,1322 @@
+{
+ "id": "es-a1-u019",
+ "lessons": [
+  {
+   "title": "Морква, огірок, перець",
+   "goal": "Назвати моркву, огірок і перець та відповісти на питання «щось іще?».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La zanahoria",
+     "uk": "морква",
+     "say": "ла санаорія",
+     "exCs": "La zanahoria está aquí.",
+     "exUk": "Морква тут."
+    },
+    {
+     "cs": "El pepino",
+     "uk": "огірок",
+     "say": "ель пепіно",
+     "exCs": "El pepino está aquí.",
+     "exUk": "Огірок тут."
+    },
+    {
+     "cs": "El pimiento",
+     "uk": "перець",
+     "say": "ель пімьєнто",
+     "exCs": "El pimiento está aquí.",
+     "exUk": "Перець тут."
+    },
+    {
+     "cs": "¿Algo más?",
+     "uk": "щось іще?",
+     "say": "альго мас",
+     "exCs": "¿Algo más, señor?",
+     "exUk": "Щось іще, пане?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що морква тут.",
+     "right": "La zanahoria está aquí.",
+     "wrong": [
+      "La zanahoria está aquí la silla y la luz.",
+      "La zanahoria está aquí el pan y la cama."
+     ],
+     "why": "Морква тут: la zanahoria está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La zanahoria",
+       "морква"
+      ],
+      [
+       "El pepino",
+       "огірок"
+      ],
+      [
+       "El pimiento",
+       "перець"
+      ],
+      [
+       "¿Algo más?",
+       "щось іще?"
+      ]
+     ],
+     "why": "Морква, огірок, перець і питання «щось іще?»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що огірок у салаті.",
+     "right": "El pepino está en la ensalada.",
+     "wrong": [
+      "El pepino está en la ensalada la silla, la luz.",
+      "El pepino está en la ensalada el pan, gracias."
+     ],
+     "why": "Огірок у салаті: el pepino está en la ensalada."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El pimiento» означає «перець».",
+     "answer": true,
+     "why": "El pimiento: перець."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "Dos zanahorias, ¿algo más?"
+      ]
+     ],
+     "right": "Nada más, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, чи щось іще. Відповідаємо: nada más, gracias."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «морква». Слово починається на z.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "zanahoria"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Морква: zanahoria, помаранчевий овоч."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "En la ensalada hay [pepino|gracias|hola].",
+     "why": "En la ensalada hay pepino: в салаті є огірок."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про овочі.",
+     "right": [
+      "La zanahoria",
+      "El pepino",
+      "El pimiento"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La zanahoria, el pepino, el pimiento: морква, огірок, перець."
+    }
+   ]
+  },
+  {
+   "title": "Латук, часник, кукурудза",
+   "goal": "Назвати латук, часник і кукурудзу та спитати про ціну.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La lechuga",
+     "uk": "латук",
+     "say": "ла лечуга",
+     "exCs": "La lechuga está aquí.",
+     "exUk": "Латук тут."
+    },
+    {
+     "cs": "El ajo",
+     "uk": "часник",
+     "say": "ель ахо",
+     "exCs": "El ajo está aquí.",
+     "exUk": "Часник тут."
+    },
+    {
+     "cs": "El maíz",
+     "uk": "кукурудза",
+     "say": "ель майс",
+     "exCs": "El maíz está aquí.",
+     "exUk": "Кукурудза тут."
+    },
+    {
+     "cs": "¿A cuánto está?",
+     "uk": "скільки коштує?",
+     "say": "а куанто еста",
+     "exCs": "¿A cuánto está el ajo?",
+     "exUk": "Скільки коштує часник?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La lechuga",
+       "латук"
+      ],
+      [
+       "El ajo",
+       "часник"
+      ],
+      [
+       "El maíz",
+       "кукурудза"
+      ],
+      [
+       "¿A cuánto está?",
+       "скільки коштує?"
+      ]
+     ],
+     "why": "Латук, часник, кукурудза і питання про ціну."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що часник тут.",
+     "right": "El ajo está aquí.",
+     "wrong": [
+      "El ajo está aquí la silla y la luz.",
+      "El ajo está aquí el pan y la cama."
+     ],
+     "why": "Часник тут: el ajo está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що латук на столі.",
+     "right": "La lechuga está en la mesa.",
+     "wrong": [
+      "La lechuga está en la mesa la silla, la luz.",
+      "La lechuga está en la mesa el pan, gracias."
+     ],
+     "why": "Латук на столі: la lechuga está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "Hoy el ajo es muy bueno."
+      ]
+     ],
+     "right": "¿A cuánto está?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець хвалить часник. Питаємо про ціну: ¿a cuánto está?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El maíz» означає «кукурудза».",
+     "answer": true,
+     "why": "El maíz: кукурудза."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «часник». Слово починається на a.",
+     "sentence": "El ___ está aquí.",
+     "answers": [
+      "ajo"
+     ],
+     "hint": "Три літери.",
+     "why": "Часник: ajo, гострий овоч."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про овочі.",
+     "right": [
+      "La lechuga",
+      "El ajo",
+      "El maíz"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La lechuga, el ajo, el maíz: латук, часник, кукурудза."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Compro [lechuga|gracias|hola] en el mercado.",
+     "why": "Compro lechuga en el mercado: купую латук на ринку."
+    }
+   ]
+  },
+  {
+   "title": "Овочі: практика",
+   "goal": "Закріпити моркву, огірок, перець, латук, часник і кукурудзу.",
+   "repeat": [
+    "La zanahoria",
+    "El pepino",
+    "El pimiento",
+    "¿Algo más?",
+    "La lechuga",
+    "El ajo",
+    "El maíz",
+    "¿A cuánto está?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«¿Algo más?» означає «щось іще?».",
+     "answer": true,
+     "why": "¿Algo más?: щось іще?"
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Buenos días. ¿A cuánto está la lechuga?",
+      "Vendedor: Está a un euro. ¿Algo más?",
+      "Pablo: Sí, un pepino y un ajo.",
+      "Vendedor: Muy bien. Aquí tiene."
+     ],
+     "why": "Спершу вітання й питання про ціну, далі відповідь продавця, замовлення й товар."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La zanahoria",
+       "морква"
+      ],
+      [
+       "El pepino",
+       "огірок"
+      ],
+      [
+       "El pimiento",
+       "перець"
+      ],
+      [
+       "La lechuga",
+       "латук"
+      ],
+      [
+       "El ajo",
+       "часник"
+      ]
+     ],
+     "why": "Морква, огірок, перець, латук, часник."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що кукурудза тут.",
+     "right": "El maíz está aquí.",
+     "wrong": [
+      "El maíz está aquí la silla y la luz.",
+      "El maíz está aquí el pan y la cama."
+     ],
+     "why": "Кукурудза тут: el maíz está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «огірок». Слово починається на p.",
+     "sentence": "El ___ está en la ensalada.",
+     "answers": [
+      "pepino"
+     ],
+     "hint": "Шість літер.",
+     "why": "Огірок: pepino, зелений овоч."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [pimiento|gracias|hola] está en la mesa.",
+     "why": "El pimiento está en la mesa: перець на столі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що морква в салаті.",
+     "right": "La zanahoria está en la ensalada.",
+     "wrong": [
+      "La zanahoria está en la ensalada la silla, la luz.",
+      "La zanahoria está en la ensalada el pan, gracias."
+     ],
+     "why": "Морква в салаті: la zanahoria está en la ensalada."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про овочі.",
+     "right": [
+      "El pepino",
+      "El maíz",
+      "El ajo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El pepino, el maíz, el ajo: огірок, кукурудза, часник."
+    }
+   ]
+  },
+  {
+   "title": "Горох, квасоля, кабачок",
+   "goal": "Назвати горох, квасолю й кабачок та спитати «вони свіжі?».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "Los guisantes",
+     "uk": "горох",
+     "say": "лос гісантес",
+     "exCs": "Los guisantes están aquí.",
+     "exUk": "Горох тут."
+    },
+    {
+     "cs": "Las judías",
+     "uk": "квасоля",
+     "say": "лас худіас",
+     "exCs": "Las judías están aquí.",
+     "exUk": "Квасоля тут."
+    },
+    {
+     "cs": "El calabacín",
+     "uk": "кабачок",
+     "say": "ель калабасін",
+     "exCs": "El calabacín está aquí.",
+     "exUk": "Кабачок тут."
+    },
+    {
+     "cs": "¿Están frescos?",
+     "uk": "вони свіжі?",
+     "say": "естан фрескос",
+     "exCs": "¿Están frescos los guisantes?",
+     "exUk": "Горох свіжий?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Las judías» означає «квасоля».",
+     "answer": true,
+     "why": "Las judías: квасоля."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що горох тут.",
+     "right": "Los guisantes están aquí.",
+     "wrong": [
+      "Los guisantes están aquí la silla y la luz.",
+      "Los guisantes están aquí el pan y la cama."
+     ],
+     "why": "Горох тут: los guisantes están aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Los guisantes",
+       "горох"
+      ],
+      [
+       "Las judías",
+       "квасоля"
+      ],
+      [
+       "El calabacín",
+       "кабачок"
+      ],
+      [
+       "¿Están frescos?",
+       "вони свіжі?"
+      ]
+     ],
+     "why": "Горох, квасоля, кабачок і питання «вони свіжі?»."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що кабачок на столі.",
+     "right": "El calabacín está en la mesa.",
+     "wrong": [
+      "El calabacín está en la mesa la silla, la luz.",
+      "El calabacín está en la mesa el pan, gracias."
+     ],
+     "why": "Кабачок на столі: el calabacín está en la mesa."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "Los guisantes son de hoy."
+      ]
+     ],
+     "right": "¿Están frescos?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець каже про горох. Питаємо: ¿están frescos?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «горох». Слово починається на g.",
+     "sentence": "Los ___ están aquí.",
+     "answers": [
+      "guisantes"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Горох: guisantes, дрібні зелені кульки."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про овочі.",
+     "right": [
+      "Los guisantes",
+      "Las judías",
+      "El calabacín"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Los guisantes, las judías, el calabacín: горох, квасоля, кабачок."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo mira los guisantes: [¿Están frescos?|Gracias|Hola].",
+     "why": "Павло дивиться на горох і питає: ¿están frescos?"
+    }
+   ]
+  },
+  {
+   "title": "Баклажан, печериця, цвітна капуста",
+   "goal": "Назвати баклажан, печерицю й цвітну капусту та попросити кілограм.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "La berenjena",
+     "uk": "баклажан",
+     "say": "ла беренхена",
+     "exCs": "La berenjena está aquí.",
+     "exUk": "Баклажан тут."
+    },
+    {
+     "cs": "El champiñón",
+     "uk": "печериця",
+     "say": "ель чампіньон",
+     "exCs": "El champiñón está aquí.",
+     "exUk": "Печериця тут."
+    },
+    {
+     "cs": "La coliflor",
+     "uk": "цвітна капуста",
+     "say": "ла колифлор",
+     "exCs": "La coliflor está aquí.",
+     "exUk": "Цвітна капуста тут."
+    },
+    {
+     "cs": "¿Me pone un kilo?",
+     "uk": "дасте кілограм?",
+     "say": "ме поне ун кіло",
+     "exCs": "¿Me pone un kilo, por favor?",
+     "exUk": "Дасте кілограм, будь ласка?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що печериця на тарілці.",
+     "right": "El champiñón está en el plato.",
+     "wrong": [
+      "El champiñón está en el plato la silla, la luz.",
+      "El champiñón está en el plato el pan, gracias."
+     ],
+     "why": "Печериця на тарілці: el champiñón está en el plato."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що баклажан тут.",
+     "right": "La berenjena está aquí.",
+     "wrong": [
+      "La berenjena está aquí la silla y la luz.",
+      "La berenjena está aquí el pan y la cama."
+     ],
+     "why": "Баклажан тут: la berenjena está aquí."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La berenjena",
+       "баклажан"
+      ],
+      [
+       "El champiñón",
+       "печериця"
+      ],
+      [
+       "La coliflor",
+       "цвітна капуста"
+      ],
+      [
+       "¿Me pone un kilo?",
+       "дасте кілограм?"
+      ]
+     ],
+     "why": "Баклажан, печериця, цвітна капуста і прохання про кілограм."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La coliflor» означає «цвітна капуста».",
+     "answer": true,
+     "why": "La coliflor: цвітна капуста."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "Buenos días. ¿Qué quiere?"
+      ]
+     ],
+     "right": "¿Me pone un kilo?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, що ти хочеш. Просимо: ¿me pone un kilo?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «баклажан». Слово починається на b.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "berenjena"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Баклажан: berenjena, фіолетовий овоч."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La [berenjena|gracias|hola] es morada.",
+     "why": "La berenjena es morada: баклажан фіолетовий."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про овочі.",
+     "right": [
+      "La berenjena",
+      "El champiñón",
+      "La coliflor"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "La berenjena, el champiñón, la coliflor: баклажан, печериця, цвітна капуста."
+    }
+   ]
+  },
+  {
+   "title": "Горох і баклажан: практика",
+   "goal": "Закріпити горох, квасолю, кабачок, баклажан, печерицю й цвітну капусту.",
+   "repeat": [
+    "Los guisantes",
+    "Las judías",
+    "El calabacín",
+    "¿Están frescos?",
+    "La berenjena",
+    "El champiñón",
+    "La coliflor",
+    "¿Me pone un kilo?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Los guisantes",
+       "горох"
+      ],
+      [
+       "Las judías",
+       "квасоля"
+      ],
+      [
+       "El calabacín",
+       "кабачок"
+      ],
+      [
+       "La berenjena",
+       "баклажан"
+      ],
+      [
+       "El champiñón",
+       "печериця"
+      ]
+     ],
+     "why": "Горох, квасоля, кабачок, баклажан, печериця."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Vendedor: Buenos días. ¿Qué quiere?",
+      "Pablo: ¿Me pone un kilo de guisantes?",
+      "Vendedor: Sí. Están muy frescos. ¿Algo más?",
+      "Pablo: Una berenjena, nada más."
+     ],
+     "why": "Спершу вітання й питання продавця, далі прохання про кілограм, відповідь і додаткове замовлення."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«¿Están frescos?» означає «вони свіжі?».",
+     "answer": true,
+     "why": "¿Están frescos?: вони свіжі?"
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що цвітна капуста тут.",
+     "right": "La coliflor está aquí.",
+     "wrong": [
+      "La coliflor está aquí la silla y la luz.",
+      "La coliflor está aquí el pan y la cama."
+     ],
+     "why": "Цвітна капуста тут: la coliflor está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кабачок». Слово починається на c.",
+     "sentence": "El ___ está en la mesa.",
+     "answers": [
+      "calabacin"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Кабачок: calabacín, довгий зелений овоч."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pablo pide en el mercado: [¿Me pone un kilo?|Adiós|Buenos días].",
+     "why": "Павло просить у продавця: ¿me pone un kilo?"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про овочі.",
+     "right": [
+      "La coliflor",
+      "El calabacín",
+      "Los guisantes"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La coliflor, el calabacín, los guisantes: цвітна капуста, кабачок, горох."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що квасоля в тарілці.",
+     "right": "Las judías están en el plato.",
+     "wrong": [
+      "Las judías están en el plato la silla, la luz.",
+      "Las judías están en el plato el pan, gracias."
+     ],
+     "why": "Квасоля в тарілці: las judías están en el plato."
+    }
+   ]
+  },
+  {
+   "title": "Броколі, шпинат, селера",
+   "goal": "Назвати броколі, шпинат і селеру та сказати «беру оце».",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El brócoli",
+     "uk": "броколі",
+     "say": "ель брокколі",
+     "exCs": "El brócoli está aquí.",
+     "exUk": "Броколі тут."
+    },
+    {
+     "cs": "La espinaca",
+     "uk": "шпинат",
+     "say": "ла еспінака",
+     "exCs": "La espinaca está aquí.",
+     "exUk": "Шпинат тут."
+    },
+    {
+     "cs": "El apio",
+     "uk": "селера",
+     "say": "ель апіо",
+     "exCs": "El apio está aquí.",
+     "exUk": "Селера тут."
+    },
+    {
+     "cs": "Me llevo esto",
+     "uk": "беру оце",
+     "say": "ме льєво есто",
+     "exCs": "Me llevo esto, señor.",
+     "exUk": "Беру оце, пане."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Qué quiere?"
+      ]
+     ],
+     "right": "Me llevo esto.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, що ти хочеш. Показуємо й кажемо: me llevo esto."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El brócoli",
+       "броколі"
+      ],
+      [
+       "La espinaca",
+       "шпинат"
+      ],
+      [
+       "El apio",
+       "селера"
+      ],
+      [
+       "Me llevo esto",
+       "беру оце"
+      ]
+     ],
+     "why": "Броколі, шпинат, селера і слова «беру оце»."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що броколі тут.",
+     "right": "El brócoli está aquí.",
+     "wrong": [
+      "El brócoli está aquí la silla y la luz.",
+      "El brócoli está aquí el pan y la cama."
+     ],
+     "why": "Броколі тут: el brócoli está aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El apio» означає «селера».",
+     "answer": true,
+     "why": "El apio: селера."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що шпинат у тарілці.",
+     "right": "La espinaca está en el plato.",
+     "wrong": [
+      "La espinaca está en el plato la silla, la luz.",
+      "La espinaca está en el plato el pan, gracias."
+     ],
+     "why": "Шпинат у тарілці: la espinaca está en el plato."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «шпинат». Слово починається на e.",
+     "sentence": "La ___ está en el plato.",
+     "answers": [
+      "espinaca"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Шпинат: espinaca, зелене листя."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про овочі.",
+     "right": [
+      "El brócoli",
+      "La espinaca",
+      "El apio"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El brócoli, la espinaca, el apio: броколі, шпинат, селера."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Para la sopa uso [el apio|gracias|hola].",
+     "why": "Para la sopa uso el apio: для супу беру селеру."
+    }
+   ]
+  },
+  {
+   "title": "Порей, капуста, пакет",
+   "goal": "Назвати порей, капусту й пакет та спитати ціну за кілограм.",
+   "repeat": [
+    "La silla",
+    "Gracias",
+    "Hola"
+   ],
+   "words": [
+    {
+     "cs": "El puerro",
+     "uk": "порей",
+     "say": "ель пуерро",
+     "exCs": "El puerro está aquí.",
+     "exUk": "Порей тут."
+    },
+    {
+     "cs": "La col",
+     "uk": "капуста",
+     "say": "ла коль",
+     "exCs": "La col está aquí.",
+     "exUk": "Капуста тут."
+    },
+    {
+     "cs": "La bolsa",
+     "uk": "пакет",
+     "say": "ла больса",
+     "exCs": "La bolsa está aquí.",
+     "exUk": "Пакет тут."
+    },
+    {
+     "cs": "¿Cuánto cuesta el kilo?",
+     "uk": "скільки коштує кілограм?",
+     "say": "куанто куеста ель кіло",
+     "exCs": "¿Cuánto cuesta el kilo de col?",
+     "exUk": "Скільки коштує кілограм капусти?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що порей тут.",
+     "right": "El puerro está aquí.",
+     "wrong": [
+      "El puerro está aquí la silla y la luz.",
+      "El puerro está aquí el pan y la cama."
+     ],
+     "why": "Порей тут: el puerro está aquí."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що капуста в пакеті.",
+     "right": "La col está en la bolsa.",
+     "wrong": [
+      "La col está en la bolsa la silla, la luz.",
+      "La col está en la bolsa el pan, gracias."
+     ],
+     "why": "Капуста в пакеті: la col está en la bolsa."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El puerro",
+       "порей"
+      ],
+      [
+       "La col",
+       "капуста"
+      ],
+      [
+       "La bolsa",
+       "пакет"
+      ],
+      [
+       "¿Cuánto cuesta el kilo?",
+       "скільки коштує кілограм?"
+      ]
+     ],
+     "why": "Порей, капуста, пакет і питання про ціну."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La bolsa» означає «пакет».",
+     "answer": true,
+     "why": "La bolsa: пакет."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "Hoy la col está muy buena."
+      ]
+     ],
+     "right": "¿Cuánto cuesta el kilo?",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець хвалить капусту. Питаємо ціну: ¿cuánto cuesta el kilo?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «капуста». Слово починається на c.",
+     "sentence": "La ___ está en la bolsa.",
+     "answers": [
+      "col"
+     ],
+     "hint": "Три літери.",
+     "why": "Капуста: col, велика кругла голова."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Pongo las verduras en [la bolsa|gracias|hola].",
+     "why": "Pongo las verduras en la bolsa: кладу овочі в пакет."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про овочі.",
+     "right": [
+      "El puerro",
+      "La col",
+      "La bolsa"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "El puerro, la col, la bolsa: порей, капуста, пакет."
+    }
+   ]
+  },
+  {
+   "title": "Овочі: повідомлення",
+   "goal": "Прочитати повідомлення про овочі на ринку й ціну.",
+   "repeat": [
+    "El pimiento",
+    "El maíz",
+    "El calabacín",
+    "La berenjena",
+    "La coliflor",
+    "Me llevo esto",
+    "¿Cuánto cuesta el kilo?",
+    "¿Están frescos?"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Voy al mercado. Necesito zanahorias, lechuga y un kilo de guisantes. ¿Quieres algo más? Mañana hay sopa de verduras.",
+     "question": "Що хоче Марта на ринку?",
+     "right": "Моркву, латук і горох",
+     "wrong": [
+      "Хліб і сир",
+      "Часник і перець"
+     ],
+     "why": "Zanahorias, lechuga y guisantes: морква, латук і горох."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El pimiento",
+       "перець"
+      ],
+      [
+       "El maíz",
+       "кукурудза"
+      ],
+      [
+       "El calabacín",
+       "кабачок"
+      ],
+      [
+       "La berenjena",
+       "баклажан"
+      ],
+      [
+       "La coliflor",
+       "цвітна капуста"
+      ]
+     ],
+     "why": "Перець, кукурудза, кабачок, баклажан, цвітна капуста."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Pablo",
+     "body": "Hola, Marta. Sí, un ajo y una bolsa de espinacas. ¿A cuánto está el kilo? ¿Están frescos? Gracias.",
+     "question": "Що ще просить Пабло?",
+     "right": "Часник і шпинат",
+     "wrong": [
+      "Броколі й порей",
+      "Горох і квасолю"
+     ],
+     "why": "Un ajo y espinacas: часник і шпинат."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Me llevo esto» означає «беру оце».",
+     "answer": true,
+     "why": "Me llevo esto: беру оце."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Algo más?"
+      ]
+     ],
+     "right": "No, nada más.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, чи щось іще. Відповідаємо: no, nada más."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що пакет тут.",
+     "right": "La bolsa está aquí.",
+     "wrong": [
+      "La bolsa está aquí la silla y la luz.",
+      "La bolsa está aquí el pan y la cama."
+     ],
+     "why": "Пакет тут: la bolsa está aquí."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Дасте кілограм?». Почни зі слова «¿Me».",
+     "sentence": "¿Me pone un kilo",
+     "why": "Спершу ¿me pone, потім un kilo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La [col|gracias|hola] está fresca.",
+     "why": "La col está fresca: капуста свіжа."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про овочі.",
+     "right": [
+      "El puerro",
+      "El apio",
+      "Las judías"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "El puerro, el apio, las judías: порей, селера, квасоля."
+    }
+   ]
+  },
+  {
+   "title": "Овочі: повторення",
+   "goal": "Закріпити овочі та фрази на ринку.",
+   "repeat": [
+    "La espinaca",
+    "El champiñón",
+    "Las judías",
+    "El puerro",
+    "El ajo",
+    "La zanahoria",
+    "El brócoli",
+    "El pepino"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«¿A cuánto está?» означає «скільки коштує?».",
+     "answer": true,
+     "why": "¿A cuánto está?: скільки коштує?"
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Овоч чи не овоч?",
+     "groups": {
+      "Овочі": [
+       "El brócoli",
+       "La zanahoria",
+       "El pepino"
+      ],
+      "Не овочі": [
+       "La bolsa",
+       "El kilo",
+       "El mercado"
+      ]
+     },
+     "why": "El brócoli, la zanahoria, el pepino: овочі. La bolsa, el kilo, el mercado: ні."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Quiero un kilo de {guisantes}.",
+      "La {lechuga} está fresca.",
+      "Me llevo la {bolsa}."
+     ],
+     "extra": [
+      "Hola"
+     ],
+     "why": "Guisantes, lechuga, bolsa. Hola тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La espinaca",
+       "шпинат"
+      ],
+      [
+       "El champiñón",
+       "печериця"
+      ],
+      [
+       "Las judías",
+       "квасоля"
+      ],
+      [
+       "El puerro",
+       "порей"
+      ],
+      [
+       "El ajo",
+       "часник"
+      ]
+     ],
+     "why": "Шпинат, печериця, квасоля, порей, часник."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що селера тут.",
+     "right": "El apio está aquí.",
+     "wrong": [
+      "El apio está aquí la silla y la luz.",
+      "El apio está aquí el pan y la cama."
+     ],
+     "why": "Селера тут: el apio está aquí."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «перець». Слово починається на p.",
+     "sentence": "El ___ está en la ensalada.",
+     "answers": [
+      "pimiento"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Перець: pimiento, червоний або зелений овоч."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавцю.",
+     "dialogue": [
+      [
+       "Vendedor",
+       "¿Algo más?"
+      ]
+     ],
+     "right": "Sí, un ajo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавець питає, чи щось іще. Відповідаємо: sí, un ajo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про овочі.",
+     "right": [
+      "La col",
+      "El maíz",
+      "La lechuga"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "La col, el maíz, la lechuga: капуста, кукурудза, латук."
+    }
+   ]
+  }
+ ]
+}
