@@ -1,0 +1,1338 @@
+{
+ "id": "es-a0-u019",
+ "lessons": [
+  {
+   "title": "Яка погода?",
+   "goal": "Сказати, яка сьогодні погода: спекотно, холодно, дощ.",
+   "repeat": [
+    "Hoy trabajo",
+    "Tengo frío",
+    "Perdone"
+   ],
+   "words": [
+    {
+     "cs": "El tiempo",
+     "uk": "погода",
+     "say": "ель тьємпо",
+     "exCs": "Hoy el tiempo es bueno.",
+     "exUk": "Сьогодні погода гарна."
+    },
+    {
+     "cs": "Hace calor",
+     "uk": "спекотно",
+     "say": "асе калор",
+     "exCs": "Hoy hace calor.",
+     "exUk": "Сьогодні спекотно."
+    },
+    {
+     "cs": "Hace frío",
+     "uk": "холодно",
+     "say": "асе фріо",
+     "exCs": "Hoy hace frío.",
+     "exUk": "Сьогодні холодно."
+    },
+    {
+     "cs": "Llueve",
+     "uk": "іде дощ",
+     "say": "йуеве",
+     "exCs": "Hoy llueve mucho.",
+     "exUk": "Сьогодні сильний дощ."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що сьогодні холодно.",
+     "right": "Hoy hace frío.",
+     "wrong": [
+      "Hoy hace una llave.",
+      "Hoy hace una silla."
+     ],
+     "why": "Холодно: Hace frío."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El tiempo",
+       "погода"
+      ],
+      [
+       "Hace calor",
+       "спекотно"
+      ],
+      [
+       "Hace frío",
+       "холодно"
+      ],
+      [
+       "Llueve",
+       "іде дощ"
+      ]
+     ],
+     "why": "Чотири слова про погоду."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти дивишся у вікно: іде дощ. Що скажеш?",
+     "right": "Llueve.",
+     "wrong": [
+      "Hace calor.",
+      "Hace frío."
+     ],
+     "why": "Іде дощ: Llueve."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Hace frío» означає «холодно», а «Tengo frío» — «мені холодно».",
+     "answer": true,
+     "why": "Hace frío: холодно. Tengo frío: мені холодно."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "Perdone, ¿qué tiempo hace hoy?"
+      ]
+     ],
+     "right": "Hace frío.",
+     "wrong": [
+      "Son las dos de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусідка питає про погоду. Відповідаємо: Hace frío."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово. Спека. Слово починається на c.",
+     "sentence": "Hoy hace ___.",
+     "answers": [
+      "calor"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Спекотно: Hace calor."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hoy trabajo y hace [calor|gracias|hola].",
+     "why": "Hace calor: спекотно."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про погоду.",
+     "right": [
+      "El tiempo",
+      "Hace calor",
+      "Llueve"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Tiempo, calor, llueve: про погоду."
+    }
+   ]
+  },
+  {
+   "title": "Сонце, вітер, гарна погода",
+   "goal": "Розповісти про сонце, вітер, гарну й погану погоду.",
+   "repeat": [
+    "Tengo calor",
+    "Hasta el lunes",
+    "Parque"
+   ],
+   "words": [
+    {
+     "cs": "Hace sol",
+     "uk": "світить сонце",
+     "say": "асе соль",
+     "exCs": "Hoy hace sol.",
+     "exUk": "Сьогодні світить сонце."
+    },
+    {
+     "cs": "Hace viento",
+     "uk": "дме вітер",
+     "say": "асе в’єнто",
+     "exCs": "Hoy hace viento.",
+     "exUk": "Сьогодні дме вітер."
+    },
+    {
+     "cs": "Hace buen tiempo",
+     "uk": "гарна погода",
+     "say": "асе буен тьємпо",
+     "exCs": "Hoy hace buen tiempo.",
+     "exUk": "Сьогодні гарна погода."
+    },
+    {
+     "cs": "Hace mal tiempo",
+     "uk": "погана погода",
+     "say": "асе маль тьємпо",
+     "exCs": "Hoy hace mal tiempo.",
+     "exUk": "Сьогодні погана погода."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Hace sol",
+       "світить сонце"
+      ],
+      [
+       "Hace viento",
+       "дме вітер"
+      ],
+      [
+       "Hace buen tiempo",
+       "гарна погода"
+      ],
+      [
+       "Hace mal tiempo",
+       "погана погода"
+      ]
+     ],
+     "why": "Чотири слова про погоду."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що сьогодні гарна погода.",
+     "right": "Hoy hace buen tiempo.",
+     "wrong": [
+      "Hoy hace buen billete.",
+      "Hoy hace buena silla."
+     ],
+     "why": "Гарна погода: Hace buen tiempo."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти йдеш у парк. Світить сонце. Що скажеш?",
+     "right": "Hace sol en el parque.",
+     "wrong": [
+      "Hace sol en la nevera.",
+      "Hace sol en la silla."
+     ],
+     "why": "Сонце в парку: Hace sol en el parque."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Hace mal tiempo» означає «погана погода».",
+     "answer": true,
+     "why": "Hace mal tiempo: погана погода."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Hace buen tiempo hoy?"
+      ]
+     ],
+     "right": "Sí, hace sol.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про погоду. Відповідаємо: Sí, hace sol."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово. Вітер. Слово починається на v.",
+     "sentence": "Hoy hace mucho ___.",
+     "answers": [
+      "viento"
+     ],
+     "hint": "Шість літер.",
+     "why": "Дме вітер: Hace viento."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про погоду.",
+     "right": [
+      "Hace sol",
+      "Hace viento",
+      "Hace buen tiempo"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Sol, viento, buen tiempo: про погоду."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Tengo calor: hace [sol|gracias|hola].",
+     "why": "Hace sol: світить сонце."
+    }
+   ]
+  },
+  {
+   "title": "Погода: практика",
+   "goal": "Розповісти про погоду.",
+   "repeat": [
+    "El tiempo",
+    "Hace calor",
+    "Hace frío",
+    "Llueve",
+    "Hace sol",
+    "Hace viento",
+    "Hace buen tiempo",
+    "Hace mal tiempo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El tiempo» означає «погода».",
+     "answer": true,
+     "why": "El tiempo: погода."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Qué tiempo hace hoy?",
+      "Pablo: Hace mal tiempo.",
+      "Marta: ¿Llueve?",
+      "Pablo: No, hace viento."
+     ],
+     "why": "Спершу питання про погоду, відповідь, далі уточнення й відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Hace calor",
+       "спекотно"
+      ],
+      [
+       "Hace frío",
+       "холодно"
+      ],
+      [
+       "Llueve",
+       "іде дощ"
+      ],
+      [
+       "Hace sol",
+       "світить сонце"
+      ],
+      [
+       "Hace viento",
+       "дме вітер"
+      ]
+     ],
+     "why": "Слова про погоду."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що гарна погода.",
+     "right": "Hace buen tiempo.",
+     "wrong": [
+      "Hace buen billete.",
+      "Hace buena silla."
+     ],
+     "why": "Гарна погода: Hace buen tiempo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши слово. Дощ. Слово починається на l.",
+     "sentence": "Hoy ___ mucho.",
+     "answers": [
+      "llueve"
+     ],
+     "hint": "Шість літер.",
+     "why": "Іде дощ: Llueve."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hoy hace [frío|gracias|hola].",
+     "why": "Hace frío: холодно."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш про погоду. Що скажеш?",
+     "right": "¿Qué tiempo hace hoy?",
+     "wrong": [
+      "¿Qué cama hace hoy?",
+      "¿Qué llave hace hoy?"
+     ],
+     "why": "Про погоду: ¿Qué tiempo hace hoy?"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про погоду.",
+     "right": [
+      "Hace sol",
+      "Hace viento",
+      "Hace calor"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Sol, viento, calor: про погоду."
+    }
+   ]
+  },
+  {
+   "title": "Одяг: футболка, штани, куртка",
+   "goal": "Назвати одяг: футболку, штани й куртку.",
+   "repeat": [
+    "Perdone",
+    "Hasta el lunes",
+    "Son las tres"
+   ],
+   "words": [
+    {
+     "cs": "La ropa",
+     "uk": "одяг",
+     "say": "ла ропа",
+     "exCs": "La ropa está aquí.",
+     "exUk": "Одяг тут."
+    },
+    {
+     "cs": "La camiseta",
+     "uk": "футболка",
+     "say": "ла камісета",
+     "exCs": "La camiseta está allí.",
+     "exUk": "Футболка там."
+    },
+    {
+     "cs": "Los pantalones",
+     "uk": "штани",
+     "say": "лос панталонес",
+     "exCs": "Los pantalones están aquí.",
+     "exUk": "Штани тут."
+    },
+    {
+     "cs": "La chaqueta",
+     "uk": "куртка",
+     "say": "ла чакета",
+     "exCs": "Mi chaqueta está en casa.",
+     "exUk": "Моя куртка вдома."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Los pantalones» означає «штани».",
+     "answer": true,
+     "why": "Los pantalones: штани."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти показуєш свою куртку й кажеш: це моя куртка.",
+     "right": "Es mi chaqueta.",
+     "wrong": [
+      "Es mi llave.",
+      "Es mi cama."
+     ],
+     "why": "Це куртка: Es mi chaqueta."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La ropa",
+       "одяг"
+      ],
+      [
+       "La camiseta",
+       "футболка"
+      ],
+      [
+       "Los pantalones",
+       "штани"
+      ],
+      [
+       "La chaqueta",
+       "куртка"
+      ]
+     ],
+     "why": "Чотири слова про одяг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, де одяг. Ви на «ви».",
+     "right": "Perdone, ¿dónde está la ropa?",
+     "wrong": [
+      "Perdone, ¿dónde está la nevera?",
+      "Perdone, ¿dónde está la hora?"
+     ],
+     "why": "Де одяг: ¿Dónde está la ropa?"
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавчині.",
+     "dialogue": [
+      [
+       "Vendedora",
+       "Hola. ¿Qué quiere?"
+      ]
+     ],
+     "right": "Perdone, quiero una camiseta.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавчиня питає, що треба. Відповідаємо: Quiero una camiseta."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «футболка». Слово починається на c.",
+     "sentence": "Quiero una ___.",
+     "answers": [
+      "camiseta"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Camiseta: футболка."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про одяг.",
+     "right": [
+      "La ropa",
+      "La camiseta",
+      "La chaqueta"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Ropa, camiseta, chaqueta: про одяг."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Los [pantalones|gracias|hola] están aquí.",
+     "why": "Los pantalones: штани."
+    }
+   ]
+  },
+  {
+   "title": "Пальто, взуття, парасолька",
+   "goal": "Назвати пальто, взуття й парасольку та попросити парасольку.",
+   "repeat": [
+    "Perdone",
+    "Hay",
+    "Son las tres",
+    "Hasta el lunes"
+   ],
+   "words": [
+    {
+     "cs": "El abrigo",
+     "uk": "пальто",
+     "say": "ель абріго",
+     "exCs": "El abrigo está en casa.",
+     "exUk": "Пальто вдома."
+    },
+    {
+     "cs": "Los zapatos",
+     "uk": "взуття",
+     "say": "лос сапатос",
+     "exCs": "Los zapatos están aquí.",
+     "exUk": "Взуття тут."
+    },
+    {
+     "cs": "El paraguas",
+     "uk": "парасолька",
+     "say": "ель параґуас",
+     "exCs": "El paraguas está allí.",
+     "exUk": "Парасолька там."
+    },
+    {
+     "cs": "Necesito un paraguas",
+     "uk": "мені потрібна парасолька",
+     "say": "несесіто ун параґуас",
+     "exCs": "Hoy llueve. Necesito un paraguas.",
+     "exUk": "Сьогодні дощ. Мені потрібна парасолька."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Іде дощ. Ти кажеш, що тобі потрібна парасолька.",
+     "right": "Necesito un paraguas.",
+     "wrong": [
+      "Necesito una nevera.",
+      "Necesito una silla."
+     ],
+     "why": "Потрібна парасолька: Necesito un paraguas."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El abrigo",
+       "пальто"
+      ],
+      [
+       "Los zapatos",
+       "взуття"
+      ],
+      [
+       "El paraguas",
+       "парасолька"
+      ],
+      [
+       "Necesito un paraguas",
+       "мені потрібна парасолька"
+      ]
+     ],
+     "why": "Чотири слова про одяг і дощ."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, де пальто. Ви на «ви».",
+     "right": "Perdone, ¿dónde está el abrigo?",
+     "wrong": [
+      "Perdone, ¿dónde está la nevera?",
+      "Perdone, ¿dónde está la hora?"
+     ],
+     "why": "Де пальто: ¿Dónde está el abrigo?"
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Hay un paraguas aquí?"
+      ]
+     ],
+     "right": "Sí, hay un paraguas.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про парасольку. Відповідаємо: Sí, hay un paraguas."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Los zapatos» означає «взуття».",
+     "answer": true,
+     "why": "Los zapatos: взуття."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «взуття». Слово починається на z.",
+     "sentence": "Mis ___ están aquí.",
+     "answers": [
+      "zapatos"
+     ],
+     "hint": "Сім літер.",
+     "why": "Zapatos: взуття."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про одяг.",
+     "right": [
+      "El abrigo",
+      "Los zapatos",
+      "El paraguas"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Abrigo, zapatos, paraguas: про одяг."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [abrigo|gracias|hola] está aquí.",
+     "why": "El abrigo: пальто."
+    }
+   ]
+  },
+  {
+   "title": "Одяг: практика",
+   "goal": "Розповісти про одяг і купити потрібне.",
+   "repeat": [
+    "La ropa",
+    "La camiseta",
+    "Los pantalones",
+    "La chaqueta",
+    "El abrigo",
+    "Los zapatos",
+    "El paraguas",
+    "Necesito un paraguas"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La ropa",
+       "одяг"
+      ],
+      [
+       "Los pantalones",
+       "штани"
+      ],
+      [
+       "La chaqueta",
+       "куртка"
+      ],
+      [
+       "El abrigo",
+       "пальто"
+      ],
+      [
+       "Los zapatos",
+       "взуття"
+      ]
+     ],
+     "why": "Слова про одяг."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Vendedora: Hola. ¿Qué quiere?",
+      "Pablo: Quiero una camiseta.",
+      "Vendedora: La camiseta está allí.",
+      "Pablo: Gracias."
+     ],
+     "why": "Спершу питання продавчині, потім відповідь, далі показує футболку й дякуємо."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El paraguas» означає «парасолька».",
+     "answer": true,
+     "why": "El paraguas: парасолька."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Дощ сильний. Ти кажеш подрузі: мені потрібна парасолька.",
+     "right": "Necesito un paraguas.",
+     "wrong": [
+      "Necesito un paraguas de casa.",
+      "Necesito una silla."
+     ],
+     "why": "Потрібна парасолька: Necesito un paraguas."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «пальто». Слово починається на a.",
+     "sentence": "Hace frío. Necesito un ___.",
+     "answers": [
+      "abrigo"
+     ],
+     "hint": "Шість літер.",
+     "why": "Abrigo: пальто."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Mi chaqueta|Gracias|Hola] está aquí.",
+     "why": "Mi chaqueta: моя куртка."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про одяг.",
+     "right": [
+      "La ropa",
+      "La chaqueta",
+      "El abrigo"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Ropa, chaqueta, abrigo: про одяг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти показуєш свою футболку. Що скажеш?",
+     "right": "Es mi camiseta.",
+     "wrong": [
+      "Es mi nevera.",
+      "Es mi hora."
+     ],
+     "why": "Це футболка: Es mi camiseta."
+    }
+   ]
+  },
+  {
+   "title": "Розмір: завеликий, замалий",
+   "goal": "Сказати, чи одяг великий, малий чи пасує.",
+   "repeat": [
+    "Perdone",
+    "Hay",
+    "Los pantalones",
+    "La chaqueta"
+   ],
+   "words": [
+    {
+     "cs": "La talla",
+     "uk": "розмір",
+     "say": "ла тайя",
+     "exCs": "¿Qué talla es?",
+     "exUk": "Який розмір?"
+    },
+    {
+     "cs": "Es grande",
+     "uk": "завеликий",
+     "say": "ес ґранде",
+     "exCs": "La chaqueta es grande.",
+     "exUk": "Куртка завелика."
+    },
+    {
+     "cs": "Es pequeño",
+     "uk": "замалий",
+     "say": "ес пекеньо",
+     "exCs": "El abrigo es pequeño.",
+     "exUk": "Пальто замале."
+    },
+    {
+     "cs": "Me queda bien",
+     "uk": "мені пасує",
+     "say": "ме кеда б’єн",
+     "exCs": "La chaqueta me queda bien.",
+     "exUk": "Куртка мені пасує."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що куртка завелика.",
+     "right": "La chaqueta es grande.",
+     "wrong": [
+      "La chaqueta es una llave.",
+      "La chaqueta es una silla."
+     ],
+     "why": "Куртка велика: La chaqueta es grande."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La talla",
+       "розмір"
+      ],
+      [
+       "Es grande",
+       "завеликий"
+      ],
+      [
+       "Es pequeño",
+       "замалий"
+      ],
+      [
+       "Me queda bien",
+       "мені пасує"
+      ]
+     ],
+     "why": "Чотири слова про розмір."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "У магазині куртка завелика. Ти кажеш продавцю. Ви на «ви».",
+     "right": "Perdone, es grande.",
+     "wrong": [
+      "Perdone, es una llave.",
+      "Perdone, es una cama."
+     ],
+     "why": "Завелика: Es grande."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Me queda bien» означає «мені пасує».",
+     "answer": true,
+     "why": "Me queda bien: мені пасує."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавчині.",
+     "dialogue": [
+      [
+       "Vendedora",
+       "Los pantalones son nuevos. ¿Qué tal?"
+      ]
+     ],
+     "right": "Me queda bien.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавчиня питає, як штани. Відповідаємо: Me queda bien."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «розмір». Слово починається на t.",
+     "sentence": "¿Qué ___ es?",
+     "answers": [
+      "talla"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Talla: розмір."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про розмір.",
+     "right": [
+      "Es grande",
+      "Es pequeño",
+      "Me queda bien"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Grande, pequeño, me queda bien: про розмір."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hay una [talla|gracias|hola] aquí.",
+     "why": "La talla: розмір."
+    }
+   ]
+  },
+  {
+   "title": "Робочий одяг",
+   "goal": "Назвати робочий одяг і сказати в магазині, що береш річ.",
+   "repeat": [
+    "Perdone",
+    "La chaqueta",
+    "Los zapatos",
+    "Hoy trabajo"
+   ],
+   "words": [
+    {
+     "cs": "El uniforme",
+     "uk": "уніформа",
+     "say": "ель уніформе",
+     "exCs": "El uniforme está aquí.",
+     "exUk": "Уніформа тут."
+    },
+    {
+     "cs": "Las botas",
+     "uk": "чоботи",
+     "say": "лас ботас",
+     "exCs": "Las botas están aquí.",
+     "exUk": "Чоботи тут."
+    },
+    {
+     "cs": "Los guantes",
+     "uk": "рукавиці",
+     "say": "лос ґуантес",
+     "exCs": "Los guantes están allí.",
+     "exUk": "Рукавиці там."
+    },
+    {
+     "cs": "Me lo llevo",
+     "uk": "беру це",
+     "say": "ме ло йєво",
+     "exCs": "Me lo llevo, gracias.",
+     "exUk": "Беру це, дякую."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El uniforme",
+       "уніформа"
+      ],
+      [
+       "Las botas",
+       "чоботи"
+      ],
+      [
+       "Los guantes",
+       "рукавиці"
+      ],
+      [
+       "Me lo llevo",
+       "беру це"
+      ]
+     ],
+     "why": "Чотири слова про роботу й магазин."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, де уніформа. Ви на «ви».",
+     "right": "Perdone, ¿dónde está el uniforme?",
+     "wrong": [
+      "Perdone, ¿dónde está la nevera?",
+      "Perdone, ¿dónde está la hora?"
+     ],
+     "why": "Де уніформа: ¿Dónde está el uniforme?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "На роботі холодно. Що скажеш?",
+     "right": "Necesito la chaqueta.",
+     "wrong": [
+      "Necesito la nevera.",
+      "Necesito la hora."
+     ],
+     "why": "Потрібна куртка: Necesito la chaqueta."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавчині.",
+     "dialogue": [
+      [
+       "Vendedora",
+       "El abrigo le queda bien."
+      ]
+     ],
+     "right": "Me lo llevo, gracias.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавчиня хвалить пальто. Відповідаємо: Me lo llevo."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Los zapatos» означає «взуття», а «Las botas» — «чоботи».",
+     "answer": true,
+     "why": "Los zapatos: взуття. Las botas: чоботи."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «рукавиці». Слово починається на g.",
+     "sentence": "Necesito ___ para trabajar.",
+     "answers": [
+      "guantes"
+     ],
+     "hint": "Сім літер.",
+     "why": "Guantes: рукавиці."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про роботу.",
+     "right": [
+      "El uniforme",
+      "Las botas",
+      "Los guantes"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Uniforme, botas, guantes: про роботу."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hoy trabajo y llevo el [uniforme|gracias|hola].",
+     "why": "El uniforme: уніформа."
+    }
+   ]
+  },
+  {
+   "title": "Погода й одяг: повідомлення",
+   "goal": "Прочитати прогноз і повідомлення від вчительки.",
+   "repeat": [
+    "La talla",
+    "Es grande",
+    "Es pequeño",
+    "Me queda bien",
+    "El uniforme",
+    "Las botas",
+    "Los guantes",
+    "Me lo llevo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_schedule",
+     "instruction": "Подивись на прогноз і дай відповідь.",
+     "title": "El tiempo de la semana",
+     "rows": [
+      [
+       "Lunes",
+       "Llueve"
+      ],
+      [
+       "Martes",
+       "Hace sol"
+      ],
+      [
+       "Miércoles",
+       "Hace viento"
+      ],
+      [
+       "Jueves",
+       "Hace frío"
+      ],
+      [
+       "Viernes",
+       "Hace calor"
+      ]
+     ],
+     "question": "Коли потрібна парасолька?",
+     "right": "У понеділок",
+     "wrong": [
+      "У п’ятницю, коли спека",
+      "У вівторок, коли світить сонце"
+     ],
+     "why": "Lunes: Llueve. Це понеділок, іде дощ."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Profesora",
+     "body": "Hola. Mañana llueve. Traiga el paraguas y las botas, por favor. Gracias.",
+     "question": "Що взяти завтра?",
+     "right": "Парасольку й чоботи",
+     "wrong": [
+      "Футболку й спідницю з роботи",
+      "Рюкзак і домашнє завдання"
+     ],
+     "why": "El paraguas y las botas: парасолька й чоботи."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La talla",
+       "розмір"
+      ],
+      [
+       "Es grande",
+       "завеликий"
+      ],
+      [
+       "Es pequeño",
+       "замалий"
+      ],
+      [
+       "Me queda bien",
+       "мені пасує"
+      ],
+      [
+       "Me lo llevo",
+       "беру це"
+      ]
+     ],
+     "why": "Слова про розмір і покупку."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Los guantes|Gracias|Hola] están aquí.",
+     "why": "Los guantes: рукавиці."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El uniforme» означає «уніформа».",
+     "answer": true,
+     "why": "El uniforme: уніформа."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай продавчині.",
+     "dialogue": [
+      [
+       "Vendedora",
+       "¿Qué tal? ¿Le queda bien?"
+      ]
+     ],
+     "right": "Sí, me queda bien.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Продавчиня питає, чи пасує. Відповідаємо: Sí, me queda bien."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Я беру це сьогодні». Почни зі слова «Me».",
+     "sentence": "Me lo llevo hoy",
+     "why": "Спершу me lo llevo, потім hoy."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Куртка завелика. Ти кажеш продавцю. Ви на «ви».",
+     "right": "Perdone, la talla es grande.",
+     "wrong": [
+      "Perdone, la talla es una llave.",
+      "Perdone, la talla es una cama."
+     ],
+     "why": "Завелика: la talla es grande."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про одяг і роботу.",
+     "right": [
+      "Las botas",
+      "Los guantes",
+      "El uniforme"
+     ],
+     "wrong": [
+      "La parada",
+      "Un billete"
+     ],
+     "why": "Botas, guantes, uniforme: про роботу."
+    }
+   ]
+  },
+  {
+   "title": "Погода й одяг: практика",
+   "goal": "Закріпити слова про погоду й одяг.",
+   "repeat": [
+    "El tiempo",
+    "Hace frío",
+    "Llueve",
+    "La camiseta",
+    "El abrigo",
+    "Necesito un paraguas",
+    "Es grande",
+    "Las botas"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Hace frío» означає «холодно».",
+     "answer": true,
+     "why": "Hace frío: холодно."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Погода чи одяг?",
+     "groups": {
+      "Погода": [
+       "Hace calor",
+       "Llueve",
+       "Hace viento"
+      ],
+      "Одяг": [
+       "La camiseta",
+       "El abrigo",
+       "Las botas"
+      ]
+     },
+     "why": "Calor, llueve, viento: погода. Camiseta, abrigo, botas: одяг."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Hoy {llueve} y necesito un paraguas.",
+      "El {abrigo} es grande.",
+      "Hace {frío} hoy."
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Llueve, abrigo, frío. Gracias тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Llueve",
+       "іде дощ"
+      ],
+      [
+       "Es grande",
+       "завеликий"
+      ],
+      [
+       "El tiempo",
+       "погода"
+      ],
+      [
+       "La camiseta",
+       "футболка"
+      ]
+     ],
+     "why": "Слова про погоду й одяг."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Іде дощ. Що скажеш?",
+     "right": "Necesito un paraguas.",
+     "wrong": [
+      "Necesito una nevera.",
+      "Necesito una silla."
+     ],
+     "why": "Потрібна парасолька: Necesito un paraguas."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тобі холодно.",
+     "right": "Tengo frío.",
+     "wrong": [
+      "Tengo una llave.",
+      "Tengo una silla."
+     ],
+     "why": "Холодно: Tengo frío."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Qué tiempo hace hoy?"
+      ]
+     ],
+     "right": "Hace calor.",
+     "wrong": [
+      "Son las dos de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає про погоду. Відповідаємо: Hace calor."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «куртка». Слово починається на c.",
+     "sentence": "Mi ___ es grande.",
+     "answers": [
+      "chaqueta"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Chaqueta: куртка."
+    }
+   ]
+  }
+ ]
+}
