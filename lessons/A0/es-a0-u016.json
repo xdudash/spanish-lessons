@@ -1,0 +1,1332 @@
+{
+ "id": "es-a0-u016",
+ "lessons": [
+  {
+   "title": "Документ, паспорт, фото",
+   "goal": "Показати документ, паспорт чи фото працівниці.",
+   "repeat": [
+    "Aquí tiene",
+    "Por favor",
+    "Hasta el lunes",
+    "Son las tres"
+   ],
+   "words": [
+    {
+     "cs": "El documento",
+     "uk": "документ",
+     "say": "ель документо",
+     "exCs": "Aquí tiene el documento.",
+     "exUk": "Ось документ."
+    },
+    {
+     "cs": "El pasaporte",
+     "uk": "паспорт",
+     "say": "ель пасапорте",
+     "exCs": "Mi pasaporte está aquí.",
+     "exUk": "Мій паспорт тут."
+    },
+    {
+     "cs": "La foto",
+     "uk": "фото",
+     "say": "ла фото",
+     "exCs": "Necesito una foto.",
+     "exUk": "Мені потрібне фото."
+    },
+    {
+     "cs": "La copia",
+     "uk": "копія",
+     "say": "ла копія",
+     "exCs": "Una copia, por favor.",
+     "exUk": "Копію, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти даєш паспорт у відділенні. Ви на «ви».",
+     "right": "Aquí tiene mi pasaporte.",
+     "wrong": [
+      "Aquí tiene mi llave.",
+      "Aquí tiene mi cama."
+     ],
+     "why": "Даємо паспорт: Aquí tiene mi pasaporte."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El documento",
+       "документ"
+      ],
+      [
+       "El pasaporte",
+       "паспорт"
+      ],
+      [
+       "La foto",
+       "фото"
+      ],
+      [
+       "La copia",
+       "копія"
+      ]
+     ],
+     "why": "Чотири слова про папери."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Тобі потрібна копія документа. Що скажеш?",
+     "right": "Una copia del documento, por favor.",
+     "wrong": [
+      "Una nevera del documento, por favor.",
+      "Una ducha del documento, por favor."
+     ],
+     "why": "Копія документа: una copia del documento."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La foto» означає «фото».",
+     "answer": true,
+     "why": "La foto: фото."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай працівниці.",
+     "dialogue": [
+      [
+       "Funcionaria",
+       "¿Tiene el documento?"
+      ]
+     ],
+     "right": "Sí, aquí tiene el documento.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Працівниця питає про документ. Відповідаємо: Sí, aquí tiene el documento."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «паспорт». Слово починається на p.",
+     "sentence": "Aquí tiene el ___.",
+     "answers": [
+      "pasaporte"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Pasaporte: паспорт."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Necesito una [foto|gracias|hola].",
+     "why": "La foto: фото."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери папери.",
+     "right": [
+      "El documento",
+      "El pasaporte",
+      "La copia"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Documento, pasaporte, copia: папери."
+    }
+   ]
+  },
+  {
+   "title": "Формуляр, підпис, дата",
+   "goal": "Попросити формуляр і спитати, де підпис і дата.",
+   "repeat": [
+    "Perdone",
+    "Gracias",
+    "Aquí tiene",
+    "Por favor"
+   ],
+   "words": [
+    {
+     "cs": "El formulario",
+     "uk": "формуляр",
+     "say": "ель формуларіо",
+     "exCs": "El formulario está aquí.",
+     "exUk": "Формуляр тут."
+    },
+    {
+     "cs": "La firma",
+     "uk": "підпис",
+     "say": "ла фірма",
+     "exCs": "Mi firma está aquí.",
+     "exUk": "Мій підпис тут."
+    },
+    {
+     "cs": "La fecha",
+     "uk": "дата",
+     "say": "ла феча",
+     "exCs": "La fecha es hoy.",
+     "exUk": "Дата сьогодні."
+    },
+    {
+     "cs": "El papel",
+     "uk": "папір",
+     "say": "ель папель",
+     "exCs": "Un papel, por favor.",
+     "exUk": "Папір, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El formulario",
+       "формуляр"
+      ],
+      [
+       "La firma",
+       "підпис"
+      ],
+      [
+       "La fecha",
+       "дата"
+      ],
+      [
+       "El papel",
+       "папір"
+      ]
+     ],
+     "why": "Чотири слова про формуляр."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш формуляр. Ви на «ви».",
+     "right": "Perdone, ¿tiene el formulario?",
+     "wrong": [
+      "Perdone, ¿tiene la nevera?",
+      "Perdone, ¿tiene la ducha?"
+     ],
+     "why": "Просимо формуляр: ¿Tiene el formulario?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, де поставити підпис. Що скажеш?",
+     "right": "¿Dónde pongo la firma?",
+     "wrong": [
+      "¿Dónde pongo la nevera?",
+      "¿Dónde pongo la hora?"
+     ],
+     "why": "Підпис: ¿Dónde pongo la firma?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La fecha» означає «дата».",
+     "answer": true,
+     "why": "La fecha: дата."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай працівниці.",
+     "dialogue": [
+      [
+       "Funcionaria",
+       "Aquí tiene el formulario."
+      ]
+     ],
+     "right": "Gracias. ¿Y la fecha?",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Працівниця дає формуляр. Відповідаємо: Gracias. ¿Y la fecha?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «підпис». Слово починається на f.",
+     "sentence": "Mi ___ está aquí.",
+     "answers": [
+      "firma"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Firma: підпис."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про формуляр.",
+     "right": [
+      "El formulario",
+      "La firma",
+      "La fecha"
+     ],
+     "wrong": [
+      "La cama",
+      "La parada"
+     ],
+     "why": "Formulario, firma, fecha: про формуляр."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Necesito un [papel|gracias|hola], por favor.",
+     "why": "El papel: папір."
+    }
+   ]
+  },
+  {
+   "title": "Папери: практика",
+   "goal": "Віддати документи й попросити формуляр.",
+   "repeat": [
+    "El documento",
+    "El pasaporte",
+    "La foto",
+    "La copia",
+    "El formulario",
+    "La firma",
+    "La fecha",
+    "El papel"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La firma» означає «підпис».",
+     "answer": true,
+     "why": "La firma: підпис."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Funcionaria: ¿Tiene el pasaporte?",
+      "Pablo: Sí, aquí tiene el documento.",
+      "Funcionaria: ¿Y la copia?",
+      "Pablo: Sí, y la foto."
+     ],
+     "why": "Спершу питання про паспорт, потім відповідь, далі питання про копію й відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El formulario",
+       "формуляр"
+      ],
+      [
+       "La firma",
+       "підпис"
+      ],
+      [
+       "La fecha",
+       "дата"
+      ],
+      [
+       "El papel",
+       "папір"
+      ],
+      [
+       "El pasaporte",
+       "паспорт"
+      ]
+     ],
+     "why": "Слова про папери."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти даєш копію документа. Ви на «ви».",
+     "right": "Aquí tiene la copia.",
+     "wrong": [
+      "Aquí tiene la llave.",
+      "Aquí tiene la cama."
+     ],
+     "why": "Даємо копію: Aquí tiene la copia."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дата». Слово починається на f.",
+     "sentence": "La ___ es hoy.",
+     "answers": [
+      "fecha"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Fecha: дата."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Aquí tiene [la copia|gracias|hola].",
+     "why": "La copia: копія."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти питаєш, чи потрібне фото.",
+     "right": "¿Necesito una foto?",
+     "wrong": [
+      "¿Necesito una luz?",
+      "¿Necesito una hora?"
+     ],
+     "why": "Чи потрібне фото: ¿Necesito una foto?"
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про папери.",
+     "right": [
+      "El formulario",
+      "La firma",
+      "El papel"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Formulario, firma, papel: папери."
+    }
+   ]
+  },
+  {
+   "title": "Дані у формулярі",
+   "goal": "Назвати свою дату, місце народження й національність.",
+   "repeat": [
+    "Perdone",
+    "Ucrania",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Fecha de nacimiento",
+     "uk": "дата народження",
+     "say": "феча де насим’єнто",
+     "exCs": "Fecha de nacimiento: aquí.",
+     "exUk": "Дата народження: тут."
+    },
+    {
+     "cs": "Lugar de nacimiento",
+     "uk": "місце народження",
+     "say": "лугар де насим’єнто",
+     "exCs": "Lugar de nacimiento: Ucrania.",
+     "exUk": "Місце народження: Україна."
+    },
+    {
+     "cs": "La nacionalidad",
+     "uk": "національність",
+     "say": "ла насіоналідад",
+     "exCs": "La nacionalidad es marroquí.",
+     "exUk": "Національність марокканська."
+    },
+    {
+     "cs": "La edad",
+     "uk": "вік",
+     "say": "ла едад",
+     "exCs": "La edad es treinta.",
+     "exUk": "Вік тридцять."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "У формулярі питають, коли ти народився. Яке це поле?",
+     "right": "Fecha de nacimiento",
+     "wrong": [
+      "Lugar de nacimiento",
+      "La nacionalidad"
+     ],
+     "why": "Коли народився: Fecha de nacimiento."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Fecha de nacimiento",
+       "дата народження"
+      ],
+      [
+       "Lugar de nacimiento",
+       "місце народження"
+      ],
+      [
+       "La nacionalidad",
+       "національність"
+      ],
+      [
+       "La edad",
+       "вік"
+      ]
+     ],
+     "why": "Чотири поля формуляра."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, де писати національність. Ви на «ви».",
+     "right": "Perdone, ¿dónde pongo la nacionalidad?",
+     "wrong": [
+      "Perdone, ¿dónde pongo la nevera?",
+      "Perdone, ¿dónde pongo la hora?"
+     ],
+     "why": "Національність: ¿Dónde pongo la nacionalidad?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La edad» означає «вік».",
+     "answer": true,
+     "why": "La edad: вік."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай працівниці.",
+     "dialogue": [
+      [
+       "Funcionaria",
+       "¿Dónde nació usted?"
+      ]
+     ],
+     "right": "Nací en Ucrania, gracias.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Працівниця питає, де ти народився. Відповідаємо: Nací en Ucrania."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «національність». Слово починається на n.",
+     "sentence": "La ___: marroquí.",
+     "answers": [
+      "nacionalidad"
+     ],
+     "hint": "Дванадцять літер.",
+     "why": "Nacionalidad: національність."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери поля формуляра.",
+     "right": [
+      "Fecha de nacimiento",
+      "Lugar de nacimiento",
+      "La edad"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Дата, місце й вік: поля формуляра."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Lugar|Gracias|Hola] de nacimiento.",
+     "why": "Lugar de nacimiento: місце народження."
+    }
+   ]
+  },
+  {
+   "title": "Запис на візит",
+   "goal": "Сказати, що в тебе є запис, або попросити його.",
+   "repeat": [
+    "A las diez",
+    "Por favor",
+    "Hasta el lunes",
+    "Son las dos"
+   ],
+   "words": [
+    {
+     "cs": "La cita",
+     "uk": "запис",
+     "say": "ла сіта",
+     "exCs": "La cita es el martes.",
+     "exUk": "Запис у вівторок."
+    },
+    {
+     "cs": "Tengo cita",
+     "uk": "маю запис",
+     "say": "тенго сіта",
+     "exCs": "Tengo cita a las diez.",
+     "exUk": "Маю запис на десяту."
+    },
+    {
+     "cs": "Necesito una cita",
+     "uk": "мені потрібен запис",
+     "say": "несесіто уна сіта",
+     "exCs": "Necesito una cita, por favor.",
+     "exUk": "Мені потрібен запис, будь ласка."
+    },
+    {
+     "cs": "La oficina",
+     "uk": "офіс",
+     "say": "ла офісіна",
+     "exCs": "La oficina está cerca.",
+     "exUk": "Офіс поруч."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La cita",
+       "запис"
+      ],
+      [
+       "Tengo cita",
+       "маю запис"
+      ],
+      [
+       "Necesito una cita",
+       "мені потрібен запис"
+      ],
+      [
+       "La oficina",
+       "офіс"
+      ]
+     ],
+     "why": "Чотири слова про запис."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш записатися на візит. Що скажеш?",
+     "right": "Necesito una cita, por favor.",
+     "wrong": [
+      "Necesito una silla, por favor.",
+      "Necesito una ducha, por favor."
+     ],
+     "why": "Запис: Necesito una cita, por favor."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що в тебе є запис.",
+     "right": "Tengo cita.",
+     "wrong": [
+      "Tengo llave.",
+      "Tengo luz."
+     ],
+     "why": "Є запис: Tengo cita."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La oficina» означає «офіс».",
+     "answer": true,
+     "why": "La oficina: офіс."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай працівниці.",
+     "dialogue": [
+      [
+       "Funcionaria",
+       "¿Tiene cita?"
+      ]
+     ],
+     "right": "Sí, tengo cita a las diez.",
+     "wrong": [
+      "Son las dos.",
+      "Hasta el lunes."
+     ],
+     "why": "Працівниця питає про запис. Відповідаємо: Sí, tengo cita a las diez."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «запис». Слово починається на c.",
+     "sentence": "Tengo ___ a las diez.",
+     "answers": [
+      "cita"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Cita: запис."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про запис.",
+     "right": [
+      "La cita",
+      "Tengo cita",
+      "La oficina"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Cita, tengo cita, oficina: про запис."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Voy a la [oficina|gracias|hola].",
+     "why": "La oficina: офіс."
+    }
+   ]
+  },
+  {
+   "title": "Формуляр і запис: практика",
+   "goal": "Розповісти про себе у формулярі й про запис.",
+   "repeat": [
+    "Fecha de nacimiento",
+    "Lugar de nacimiento",
+    "La nacionalidad",
+    "La edad",
+    "La cita",
+    "Tengo cita",
+    "Necesito una cita",
+    "La oficina"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Lugar de nacimiento",
+       "місце народження"
+      ],
+      [
+       "La nacionalidad",
+       "національність"
+      ],
+      [
+       "La edad",
+       "вік"
+      ],
+      [
+       "La cita",
+       "запис"
+      ],
+      [
+       "La oficina",
+       "офіс"
+      ]
+     ],
+     "why": "Слова про формуляр і запис."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Funcionaria: ¿Tiene cita?",
+      "Pablo: Sí, tengo cita.",
+      "Funcionaria: ¿Cuál es la fecha de nacimiento?",
+      "Pablo: Está en el formulario."
+     ],
+     "why": "Спершу питання про запис, потім відповідь, далі питання про дату народження й відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Necesito una cita» означає «мені потрібен запис».",
+     "answer": true,
+     "why": "Necesito una cita: мені потрібен запис."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тобі потрібен запис.",
+     "right": "Necesito una cita.",
+     "wrong": [
+      "Necesito una silla.",
+      "Necesito una llave."
+     ],
+     "why": "Потрібен запис: Necesito una cita."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «офіс». Слово починається на o.",
+     "sentence": "La ___ está cerca.",
+     "answers": [
+      "oficina"
+     ],
+     "hint": "Сім літер.",
+     "why": "Oficina: офіс."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш офіс. Ви на «ви».",
+     "right": "Perdone, ¿dónde está la oficina?",
+     "wrong": [
+      "Perdone, ¿dónde está la hora?",
+      "Perdone, ¿dónde está la edad?"
+     ],
+     "why": "Де офіс: ¿Dónde está la oficina?"
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi [edad|gracias|hola] está en el formulario.",
+     "why": "La edad: вік."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери поля формуляра.",
+     "right": [
+      "La edad",
+      "La nacionalidad",
+      "Fecha de nacimiento"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Вік, національність, дата народження: поля формуляра."
+    }
+   ]
+  },
+  {
+   "title": "Заповніть і підпишіть",
+   "goal": "Зрозуміти, що просять: заповнити, написати великими літерами, підписати.",
+   "repeat": [
+    "Perdone",
+    "Vale",
+    "Por favor",
+    "Gracias"
+   ],
+   "words": [
+    {
+     "cs": "Rellene el formulario",
+     "uk": "заповніть формуляр",
+     "say": "рейєне ель формуларіо",
+     "exCs": "Rellene el formulario, por favor.",
+     "exUk": "Заповніть формуляр, будь ласка."
+    },
+    {
+     "cs": "En mayúsculas",
+     "uk": "великими літерами",
+     "say": "ен маюскулас",
+     "exCs": "Escriba en mayúsculas.",
+     "exUk": "Пишіть великими літерами."
+    },
+    {
+     "cs": "El boli",
+     "uk": "ручка",
+     "say": "ель болі",
+     "exCs": "El boli está aquí.",
+     "exUk": "Ручка тут."
+    },
+    {
+     "cs": "Firme aquí",
+     "uk": "підпишіть тут",
+     "say": "фірме акі",
+     "exCs": "Firme aquí, por favor.",
+     "exUk": "Підпишіть тут, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«En mayúsculas» означає «великими літерами».",
+     "answer": true,
+     "why": "En mayúsculas: великими літерами."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Rellene el formulario",
+       "заповніть формуляр"
+      ],
+      [
+       "En mayúsculas",
+       "великими літерами"
+      ],
+      [
+       "El boli",
+       "ручка"
+      ],
+      [
+       "Firme aquí",
+       "підпишіть тут"
+      ]
+     ],
+     "why": "Чотири фрази біля формуляра."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш ручку. Ви на «ви».",
+     "right": "Perdone, ¿tiene un boli?",
+     "wrong": [
+      "Perdone, ¿tiene una silla?",
+      "Perdone, ¿tiene una luz?"
+     ],
+     "why": "Ручка: ¿Tiene un boli?"
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Працівник показує, де розписатися. Що він скаже?",
+     "right": "Firme aquí, por favor.",
+     "wrong": [
+      "Firme la nevera, por favor.",
+      "Firme la luz, por favor."
+     ],
+     "why": "Розписатися тут: Firme aquí."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай працівникові.",
+     "dialogue": [
+      [
+       "Funcionario",
+       "Rellene el formulario, por favor."
+      ]
+     ],
+     "right": "Vale, ¿tiene un boli?",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Працівник просить заповнити формуляр. Відповідаємо: Vale, ¿tiene un boli?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ручка». Слово починається на b.",
+     "sentence": "¿Tiene un ___?",
+     "answers": [
+      "boli"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Boli: ручка."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Firme|Gracias|Hola] aquí.",
+     "why": "Firme aquí: підпишіть тут."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази біля формуляра.",
+     "right": [
+      "Rellene el formulario",
+      "Firme aquí",
+      "En mayúsculas"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Rellene, firme, mayúsculas: біля формуляра."
+    }
+   ]
+  },
+  {
+   "title": "Мені бракує документа",
+   "goal": "Сказати, що бракує документа, і що ти його принесеш.",
+   "repeat": [
+    "Perdone",
+    "Por favor",
+    "Hasta el lunes",
+    "Son las tres"
+   ],
+   "words": [
+    {
+     "cs": "Una fotocopia",
+     "uk": "ксерокопія",
+     "say": "уна фотокопія",
+     "exCs": "Una fotocopia, por favor.",
+     "exUk": "Ксерокопію, будь ласка."
+    },
+    {
+     "cs": "Me falta un documento",
+     "uk": "мені бракує документа",
+     "say": "ме фальта ун документо",
+     "exCs": "Me falta un documento.",
+     "exUk": "Мені бракує документа."
+    },
+    {
+     "cs": "Lo traigo mañana",
+     "uk": "принесу завтра",
+     "say": "ло траїго маньяна",
+     "exCs": "Lo traigo mañana, gracias.",
+     "exUk": "Принесу завтра, дякую."
+    },
+    {
+     "cs": "Tengo todo aquí",
+     "uk": "все маю тут",
+     "say": "тенго тодо акі",
+     "exCs": "Tengo todo aquí.",
+     "exUk": "Усе маю тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що тобі бракує документа. Ви на «ви».",
+     "right": "Perdone, me falta un documento.",
+     "wrong": [
+      "Perdone, me falta una ducha.",
+      "Perdone, me falta una silla."
+     ],
+     "why": "Бракує документа: Me falta un documento."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Una fotocopia",
+       "ксерокопія"
+      ],
+      [
+       "Me falta un documento",
+       "мені бракує документа"
+      ],
+      [
+       "Lo traigo mañana",
+       "принесу завтра"
+      ],
+      [
+       "Tengo todo aquí",
+       "все маю тут"
+      ]
+     ],
+     "why": "Чотири фрази в офісі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти принесеш документ завтра. Що скажеш?",
+     "right": "Lo traigo mañana.",
+     "wrong": [
+      "Lo traigo la llave.",
+      "Lo traigo la nevera."
+     ],
+     "why": "Принесу завтра: Lo traigo mañana."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай працівниці.",
+     "dialogue": [
+      [
+       "Funcionaria",
+       "¿Tiene todo?"
+      ]
+     ],
+     "right": "Sí, tengo todo aquí.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Працівниця питає, чи все є. Відповідаємо: Sí, tengo todo aquí."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Una fotocopia» означає «ксерокопія».",
+     "answer": true,
+     "why": "Una fotocopia: ксерокопія."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ксерокопія». Слово починається на f.",
+     "sentence": "Una ___, por favor.",
+     "answers": [
+      "fotocopia"
+     ],
+     "hint": "Дев’ять літер.",
+     "why": "Fotocopia: ксерокопія."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази в офісі.",
+     "right": [
+      "Una fotocopia",
+      "Me falta un documento",
+      "Lo traigo mañana"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Fotocopia, me falta, lo traigo: фрази в офісі."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Lo traigo [mañana|gracias|hola].",
+     "why": "Lo traigo mañana: принесу завтра."
+    }
+   ]
+  },
+  {
+   "title": "Формуляр і повідомлення",
+   "goal": "Прочитати формуляр і повідомлення про запис.",
+   "repeat": [
+    "Tengo cita",
+    "Necesito una cita",
+    "El pasaporte",
+    "Firme aquí",
+    "La fecha",
+    "Rellene el formulario",
+    "Me falta un documento",
+    "La copia"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Подивись на формуляр і дай відповідь.",
+     "title": "Формуляр на запис",
+     "fields": [
+      [
+       "Nombre",
+       "Pablo"
+      ],
+      [
+       "Nacionalidad",
+       "Marroquí"
+      ],
+      [
+       "Edad",
+       "30"
+      ],
+      [
+       "Cita",
+       "Martes, 10:00"
+      ]
+     ],
+     "question": "Яка в Пабло національність?",
+     "right": "Марокканська",
+     "wrong": [
+      "Іспанська за народженням",
+      "Португальська за документами"
+     ],
+     "why": "Nacionalidad: marroquí. Це марокканська."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Oficina",
+     "body": "Hola, Pablo. Su cita es el martes a las diez. Traiga el pasaporte y la copia. Hasta el martes.",
+     "question": "Що треба принести на візит?",
+     "right": "Паспорт і копію",
+     "wrong": [
+      "Лише формуляр і дві фотографії",
+      "Тільки ручку та підписаний папір"
+     ],
+     "why": "Traiga el pasaporte y la copia: принесіть паспорт і копію."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що в тебе є запис.",
+     "right": "Tengo cita a las diez.",
+     "wrong": [
+      "Tengo llave a las diez.",
+      "Tengo luz a las diez."
+     ],
+     "why": "Є запис: Tengo cita."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Firme aquí» означає «підпишіть тут».",
+     "answer": true,
+     "why": "Firme aquí: підпишіть тут."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Me falta un documento",
+       "мені бракує документа"
+      ],
+      [
+       "Tengo cita",
+       "маю запис"
+      ],
+      [
+       "La fecha",
+       "дата"
+      ],
+      [
+       "El pasaporte",
+       "паспорт"
+      ]
+     ],
+     "why": "Слова й фрази в офісі."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай працівниці.",
+     "dialogue": [
+      [
+       "Funcionaria",
+       "Rellene el formulario, por favor."
+      ]
+     ],
+     "right": "Vale. ¿Dónde pongo la fecha?",
+     "wrong": [
+      "Son las tres.",
+      "Hasta el lunes."
+     ],
+     "why": "Працівниця просить заповнити формуляр. Відповідаємо: Vale. ¿Dónde pongo la fecha?"
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Мені потрібен запис на вівторок». Почни зі слова «Necesito».",
+     "sentence": "Necesito una cita para el martes",
+     "why": "Спершу necesito una cita, потім para el martes."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Mi [cita|gracias|hola] es el martes.",
+     "why": "La cita: запис."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази в офісі.",
+     "right": [
+      "Firme aquí",
+      "La fecha",
+      "El pasaporte"
+     ],
+     "wrong": [
+      "La parada",
+      "Un billete"
+     ],
+     "why": "Firme aquí, fecha, pasaporte: в офісі."
+    }
+   ]
+  },
+  {
+   "title": "Офіс: практика",
+   "goal": "Закріпити слова про папери, запис і формуляр.",
+   "repeat": [
+    "Una fotocopia",
+    "Lo traigo mañana",
+    "En mayúsculas",
+    "El boli",
+    "La cita",
+    "La oficina",
+    "La firma",
+    "Tengo todo aquí"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El boli» — це ручка.",
+     "answer": true,
+     "why": "El boli: ручка."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Папери чи запис?",
+     "groups": {
+      "Папери": [
+       "El pasaporte",
+       "La foto",
+       "La copia"
+      ],
+      "Запис": [
+       "La cita",
+       "La oficina",
+       "Tengo cita"
+      ]
+     },
+     "why": "Pasaporte, foto, copia: папери. Cita, oficina, tengo cita: запис."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "Lo traigo {mañana}.",
+      "Escribo {en} mayúsculas.",
+      "Tengo {cita} a las diez."
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Mañana, en, cita. Gracias тут не підходить."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що все з собою. Що скажеш?",
+     "right": "Tengo todo aquí, gracias.",
+     "wrong": [
+      "Tengo luz aquí, gracias.",
+      "Tengo sed aquí, gracias."
+     ],
+     "why": "Усе є: Tengo todo aquí."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш ксерокопію.",
+     "right": "Una fotocopia, por favor.",
+     "wrong": [
+      "Una nevera, por favor.",
+      "Una silla, por favor."
+     ],
+     "why": "Ксерокопія: una fotocopia."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай працівникові.",
+     "dialogue": [
+      [
+       "Funcionario",
+       "Firme aquí, por favor."
+      ]
+     ],
+     "right": "Vale. ¿Dónde está el boli?",
+     "wrong": [
+      "Son las dos.",
+      "Hoy es lunes."
+     ],
+     "why": "Працівник просить підписати. Відповідаємо: Vale. ¿Dónde está el boli?"
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «підпис». Слово починається на f.",
+     "sentence": "La ___ está en el papel.",
+     "answers": [
+      "firma"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Firma: підпис."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La firma",
+       "підпис"
+      ],
+      [
+       "La cita",
+       "запис"
+      ],
+      [
+       "La oficina",
+       "офіс"
+      ],
+      [
+       "Una fotocopia",
+       "ксерокопія"
+      ]
+     ],
+     "why": "Слова з офісу."
+    }
+   ]
+  }
+ ]
+}

@@ -12,3 +12,5 @@ anden
 linea
 CafeSol
 аче
+boli
+Boli
