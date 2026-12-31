@@ -1,0 +1,1318 @@
+{
+ "id": "es-a0-u023",
+ "lessons": [
+  {
+   "title": "Ранок",
+   "goal": "Сказати, як починається твій ранок.",
+   "repeat": [
+    "Buenos días",
+    "Hoy trabajo",
+    "Tengo prisa"
+   ],
+   "words": [
+    {
+     "cs": "Me levanto",
+     "uk": "встаю",
+     "say": "ме леванто",
+     "exCs": "Me levanto a las siete.",
+     "exUk": "Я встаю о сьомій."
+    },
+    {
+     "cs": "Me ducho",
+     "uk": "приймаю душ",
+     "say": "ме дучо",
+     "exCs": "Me ducho y desayuno.",
+     "exUk": "Я приймаю душ і снідаю."
+    },
+    {
+     "cs": "Desayuno",
+     "uk": "снідаю",
+     "say": "десайуно",
+     "exCs": "Desayuno pan y café.",
+     "exUk": "Я снідаю хлібом і кавою."
+    },
+    {
+     "cs": "Por la mañana",
+     "uk": "вранці",
+     "say": "пор ла маньяна",
+     "exCs": "Por la mañana tengo prisa.",
+     "exUk": "Вранці я поспішаю."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш сусідці, що встаєш о сьомій.",
+     "right": "Me levanto a las siete.",
+     "wrong": [
+      "Me levanto la cena y el pan.",
+      "Me levanto el agua y el café."
+     ],
+     "why": "Встаю: me levanto."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Me levanto",
+       "встаю"
+      ],
+      [
+       "Me ducho",
+       "приймаю душ"
+      ],
+      [
+       "Desayuno",
+       "снідаю"
+      ],
+      [
+       "Por la mañana",
+       "вранці"
+      ]
+     ],
+     "why": "Чотири слова про ранок."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти поспішаєш і кажеш, що приймаєш душ.",
+     "right": "Tengo prisa, me ducho.",
+     "wrong": [
+      "Tengo prisa, la cena y el pan.",
+      "Tengo prisa, el café y la luz."
+     ],
+     "why": "Приймаю душ: me ducho."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Por la mañana» означає «ввечері».",
+     "answer": false,
+     "why": "Por la mañana: вранці, а не ввечері."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "Buenos días, Pablo. Hoy trabajas, ¿no?"
+      ]
+     ],
+     "right": "Sí, hoy trabajo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусідка питає про роботу. Відповідаємо: Sí, hoy trabajo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «снідаю». Слово починається на d.",
+     "sentence": "___ pan y café.",
+     "answers": [
+      "desayuno"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Снідаю: desayuno."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Me ducho|Gracias|Hola] y desayuno.",
+     "why": "Me ducho: приймаю душ."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про ранок.",
+     "right": [
+      "Me levanto",
+      "Me ducho",
+      "Desayuno"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Me levanto, me ducho, desayuno: про ранок."
+    }
+   ]
+  },
+  {
+   "title": "Їжа й питво",
+   "goal": "Сказати, що ти їси й п’єш і коли вечеряєш.",
+   "repeat": [
+    "Por favor",
+    "Gracias",
+    "Quiero"
+   ],
+   "words": [
+    {
+     "cs": "Como",
+     "uk": "їм",
+     "say": "ком",
+     "exCs": "Como pan y fruta.",
+     "exUk": "Я їм хліб і фрукти."
+    },
+    {
+     "cs": "Bebo",
+     "uk": "п’ю",
+     "say": "бебо",
+     "exCs": "Bebo agua, gracias.",
+     "exUk": "Я п’ю воду, дякую."
+    },
+    {
+     "cs": "Ceno",
+     "uk": "вечеряю",
+     "say": "сено",
+     "exCs": "Ceno en casa.",
+     "exUk": "Я вечеряю вдома."
+    },
+    {
+     "cs": "Por la noche",
+     "uk": "увечері",
+     "say": "пор ла ноче",
+     "exCs": "Por la noche ceno.",
+     "exUk": "Увечері я вечеряю."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Como",
+       "їм"
+      ],
+      [
+       "Bebo",
+       "п’ю"
+      ],
+      [
+       "Ceno",
+       "вечеряю"
+      ],
+      [
+       "Por la noche",
+       "увечері"
+      ]
+     ],
+     "why": "Чотири слова про їжу й час."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Тебе питають, що ти п’єш. Ти п’єш воду.",
+     "right": "Bebo agua, gracias.",
+     "wrong": [
+      "Bebo la silla, gracias.",
+      "Bebo la cama, gracias."
+     ],
+     "why": "П’ю: bebo."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що їси хліб і фрукти.",
+     "right": "Como pan y fruta.",
+     "wrong": [
+      "Como la silla y la luz.",
+      "Como la cama y la parada."
+     ],
+     "why": "Як сказати «їм»: слово como."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Café o agua?"
+      ]
+     ],
+     "right": "Agua, por favor.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що ти хочеш. Відповідаємо: Agua, por favor."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Ceno» означає «снідаю».",
+     "answer": false,
+     "why": "Ceno: вечеряю, а снідаю: desayuno."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «хочу». Слово починається на q.",
+     "sentence": "___ un café, por favor.",
+     "answers": [
+      "quiero"
+     ],
+     "hint": "Шість літер.",
+     "why": "Хочу: quiero."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери, що робиш з їжею й питвом.",
+     "right": [
+      "Como",
+      "Bebo",
+      "Ceno"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Como, bebo, ceno: їм, п’ю, вечеряю."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Por la noche|Gracias|Hola] ceno en casa.",
+     "why": "Por la noche: увечері."
+    }
+   ]
+  },
+  {
+   "title": "Ранок і їжа: практика",
+   "goal": "Закріпити слова про ранок, їжу й питво.",
+   "repeat": [
+    "Me levanto",
+    "Me ducho",
+    "Desayuno",
+    "Por la mañana",
+    "Como",
+    "Bebo",
+    "Ceno",
+    "Por la noche"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Bebo» означає «п’ю».",
+     "answer": true,
+     "why": "Bebo: п’ю."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Cuándo cenas?",
+      "Pablo: Por la noche ceno.",
+      "Marta: ¿Y el desayuno?",
+      "Pablo: Por la mañana desayuno."
+     ],
+     "why": "Спершу питання про вечерю й відповідь, далі питання про сніданок і відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Me levanto",
+       "встаю"
+      ],
+      [
+       "Me ducho",
+       "приймаю душ"
+      ],
+      [
+       "Como",
+       "їм"
+      ],
+      [
+       "Bebo",
+       "п’ю"
+      ],
+      [
+       "Por la noche",
+       "увечері"
+      ]
+     ],
+     "why": "Слова про ранок і їжу."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що вранці снідаєш.",
+     "right": "Por la mañana desayuno.",
+     "wrong": [
+      "Por la mañana ceno la silla.",
+      "Por la mañana bebo la cama."
+     ],
+     "why": "Вранці снідаю: por la mañana desayuno."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «увечері». Слово починається на n.",
+     "sentence": "Por la ___ ceno en casa.",
+     "answers": [
+      "noche"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Увечері: por la noche."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Como|Gracias|Hola] pan y fruta.",
+     "why": "Як сказати «їм»: слово como."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що встаєш і приймаєш душ.",
+     "right": "Me levanto y me ducho.",
+     "wrong": [
+      "Me levanto y la cena y el pan.",
+      "Me levanto y la luz y la cama."
+     ],
+     "why": "Встаю й приймаю душ: me levanto, me ducho."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про ранок.",
+     "right": [
+      "Me levanto",
+      "Me ducho",
+      "Desayuno"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Me levanto, me ducho, desayuno: про ранок."
+    }
+   ]
+  },
+  {
+   "title": "Вдома",
+   "goal": "Сказати, що ти робиш удома: прибираєш, перуєш, відпочиваєш.",
+   "repeat": [
+    "La casa",
+    "La ropa",
+    "Estoy cansado"
+   ],
+   "words": [
+    {
+     "cs": "Limpio",
+     "uk": "прибираю",
+     "say": "лімпіо",
+     "exCs": "Limpio la casa.",
+     "exUk": "Я прибираю дім."
+    },
+    {
+     "cs": "Lavo la ropa",
+     "uk": "перу одяг",
+     "say": "лаво ла ропа",
+     "exCs": "Lavo la ropa hoy.",
+     "exUk": "Я перу одяг сьогодні."
+    },
+    {
+     "cs": "Hago la cama",
+     "uk": "застеляю ліжко",
+     "say": "аго ла кама",
+     "exCs": "Hago la cama por la mañana.",
+     "exUk": "Я застеляю ліжко вранці."
+    },
+    {
+     "cs": "Descanso",
+     "uk": "відпочиваю",
+     "say": "дескансо",
+     "exCs": "Descanso en casa.",
+     "exUk": "Я відпочиваю вдома."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Hago la cama» означає «застеляю ліжко».",
+     "answer": true,
+     "why": "Hago la cama: застеляю ліжко."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що перуєш одяг.",
+     "right": "Lavo la ropa hoy.",
+     "wrong": [
+      "Lavo la cama y la luz hoy.",
+      "Lavo la silla y el pan hoy."
+     ],
+     "why": "Перу одяг: lavo la ropa."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Limpio",
+       "прибираю"
+      ],
+      [
+       "Lavo la ropa",
+       "перу одяг"
+      ],
+      [
+       "Hago la cama",
+       "застеляю ліжко"
+      ],
+      [
+       "Descanso",
+       "відпочиваю"
+      ]
+     ],
+     "why": "Чотири фрази про дім."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти втомився й кажеш, що відпочиваєш.",
+     "right": "Estoy cansado, descanso.",
+     "wrong": [
+      "Estoy cansado, lavo el pan y la luz.",
+      "Estoy cansado, limpio la silla y la cena."
+     ],
+     "why": "Відпочиваю: descanso."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Vecina",
+       "Pablo, ¿qué haces hoy?"
+      ]
+     ],
+     "right": "Limpio la casa.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Сусідка питає, що ти робиш. Відповідаємо: Limpio la casa."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «прибираю». Слово починається на l.",
+     "sentence": "___ la casa hoy.",
+     "answers": [
+      "limpio"
+     ],
+     "hint": "Шість літер.",
+     "why": "Прибираю: limpio."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери, що робиш удома.",
+     "right": [
+      "Limpio",
+      "Lavo la ropa",
+      "Descanso"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Limpio, lavo la ropa, descanso: що робиш удома."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Hago la cama|Gracias|Hola] por la mañana.",
+     "why": "Hago la cama: застеляю ліжко."
+    }
+   ]
+  },
+  {
+   "title": "Вулиця й покупки",
+   "goal": "Сказати, коли виходиш з дому, повертаєшся й купуєш.",
+   "repeat": [
+    "Perdone",
+    "Un momento",
+    "Hoy trabajo"
+   ],
+   "words": [
+    {
+     "cs": "Salgo de casa",
+     "uk": "виходжу з дому",
+     "say": "сальго де каса",
+     "exCs": "Salgo de casa a las ocho.",
+     "exUk": "Я виходжу з дому о восьмій."
+    },
+    {
+     "cs": "Vuelvo a casa",
+     "uk": "повертаюся додому",
+     "say": "буельво а каса",
+     "exCs": "Vuelvo a casa por la tarde.",
+     "exUk": "Я повертаюся додому по обіді."
+    },
+    {
+     "cs": "Compro",
+     "uk": "купую",
+     "say": "компро",
+     "exCs": "Compro pan.",
+     "exUk": "Я купую хліб."
+    },
+    {
+     "cs": "Por la tarde",
+     "uk": "по обіді",
+     "say": "пор ла тарде",
+     "exCs": "Por la tarde compro pan.",
+     "exUk": "По обіді я купую хліб."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що по обіді купуєш хліб.",
+     "right": "Por la tarde compro pan.",
+     "wrong": [
+      "Por la tarde compro la luz y la silla.",
+      "Por la tarde vuelvo la silla y el pan."
+     ],
+     "why": "По обіді купую хліб: por la tarde compro pan."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що виходиш з дому о восьмій.",
+     "right": "Salgo de casa a las ocho.",
+     "wrong": [
+      "Salgo de casa la silla y el pan.",
+      "Salgo de casa la cena y la luz."
+     ],
+     "why": "Виходжу з дому: salgo de casa."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Salgo de casa",
+       "виходжу з дому"
+      ],
+      [
+       "Vuelvo a casa",
+       "повертаюся додому"
+      ],
+      [
+       "Compro",
+       "купую"
+      ],
+      [
+       "Por la tarde",
+       "по обіді"
+      ]
+     ],
+     "why": "Чотири слова про вулицю."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Vuelvo a casa» означає «виходжу з дому».",
+     "answer": false,
+     "why": "Vuelvo a casa: повертаюся додому."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Colega",
+       "Pablo, ¿trabajas hoy?"
+      ]
+     ],
+     "right": "Sí, hoy trabajo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Колега питає про роботу. Відповідаємо: Sí, hoy trabajo."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Vuelvo a casa|Gracias|Hola] por la tarde.",
+     "why": "Vuelvo a casa: повертаюся додому."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «купую». Слово починається на c.",
+     "sentence": "Perdone, un momento. ___ pan.",
+     "answers": [
+      "compro"
+     ],
+     "hint": "Шість літер.",
+     "why": "Купую: compro."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про вулицю.",
+     "right": [
+      "Salgo de casa",
+      "Vuelvo a casa",
+      "Compro"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Salgo de casa, vuelvo a casa, compro: про вулицю."
+    }
+   ]
+  },
+  {
+   "title": "Дім і вулиця: практика",
+   "goal": "Закріпити слова про дім і вулицю.",
+   "repeat": [
+    "Limpio",
+    "Lavo la ropa",
+    "Hago la cama",
+    "Descanso",
+    "Salgo de casa",
+    "Vuelvo a casa",
+    "Compro",
+    "Por la tarde"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Limpio",
+       "прибираю"
+      ],
+      [
+       "Lavo la ropa",
+       "перу одяг"
+      ],
+      [
+       "Hago la cama",
+       "застеляю ліжко"
+      ],
+      [
+       "Compro",
+       "купую"
+      ],
+      [
+       "Vuelvo a casa",
+       "повертаюся додому"
+      ]
+     ],
+     "why": "Слова про дім і вулицю."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Cuándo sales de casa?",
+      "Pablo: Salgo de casa a las ocho.",
+      "Marta: ¿Y cuándo vuelves?",
+      "Pablo: Vuelvo a casa por la tarde."
+     ],
+     "why": "Спершу питання, коли виходиш, і відповідь, далі питання, коли повертаєшся, і відповідь."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Descanso» означає «відпочиваю».",
+     "answer": true,
+     "why": "Descanso: відпочиваю."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що застеляєш ліжко.",
+     "right": "Hago la cama.",
+     "wrong": [
+      "Hago la cena y la luz y la silla.",
+      "Hago la parada y el pan y la luz."
+     ],
+     "why": "Застеляю ліжко: hago la cama."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «купую». Слово починається на c.",
+     "sentence": "___ pan por la tarde.",
+     "answers": [
+      "compro"
+     ],
+     "hint": "Шість літер.",
+     "why": "Купую: compro."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Lavo la ropa|Gracias|Hola] hoy.",
+     "why": "Lavo la ropa: перу одяг."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дім і вулицю.",
+     "right": [
+      "Hago la cama",
+      "Descanso",
+      "Salgo de casa"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Hago la cama, descanso, salgo de casa: про дім і вулицю."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що прибираєш дім.",
+     "right": "Limpio la casa.",
+     "wrong": [
+      "Limpio el pan y la luz y la silla.",
+      "Limpio la cena y la parada y el café."
+     ],
+     "why": "Прибираю дім: limpio la casa."
+    }
+   ]
+  },
+  {
+   "title": "Вечір",
+   "goal": "Сказати, що ти робиш увечері: дивишся телевізор, читаєш, лягаєш спати.",
+   "repeat": [
+    "Buenas noches",
+    "Estoy cansado",
+    "Perdone"
+   ],
+   "words": [
+    {
+     "cs": "Me acuesto",
+     "uk": "лягаю спати",
+     "say": "ме акуесто",
+     "exCs": "Me acuesto a las once.",
+     "exUk": "Я лягаю спати об одинадцятій."
+    },
+    {
+     "cs": "Duermo",
+     "uk": "сплю",
+     "say": "дуермо",
+     "exCs": "Duermo bien.",
+     "exUk": "Я добре сплю."
+    },
+    {
+     "cs": "Miro la tele",
+     "uk": "дивлюся телевізор",
+     "say": "міро ла теле",
+     "exCs": "Miro la tele en casa.",
+     "exUk": "Я дивлюся телевізор удома."
+    },
+    {
+     "cs": "Leo",
+     "uk": "читаю",
+     "say": "лео",
+     "exCs": "Leo un mensaje.",
+     "exUk": "Я читаю повідомлення."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Estoy cansada. Buenas noches, Pablo."
+      ]
+     ],
+     "right": "Buenas noches, Marta.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта прощається на ніч. Відповідаємо: Buenas noches, Marta."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Me acuesto",
+       "лягаю спати"
+      ],
+      [
+       "Duermo",
+       "сплю"
+      ],
+      [
+       "Miro la tele",
+       "дивлюся телевізор"
+      ],
+      [
+       "Leo",
+       "читаю"
+      ]
+     ],
+     "why": "Чотири слова про вечір."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти втомився й кажеш, що лягаєш спати.",
+     "right": "Estoy cansado, me acuesto.",
+     "wrong": [
+      "Estoy cansado, la silla y la luz.",
+      "Estoy cansado, la cena y el pan."
+     ],
+     "why": "Лягаю спати: me acuesto."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Duermo» означає «сплю».",
+     "answer": true,
+     "why": "Duermo: сплю."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що читаєш повідомлення.",
+     "right": "Perdone, leo un mensaje.",
+     "wrong": [
+      "Perdone, leo la silla y la cama.",
+      "Perdone, leo el pan y la luz."
+     ],
+     "why": "Читаю повідомлення: leo un mensaje."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «читаю». Слово починається на l.",
+     "sentence": "___ un mensaje de Marta.",
+     "answers": [
+      "leo"
+     ],
+     "hint": "Три літери.",
+     "why": "Читаю: leo."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери вечірні фрази.",
+     "right": [
+      "Me acuesto",
+      "Duermo",
+      "Miro la tele"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Me acuesto, duermo, miro la tele: вечірні фрази."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Por la noche [miro la tele|gracias|hola] en casa.",
+     "why": "Miro la tele: дивлюся телевізор."
+    }
+   ]
+  },
+  {
+   "title": "Як часто?",
+   "goal": "Сказати, як часто ти щось робиш: щодня, завжди, іноді, ніколи.",
+   "repeat": [
+    "Hoy trabajo",
+    "Tengo prisa",
+    "Por favor"
+   ],
+   "words": [
+    {
+     "cs": "Todos los días",
+     "uk": "щодня",
+     "say": "тодос лос діас",
+     "exCs": "Todos los días trabajo.",
+     "exUk": "Щодня я працюю."
+    },
+    {
+     "cs": "Siempre",
+     "uk": "завжди",
+     "say": "с’ємпре",
+     "exCs": "Siempre desayuno en casa.",
+     "exUk": "Я завжди снідаю вдома."
+    },
+    {
+     "cs": "A veces",
+     "uk": "іноді",
+     "say": "а бесес",
+     "exCs": "A veces compro pan.",
+     "exUk": "Іноді я купую хліб."
+    },
+    {
+     "cs": "Nunca",
+     "uk": "ніколи",
+     "say": "нунка",
+     "exCs": "Nunca bebo café por la noche.",
+     "exUk": "Я ніколи не п’ю каву ввечері."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що завжди снідаєш удома.",
+     "right": "Siempre desayuno en casa.",
+     "wrong": [
+      "Siempre desayuno la silla y la luz.",
+      "Siempre desayuno el pan y la cama."
+     ],
+     "why": "Завжди снідаю вдома: siempre desayuno en casa."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти кажеш, що іноді купуєш хліб.",
+     "right": "A veces compro pan.",
+     "wrong": [
+      "A veces compro la silla y la luz.",
+      "A veces compro la cama y la cena."
+     ],
+     "why": "Іноді купую хліб: a veces compro pan."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Todos los días",
+       "щодня"
+      ],
+      [
+       "Siempre",
+       "завжди"
+      ],
+      [
+       "A veces",
+       "іноді"
+      ],
+      [
+       "Nunca",
+       "ніколи"
+      ]
+     ],
+     "why": "Чотири слова про те, як часто."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Nunca» означає «завжди».",
+     "answer": false,
+     "why": "Nunca: ніколи, а завжди: siempre."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай колезі.",
+     "dialogue": [
+      [
+       "Colega",
+       "¿Trabajas hoy?"
+      ]
+     ],
+     "right": "Sí, hoy trabajo.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Колега питає про роботу. Відповідаємо: Sí, hoy trabajo."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ніколи». Слово починається на n.",
+     "sentence": "___ bebo café por la noche.",
+     "answers": [
+      "nunca"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Ніколи: nunca."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Todos los días|Gracias|Hola] trabajo.",
+     "why": "Todos los días: щодня."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про те, як часто.",
+     "right": [
+      "Siempre",
+      "A veces",
+      "Nunca"
+     ],
+     "wrong": [
+      "Por favor",
+      "Tengo prisa"
+     ],
+     "why": "Siempre, a veces, nunca: як часто."
+    }
+   ]
+  },
+  {
+   "title": "Мій день: повідомлення",
+   "goal": "Прочитати повідомлення про щоденні справи.",
+   "repeat": [
+    "Me levanto",
+    "Desayuno",
+    "Por la tarde",
+    "Me acuesto",
+    "Duermo",
+    "Siempre",
+    "A veces",
+    "Nunca"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Marta",
+     "body": "Hola, Pablo. Me levanto a las siete y desayuno. Por la tarde compro pan. ¿Y tú?",
+     "question": "Що Марта робить по обіді?",
+     "right": "Купує хліб",
+     "wrong": [
+      "Миє вікна й лягає спати",
+      "Дивиться телевізор до ночі"
+     ],
+     "why": "Por la tarde compro pan: по обіді купую хліб."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Todos los días",
+       "щодня"
+      ],
+      [
+       "Siempre",
+       "завжди"
+      ],
+      [
+       "A veces",
+       "іноді"
+      ],
+      [
+       "Nunca",
+       "ніколи"
+      ],
+      [
+       "Me acuesto",
+       "лягаю спати"
+      ]
+     ],
+     "why": "Слова про розпорядок дня."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Vecino",
+     "body": "Buenas noches. Siempre me acuesto tarde. A veces leo un mensaje y miro la tele. Nunca duermo bien.",
+     "question": "Що сусід робить іноді?",
+     "right": "Читає й дивиться телевізор",
+     "wrong": [
+      "Прибирає всю квартиру й готує вечерю",
+      "Купує хліб і йде гуляти надвір"
+     ],
+     "why": "A veces leo y miro la tele: іноді читаю й дивлюся телевізор."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«A veces» означає «іноді».",
+     "answer": true,
+     "why": "A veces: іноді."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "¿Cuándo te acuestas?"
+      ]
+     ],
+     "right": "Me acuesto a las once.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, коли ти лягаєш спати. Відповідаємо: Me acuesto a las once."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що ніколи не п’єш каву ввечері.",
+     "right": "Nunca bebo café por la noche.",
+     "wrong": [
+      "Nunca bebo la silla por la noche.",
+      "Nunca bebo la cama por la noche."
+     ],
+     "why": "Ніколи не п’ю каву ввечері: nunca bebo café por la noche."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Я завжди снідаю вдома». Почни зі слова «Siempre».",
+     "sentence": "Siempre desayuno en casa",
+     "why": "Спершу siempre, потім desayuno, потім en casa."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Duermo|Gracias|Hola] bien por la noche.",
+     "why": "Duermo: сплю."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про те, як часто.",
+     "right": [
+      "Siempre",
+      "A veces",
+      "Nunca"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Siempre, a veces, nunca: як часто."
+    }
+   ]
+  },
+  {
+   "title": "День від ранку до ночі: практика",
+   "goal": "Закріпити слова про щоденні дії.",
+   "repeat": [
+    "Lavo la ropa",
+    "Hago la cama",
+    "Descanso",
+    "Compro",
+    "Por la tarde",
+    "Me acuesto",
+    "Miro la tele",
+    "Leo"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Compro» означає «купую».",
+     "answer": true,
+     "why": "Compro: купую."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Вранці чи ввечері?",
+     "groups": {
+      "Вранці": [
+       "Me levanto",
+       "Me ducho",
+       "Desayuno"
+      ],
+      "Ввечері": [
+       "Me acuesto",
+       "Miro la tele",
+       "Duermo"
+      ]
+     },
+     "why": "Me levanto, me ducho, desayuno: вранці. Me acuesto, miro la tele, duermo: ввечері."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "{Lavo} la ropa hoy.",
+      "{Hago} la cama.",
+      "{Leo} un mensaje."
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Lavo, hago, leo. Gracias тут не підходить."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Compro",
+       "купую"
+      ],
+      [
+       "Descanso",
+       "відпочиваю"
+      ],
+      [
+       "Leo",
+       "читаю"
+      ],
+      [
+       "Me acuesto",
+       "лягаю спати"
+      ]
+     ],
+     "why": "Слова про день."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти кажеш, що по обіді відпочиваєш.",
+     "right": "Por la tarde descanso.",
+     "wrong": [
+      "Por la tarde la silla y la cena.",
+      "Por la tarde el pan y la parada."
+     ],
+     "why": "По обіді відпочиваю: por la tarde descanso."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дивлюся». Слово починається на m.",
+     "sentence": "___ la tele por la noche.",
+     "answers": [
+      "miro"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Дивлюся: miro."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай подрузі.",
+     "dialogue": [
+      [
+       "Marta",
+       "Buenas noches. ¿Qué haces?"
+      ]
+     ],
+     "right": "Miro la tele.",
+     "wrong": [
+      "Son las tres de la tarde.",
+      "Hasta el lunes, adiós."
+     ],
+     "why": "Марта питає, що ти робиш. Відповідаємо: Miro la tele."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери, що робиш удома.",
+     "right": [
+      "Lavo la ropa",
+      "Hago la cama",
+      "Descanso"
+     ],
+     "wrong": [
+      "La silla",
+      "La luz"
+     ],
+     "why": "Lavo la ropa, hago la cama, descanso: що робиш удома."
+    }
+   ]
+  }
+ ]
+}
