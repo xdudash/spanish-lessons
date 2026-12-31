@@ -1,0 +1,1333 @@
+{
+ "id": "es-a0-u013",
+ "lessons": [
+  {
+   "title": "Дім і кімнати",
+   "goal": "Назвати кімнати в домі й показати, де що.",
+   "repeat": [
+    "Aquí",
+    "Allí",
+    "Al lado",
+    "Cerca"
+   ],
+   "words": [
+    {
+     "cs": "La casa",
+     "uk": "дім",
+     "say": "ла каса",
+     "exCs": "La casa está cerca.",
+     "exUk": "Дім близько."
+    },
+    {
+     "cs": "La cocina",
+     "uk": "кухня",
+     "say": "ла косіна",
+     "exCs": "La cocina está allí.",
+     "exUk": "Кухня там."
+    },
+    {
+     "cs": "El salón",
+     "uk": "вітальня",
+     "say": "ель салон",
+     "exCs": "El salón es grande.",
+     "exUk": "Вітальня велика."
+    },
+    {
+     "cs": "El dormitorio",
+     "uk": "спальня",
+     "say": "ель дорміторіо",
+     "exCs": "El dormitorio está aquí.",
+     "exUk": "Спальня тут."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти показуєш гостю, де готують їжу.",
+     "right": "Aquí está la cocina.",
+     "wrong": [
+      "Aquí está la parada.",
+      "Aquí está el billete."
+     ],
+     "why": "Кухня: la cocina."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La casa",
+       "дім"
+      ],
+      [
+       "La cocina",
+       "кухня"
+      ],
+      [
+       "El salón",
+       "вітальня"
+      ],
+      [
+       "El dormitorio",
+       "спальня"
+      ]
+     ],
+     "why": "Чотири слова про дім."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Де ти спиш?",
+     "right": "En el dormitorio.",
+     "wrong": [
+      "En la cocina.",
+      "En la parada."
+     ],
+     "why": "Спимо у спальні: el dormitorio."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El salón» означає «вітальня».",
+     "answer": true,
+     "why": "El salón: вітальня."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Señora",
+       "¿Dónde está la cocina?"
+      ]
+     ],
+     "right": "Está allí, al lado del salón.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta mañana."
+     ],
+     "why": "Сусідка питає, де кухня. Відповідаємо: Está allí, al lado del salón."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «дім». Слово починається на c.",
+     "sentence": "Mi ___ está cerca.",
+     "answers": [
+      "casa"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Casa: дім."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Aquí está [la cocina|gracias|hola].",
+     "why": "La cocina: кухня."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери кімнати.",
+     "right": [
+      "La cocina",
+      "El salón",
+      "El dormitorio"
+     ],
+     "wrong": [
+      "Un billete",
+      "La parada"
+     ],
+     "why": "Cocina, salón, dormitorio: кімнати."
+    }
+   ]
+  },
+  {
+   "title": "Кімната, ліжко, вікно",
+   "goal": "Описати кімнату: ліжко, вікно, балкон.",
+   "repeat": [
+    "Hay",
+    "Perdone",
+    "Aquí",
+    "Son las dos"
+   ],
+   "words": [
+    {
+     "cs": "La habitación",
+     "uk": "кімната",
+     "say": "ла абітасьйон",
+     "exCs": "La habitación es pequeña.",
+     "exUk": "Кімната маленька."
+    },
+    {
+     "cs": "La cama",
+     "uk": "ліжко",
+     "say": "ла кама",
+     "exCs": "La cama está allí.",
+     "exUk": "Ліжко там."
+    },
+    {
+     "cs": "La ventana",
+     "uk": "вікно",
+     "say": "ла бентана",
+     "exCs": "La ventana está abierta.",
+     "exUk": "Вікно відчинене."
+    },
+    {
+     "cs": "El balcón",
+     "uk": "балкон",
+     "say": "ель балькон",
+     "exCs": "Hay balcón.",
+     "exUk": "Є балкон."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La habitación",
+       "кімната"
+      ],
+      [
+       "La cama",
+       "ліжко"
+      ],
+      [
+       "La ventana",
+       "вікно"
+      ],
+      [
+       "El balcón",
+       "балкон"
+      ]
+     ],
+     "why": "Чотири слова про кімнату."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, де кімната. Ви на «ви».",
+     "right": "Perdone, ¿dónde está la habitación?",
+     "wrong": [
+      "Perdone, ¿dónde está la hora?",
+      "Perdone, ¿cuánto es la habitación?"
+     ],
+     "why": "Де кімната: ¿Dónde está la habitación?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La cama» означає «вікно».",
+     "answer": false,
+     "why": "La cama: ліжко. Вікно: la ventana."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш відкрити вікно. Яке слово потрібне?",
+     "right": "La ventana",
+     "wrong": [
+      "La cama",
+      "El balcón"
+     ],
+     "why": "Вікно: la ventana."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідові.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿Hay balcón?"
+      ]
+     ],
+     "right": "Sí, hay balcón.",
+     "wrong": [
+      "Son las dos.",
+      "Dos billetes, por favor."
+     ],
+     "why": "Пабло питає про балкон. Відповідаємо: Sí, hay balcón."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ліжко». Слово починається на c.",
+     "sentence": "La ___ está allí.",
+     "answers": [
+      "cama"
+     ],
+     "hint": "Чотири літери.",
+     "why": "Cama: ліжко."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La [ventana|gracias|hola] está aquí.",
+     "why": "La ventana: вікно."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про кімнату.",
+     "right": [
+      "La habitación",
+      "La cama",
+      "La ventana"
+     ],
+     "wrong": [
+      "Un sello",
+      "Correos"
+     ],
+     "why": "Habitación, cama, ventana: про кімнату."
+    }
+   ]
+  },
+  {
+   "title": "Дім: практика",
+   "goal": "Показати кімнати й назвати, що в них є.",
+   "repeat": [
+    "La casa",
+    "La cocina",
+    "El salón",
+    "El dormitorio",
+    "La habitación",
+    "La cama",
+    "La ventana",
+    "El balcón"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Marta: ¿Dónde está el dormitorio?",
+      "Pablo: Está aquí, al lado.",
+      "Marta: ¿Y la cocina?",
+      "Pablo: Está allí."
+     ],
+     "why": "Спершу питання про спальню, потім відповідь, а далі питання про кухню."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La casa",
+       "дім"
+      ],
+      [
+       "La cocina",
+       "кухня"
+      ],
+      [
+       "El salón",
+       "вітальня"
+      ],
+      [
+       "El dormitorio",
+       "спальня"
+      ],
+      [
+       "La cama",
+       "ліжко"
+      ]
+     ],
+     "why": "Слова про дім."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти показуєш, де спальня.",
+     "right": "Aquí está el dormitorio.",
+     "wrong": [
+      "Aquí está el billete.",
+      "Aquí está la hora."
+     ],
+     "why": "Спальня: el dormitorio."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La habitación» означає «кімната».",
+     "answer": true,
+     "why": "La habitación: кімната."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «кухня». Слово починається на c.",
+     "sentence": "La ___ está allí.",
+     "answers": [
+      "cocina"
+     ],
+     "hint": "Шість літер.",
+     "why": "Cocina: кухня."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [balcón|gracias|hola] está aquí.",
+     "why": "El balcón: балкон."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти хочеш відкрити вікно. Що скажеш?",
+     "right": "Abro la ventana.",
+     "wrong": [
+      "Abro la cama.",
+      "Abro la cocina."
+     ],
+     "why": "Відкриваємо вікно: la ventana."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про дім.",
+     "right": [
+      "La casa",
+      "La cama",
+      "El balcón"
+     ],
+     "wrong": [
+      "Un billete",
+      "Correos"
+     ],
+     "why": "Casa, cama, balcón: про дім."
+    }
+   ]
+  },
+  {
+   "title": "Стілець, шафа, холодильник",
+   "goal": "Назвати речі в домі й спитати, де душ.",
+   "repeat": [
+    "Hay",
+    "Perdone",
+    "Por favor",
+    "La cocina"
+   ],
+   "words": [
+    {
+     "cs": "La silla",
+     "uk": "стілець",
+     "say": "ла сія",
+     "exCs": "La silla está aquí.",
+     "exUk": "Стілець тут."
+    },
+    {
+     "cs": "El armario",
+     "uk": "шафа",
+     "say": "ель армаріо",
+     "exCs": "El armario es grande.",
+     "exUk": "Шафа велика."
+    },
+    {
+     "cs": "La nevera",
+     "uk": "холодильник",
+     "say": "ла небера",
+     "exCs": "La nevera está en la cocina.",
+     "exUk": "Холодильник на кухні."
+    },
+    {
+     "cs": "La ducha",
+     "uk": "душ",
+     "say": "ла дуча",
+     "exCs": "¿Dónde está la ducha?",
+     "exUk": "Де душ?"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Ти шукаєш, де сісти. Що скажеш?",
+     "situation": "Ти питаєш, де душ. Ви на «ви».",
+     "right": "Perdone, ¿dónde está la ducha?",
+     "wrong": [
+      "Perdone, ¿dónde está la silla hora?",
+      "Perdone, ¿cuánto es la ducha?"
+     ],
+     "why": "Де душ: ¿Dónde está la ducha?"
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La silla",
+       "стілець"
+      ],
+      [
+       "El armario",
+       "шафа"
+      ],
+      [
+       "La nevera",
+       "холодильник"
+      ],
+      [
+       "La ducha",
+       "душ"
+      ]
+     ],
+     "why": "Чотири слова про речі в домі."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти шукаєш, де сісти. Що скажеш?",
+     "right": "¿Hay una silla?",
+     "wrong": [
+      "¿Hay una ducha?",
+      "¿Hay una nevera?"
+     ],
+     "why": "Сісти: una silla."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«La nevera» означає «холодильник».",
+     "answer": true,
+     "why": "La nevera: холодильник."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «стілець». Слово починається на s.",
+     "sentence": "Una ___, por favor.",
+     "answers": [
+      "silla"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Silla: стілець."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Señora",
+       "¿Hay armario en la habitación?"
+      ]
+     ],
+     "right": "Sí, hay armario.",
+     "wrong": [
+      "Son las tres.",
+      "Hasta mañana."
+     ],
+     "why": "Сусідка питає про шафу. Відповідаємо: Sí, hay armario."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La [nevera|gracias|hola] está en la cocina.",
+     "why": "La nevera: холодильник."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери речі в домі.",
+     "right": [
+      "La silla",
+      "El armario",
+      "La nevera"
+     ],
+     "wrong": [
+      "Un sello",
+      "Correos"
+     ],
+     "why": "Silla, armario, nevera: речі в домі."
+    }
+   ]
+  },
+  {
+   "title": "Світло, ключ, двері",
+   "goal": "Попросити ключ і відкрити чи закрити двері.",
+   "repeat": [
+    "Aquí tiene",
+    "La puerta",
+    "Por favor",
+    "Hasta el lunes"
+   ],
+   "words": [
+    {
+     "cs": "La luz",
+     "uk": "світло",
+     "say": "ла лус",
+     "exCs": "La luz está aquí.",
+     "exUk": "Світло тут."
+    },
+    {
+     "cs": "La llave",
+     "uk": "ключ",
+     "say": "ла яве",
+     "exCs": "¿Tiene la llave?",
+     "exUk": "У вас є ключ?"
+    },
+    {
+     "cs": "Abrir",
+     "uk": "відкривати",
+     "say": "абрір",
+     "exCs": "Abrir la puerta, por favor.",
+     "exUk": "Відкрийте двері, будь ласка."
+    },
+    {
+     "cs": "Cerrar",
+     "uk": "закривати",
+     "say": "серрар",
+     "exCs": "Cerrar la puerta, por favor.",
+     "exUk": "Закрийте двері, будь ласка."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Abrir» означає «закривати».",
+     "answer": false,
+     "why": "Abrir: відкривати. Закривати: cerrar."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти не можеш зайти без ключа. Скажи, що не маєш ключа.",
+     "right": "No tengo la llave.",
+     "wrong": [
+      "No tengo la hora.",
+      "No tengo la cama."
+     ],
+     "why": "Ключ: la llave."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La luz",
+       "світло"
+      ],
+      [
+       "La llave",
+       "ключ"
+      ],
+      [
+       "Abrir",
+       "відкривати"
+      ],
+      [
+       "Cerrar",
+       "закривати"
+      ]
+     ],
+     "why": "Чотири слова біля дверей."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Ти йдеш з дому й закриваєш двері. Що кажеш?",
+     "right": "Cierro la puerta.",
+     "wrong": [
+      "Cierro la cama.",
+      "Cierro la luz."
+     ],
+     "why": "Закриваємо двері: cerrar la puerta."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідові.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿Tiene la llave?"
+      ]
+     ],
+     "right": "Sí, aquí tiene la llave.",
+     "wrong": [
+      "Son las diez.",
+      "Hasta el lunes."
+     ],
+     "why": "Пабло питає про ключ. Відповідаємо: Sí, aquí tiene la llave."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «ключ». Слово починається на l.",
+     "sentence": "¿Tiene la ___?",
+     "answers": [
+      "llave"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Llave: ключ."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова біля дверей.",
+     "right": [
+      "La luz",
+      "La llave",
+      "Abrir"
+     ],
+     "wrong": [
+      "Un sello",
+      "Correos"
+     ],
+     "why": "Luz, llave, abrir: біля дверей."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Abrir|Gracias|Hola] la puerta, por favor.",
+     "why": "Abrir: відкривати."
+    }
+   ]
+  },
+  {
+   "title": "Речі в домі: практика",
+   "goal": "Попросити ключ і назвати речі в домі.",
+   "repeat": [
+    "La luz",
+    "La llave",
+    "Abrir",
+    "Cerrar",
+    "La silla",
+    "El armario",
+    "La nevera",
+    "La ducha"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "Ти вдома, на вулиці темно. Що зробиш?",
+     "right": "Enciendo la luz.",
+     "wrong": [
+      "Enciendo la silla.",
+      "Enciendo la cama."
+     ],
+     "why": "Темно: enciendo la luz."
+    },
+    {
+     "type": "dialogue_order",
+     "instruction": "Відновіть порядок реплік.",
+     "lines": [
+      "Pablo: Perdone, ¿tiene la llave?",
+      "Marta: Sí, aquí tiene.",
+      "Pablo: Gracias.",
+      "Marta: De nada."
+     ],
+     "why": "Спершу прохання про ключ, потім згода, а далі подяка й відповідь."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La luz",
+       "світло"
+      ],
+      [
+       "La llave",
+       "ключ"
+      ],
+      [
+       "La silla",
+       "стілець"
+      ],
+      [
+       "La nevera",
+       "холодильник"
+      ],
+      [
+       "La ducha",
+       "душ"
+      ]
+     ],
+     "why": "Слова про дім."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш відкрити двері. Ви на «ви».",
+     "right": "Abra la puerta, por favor.",
+     "wrong": [
+      "Abra la cama, por favor.",
+      "Abra la hora, por favor."
+     ],
+     "why": "Просимо відкрити: Abra la puerta."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Cerrar» означає «закривати».",
+     "answer": true,
+     "why": "Cerrar: закривати."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "La [silla|gracias|hola] está aquí.",
+     "why": "La silla: стілець."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «світло». Слово починається на l.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "luz"
+     ],
+     "hint": "Три літери.",
+     "why": "Luz: світло."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери слова про речі в домі.",
+     "right": [
+      "La silla",
+      "El armario",
+      "La ducha"
+     ],
+     "wrong": [
+      "Correos",
+      "Un sello"
+     ],
+     "why": "Silla, armario, ducha: речі в домі."
+    }
+   ]
+  },
+  {
+   "title": "Увімкнути й вимкнути світло",
+   "goal": "Попросити увімкнути світло й сказати, що світло зникло.",
+   "repeat": [
+    "La luz",
+    "Por favor",
+    "Hay",
+    "Son las dos"
+   ],
+   "words": [
+    {
+     "cs": "Encender la luz",
+     "uk": "увімкнути світло",
+     "say": "енсендер ла лус",
+     "exCs": "Encender la luz, por favor.",
+     "exUk": "Увімкніть світло, будь ласка."
+    },
+    {
+     "cs": "Apagar la luz",
+     "uk": "вимкнути світло",
+     "say": "апагар ла лус",
+     "exCs": "Apagar la luz, por favor.",
+     "exUk": "Вимкніть світло, будь ласка."
+    },
+    {
+     "cs": "No hay luz",
+     "uk": "немає світла",
+     "say": "но ай лус",
+     "exCs": "Aquí no hay luz.",
+     "exUk": "Тут немає світла."
+    },
+    {
+     "cs": "Se ha ido la luz",
+     "uk": "світло зникло",
+     "say": "се а ідо ла лус",
+     "exCs": "Se ha ido la luz.",
+     "exUk": "Світло зникло."
+    }
+   ],
+   "tasks": [
+    {
+     "type": "single_choice",
+     "instruction": "У домі темно. Що ти скажеш?",
+     "right": "No hay luz.",
+     "wrong": [
+      "No hay hora.",
+      "No hay cama."
+     ],
+     "why": "Немає світла: no hay luz."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти виходиш з кімнати й вимикаєш світло.",
+     "right": "Apago la luz.",
+     "wrong": [
+      "Apago la cama.",
+      "Apago la puerta."
+     ],
+     "why": "Вимикаємо світло: apago la luz."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "Encender la luz",
+       "увімкнути світло"
+      ],
+      [
+       "Apagar la luz",
+       "вимкнути світло"
+      ],
+      [
+       "No hay luz",
+       "немає світла"
+      ],
+      [
+       "Se ha ido la luz",
+       "світло зникло"
+      ]
+     ],
+     "why": "Чотири фрази про світло."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«Se ha ido la luz» означає «світло зникло».",
+     "answer": true,
+     "why": "Se ha ido la luz: світло зникло."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Señora",
+       "¿Hay luz en su casa?"
+      ]
+     ],
+     "right": "No, se ha ido la luz.",
+     "wrong": [
+      "Son las dos.",
+      "Hasta mañana."
+     ],
+     "why": "Сусідка питає про світло. Відповідаємо: No, se ha ido la luz."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «увімкнути». Слово починається на e.",
+     "sentence": "¿Puedo ___ la luz?",
+     "answers": [
+      "encender"
+     ],
+     "hint": "Вісім літер.",
+     "why": "Encender: увімкнути."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "[Apagar|Gracias|Hola] la luz, por favor.",
+     "why": "Apagar la luz: вимкнути світло."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про світло.",
+     "right": [
+      "Encender la luz",
+      "Apagar la luz",
+      "No hay luz"
+     ],
+     "wrong": [
+      "Un sello",
+      "Correos"
+     ],
+     "why": "Encender, apagar, no hay luz: про світло."
+    }
+   ]
+  },
+  {
+   "title": "Сусід і шум",
+   "goal": "Ввічливо попросити сусіда не шуміти.",
+   "repeat": [
+    "Perdone",
+    "Por favor",
+    "Dos billetes",
+    "Son las dos"
+   ],
+   "words": [
+    {
+     "cs": "El vecino",
+     "uk": "сусід",
+     "say": "ель бесіно",
+     "exCs": "El vecino está allí.",
+     "exUk": "Сусід там."
+    },
+    {
+     "cs": "Hay mucho ruido",
+     "uk": "дуже шумно",
+     "say": "ай мучо руїдо",
+     "exCs": "Perdone, hay mucho ruido.",
+     "exUk": "Перепрошую, дуже шумно."
+    },
+    {
+     "cs": "Más bajo por favor",
+     "uk": "тихіше будь ласка",
+     "say": "мас бахо пор фавор",
+     "exCs": "Más bajo, por favor.",
+     "exUk": "Тихіше, будь ласка."
+    },
+    {
+     "cs": "Qué ruido",
+     "uk": "який шум",
+     "say": "ке руїдо",
+     "exCs": "¡Qué ruido!",
+     "exUk": "Який шум!"
+    }
+   ],
+   "tasks": [
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Сусід за стіною шумить. Ти кажеш йому ввічливо.",
+     "right": "Perdone, hay mucho ruido.",
+     "wrong": [
+      "Perdone, hay mucha hora.",
+      "Perdone, hay mucho billete."
+     ],
+     "why": "Шумно: Hay mucho ruido."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "Сусід голосно слухає музику. Що скажеш?",
+     "right": "Más bajo, por favor.",
+     "wrong": [
+      "Más caro, por favor.",
+      "Más lejos, por favor."
+     ],
+     "why": "Просимо тихіше: Más bajo."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "El vecino",
+       "сусід"
+      ],
+      [
+       "Hay mucho ruido",
+       "дуже шумно"
+      ],
+      [
+       "Más bajo por favor",
+       "тихіше будь ласка"
+      ],
+      [
+       "Qué ruido",
+       "який шум"
+      ]
+     ],
+     "why": "Чотири фрази про шум."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідові.",
+     "dialogue": [
+      [
+       "Vecino",
+       "Perdone, ¿hay mucho ruido?"
+      ]
+     ],
+     "right": "Sí, lo siento. Más bajo.",
+     "wrong": [
+      "Son las dos.",
+      "Dos billetes, por favor."
+     ],
+     "why": "Сусід питає про шум. Відповідаємо: Sí, lo siento. Más bajo."
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El vecino» означає «сусід».",
+     "answer": true,
+     "why": "El vecino: сусід."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «шум». Слово починається на r.",
+     "sentence": "Hay mucho ___.",
+     "answers": [
+      "ruido"
+     ],
+     "hint": "П’ять літер.",
+     "why": "Ruido: шум."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "El [vecino|gracias|hola] hace ruido.",
+     "why": "El vecino: сусід."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про шум.",
+     "right": [
+      "Hay mucho ruido",
+      "Más bajo por favor",
+      "Qué ruido"
+     ],
+     "wrong": [
+      "Un sello",
+      "Correos"
+     ],
+     "why": "Ruido, más bajo, qué ruido: про шум."
+    }
+   ]
+  },
+  {
+   "title": "Оголошення й сусід",
+   "goal": "Прочитати оголошення про квартиру й повідомлення сусіда.",
+   "repeat": [
+    "La cocina",
+    "El dormitorio",
+    "El balcón",
+    "La llave",
+    "Encender la luz",
+    "No hay luz",
+    "Más bajo por favor",
+    "El vecino"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "real_document",
+     "instruction": "Подивись на оголошення.",
+     "title": "Piso",
+     "fields": [
+      [
+       "Dormitorios",
+       "2"
+      ],
+      [
+       "Baño",
+       "1"
+      ],
+      [
+       "Cocina",
+       "Sí"
+      ],
+      [
+       "Balcón",
+       "No"
+      ]
+     ],
+     "question": "Скільки спалень у квартирі?",
+     "right": "Дві",
+     "wrong": [
+      "Одна",
+      "Три"
+     ],
+     "why": "Dormitorios: 2. Дві спальні."
+    },
+    {
+     "type": "real_message",
+     "instruction": "Прочитай повідомлення.",
+     "sender": "Vecino",
+     "body": "Hola. Hay mucho ruido en su casa. Más bajo, por favor. Gracias.",
+     "question": "Що просить сусід?",
+     "right": "Щоб було тихіше",
+     "wrong": [
+      "Щоб відкрили двері",
+      "Щоб вимкнули світло"
+     ],
+     "why": "Más bajo, por favor: просить тихіше."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти питаєш, де спальня. Ви на «ви».",
+     "right": "Perdone, ¿dónde está el dormitorio?",
+     "wrong": [
+      "Perdone, ¿dónde está la hora?",
+      "Perdone, ¿cuánto es el dormitorio?"
+     ],
+     "why": "Де спальня: ¿Dónde está el dormitorio?"
+    },
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«No hay luz» означає «світла немає».",
+     "answer": true,
+     "why": "No hay luz: світла немає."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La silla",
+       "стілець"
+      ],
+      [
+       "La cama",
+       "ліжко"
+      ],
+      [
+       "La nevera",
+       "холодильник"
+      ],
+      [
+       "La llave",
+       "ключ"
+      ]
+     ],
+     "why": "Слова про дім."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідці.",
+     "dialogue": [
+      [
+       "Señora",
+       "¿Tiene la llave?"
+      ]
+     ],
+     "right": "Sí, aquí tiene la llave.",
+     "wrong": [
+      "Son las diez.",
+      "Hasta el lunes."
+     ],
+     "why": "Сусідка питає про ключ. Відповідаємо: Sí, aquí tiene la llave."
+    },
+    {
+     "type": "sentence_builder",
+     "instruction": "Склади фразу.",
+     "context": "Скажи: «Дуже шумно». Почни зі слова «Hay».",
+     "sentence": "Hay mucho ruido",
+     "why": "Спершу hay, потім mucho ruido."
+    },
+    {
+     "type": "dropdown_blank",
+     "instruction": "Обери слово.",
+     "sentence": "Hay [balcón|gracias|hola] en el salón.",
+     "why": "El balcón: балкон."
+    },
+    {
+     "type": "multiple_select",
+     "instruction": "Обери фрази про світло.",
+     "right": [
+      "Encender la luz",
+      "Apagar la luz",
+      "No hay luz"
+     ],
+     "wrong": [
+      "Un sello",
+      "La cama"
+     ],
+     "why": "Encender, apagar, no hay luz: про світло."
+    }
+   ]
+  },
+  {
+   "title": "Дім і речі",
+   "goal": "Закріпити кімнати, речі в домі, світло й сусідів.",
+   "repeat": [
+    "La casa",
+    "La cama",
+    "El armario",
+    "La ducha",
+    "Abrir",
+    "La llave",
+    "Encender la luz",
+    "Hay mucho ruido"
+   ],
+   "words": [],
+   "tasks": [
+    {
+     "type": "true_false",
+     "instruction": "Правда чи неправда?",
+     "statement": "«El armario» і «la cama» — речі в домі.",
+     "answer": true,
+     "why": "Armario й cama: речі в домі."
+    },
+    {
+     "type": "drag_to_category",
+     "instruction": "Кімната чи річ?",
+     "groups": {
+      "Кімната": [
+       "La cocina",
+       "El salón",
+       "El dormitorio"
+      ],
+      "Річ": [
+       "La silla",
+       "La nevera",
+       "La llave"
+      ]
+     },
+     "why": "Cocina, salón, dormitorio: кімнати. Silla, nevera, llave: речі."
+    },
+    {
+     "type": "word_bank",
+     "instruction": "Встав слова з банку. Одне зайве.",
+     "sentences": [
+      "La {cocina} está allí.",
+      "Abrir la {puerta}.",
+      "Hay mucho {ruido}."
+     ],
+     "extra": [
+      "Gracias"
+     ],
+     "why": "Cocina, puerta, ruido. Gracias тут не підходить."
+    },
+    {
+     "type": "natural_phrase",
+     "instruction": "Що скажеш?",
+     "situation": "Ти просиш сусіда говорити тихіше. Ви на «ви».",
+     "right": "Más bajo, por favor.",
+     "wrong": [
+      "Más alto, por favor.",
+      "Más caro, por favor."
+     ],
+     "why": "Тихіше: Más bajo, por favor."
+    },
+    {
+     "type": "single_choice",
+     "instruction": "У домі зникло світло. Що скажеш?",
+     "right": "Se ha ido la luz.",
+     "wrong": [
+      "Se ha ido la silla.",
+      "Se ha ido la cama."
+     ],
+     "why": "Світло зникло: se ha ido la luz."
+    },
+    {
+     "type": "dialogue_choose_reply",
+     "instruction": "Відповідай сусідові.",
+     "dialogue": [
+      [
+       "Pablo",
+       "¿Tiene la llave?"
+      ]
+     ],
+     "right": "No, no tengo la llave.",
+     "wrong": [
+      "Son las tres.",
+      "Hoy es lunes."
+     ],
+     "why": "Пабло питає про ключ. Відповідаємо: No, no tengo la llave."
+    },
+    {
+     "type": "fill_blank",
+     "instruction": "Допиши «вікно». Слово починається на v.",
+     "sentence": "La ___ está aquí.",
+     "answers": [
+      "ventana"
+     ],
+     "hint": "Сім літер.",
+     "why": "Ventana: вікно."
+    },
+    {
+     "type": "matching",
+     "instruction": "З’єднай пари.",
+     "pairs": [
+      [
+       "La habitación",
+       "кімната"
+      ],
+      [
+       "La ducha",
+       "душ"
+      ],
+      [
+       "Encender la luz",
+       "увімкнути світло"
+      ],
+      [
+       "La casa",
+       "дім"
+      ]
+     ],
+     "why": "Слова про дім."
+    }
+   ]
+  }
+ ]
+}
