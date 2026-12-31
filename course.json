@@ -1,0 +1,37 @@
+{
+  "language": "es",
+  "onLanguage": "на испанском",
+  "translations": [
+    "ru",
+    "en",
+    "ar",
+    "fr"
+  ],
+  "specialLetters": "ñ, á, é, í, ó, ú, ü",
+  "foreignLetters": "[ãõçêôâàèìòùëïöäåæœß]",
+  "foreignWords": [
+    "ainda",
+    "então",
+    "estou",
+    "fazer",
+    "muito",
+    "não",
+    "obrigada",
+    "obrigado",
+    "obrigados",
+    "olá",
+    "também",
+    "tchau",
+    "trabalho",
+    "você",
+    "vocês"
+  ],
+  "script": "latin",
+  "spell": {
+    "target": "es",
+    "ui": {
+      "ru": "ru",
+      "en": "en-gb"
+    }
+  }
+}
